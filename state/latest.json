@@ -5,21 +5,23 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "김정은 핵물질 생산기지 핵무기연구소 방문 고농축우라늄"
+      "북한 핵 고농축우라늄 원심분리기",
+      "North Korea nuclear"
     ],
     "logistics": [
-      "북한 군수 수송 탄약"
+      "북한 군수 수송 탄약",
+      "North Korea arms shipments Russia"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ",
+      "북한 지뢰 발견 DMZ 합참",
       "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 국정원",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
       "서해 구조물"
     ],
@@ -44,10 +46,10 @@
   "opened": [
     "https://www.segye.com/newsView/20261128503206",
     "https://www.segye.com/newsView/20261127511887",
-    "https://www.koreajoongangdaily.com/korea/unc-determines-that-armistice-violation-occurred-in-relation-to-dmz-mine-explosionnbsp/12897760",
-    "https://www.newsis.com/view/NISX20260604_0003655631"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 방문은 미확인이며 12월 초 유력설이 있다. 접경 열점·신규 군사 징후는 확인되지 않아 직전과 같은 수준이다.",
+  "overall_summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 방문은 미확인이고 북러 정부간위원회 등 외교 일정만 보인다. 접경 열점·신규 군사 징후는 없어 직전과 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,7 +69,7 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 확인된 방문·협정은 없다(12월 초 유력설).",
+      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시 중」이라고 밝혔으나 확인된 방문·협정은 없다(12월 초 유력설, 북러 정부간위원회는 경제협력).",
       "meaning": "외교 일정 관측으로 군사 협정·동행은 확인되지 않았다.",
       "sources": [
         {
@@ -97,7 +99,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-28T17:09:36+00:00",
+  "checked_at": "2026-11-28T18:09:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

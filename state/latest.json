@@ -1,83 +1,62 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea nuclear missile launch"
+      "북한 합참 발표 11월 28일",
+      "North Korea military movement"
     ],
     "nuclear": [
-      "North Korea nuclear missile launch",
-      "세계일보 핵 원문 확인"
+      "북한 핵 시찰",
+      "North Korea nuclear"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 러시아"
+      "북한 군수 수송"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순"
+      "지뢰 발견",
+      "DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China visit",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 준비 집결"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
+      "북한 준전시"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
+      "진돗개 발령"
     ],
     "hybrid_ops": [
-      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
+      "간첩 혐의",
+      "북한 해킹 귀속"
+    ],
+    "calm": [
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261128503206",
-    "https://www.segye.com/newsView/20261127511887",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/"
+    "https://www.nknews.org",
+    "https://www.segye.com/newsView/20261127511887"
   ],
-  "overall_summary": "국정원이 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 방문은 확인되지 않았고 북러 정부간위원회 등 외교 일정만 보인다. 접경 신규 군사 징후는 없고(열점 자료는 3시간 초과로 미사용) 직전 회차와 같은 수준이다.",
+  "overall_summary": "새 군사 징후는 없고 김정은 추가 방중설만 정례 외교 관측(single)으로 이어진다. 접경 열점·도발 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
-    "nuclear": {
-      "status": "none",
-      "summary": "핵물질 생산기지 시찰은 11/26 보도로 24시간 경과 — 배경."
-    },
     "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
       "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시 중」이라고 밝혔으나 확인된 방문·협정은 없다(북러 정부간위원회는 경제협력).",
-      "meaning": "외교 일정 관측으로 군사 협정·동행은 확인되지 않았다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261128503206"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "국정원 「여러 동향 주시 중」"
-      ],
-      "speculation": [
-        "12월 초 방중 유력설"
-      ]
     },
     "parade_massing": {
       "status": "none"
@@ -90,9 +69,44 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "none",
+      "summary": "배경 — 11/25~26 김정은 핵물질 생산기지·농축시설 시찰은 24시간 경과(세계일보 11/28 칼럼)."
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "철원 민통선 북상 탈북민 적발(11/27)은 월선이 아닌 북상 사례로 정례 처리, 새 도발 없음."
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "단둥·베이징",
+      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시 중」이라 밝혔으나 확인된 방문·협정은 없다(12월 초 유력설).",
+      "meaning": "북중 정상급 외교 일정 관측 단계로 군사 징후는 아니다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261128503206"
+        },
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "국정원 11/28 「여러 동향 주시」",
+        "북러 13차 정부간 경제협력위 평양 개최(관영 보도)"
+      ],
+      "speculation": [
+        "방중 시기 12월 초 유력설"
+      ]
     }
   },
-  "checked_at": "2026-11-28T19:10:23+00:00",
+  "checked_at": "2026-11-28T19:10:39+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,20 +1,18 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troop movement"
+      "북한 병력 이동 전방 증강",
+      "North Korea nuclear missile launch"
     ],
     "nuclear": [
-      "북한 핵 고농축우라늄 원심분리기",
-      "North Korea nuclear"
+      "North Korea nuclear missile launch",
+      "세계일보 핵 원문 확인"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea arms shipments Russia"
+      "북한 군수 탄약 수송 러시아"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 합참",
-      "DMZ NLL 귀순"
+      "북한 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
@@ -22,25 +20,19 @@
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준비"
+      "북한 열병식 준비 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "북한 해킹 귀속"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "북한 준전시 등화관제 진돗개 발령 국가보안법 구속"
     ]
   },
   "opened": [
@@ -49,13 +41,14 @@
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://www.nknews.org/"
   ],
-  "overall_summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 방문은 미확인이고 북러 정부간위원회 등 외교 일정만 보인다. 접경 열점·신규 군사 징후는 없어 직전과 같은 수준이다.",
+  "overall_summary": "국정원이 김정은 추가 방중설에 「여러 동향 주시」라고 밝혔으나 방문은 확인되지 않았고 북러 정부간위원회 등 외교 일정만 보인다. 접경 신규 군사 징후는 없고(열점 자료는 3시간 초과로 미사용) 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "핵물질 생산기지 시찰은 11/26 보도로 24시간 경과 — 배경."
     },
     "logistics": {
       "status": "none"
@@ -69,7 +62,7 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시 중」이라고 밝혔으나 확인된 방문·협정은 없다(12월 초 유력설, 북러 정부간위원회는 경제협력).",
+      "summary": "국정원이 11/28 김정은 추가 방중설에 「여러 동향 주시 중」이라고 밝혔으나 확인된 방문·협정은 없다(북러 정부간위원회는 경제협력).",
       "meaning": "외교 일정 관측으로 군사 협정·동행은 확인되지 않았다.",
       "sources": [
         {
@@ -99,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-28T18:09:51+00:00",
+  "checked_at": "2026-11-28T19:10:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

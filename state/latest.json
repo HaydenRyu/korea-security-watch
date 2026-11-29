@@ -2,107 +2,73 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "북한 핵 우라늄 농축",
+      "북한 우라늄 농축 공개",
+      "북한 고농축우라늄 원심분리기 공개",
       "North Korea nuclear"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea Russia arms shipment"
     ],
     "border_clash": [
       "지뢰 발견",
-      "DMZ 귀순 월선",
-      "DMZ NLL North Korea border"
+      "DMZ 귀순",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
-      "North Korea GPS jamming cyber"
+      "해킹 개인정보 유출",
+      "North Korea hack"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
+      "Kim Jong Un China visit",
       "서해 구조물",
-      "주한미군 감축"
+      "주한미군 감축",
+      "North Korea Reuters"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "합참 북한 발표 11월 28일"
+      "북한 진돗개 데프콘 경고",
+      "North Korea missile launch",
+      "北朝鮮 ミサイル"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI hack"
     ],
     "calm": [
       "남북 대화 제안",
+      "통신선 복원",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261128503206",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261128/spy-agency-says-monitoring-developments-amid-speculation-over-nk-leaders-possible-china-visit",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868378",
+    "https://www.yna.co.kr/view/AKR20261129012100073",
+    "https://www.yna.co.kr/view/AKR20261128024700504",
     "https://www.segye.com/newsView/20261127511887",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261127/north-korean-defector-in-custody-after-unauthorized-entry-into-restricted-front-line-border-area"
+    "https://www.yna.co.kr/view/AKR20261126190400504",
+    "https://www.yna.co.kr/view/AKR20261127070700504",
+    "https://www.yna.co.kr/view/AKR20261127042000009"
   ],
-  "overall_summary": "국정원이 김정은 추가 방중설에 「여러 동향 주시」라고만 밝혔고 확인된 방문·협정·발사·접경 충돌은 없어 직전과 같은 수준이다. 접경 열점 후보는 별도 보도 확인 결과 없음.",
+  "overall_summary": "12월 초 김정은 방중 관측이 교도·연합 등으로 구체화됐으나 정상 외교 일정 수준이고 확인된 발사·접경 충돌은 없어 직전과 같다. 접경 열점 후보는 없음(0건).",
   "items": {
     "troop_movement": {
       "status": "none"
     },
-    "nuclear": {
-      "status": "none",
-      "summary": "11/25 김정은 우라늄 농축시설·핵탄두 공개(KCNA)는 24시간 경과 배경이며 세계일보 칼럼(S3)도 분석 기사다."
-    },
     "logistics": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "none",
-      "summary": "철원 탈북민 민통선 북상 적발은 11/26 사건으로 24시간 경과 — 배경."
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "단둥·평양",
-      "lat": 40.12,
-      "lon": 124.38,
-      "summary": "국정원이 11/28 김정은 추가 방중설(12월 초 유력)에 「여러 동향 주시 중」이라 밝혔으나 확인된 방문·군사협정은 없다.",
-      "meaning": "외교 일정 관측 단계로 군사 협정·무기 이전 언급은 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261128503206"
-        },
-        {
-          "name": "The Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261128/spy-agency-says-monitoring-developments-amid-speculation-over-nk-leaders-possible-china-visit"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "국정원 「여러 동향 주시 중」",
-        "청와대는 시진핑의 방중 언급 보도 부인"
-      ],
-      "speculation": [
-        "12월 초 방중 유력설(관측통)"
-      ]
     },
     "parade_massing": {
       "status": "none"
@@ -115,9 +81,55 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "none",
+      "summary": "11/25~26 우라늄 농축시설 공개는 24시간 경과 배경이며 세계일보 칼럼은 분석 기사다."
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "철원 탈북민 적발(11/26)·MDL 침범 누적 보도(11/26)는 24시간 경과 배경이며 새 충돌 보도는 없다."
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "인터넷우체국·순창 도서관 등 국내 해킹 개인정보 유출 보도가 있으나 귀속·북한 연관 발표가 없고 전력·금융 마비도 없어 배경으로만 둔다."
+    },
+    "foreign_forces": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "단둥·베이징",
+      "lat": 40.12,
+      "lon": 124.38,
+      "summary": "교도통신·연합이 11/29 단둥 철로 가림막 등을 근거로 12월 초순 북중 정상회담 방안 부상을 보도했고 국정원은 11/28 「여러 동향 주시」라고만 밝혔다.",
+      "meaning": "외교 일정성 정상 방문 관측이며 군사협정·무기 협력 발표는 없다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261129012100073"
+        },
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261128503206"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868378"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "국정원 11/28 「여러 동향 주시 중」",
+        "교도통신: 12월 초순 중국서 정상회담 방안 부상"
+      ],
+      "speculation": [
+        "단둥 철로 가림막이 방문 준비라는 해석"
+      ]
     }
   },
-  "checked_at": "2026-11-28T23:10:22+00:00",
+  "checked_at": "2026-11-29T00:10:29+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

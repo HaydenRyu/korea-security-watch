@@ -1,24 +1,24 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 합참 발표 11월 29일",
+      "North Korea troops Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear test site"
+      "North Korea missile launch nuclear Reuters",
+      "북한 핵 풍계리"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment Russia"
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters border DMZ landmine NLL defector"
+      "목함지뢰 발견 DMZ 귀순",
+      "북한 MDL 침범 경고사격"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 공격 랜섬웨어 공격"
+      "서해 구조물 주한미군 감축 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "Kim Jong Un China Russia visit",
@@ -26,30 +26,33 @@
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 발령 데프콘",
+      "한국 여행경보 북한"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261129509124",
     "https://www.segye.com/newsView/20261129507507",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/",
-    "https://www.boannews.com/news/articleView.html?idxno=147603"
+    "https://www.hankookilbo.com/news/article/A2026112801210001124",
+    "https://www.mt.co.kr/politics/2026/11/28/2026112809174765310",
+    "https://m.news.nate.com/view/20261127n03802",
+    "https://www.yna.co.kr/rss/northkorea.xml"
   ],
-  "overall_summary": "김정은 12월 초 방중 임박 보도가 이어지나 외교 일정으로 정례 범주다. 접경 충돌·병력·전시 동원 신규 보도는 없고, 인터넷우체국 해킹은 귀속 미확인이다.",
+  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 가림막·호텔 예약 중단)과 인터넷우체국 해킹(귀속 미확인)이 새로 나왔으나 모두 정례·단독 수준으로 직전 회차와 변화가 없다. 접경 남측 열점 후보 1건은 이번 회차에 보도 대조를 하지 못했고 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,24 +64,27 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "MDL 40여 회 침범 보도(11/26~27)는 24시간 경과한 누적 보도라 배경이다."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 인터넷우체국 외부 해킹으로 우편물 접수 정보 약 11만4천 명의 개인정보가 유출됐다(우정사업본부 28일 확인).",
-      "meaning": "국내 공공 서비스 침해이나 북한 연계는 밝혀지지 않았다.",
+      "region": "서울",
+      "summary": "귀속 미확인 — 인터넷우체국이 해외 IP 해킹을 받아 하루치 11만3855명의 개인정보가 유출됐다.",
+      "meaning": "북한 소행 여부는 발표된 바 없고 국내 기반 서비스 피해 사례다.",
       "sources": [
         {
-          "name": "보안뉴스",
-          "tier": "C",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147603"
+          "name": "한국일보",
+          "tier": "B",
+          "url": "https://www.hankookilbo.com/news/article/A2026112801210001124"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "우정사업본부가 28일 외부 불법 해킹으로 유출 확인"
+        "해외 IP로 수취인 배달장소 변경서비스에 접근해 정보 조회",
+        "우본이 개인정보위 신고·경찰 수사 의뢰"
       ],
       "speculation": []
     },
@@ -88,26 +94,22 @@
       "region": "단둥",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "단둥 철로 가림막·압록강변 호텔 예약 중단으로 12월 초 북중 정상회담 가능성이 제기됐고 이 대통령은 예측이 어렵다고 밝혔다.",
-      "meaning": "외교 일정 성격이며 군사 협정·무기 협력 발표는 없다.",
+      "summary": "교도통신이 김정은이 12월 초 방중해 시진핑과 회담할 가능성을 외교소식통 인용으로 보도했고 단둥 호텔 예약이 중단됐다.",
+      "meaning": "외교 일정성 정상 방문 가능성이며 군사 협정 징후는 없다.",
       "sources": [
         {
-          "name": "세계일보(연합 전재)",
+          "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261129509124"
-        },
-        {
-          "name": "코리아타임스",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "대통령은 방중 여부를 예측하기 어렵다고 말함"
+        "교도 보도를 세계일보가 전함",
+        "이 대통령은 확정 아니라고 언급"
       ],
       "speculation": [
-        "12월 초 방중 가능성"
+        "방중 시점은 12월 초로 추정"
       ]
     },
     "parade_massing": {
@@ -123,7 +125,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T10:10:06+00:00",
+  "checked_at": "2026-11-29T11:10:08+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,54 +1,45 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군 동원",
-      "North Korea troops deployment border buildup logistics ammunition"
+      "news_kr.local.json 수집(연합·SBS·세계·국민)"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 농축 동향",
-      "North Korea missile launch nuclear Reuters November 29"
+      "news_kr.local.json 수집",
+      "NHK 北朝鮮 RSS"
     ],
     "logistics": [
-      "North Korea troops deployment border buildup logistics ammunition"
+      "news_kr.local.json 수집"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "목함지뢰 해안"
+      "news_kr.local.json 수집(border·mine·defect 묶음)"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "news_kr.local.json 수집(alert 묶음)"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
-      "김정은 방중",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 단둥(수집기 summit 묶음)",
+      "NHK 北朝鮮 RSS"
     ],
     "parade_massing": [
-      "북한 등화관제 준전시 열병식 노농적위군",
-      "North Korea parade Pyongyang embassy evacuation travel advisory State Department"
+      "news_kr.local.json 수집"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 열병식 노농적위군"
+      "NHK 北朝鮮 RSS"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 합참 긴급 경고",
-      "North Korea parade Pyongyang embassy evacuation travel advisory State Department"
+      "news_kr.local.json 수집"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "news_kr.local.json 수집(spy·hybrid 묶음)"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261129509124",
     "https://www.segye.com/newsView/20261129510695",
-    "https://www.yna.co.kr/view/AKR20261129022600504",
-    "https://www.nknews.org/"
+    "https://www.nhk.or.jp/rss/news/cat6.xml",
+    "https://en.yna.co.kr/RSS/news.xml"
   ],
-  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 호텔 예약 중단·가림막)이 유일한 새 동향이며 외교 일정 성격이다. 그 밖의 군사 징후는 검색에서 확인되지 않았고 직전 회차와 같은 수준이다. 접경 열점 보도 대조는 새 후보 없음.",
+  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 호텔 예약 중단·가림막)이 유일한 새 동향이며 외교 일정 성격이다. 접경 열점 후보 1건은 신규 아니고 관련 보도 없음, 그 밖의 군사 징후는 확인되지 않아 직전 회차와 같은 수준이다. (이번 회차는 개별 키워드 검색 없이 수집기·RSS 중심으로 훑었다.)",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,30 +59,23 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "단둥·압록강",
-      "lat": 40.13,
-      "lon": 124.38,
-      "summary": "교도통신발로 김정은의 12월 초 방중·시진핑 회담 가능성이 보도됐고 이 대통령은 가능성은 있으나 확정 아니라고 밝혔다(교도 단일 출처).",
-      "meaning": "외교 일정 성격의 북중 고위급 접촉 가능성이며 군사 협정·무기 협력 발표는 없다.",
+      "region": "단둥·평양",
+      "summary": "교도통신발로 김정은의 12월 초 방중·시진핑 회담 가능성이 보도됐고 이 대통령은 확정 아니라고 밝혔다(교도 단일 출처, 외교 일정).",
+      "meaning": "북중 정상 외교 일정으로 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261129509124"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261129022600504"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/29 교도: 12월 초 방중·시진핑 회담 가능성",
-        "대통령: 가능성 있으나 확정 아님"
+        "교도통신이 12월 초 북중 정상회담 가능성을 보도",
+        "이 대통령 확정 아니라고 언급"
       ],
       "speculation": [
-        "중국 여러 도시 방문 검토설"
+        "미중 정상 만남 전 사전 조율 가능성"
       ]
     },
     "parade_massing": {
@@ -107,7 +91,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T15:09:41+00:00",
+  "checked_at": "2026-11-29T16:10:09+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

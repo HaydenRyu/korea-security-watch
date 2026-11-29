@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T15:09:41+00:00",
+  "updated_at": "2026-11-29T16:10:09+00:00",
   "active": [
     {
       "id": "scheduled_event-20261122-96568d6a",
@@ -34,6 +34,23 @@
         "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/",
         "title": "North Korea appears to have tested ICBM engine as Trump sought Kim meeting",
         "publisher": "NK News"
+      }
+    },
+    {
+      "id": "scheduled_event-20261129-32786b9f",
+      "kind": "scheduled_event",
+      "summary": "북한 매체가 노동당 중앙위원회 전원회의를 12월 하순에 연다고 전했다고 NHK가 11/28 보도했다.",
+      "window": {
+        "start": "2026-12-20",
+        "end": "2026-12-31"
+      },
+      "level": "report",
+      "first_seen": "2026-11-29T16:10:09+00:00",
+      "expires": "2026-12-29",
+      "source": {
+        "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
+        "title": "北朝鮮 12月下旬に党の重要会議開催",
+        "publisher": "NHK"
       }
     }
   ],

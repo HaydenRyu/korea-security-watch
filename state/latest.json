@@ -11,14 +11,16 @@
       "news_kr.local.json 수집"
     ],
     "border_clash": [
-      "news_kr.local.json 수집(border·mine·defect 묶음)"
+      "news_kr.local.json 수집(border·mine·defect 묶음)",
+      "Yonhap English RSS"
     ],
     "electronic_cyber": [
       "news_kr.local.json 수집(alert 묶음)"
     ],
     "foreign_forces": [
       "김정은 방중 단둥(수집기 summit 묶음)",
-      "NHK 北朝鮮 RSS"
+      "NHK 北朝鮮 RSS",
+      "Yonhap English RSS"
     ],
     "parade_massing": [
       "news_kr.local.json 수집"
@@ -39,7 +41,7 @@
     "https://www.nhk.or.jp/rss/news/cat6.xml",
     "https://en.yna.co.kr/RSS/news.xml"
   ],
-  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 호텔 예약 중단·가림막)이 유일한 새 동향이며 외교 일정 성격이다. 접경 열점 후보 1건은 신규 아니고 관련 보도 없음, 그 밖의 군사 징후는 확인되지 않아 직전 회차와 같은 수준이다. (이번 회차는 개별 키워드 검색 없이 수집기·RSS 중심으로 훑었다.)",
+  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 호텔 예약 중단·가림막)이 유일한 새 동향이며 외교 일정 성격이다. 접경 열점 후보 1건은 북측 농경지 소각 추정이고 관련 보도가 없어 징후로 올리지 않았으며, 그 밖의 군사 징후는 없어 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -91,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T16:10:09+00:00",
+  "checked_at": "2026-11-29T17:10:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

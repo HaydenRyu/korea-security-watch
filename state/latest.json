@@ -1,55 +1,44 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop deployment"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear site"
-    ],
-    "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 합참",
-      "DMZ NLL 귀순",
-      "North Korea DMZ mine"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 사이버 공격",
-      "North Korea GPS jamming"
-    ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea blackout mobilization"
+      "North Korea Kim Jong Un China visit Reuters",
+      "news_kr summit 묶음"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning Seoul Tokyo Washington"
+      "북한 합참 발표 11월 29일"
+    ],
+    "border_clash": [
+      "news_kr 수집 묶음(MDL 침범·지뢰·귀순) 제목 확인"
+    ],
+    "troop_movement": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
+    ],
+    "nuclear": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
+    ],
+    "logistics": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
+    ],
+    "electronic_cyber": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
+    ],
+    "parade_massing": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
+    ],
+    "nk_internal": [
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "news_kr 수집 묶음 제목 스캔(해당 키워드 없음)"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261129505185",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868463",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261127511926",
+    "https://www.newsis.com/"
   ],
-  "overall_summary": "11/29 교도통신·연합 보도로 12월 초 북중 정상회담 가능성(단둥 가림막·호텔 예약 중단)이 부각됐으나 외교 일정으로 정례 범주다. 군사 징후·접경 충돌·전시 동원 신규 보도는 확인되지 않았다.",
+  "overall_summary": "11/29 교도·연합 보도로 12월 초 북중 정상회담 가능성(단둥 가림막·호텔 예약 중단)이 이어지나 외교 일정으로 정례 범주다. 군사 징후·접경 충돌·전시 동원 신규 보도는 확인되지 않았다(합참 발표 검색 결과 없음, 일부 검색·열람은 제한적).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,8 +61,8 @@
       "region": "단둥",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신 인용 보도로 11/28 단둥 철로 가림막·압록강변 호텔 예약 중단이 확인돼 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
-      "meaning": "외교 일정 성격이며 군사 협정·무기 협력 발표는 없다.",
+      "summary": "교도통신 인용 보도로 단둥 철로 가림막·압록강변 호텔 예약 중단이 확인돼 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
+      "meaning": "외교 일정 준비 정황이며 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -81,19 +70,18 @@
           "url": "https://www.segye.com/newsView/20261129505185"
         },
         {
-          "name": "SBS",
+          "name": "뉴시스",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868463"
+          "url": "https://www.newsis.com/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "단둥 철로 주변 가림막 설치(교도)",
-        "중롄호텔 예약 중단",
-        "정부는 가시적 특이동향 없다고 밝힘"
+        "단둥 철로 가림막 설치",
+        "중롄호텔 12/4까지 예약 중단"
       ],
       "speculation": [
-        "12월 초 방중 가능성"
+        "12월 초 북중 정상회담"
       ]
     },
     "parade_massing": {
@@ -109,7 +97,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T06:09:31+00:00",
+  "checked_at": "2026-11-29T07:09:56+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,10 +1,25 @@
 {
- "at": "2026-11-29T02:28:36+00:00",
- "south": 81,
- "area": 102,
- "baseline": 82.0,
- "ratio": 0.99,
- "samples": 6,
- "mil": [],
+ "at": "2026-11-29T05:50:17+00:00",
+ "south": 80,
+ "area": 104,
+ "baseline": 73.5,
+ "ratio": 1.09,
+ "samples": 4,
+ "mil": [
+  {
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 37.32,
+   "lon": 126.25
+  },
+  {
+   "type": "SURN",
+   "name": null,
+   "call": "KNP972",
+   "lat": 35.14,
+   "lon": 126.81
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

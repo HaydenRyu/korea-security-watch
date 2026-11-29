@@ -1,84 +1,87 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear test site"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment Russia"
-    ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "북한 합참 지뢰 발견 DMZ",
-      "DMZ NLL 귀순"
+      "지뢰 발견",
+      "NLL 귀순 합참 발표"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출",
+      "인터넷우체국 해킹 개인정보 유출 우정사업본부"
     ],
     "foreign_forces": [
-      "김정은 방중 단둥 12월 초",
-      "North Korea Kim Jong Un China visit Reuters",
-      "서해 구조물"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "김정은 방중 단둥 국정원"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향 11월"
+    ],
+    "troop_movement": [
+      "North Korea troops military buildup Reuters"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 러시아 컨테이너"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 열병식 준비 동향"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 발령 데프콘 합참 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
-    "calm": [
-      "남북 대화 제안"
+    "nk_internal": [
+      "북한 등화관제 준전시 노농적위군"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261129505185",
+    "https://www.segye.com/newsView/20261129509124",
     "https://www.segye.com/newsView/20261129507507",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.boannews.com/news/articleView.html?idxno=147603"
+    "https://www.yna.co.kr/view/AKR20261129038600083",
+    "https://www.etnews.com/20261128000047",
+    "https://www.fnnews.com/news/202611281340019592",
+    "https://www.hankookilbo.com/news/article/A2026112801210001124"
   ],
-  "overall_summary": "11/29 김정은 12월 초 방중(북중 정상회담) 가능성 보도가 이어지나 외교 일정으로 정례 범주다. 인터넷우체국 해킹은 귀속 미확인이며 접경 충돌·병력·전시 동원 신규 보도와 합참 신규 발표는 확인되지 않았고, 접경 열점 후보 1건(북측, 농경지 소각 추정)은 관련 보도가 없다.",
+  "overall_summary": "북중 정상회담 임박설(단둥 가림막·호텔 예약 중단)과 인터넷우체국 해킹(귀속 미확인)이 직전과 같이 이어지며 군사 징후는 없다. 영변 증축은 배경 보도다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 우라늄 농축시설 증축(WSJ 11/20·올브라이트 분석 11/27)은 24시간 지난 배경 보도이며 신규 징후 없음."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "24시간 내 새 접경 사건 보도 없음(표류 북한 어선 송환·귀순 1명은 11/27, 지뢰·MDL 침범 40여회는 국회 자료 누적 보도)."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 인터넷우체국 외부 해킹으로 우편물 접수 정보 약 11만4천 명의 개인정보가 유출됐다(우정사업본부 28일 확인).",
+      "summary": "귀속 미확인 — 인터넷우체국 외부 해킹으로 등기우편 이용자 약 11만4천 명의 개인정보가 유출됐다(우정사업본부, 11/28 보도).",
       "meaning": "국내 공공 서비스 침해이나 북한 연계는 밝혀지지 않았다.",
       "sources": [
         {
-          "name": "보안뉴스",
-          "tier": "C",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147603"
+          "name": "전자신문",
+          "tier": "B",
+          "url": "https://www.etnews.com/20261128000047"
+        },
+        {
+          "name": "한국일보",
+          "tier": "B",
+          "url": "https://www.hankookilbo.com/news/article/A2026112801210001124"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "우정사업본부가 28일 외부 불법 해킹으로 유출 확인"
+        "해외 IP로 배달장소 변경서비스 조회, 하루치 분석에서 11만3855명 확인"
       ],
       "speculation": []
     },
@@ -88,23 +91,23 @@
       "region": "단둥",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신 인용 보도로 단둥 철로 가림막·압록강변 호텔 예약 중단이 확인돼 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
+      "summary": "단둥 철로 가림막·압록강변 호텔 예약 중단으로 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
       "meaning": "외교 일정 성격이며 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
-          "name": "세계일보(연합 전재)",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261129505185"
+          "url": "https://www.segye.com/newsView/20261129509124"
         },
         {
-          "name": "코리아타임스",
+          "name": "파이낸셜뉴스",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+          "url": "https://www.fnnews.com/news/202611281340019592"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "대통령은 방중 여부를 예측하기 어렵다고 말함"
+        "정부 당국자는 아직 가시적 특이 동향 없다고 밝힘"
       ],
       "speculation": [
         "12월 초 방중 가능성"
@@ -123,7 +126,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T09:10:07+00:00",
+  "checked_at": "2026-11-29T10:10:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

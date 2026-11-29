@@ -1,58 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 11월 29일",
-      "North Korea missile launch OR nuclear OR troops November 29 2026"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea missile launch OR nuclear OR troops November 29 2026",
-      "북한 핵 영변 풍계리"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 북한 DMZ NLL 귀순",
-      "북한 합참 발표 11월 29일"
+      "지뢰 발견 목함지뢰 해안",
+      "북한 합참 지뢰 발견 DMZ",
+      "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "North Korea GPS jamming"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "김정은 방중",
-      "서해 구조물 주한미군 감축 국가보안법 간첩 혐의 남북 대화 제안"
+      "김정은 방중 단둥 12월 초",
+      "North Korea Kim Jong Un China visit Reuters",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade preparation"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "State Department Korea travel advisory"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "서해 구조물 주한미군 감축 국가보안법 간첩 혐의 남북 대화 제안",
+      "국가보안법 구속",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "서해 구조물 주한미군 감축 국가보안법 간첩 혐의 남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261129507507",
     "https://www.segye.com/newsView/20261129505185",
-    "https://www.boannews.com/news/articleView.html?idxno=147603",
-    "https://m.news.nate.com/view/20261128n09556"
+    "https://www.segye.com/newsView/20261129507507",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.boannews.com/news/articleView.html?idxno=147603"
   ],
-  "overall_summary": "11/29 교도·연합 보도로 12월 초 김정은 방중(북중 정상회담) 가능성이 이어지나 외교 일정으로 정례 범주다. 인터넷우체국 해킹(11.4만 명)은 귀속 미확인이며 접경 충돌·병력·전시 동원 신규 보도는 없다. 접경 열점 후보·합참 신규 발표는 확인되지 않았다.",
+  "overall_summary": "11/29 김정은 12월 초 방중(북중 정상회담) 가능성 보도가 이어지나 외교 일정으로 정례 범주다. 인터넷우체국 해킹은 귀속 미확인이며 접경 충돌·병력·전시 동원 신규 보도와 합참 신규 발표는 확인되지 않았고, 접경 열점 후보 1건(북측, 농경지 소각 추정)은 관련 보도가 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -70,9 +67,8 @@
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 인터넷우체국 외부 해킹으로 등기우편 수취인 11만3,855명의 성명·주소·전화번호가 유출됐다(해외 IP 접속, 경찰 수사 의뢰).",
-      "meaning": "정부 서비스 침해이나 북한·중국 소행 발표가 없어 등급에는 반영하지 않는다.",
+      "summary": "귀속 미확인 — 인터넷우체국 외부 해킹으로 우편물 접수 정보 약 11만4천 명의 개인정보가 유출됐다(우정사업본부 28일 확인).",
+      "meaning": "국내 공공 서비스 침해이나 북한 연계는 밝혀지지 않았다.",
       "sources": [
         {
           "name": "보안뉴스",
@@ -82,8 +78,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "우정사업본부 11/25 인지, 11/28 보도",
-        "해외 IP 차단·서비스 일시 중단"
+        "우정사업본부가 28일 외부 불법 해킹으로 유출 확인"
       ],
       "speculation": []
     },
@@ -93,22 +88,26 @@
       "region": "단둥",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신 인용 연합 보도로 단둥 철로 가림막·압록강변 호텔 예약 중단이 확인돼 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
-      "meaning": "외교 일정 준비 정황이며 군사 협정·무기 협력 발표는 없다.",
+      "summary": "교도통신 인용 보도로 단둥 철로 가림막·압록강변 호텔 예약 중단이 확인돼 12월 초 북중 정상회담 가능성이 제기됐고 국정원은 「여러 동향 주시」라고만 밝혔다.",
+      "meaning": "외교 일정 성격이며 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
           "name": "세계일보(연합 전재)",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261129505185"
+        },
+        {
+          "name": "코리아타임스",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "단둥 철로 가림막 설치",
-        "호텔 12/5까지 예약 중단"
+        "대통령은 방중 여부를 예측하기 어렵다고 말함"
       ],
       "speculation": [
-        "12월 초 북중 정상회담"
+        "12월 초 방중 가능성"
       ]
     },
     "parade_massing": {
@@ -124,7 +123,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T08:10:00+00:00",
+  "checked_at": "2026-11-29T09:10:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T13:20:50+00:00",
+ "fetched_at": "2026-11-29T14:35:47+00:00",
  "status": "partial",
  "status_detail": "동아일보/정치: RemoteDisconnected: Remote end closed connection without response; 동아일보/사회: RemoteDisconnected: Remote end closed connection without response",
  "last_ok_at": "2026-11-29T10:52:59+00:00",
@@ -8,11 +8,11 @@
   "feeds": 15,
   "feeds_failed": 2,
   "fetched": 1033,
-  "hits": 43,
-  "clusters": 28,
+  "hits": 44,
+  "clusters": 29,
   "by_group": {
    "alert": 1,
-   "border": 4,
+   "border": 5,
    "summit": 16,
    "defect": 3,
    "mine": 2,
@@ -51,7 +51,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 2
+   "hits": 3
   },
   "국방일보": {
    "feeds": 1,
@@ -65,17 +65,17 @@
   "alert": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-11-29T13:20:50+00:00"
+   "latest": "2026-11-29T14:35:47+00:00"
   },
   "border": {
-   "clusters": 4,
+   "clusters": 5,
    "max_independent": 2,
-   "latest": "2026-11-29T13:20:50+00:00"
+   "latest": "2026-11-29T14:35:47+00:00"
   },
   "summit": {
    "clusters": 16,
    "max_independent": 3,
-   "latest": "2026-11-29T13:20:50+00:00"
+   "latest": "2026-11-29T14:35:47+00:00"
   },
   "defect": {
    "clusters": 3,
@@ -209,7 +209,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "세계일보",

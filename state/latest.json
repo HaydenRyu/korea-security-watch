@@ -1,50 +1,50 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방"
+      "북한 병력 이동 전방 증강 예비군 동원",
+      "North Korea troops deployment border buildup logistics ammunition"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri 38 North"
+      "북한 핵 풍계리 영변 농축 동향",
+      "North Korea missile launch nuclear Reuters November 29"
     ],
     "logistics": [
-      "북한 군수 수송"
+      "North Korea troops deployment border buildup logistics ammunition"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순 합참",
-      "North Korea Reuters missile border DMZ"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 11월 29일"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 단둥",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "진돗개 데프콘 발령 북한 열병식 병력 집결"
+      "북한 등화관제 준전시 열병식 노농적위군",
+      "North Korea parade Pyongyang embassy evacuation travel advisory State Department"
     ],
     "nk_internal": [
-      "북한 노농적위군 준전시 등화관제"
+      "북한 등화관제 준전시 열병식 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령 북한 열병식 병력 집결"
+      "진돗개 발령 데프콘 상향 합참 긴급 경고",
+      "North Korea parade Pyongyang embassy evacuation travel advisory State Department"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261129509124",
-    "https://www.fnnews.com/news/202611291309556944",
-    "https://koreatimes.co.kr/southkorea/defense/20261127/north-korean-troops-cross-inter-korean-border-about-40-times-over-past-2-months-lawmaker",
-    "https://m.news.nate.com/view/20261128n03876"
+    "https://www.segye.com/newsView/20261129510695",
+    "https://www.yna.co.kr/view/AKR20261129045900001"
   ],
-  "overall_summary": "김정은 12월 초 방중설이 단둥 동향과 함께 이어지나 외교 일정 범주이며 군사 징후는 없다. 접경 새 충돌·발사 보도는 없어 직전 회차와 같다.",
+  "overall_summary": "김정은 12월 초 방중설(교도 단일 출처)이 유일한 새 동향이며 그 밖의 군사 징후는 검색에서 확인되지 않았다. 직전 회차와 같은 수준이다. 일부 항목은 검색이 제한적이었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -56,21 +56,19 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "북한군 MDL 약 40회 침범은 11/27 첫 보도로 24시간 경과, 새 충돌·발견 없음(배경)."
+      "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "인터넷우체국 해킹(11만 명 유출)은 11/27 첫 보도로 24시간 경과, 귀속 미확인 — 배경."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
       "region": "단둥·압록강",
       "lat": 40.13,
-      "lon": 124.39,
-      "summary": "교도·요미우리 보도로 김정은의 12월 초 방중·시진핑 회담 가능성이 제기됐고 단둥 압록강철교 가림막·호텔 예약 중단이 목격됐으나 정부는 확정 아님으로 밝혔다.",
-      "meaning": "북중 정상 외교 일정이며 군사 협정·무기 협력 발표는 없어 외교 일정 범주다.",
+      "lon": 124.38,
+      "summary": "교도통신발로 김정은의 12월 초 방중·시진핑 회담 가능성이 보도됐고 이 대통령은 가능성은 있으나 확정 아니라고 밝혔다(교도 단일 출처).",
+      "meaning": "외교 일정 성격의 북중 고위급 접촉 가능성이며 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -78,19 +76,18 @@
           "url": "https://www.segye.com/newsView/20261129509124"
         },
         {
-          "name": "파이낸셜뉴스",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.fnnews.com/news/202611291309556944"
+          "url": "https://www.yna.co.kr/view/AKR20261129045900001"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "단둥 철로 가림막 28일 설치, 29일 오후 철거",
-        "중롄호텔 신규 예약 중단",
-        "이재명 대통령 '가능성 있으나 확정 아냐'"
+        "12/29 교도: 12월 초 방중·시진핑 회담 가능성",
+        "대통령: 가능성 있으나 확정 아님"
       ],
       "speculation": [
-        "G20 전 방중, 북미 대화 중재 가능성은 전문가 추정"
+        "중국 여러 도시 방문 검토설"
       ]
     },
     "parade_massing": {
@@ -106,7 +103,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T13:11:19+00:00",
+  "checked_at": "2026-11-29T14:10:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

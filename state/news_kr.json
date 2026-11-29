@@ -1,24 +1,23 @@
 {
- "fetched_at": "2026-11-29T17:04:38+00:00",
- "status": "partial",
- "status_detail": "동아일보/정치: RemoteDisconnected: Remote end closed connection without response; 동아일보/사회: TimeoutError: The read operation timed out",
- "last_ok_at": "2026-11-29T15:52:17+00:00",
+ "fetched_at": "2026-11-29T18:17:23+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-11-29T18:17:23+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 2,
-  "fetched": 1034,
-  "hits": 44,
-  "clusters": 28,
+  "feeds_failed": 0,
+  "fetched": 1134,
+  "hits": 45,
+  "clusters": 29,
   "by_group": {
-   "summit": 15,
+   "summit": 17,
    "alert": 1,
    "border": 5,
    "defect": 3,
    "mine": 2,
    "fire": 2,
    "spy": 1,
-   "hybrid": 1,
    "drone_balloon": 1
   }
  },
@@ -37,15 +36,15 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 3
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 13
+   "hits": 12
   },
   "세계일보": {
    "feeds": 2,
@@ -63,19 +62,19 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "summit": {
-   "clusters": 15,
+   "clusters": 17,
    "max_independent": 3,
-   "latest": "2026-11-29T17:04:38+00:00"
+   "latest": "2026-11-29T18:17:23+00:00"
   },
   "alert": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-11-29T17:04:38+00:00"
+   "latest": "2026-11-29T18:17:23+00:00"
   },
   "border": {
    "clusters": 5,
    "max_independent": 2,
-   "latest": "2026-11-29T17:04:38+00:00"
+   "latest": "2026-11-29T18:17:23+00:00"
   },
   "defect": {
    "clusters": 3,
@@ -96,11 +95,6 @@
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-11-27T14:33:48+00:00"
-  },
-  "hybrid": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-11-27T07:29:13+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -177,15 +171,17 @@
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "ok": true,
+   "count": 50,
+   "hits": 2
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 1
   },
   {
    "outlet": "국민일보",
@@ -201,7 +197,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "세계일보",

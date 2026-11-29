@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-11-29T05:39:15+00:00",
+  "judged_at": "2026-11-29T11:39:55+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -13,8 +13,8 @@
           "published_at": "2026-11-27T18:42:50+00:00"
         }
       ],
-      "summary": "BBC는 키이우가 또 한 번의 혹독한 겨울을 맞고 있으며 전쟁이 계속되고 있다고 전했다.",
-      "judged_at": "2026-11-29T05:39:15+00:00"
+      "summary": "BBC는 키이우가 또 한 번의 혹독한 겨울을 맞는 가운데 전쟁이 계속되고 있다고 전했다.",
+      "judged_at": "2026-11-29T11:39:55+00:00"
     },
     "mideast": {
       "state": 3,
@@ -35,8 +35,8 @@
           "published_at": "2026-11-26T21:17:53+00:00"
         }
       ],
-      "summary": "CENTCOM은 오만만에서 봉쇄 집행 중 상선을 무력화했고, 쿠웨이트 공격으로 이탈리아인 2명이 숨졌다.",
-      "judged_at": "2026-11-29T05:39:15+00:00"
+      "summary": "CENTCOM은 26일 오만만에서 봉쇄를 뚫으려던 상선을 정밀 타격으로 무력화했고, 쿠웨이트 공격으로 이탈리아인 2명이 숨졌다.",
+      "judged_at": "2026-11-29T11:39:55+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -49,28 +49,22 @@
           "published_at": "2026-11-28T09:57:19+08:00"
         }
       ],
-      "summary": "대만 국방부는 중국 군용기·군함 등 45대가 대만 주변에서 활동했다고 밝혔다.",
-      "judged_at": "2026-11-29T05:39:15+00:00"
+      "summary": "대만 국방부는 중국 군용기 33대, 군함 8척, 공무선 4척 등 45대가 대만 주변에서 활동했다고 밝혔다.",
+      "judged_at": "2026-11-29T11:39:55+00:00"
     },
     "scs_ecs": {
-      "state": 0,
+      "state": 1,
       "channels": [],
       "sources": [
         {
-          "name": "Philstar",
-          "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-11-29T00:00:00+08:00",
-          "kind": "feed"
-        },
-        {
-          "name": "BBC 아시아",
-          "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-11-28T23:14:55+00:00",
-          "kind": "feed"
+          "name": "CNA",
+          "tier": "B",
+          "url": "https://www.cna.com.tw/news/acn/202611290158.aspx",
+          "published_at": "2026-11-29T19:21:00+08:00"
         }
       ],
-      "summary": "Philstar·BBC 아시아 피드에 72시간 안 남·동중국해 관련 기사 없음",
-      "judged_at": "2026-11-29T05:39:15+00:00"
+      "summary": "중국 국방부는 남부전구가 29일 남중국해 스카버러 암초(중국명 황옌다오) 주변 해공역에서 전투 준비 경계 순찰을 했다고 발표했다.",
+      "judged_at": "2026-11-29T11:39:55+00:00"
     },
     "us_posture": {
       "state": 0,
@@ -78,19 +72,13 @@
       "sources": [
         {
           "name": "DVIDS",
-          "url": "https://www.dvidshub.net/rss/news",
-          "published_at": "2026-11-28T12:27:15-05:00",
-          "kind": "feed"
-        },
-        {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/asia_pacific/",
-          "published_at": "2026-11-27T00:00:00+00:00",
-          "kind": "feed"
+          "tier": "A",
+          "url": "https://www.dvidshub.net/news/580355/us-7th-fleet-tentara-nasional-indonesia-angkatan-laut-successfully-conclude-carat-indonesia-2026",
+          "published_at": "2026-11-29T05:08:15+00:00"
         }
       ],
-      "summary": "DVIDS 피드·Stripes 목록에 72시간 안 미 전략자산 전개 기사 없음",
-      "judged_at": "2026-11-29T05:39:15+00:00"
+      "summary": "미 7함대와 인도네시아 해군이 5일간의 정례 연합훈련 CARAT Indonesia 2026을 마쳤다.",
+      "judged_at": "2026-11-29T11:39:55+00:00"
     }
   }
 }

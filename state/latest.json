@@ -1,11 +1,11 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 11월 29일",
-      "North Korea troops Reuters"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
+      "North Korea Reuters Kim Jong Un China visit"
     ],
     "nuclear": [
-      "North Korea missile launch nuclear Reuters",
+      "North Korea missile launch nuclear 38 North NK News",
       "북한 핵 풍계리"
     ],
     "logistics": [
@@ -13,16 +13,17 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 지뢰 발견 DMZ 귀순 11월 29일",
       "북한 MDL 침범 경고사격"
     ],
     "electronic_cyber": [
-      "서해 구조물 주한미군 감축 GPS 교란",
-      "해킹 개인정보 유출"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "랜섬웨어 공격 사이버 공격"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
       "김정은 방중",
+      "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
@@ -38,21 +39,20 @@
       "한국 여행경보 북한"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의",
+      "북한 해킹 귀속 FBI North Korea attributed"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261129509124",
     "https://www.segye.com/newsView/20261129507507",
     "https://www.hankookilbo.com/news/article/A2026112801210001124",
-    "https://www.mt.co.kr/politics/2026/11/28/2026112809174765310",
-    "https://m.news.nate.com/view/20261127n03802",
     "https://www.yna.co.kr/rss/northkorea.xml"
   ],
-  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 가림막·호텔 예약 중단)과 인터넷우체국 해킹(귀속 미확인)이 새로 나왔으나 모두 정례·단독 수준으로 직전 회차와 변화가 없다. 접경 남측 열점 후보 1건은 이번 회차에 보도 대조를 하지 못했고 징후로 올리지 않았다.",
+  "overall_summary": "김정은 12월 초 방중설(교도 보도, 단둥 가림막·호텔 예약 중단)이 이어지나 외교 일정성 단독 보도이고 군사 징후는 없다. 인터넷우체국 해킹은 귀속 미확인이며 접경 열점 후보 1건은 북측 농경지 열점으로 보도 대조 결과 관련 보도가 없어 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,7 +65,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "MDL 40여 회 침범 보도(11/26~27)는 24시간 경과한 누적 보도라 배경이다."
+      "summary": "MDL 침범 누적 보도는 24시간 경과 배경이고 이번 회차 새 발견·충돌은 확인되지 않았다."
     },
     "electronic_cyber": {
       "status": "single",
@@ -125,7 +125,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T11:10:08+00:00",
+  "checked_at": "2026-11-29T12:10:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

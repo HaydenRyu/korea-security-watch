@@ -1,54 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troops DMZ"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup border"
     ],
     "nuclear": [
-      "북한 핵시설 풍계리 영변",
-      "North Korea nuclear test site"
+      "북한 미사일 발사 합참 핵 풍계리 영변",
+      "North Korea missile launch nuclear Reuters NK News"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 탄약 수송 군수",
+      "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 목함지뢰 해안"
+      "지뢰 발견 목함지뢰 해안 DMZ 북한",
+      "North Korea DMZ NLL border incident November 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 12월 북중정상회담 단둥",
+      "Kim Jong Un China Russia visit summit December",
+      "서해 구조물 주한미군 감축",
+      "단둥 철로 가림막 호텔 예약 중단 북중 정상회담 교도통신",
+      "North Korea Kyodo Dandong railway screens hotel Kim Jong Un China summit early December"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 노동당 세포비서대회 열병식 전시 훈련 진돗개 데프콘",
+      "North Korea parade massing Pyongyang"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 노동당 세포비서대회 열병식 전시 훈련 진돗개 데프콘",
+      "North Korea wartime blackout mobilization"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참 11월 29일",
-      "진돗개 발령 데프콘"
+      "북한 노동당 세포비서대회 열병식 전시 훈련 진돗개 데프콘",
+      "US Japan Korea government warning North Korea"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261129022600504",
-    "https://www.yna.co.kr/view/AKR20261129012100073",
-    "https://www.segye.com/newsView/20261128503206",
-    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast"
+    "https://www.segye.com/newsView/20261127511926",
+    "https://www.nocutnews.co.kr/news/6605580",
+    "https://www.rfa.org/korean/in-focus/2026/11/17/apec-russia-china-trump-kim/",
+    "https://hankyung.com/article/2026112967597",
+    "https://www.joongangenews.com/news/articleView.html?idxno=567349"
   ],
-  "overall_summary": "김정은 12월 초 방중 임박 보도(연합·교도·세계)가 이어지나 외교 일정 수준이며 새 발사·접경 충돌·정부 경고는 확인되지 않아 직전과 같다. 접경 열점 신규 후보 없음.",
+  "overall_summary": "11/29 교도·연합 보도로 12월 초 북중 정상회담 가능성(단둥 철로 가림막·호텔 예약 중단)이 부상했으나 공식 발표는 없고 외교 일정 성격이다. 접경 충돌·핵·병력 관련 새 보도는 확인되지 않았다. 접경 열점 후보 0건(firms 02:27 UTC).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,30 +73,30 @@
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "단둥·평양",
+      "region": "단둥·신의주",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신·연합이 11/29 단둥 철로 가림막·호텔 예약 중단 등을 근거로 12월 초 북중 정상회담 가능성을 보도했고 국정원은 11/28 「여러 동향 주시」라고만 밝혔다.",
-      "meaning": "북중 정상 외교 일정 관측으로 군사 협정·무기 이전 등 군사 협력 발표는 없다.",
+      "summary": "교도통신이 단둥 철로 가림막과 12월 초 북중 정상회담 방안 부상을 외교 소식통 인용으로, 연합이 중롄호텔 12/4까지 일반 예약 중단을 보도했고 정부·국정원은 「주시 중」이라고만 밝혔다(공식 발표 없음).",
+      "meaning": "외교 일정 성격의 북중 정상급 접촉 가능성이며 군사 협정·무기 협력 발표는 없다.",
       "sources": [
         {
-          "name": "연합뉴스",
+          "name": "한국경제",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261129022600504"
+          "url": "https://hankyung.com/article/2026112967597"
         },
         {
-          "name": "세계일보",
+          "name": "중앙이코노미뉴스",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261128503206"
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=567349"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "국정원 「여러 동향 주시 중」(11/28)",
-        "청와대는 시진핑의 김정은 방중 거론 보도에 「보도된 취지의 언급은 없었다」"
+        "교도통신 11/29: 12월 초 중국 내 김정은·시진핑 회담 방안 거론",
+        "중롄호텔 일반 객실 12/4까지 예약 중단(연합 인용)"
       ],
       "speculation": [
-        "12월 초 방중 가능성"
+        "호텔 제한이 방문과 무관한 단체 예약일 가능성"
       ]
     },
     "parade_massing": {
@@ -107,7 +112,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-29T04:10:01+00:00",
+  "checked_at": "2026-11-29T05:11:09+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

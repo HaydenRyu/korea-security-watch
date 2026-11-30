@@ -1,49 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "North Korea Kim Jong Un China Russia visit",
-      "국내 언론 수집기 news_kr.py 결과"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea missile launch Japan Ministry of Defense Reuters"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "김정은 방러 북러 군사협력 파병 12월"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
+      "지뢰 발견 목함지뢰 해안 DMZ 합참",
+      "North Korea missile launch Joint Chiefs of Staff November 30 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참 11월 30일",
-      "해킹 개인정보 유출 랜섬웨어 공격 11월"
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "Kim Jong Un China state visit Xi Jinping invitation",
-      "김정은 방중 국빈 방문 뉴스핌 11월 30일",
-      "김정은 방러 북러 군사협력 파병 12월"
+      "김정은 방중 시진핑 국빈 11월 30일",
+      "Kim Jong Un China Russia visit Xi Jinping state visit",
+      "서해 구조물 주한미군 감축 11월"
     ],
     "parade_massing": [
-      "국내 언론 수집기 news_kr.py 결과"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "국내 언론 수집기 news_kr.py 결과"
+      "북한 등화관제 준전시 노농적위군"
     ],
     "gov_warning": [
-      "국내 언론 수집기 news_kr.py 결과"
+      "진돗개 데프콘 상향 합참"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "김정은 방중 국빈 방문 뉴스핌 11월 30일"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130505961",
-    "https://www.segye.com/newsView/20261130505354",
-    "https://www.newspim.com/news/view/20261130000391"
+    "https://www.segye.com/newsView/20261129510695",
+    "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/",
+    "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/"
   ],
-  "overall_summary": "중국 대외연락부가 신화통신으로 김정은의 시진핑 초청 국빈방문을 공식 발표했다(올해 두 번째 방중, 시기·도시 미공개). 군 인사 동행·군사협정 언급은 없어 외교 일정 범주이며 다른 항목에 새 징후는 확인되지 않았다.",
+  "overall_summary": "중국 대외연락부가 김정은의 시진핑 초청 국빈방문을 공식 발표했다(시기·도시 미공개, 외교 일정 범주). 다른 항목에서 새 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,7 +59,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "11/26 저녁 철원 접경 철책 접근 탈북민 신병 확보는 24시간 경과 배경이며 새 지뢰·침범 보도는 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -63,11 +68,11 @@
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "단둥·베이징",
-      "lat": 40.12,
-      "lon": 124.38,
-      "summary": "중국 공산당 대외연락부(신화통신)가 11/30 김정은의 시진핑 초청 국빈방문을 공식 발표했고 압록강철교 인근 수역에 통항 금지가 시행됐으나 시기·도시는 미공개다.",
-      "meaning": "북중 정상급 외교 일정이며 군사 협정·군 수뇌 동행·무기 협력 발표는 아직 없다.",
+      "region": "단둥·압록강",
+      "lat": 40.13,
+      "lon": 124.39,
+      "summary": "중공중앙 대외연락부(신화통신)가 11/30 김정은의 시진핑 초청 국빈방문을 공식 발표했고 랴오닝성 해사국이 압록강철교 인근 통항을 금지했으나 시기·도시는 미공개다(올해 두 번째 방중).",
+      "meaning": "군 인사 동행·군사협정 언급이 없는 외교 일정이라 정례 범주이며 이동 경로 정황은 북중 공조 신호로만 본다.",
       "sources": [
         {
           "name": "세계일보",
@@ -75,18 +80,18 @@
           "url": "https://www.segye.com/newsView/20261130505961"
         },
         {
-          "name": "뉴스핌",
-          "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261130000391"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/11/china-orders-yalu-river-traffic-ban-amid-signs-of-possible-kim-jong-un-visit/"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "신화통신이 대외연락부 대변인 발표를 인용해 국사방문 보도",
-        "랴오닝성 해사국 압록강철교 인근 11/30 00시 임시 통항 금지"
+        "신화통신이 대외연락부 대변인 발표를 인용해 국사방문을 공식 발표",
+        "랴오닝성 해사국이 압록강철교 상하류 1km 통항 금지 공고"
       ],
       "speculation": [
-        "12월 초 베이징 정상회담 관측"
+        "열차가 새벽에 압록강철교를 이미 건넜을 가능성"
       ]
     },
     "parade_massing": {
@@ -102,7 +107,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T02:09:59+00:00",
+  "checked_at": "2026-11-30T03:09:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

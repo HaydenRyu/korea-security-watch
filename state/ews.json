@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-11-30T05:09:56+00:00",
+  "computed_at": "2026-11-30T06:10:09+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-11-29T23:40:52+00:00",
-    "latest_updated_at": "2026-11-30T05:09:54+00:00"
+    "linkage_judged_at": "2026-11-30T05:39:59+00:00",
+    "latest_updated_at": "2026-11-30T06:10:09+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-11-29T20:11:07+08:00"
         }
       ],
-      "judged_at": "2026-11-29T23:40:52+00:00"
+      "judged_at": "2026-11-30T05:39:59+00:00"
     },
     {
       "key": "ukraine",
@@ -48,7 +48,7 @@
           "published_at": "2026-11-27T18:00:40+00:00"
         }
       ],
-      "judged_at": "2026-11-29T23:40:52+00:00"
+      "judged_at": "2026-11-30T05:39:59+00:00"
     },
     {
       "key": "scs_ecs",
@@ -65,7 +65,7 @@
           "published_at": "2026-11-29T19:21:49+08:00"
         }
       ],
-      "judged_at": "2026-11-29T23:40:52+00:00"
+      "judged_at": "2026-11-30T05:39:59+00:00"
     },
     {
       "key": "mideast",
@@ -75,8 +75,14 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티는 29일 사우디 제다항·가스시설 공격을 주장했고 사우디 주도 연합군은 라스 이사 항 5곳을 타격하고 순항미사일 3발을 요격했다고 밝혔다.",
+      "summary": "미 중부사령부는 29일 호르무즈 해협에서 IRGC 무인수상정을 파괴했다고 밝혔고, 후티는 사우디 제다항·가스시설 공격을 주장했으며 사우디 주도 연합군은 순항미사일 3발을 요격했다고 밝혔다.",
       "sources": [
+        {
+          "name": "DVIDS",
+          "tier": "A",
+          "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormu",
+          "published_at": "2026-11-29T21:06:27-05:00"
+        },
         {
           "name": "BBC",
           "tier": "B",
@@ -84,7 +90,7 @@
           "published_at": "2026-11-29T21:25:49+00:00"
         }
       ],
-      "judged_at": "2026-11-29T23:40:52+00:00"
+      "judged_at": "2026-11-30T05:39:59+00:00"
     },
     {
       "key": "us_posture",
@@ -101,7 +107,7 @@
           "published_at": "2026-11-29T05:08:15-05:00"
         }
       ],
-      "judged_at": "2026-11-29T23:40:52+00:00"
+      "judged_at": "2026-11-30T05:39:59+00:00"
     }
   ],
   "channels": [
@@ -134,6 +140,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-11-30T05:09:56+00:00"
+    "computed_at": "2026-11-30T06:10:09+00:00"
   }
 }

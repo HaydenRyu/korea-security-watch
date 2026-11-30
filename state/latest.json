@@ -5,51 +5,48 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵실험 풍계리 영변 동향",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 동향 11월 38 North",
+      "North Korea Yongbyon nuclear"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition Russia shipment"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "North Korea border DMZ missile November 30 2026"
+      "목함지뢰 해안 발견 북한",
+      "북한 합참 NLL DMZ 귀순 11월 30일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
+      "북한 GPS 교란 서해 구조물 주한미군 감축",
+      "해킹 개인정보 유출 공격"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방러",
-      "Kim Jong Un China Russia visit Xi Jinping state visit"
+      "North Korea Kim Jong Un China visit Reuters",
+      "북한 GPS 교란 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시",
-      "North Korea martial"
+      "북한 준전시 등화관제 동원"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참 북한 전통문 최후통첩 진돗개 데프콘",
-      "US travel advisory Korea"
+      "합참 진돗개 데프콘 발령"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hacking"
+      "국가보안법 간첩 혐의 구속 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "북한 미사일 발사 합참 일본 방위성 남북 대화 제안 통신선"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130509449",
-    "https://www.yna.co.kr/view/AKR20261130111251504",
-    "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-    "https://www.fnnews.com/news/202611301925513324"
+    "https://www.segye.com/newsView/20261130516373",
+    "https://www.ajunews.com/view/20261130193055229",
+    "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
   ],
-  "overall_summary": "김정은 국빈 방중(11/30~12/3)은 외교 일정으로 정례 처리하며 접경·핵·병력 등 새 징후는 없다. 접경 열점 후보 1건은 11/29 이전 것으로 관련 보도가 없다.",
+  "overall_summary": "김정은 국빈 방중(11/30 출발, 12/1 단둥 경유, 12/3 귀북)이 외교 일정으로 진행 중이며 군사 협정 언급은 없다. 우체국 해킹 73만 건 유출은 귀속 미확인이고 접경 군사 이상 징후는 새로 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,41 +63,31 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "region": "전국",
       "summary": "우정사업본부 인터넷우체국 해킹으로 약 73만 명 개인정보가 유출됐으나 북한 등 귀속은 발표되지 않았다.",
-      "meaning": "국내 공공기관 사이버 사고이나 귀속이 없어 군사 징후로 보지 않는다.",
+      "meaning": "귀속 미확인 민간 인프라 사고로 군사 징후와 직접 연결되지 않는다.",
       "sources": [
         {
-          "name": "파이낸셜뉴스",
+          "name": "아주경제",
           "tier": "B",
-          "url": "https://www.fnnews.com/news/202611301925513324"
+          "url": "https://www.ajunews.com/view/20261130193055229"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "유출 항목 이름·주소·전화번호",
-        "해외 IP 경유, 경찰 수사 중"
+        "유출 기간 11/17~24, 이름·주소·전화번호 약 73만 명"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양-단둥-베이징",
-      "lat": 40.12,
-      "lon": 124.39,
       "summary": "김정은이 11/30 시진핑 초청 국빈 방중길에 올라 12/1 단둥 경유, 12/3 귀북 예정이며 군사 협정·무기 협력 언급은 없는 외교 일정이다.",
-      "meaning": "북중 정상외교로 대미 메시지 조율·경제협력이 목적이라 군사 징후는 아니다.",
+      "meaning": "북중 정상외교로, 12월 G20 앞 대미 메시지 조율 성격이다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261130509449"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261130111251504"
         },
         {
           "name": "CNBC",
@@ -110,11 +97,11 @@
       ],
       "confidence": "높음",
       "facts": [
-        "국정원이 국회 정보위에 방중 일정 보고",
-        "중국 대외연락부·조선중앙통신이 국빈방문 확인"
+        "중국 대외연락부·조선중앙통신이 국빈방문 발표",
+        "국정원: 12/3 귀북 전망"
       ],
       "speculation": [
-        "G20 전 대미 메시지 조율 목적"
+        "북미 대화 중재 가능성"
       ]
     },
     "parade_massing": {
@@ -130,7 +117,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T15:10:40+00:00",
+  "checked_at": "2026-11-30T16:11:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

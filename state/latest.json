@@ -13,7 +13,7 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
+      "지뢰 발견 DMZ 귀순 합참",
       "목함지뢰 해안"
     ],
     "electronic_cyber": [
@@ -22,7 +22,8 @@
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit Xi",
+      "North Korea Kim Jong Un China Russia visit",
+      "Kim Jong Un state visit China Xi Jinping KCNA",
       "주한미군 감축"
     ],
     "parade_massing": [
@@ -33,7 +34,7 @@
     ],
     "gov_warning": [
       "합참 진돗개 데프콘",
-      "North Korea warning Japan US"
+      "합참의장 내정"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
@@ -47,10 +48,9 @@
   "opened": [
     "https://www.segye.com/newsView/20261130509449",
     "https://www.segye.com/newsView/20261130516353",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org"
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은이 11/30 시진핑 초청 국빈 방중길에 올랐으나 외교 일정이라 정례로 본다. 접경·핵·병력 등 새 징후는 없고 접경 열점 후보 1건은 직전 회차와 같아 보도 대조에서 관련 보도가 없었다.",
+  "overall_summary": "김정은이 11/30 시진핑 초청 국빈 방중길에 올랐으나 외교 일정이라 정례로 본다. 접경·핵·병력 등 새 징후는 없고 접경 열점 후보 1건은 직전 회차와 같으며 관련 보도가 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -73,7 +73,7 @@
       "region": "평양-단둥-베이징",
       "lat": 40.12,
       "lon": 124.39,
-      "summary": "국정원이 김정은 국빈 방중(11/30 평양 출발, 12/1 새벽 단둥 경유, 12/3 귀북)을 보고했고 중국 대외연락부가 시진핑 초청 국빈 방문을 발표했다.",
+      "summary": "국정원이 김정은 국빈 방중(11/30 평양 출발, 12/1 새벽 단둥 경유, 12/3 귀북)을 국회에 보고했고 중국 대외연락부가 시진핑 초청 국빈방문을 발표했다(연합·SBS·세계 보도).",
       "meaning": "외교 일정이며 군사 협정·수뇌 동행 발표는 확인되지 않았다.",
       "sources": [
         {
@@ -82,15 +82,16 @@
           "url": "https://www.segye.com/newsView/20261130509449"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
+          "name": "세계일보(분석)",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261130516353"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "중국 대외연락부 국빈방문 발표",
-        "집권 후 7번째 방중"
+        "중국 대외연락부 국빈방문 발표, 조선중앙통신 보도",
+        "국정원: 경협·대미 메시지 조율 목적",
+        "군사 협정·수행단 구성 언급 없음"
       ],
       "speculation": [
         "대미 메시지 조율"
@@ -109,7 +110,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T13:13:11+00:00",
+  "checked_at": "2026-11-30T14:10:31+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

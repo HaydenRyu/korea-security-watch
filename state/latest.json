@@ -2,59 +2,62 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement border"
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear Yongbyon"
+      "풍계리 영변 핵시설 동향",
+      "North Korea nuclear ICBM"
     ],
     "logistics": [
-      "북한 군수 물자 수송 탄약",
-      "North Korea ammunition shipment Russia"
+      "북한 탄약 군수 수송",
+      "North Korea munitions shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "North Korea troop movement border"
+      "지뢰 발견 DMZ 합참",
+      "북한 NLL 귀순 합참 발표"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 국빈 합참 북한 도발 11월 30일",
-      "North Korea Kim Jong Un China visit Reuters",
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 데프콘 발령"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hack"
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안",
+      "통신선 복원",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130509449",
-    "https://www.segye.com/newsView/20261130505961",
-    "https://www.segye.com/newsView/20261130516353",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261130516373",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "김정은 국빈 방중(12/1~3)이 외교 일정으로 진행 중이며 군사적 도발·전쟁 징후는 확인되지 않았다. 신임 합참의장 인사 외 특이 동향 없음.",
+  "overall_summary": "김정은이 11/30 시진핑 초청 국빈 방중길에 올라 12/1~3 정상외교가 예정됐으나 외교 일정이라 정례로 본다. 접경·핵·병력 등 새 징후는 확인되지 않았고, 접경 열점 후보 1건은 관련 보도가 없어 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "11/25~26 ICBM 엔진 시험 정황은 24시간 경과 배경."
     },
     "logistics": {
       "status": "none"
@@ -66,13 +69,13 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "평양-베이징",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "국정원이 김정은 국빈 방중(11/30 평양 출발, 12/1 새벽 단둥 경유, 12/3 귀북)을 국회에 보고했고 중국도 시진핑 초청 국빈 방문을 발표했다.",
-      "meaning": "외교 일정이며 군사 협정·군 수뇌 동행·무기 협력 보도는 없다.",
+      "region": "평양-단둥-베이징",
+      "lat": 40.12,
+      "lon": 124.39,
+      "summary": "국정원이 김정은 국빈 방중(11/30 평양 출발, 12/1 새벽 단둥 경유, 12/3 귀북)을 보고했고 중국 대외연락부도 시진핑 초청 국빈 방문을 발표했다.",
+      "meaning": "외교 일정이며 군사 협정·수뇌 동행 발표는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -80,18 +83,18 @@
           "url": "https://www.segye.com/newsView/20261130509449"
         },
         {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261130505961"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "국정원 정보위 보고: 12/1 새벽 단둥 경유, 12/3 귀북",
-        "중국 측 시진핑 초청 국빈 방중 발표"
+        "중국 대외연락부·조선중앙통신 동시 발표",
+        "집권 후 7번째 방중"
       ],
       "speculation": [
-        "대미 메시지 조율 관측"
+        "북미 대화 중재 메시지 조율"
       ]
     },
     "parade_massing": {
@@ -107,7 +110,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T12:11:59+00:00",
+  "checked_at": "2026-11-30T13:11:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

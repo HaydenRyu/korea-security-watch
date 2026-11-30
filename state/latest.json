@@ -1,49 +1,43 @@
 {
   "coverage": {
-    "troop_movement": [
-      "North Korea Kim Jong Un China Russia visit",
-      "국내 언론 수집기 news_kr.py 결과"
-    ],
-    "nuclear": [
-      "North Korea missile launch Japan Ministry of Defense Reuters"
-    ],
-    "logistics": [
-      "김정은 방러 북러 군사협력 파병 12월"
-    ],
     "border_clash": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 합참 11월 30일",
-      "해킹 개인정보 유출 랜섬웨어 공격 11월"
+      "북한 지뢰 발견 DMZ 11월 30일"
     ],
     "foreign_forces": [
-      "Kim Jong Un China state visit Xi Jinping invitation",
-      "김정은 방중 국빈 방문 뉴스핌 11월 30일",
-      "김정은 방러 북러 군사협력 파병 12월"
+      "North Korea Kim Jong Un China Russia visit Reuters"
     ],
-    "parade_massing": [
-      "국내 언론 수집기 news_kr.py 결과"
-    ],
-    "nk_internal": [
-      "국내 언론 수집기 news_kr.py 결과"
-    ],
-    "gov_warning": [
-      "국내 언론 수집기 news_kr.py 결과"
+    "electronic_cyber": [
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
+      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI"
     ],
-    "calm": [
-      "김정은 방중 국빈 방문 뉴스핌 11월 30일"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 합참"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 핵시설 동향"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 물자 비축"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결 평양 미림"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군 주민 대피"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 한미일 정부 경고"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130505961",
+    "https://www.segye.com/newsView/20261129510695",
     "https://www.segye.com/newsView/20261130505354",
     "https://www.newspim.com/news/view/20261130000391"
   ],
-  "overall_summary": "중국 대외연락부가 신화통신으로 김정은의 시진핑 초청 국빈방문을 공식 발표했다(올해 두 번째 방중, 시기·도시 미공개). 군 인사 동행·군사협정 언급은 없어 외교 일정 범주이며 다른 항목에 새 징후는 확인되지 않았다.",
+  "overall_summary": "중국 대외연락부가 신화통신으로 김정은의 시진핑 초청 국빈방문을 발표했고 전용열차가 새벽 압록강철교를 건넌 것으로 추정된다(올해 두 번째 방중, 외교 일정 범주). 군 인사 동행·군사협정 언급은 없고 다른 항목에 새 징후는 확인되지 않았다. 접경 남측 열점 1건은 관련 보도를 찾지 못해 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,7 +60,7 @@
       "region": "단둥·베이징",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "중국 공산당 대외연락부(신화통신)가 11/30 김정은의 시진핑 초청 국빈방문을 공식 발표했고 압록강철교 인근 수역에 통항 금지가 시행됐으나 시기·도시는 미공개다.",
+      "summary": "중국 공산당 대외연락부(신화통신)가 11/30 김정은의 시진핑 초청 국빈방문을 공식 발표했고 전용열차가 새벽 압록강철교를 건넌 것으로 추정되나 시기·도시는 미공개다.",
       "meaning": "북중 정상급 외교 일정이며 군사 협정·군 수뇌 동행·무기 협력 발표는 아직 없다.",
       "sources": [
         {
@@ -82,11 +76,11 @@
       ],
       "confidence": "높음",
       "facts": [
-        "신화통신이 대외연락부 대변인 발표를 인용해 국사방문 보도",
-        "랴오닝성 해사국 압록강철교 인근 11/30 00시 임시 통항 금지"
+        "신화통신이 대외연락부 대변인 발표를 인용해 국빈방문 보도",
+        "구체적 시기·도시 미공개"
       ],
       "speculation": [
-        "12월 초 베이징 정상회담 관측"
+        "도착지는 베이징, 12월 초 정상회담 관측"
       ]
     },
     "parade_massing": {
@@ -102,7 +96,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T02:09:59+00:00",
+  "checked_at": "2026-11-30T03:09:56+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

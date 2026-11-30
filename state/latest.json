@@ -1,57 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
+      "합참 전방 병력 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear Yongbyon"
+      "풍계리 영변 핵시설 동향",
+      "North Korea nuclear site 38 North"
     ],
     "logistics": [
       "북한 군수 수송 탄약",
-      "North Korea ammunition Russia shipment"
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한",
-      "North Korea border DMZ"
+      "지뢰 발견 DMZ 귀순 합참",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
+      "북한 열병식 준비",
       "North Korea parade"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시",
-      "North Korea martial law"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참 북한 전통문",
-      "US travel advisory Korea"
+      "진돗개 발령 데프콘",
+      "North Korea warning Japan US"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hacking"
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130509449",
-    "https://www.segye.com/newsView/20261130516359",
-    "https://www.yna.co.kr/view/AKR20261130111251504",
+    "https://www.segye.com/newsView/20261130516353",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
     "https://www.fnnews.com/news/202611301925513324"
   ],
-  "overall_summary": "김정은 국빈 방중(11/30~12/3)은 외교 일정으로 정례 처리하며 접경·핵·병력 등 새 징후는 없다. 접경 열점 후보 1건(11/29 첫 감지)은 직전 회차 이전 것으로 새 후보 없음.",
+  "overall_summary": "김정은이 시진핑 초청으로 11/30 국빈 방중길에 올랐고 12/3 귀북 예정으로 군사 협정 언급은 없는 외교 일정이다. 군사 도발·전쟁 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,6 +68,56 @@
     "border_clash": {
       "status": "none"
     },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "전국",
+      "summary": "귀속 미확인 — 우정사업본부 인터넷우체국 해킹으로 약 73만 명 개인정보가 유출됐으나 배후는 발표되지 않았다.",
+      "meaning": "국내 공공기관 사이버 사고이나 귀속이 없어 군사 징후로 보지 않는다.",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "url": "https://www.fnnews.com/news/202611301925513324"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "유출 73만여 명",
+        "경찰 수사 의뢰"
+      ],
+      "speculation": []
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "평양-단둥-베이징",
+      "lat": 40.12,
+      "lon": 124.39,
+      "summary": "국정원이 김정은의 시진핑 초청 국빈 방중(12/1 도착, 12/3 귀북)을 국회에 보고했으며 군사 협정·무기 협력 언급은 없는 외교 일정이다.",
+      "meaning": "북중 정상외교로 경제협력·대미 메시지 조율이 중심이라 군사 징후는 아니다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261130509449"
+        },
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261130516353"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "국정원 보고",
+        "12/3 귀북 예정"
+      ],
+      "speculation": [
+        "주한미군 감축이 협상 카드가 될 가능성은 분석일 뿐 공식 발표 없음"
+      ]
+    },
     "parade_massing": {
       "status": "none"
     },
@@ -76,58 +129,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 우정사업본부 인터넷우체국 해킹으로 약 73만 건 개인정보가 유출됐으나 북한 등 귀속은 발표되지 않았다.",
-      "meaning": "국내 공공기관 사이버 사고이나 귀속이 없어 군사 징후로 보지 않는다.",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "tier": "B",
-          "url": "https://www.fnnews.com/news/202611301925513324"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "유출 총 73만 건"
-      ],
-      "speculation": []
-    },
-    "foreign_forces": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양-단둥-베이징",
-      "lat": 40.12,
-      "lon": 124.39,
-      "summary": "김정은이 시진핑 초청으로 11/30 국빈 방중길에 올라 12/3 귀북 예정이며 군사 협정·무기 협력 언급은 없는 외교 일정이다.",
-      "meaning": "북중 정상외교로 대미 메시지 조율·경제협력이 중심이라 군사 징후는 아니다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261130509449"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261130111251504"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "국정원이 일정 설명",
-        "12/3 귀북 예정"
-      ],
-      "speculation": [
-        "G20 전 대미 메시지 조율 목적"
-      ]
     }
   },
-  "checked_at": "2026-11-30T16:10:56+00:00",
+  "checked_at": "2026-11-30T17:09:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

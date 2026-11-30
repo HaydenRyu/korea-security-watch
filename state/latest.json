@@ -1,68 +1,64 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement DMZ"
+      "북한 미사일 발사 합참",
+      "North Korea troop"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon Punggye-ri"
+      "North Korea nuclear Yongbyon Punggye-ri November 2026",
+      "북한 핵"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment Russia"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한 합참 11월 30일",
-      "DMZ NLL 귀순 북한",
-      "목함지뢰 해안 발견"
+      "목함지뢰 발견 DMZ 귀순",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
-      "North Korea attributed FBI hack"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea cyber attack"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "김정은 방러",
       "Kim Jong Un China Russia visit",
-      "North Korea Reuters Kim Jong Un China visit Xi Jinping",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
+      "북한 열병식 집결",
       "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피",
-      "North Korea wartime mobilization"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "북한 미사일 발사 합참 일본 방위성"
+      "진돗개 발령 데프콘",
+      "South Korea defcon alert"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261130509449",
     "https://www.segye.com/newsView/20261130505961",
-    "https://www.segye.com/newsView/20261130505354",
-    "https://www.rte.ie/news/world/2026/1130/1601090-north-korea-china-visit/",
-    "https://www.nknews.org"
+    "https://www.rte.ie/news/world/2026/1130/1601090-north-korea-china-visit/"
   ],
-  "overall_summary": "김정은이 11/30 오후 열차로 평양을 출발해 12/1 새벽 단둥을 지나 시진핑 초청 국빈 방중, 12/3 귀북 예정이라는 국정원 보고와 신화통신 공식 발표가 확인됐다. 군사 징후는 없고 외교 일정이며, 접경 열점·지뢰·사이버·미사일 신규 보도는 찾지 못했다.",
+  "overall_summary": "김정은이 11/30 오후 열차로 평양을 출발해 시진핑 초청 국빈 방중(12/3 귀북 예정)이 국정원·신화통신으로 재확인됐다. 군사 징후·접경 열점(남측 신규 열점 없음)·지뢰·사이버 신규 보도는 찾지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "IAEA 11/18 영변 농축시설 확장 보고는 24시간 경과 배경 — 신규 핵 징후 없음."
     },
     "logistics": {
       "status": "none"
@@ -101,7 +97,7 @@
       "confidence": "높음",
       "facts": [
         "국정원: 11/30 오후 열차 출발, 12/1 새벽 단둥 경유, 12/3 북한 복귀",
-        "신화통신: 시진핑 초청 국빈방문 공식 발표, 구체 일정 미공개"
+        "Reuters: 핵 개발 중단 제안은 없을 것이라는 분석, 군사 활동 언급 없음"
       ],
       "speculation": [
         "대미 메시지 조율·북중 경협이 목적이라는 국정원 판단"
@@ -120,7 +116,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T08:11:04+00:00",
+  "checked_at": "2026-11-30T09:10:41+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

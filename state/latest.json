@@ -1,61 +1,48 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troops border"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+    "foreign_forces": [
+      "김정은 방중 시진핑 베이징 도착",
+      "Kim Jong Un China Russia visit Beijing Xi",
+      "金正恩 訪中 北朝鮮 NHK"
     ],
     "border_clash": [
-      "목함지뢰 지뢰 발견 DMZ 합참",
-      "DMZ 귀순"
+      "목함지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 공격 사이버",
-      "우정사업본부 인터넷우체국 해킹 개인정보 유출"
-    ],
-    "foreign_forces": [
-      "김정은 방중 시진핑 국빈 방문",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
-    ],
-    "gov_warning": [
-      "합참 발표 진돗개 데프콘",
-      "북한 합참 발표 미사일 발사 11월 30일"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "해킹 개인정보 유출"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "news_kr 수집 결과 확인(대화 제안·통신선 복원 보도 없음)"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troops MDL deployment"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 러시아"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 합참"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261130509449",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869939",
-    "https://www.fnnews.com/news/202611301925513324",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261130516353"
+    "https://www.segye.com/newsView/20261130516340",
+    "https://www.segye.com/newsView/20261130516353",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은의 국빈 방중(12/1~3)이 진행 중이나 군사 징후 없이 외교 일정이며 합참의장 교체 인사가 발표됐다. 접경 도발·발사 보도는 확인되지 않아 직전과 같은 정례 범위다.",
+  "overall_summary": "김정은이 열차로 방중해 12/1 베이징 도착이 유력하나 군사협력 언급 없는 외교 일정이다. 접경·핵·병력 등 새 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -70,53 +57,36 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 우정사업본부 인터넷우체국 해킹으로 약 73만 명 개인정보가 유출됐으나 북한 등 귀속은 발표되지 않았다.",
-      "meaning": "국내 공공기관 사이버 사고이나 귀속이 없어 군사 징후로 보지 않는다.",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "tier": "B",
-          "url": "https://www.fnnews.com/news/202611301925513324"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "유출 73만여 명(17~24일 합산)",
-        "해외 IP 경유, 경찰 수사 중"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "이번 회차 원문을 열어 재확인하지 못해 직전 인터넷우체국 해킹(귀속 미확인) 건은 배경으로 내린다."
     },
     "foreign_forces": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
       "region": "평양-단둥-베이징",
       "lat": 40.12,
       "lon": 124.39,
-      "summary": "김정은이 시진핑 초청으로 11/30 평양을 출발해 중국을 국빈 방문, 12/3 귀북 예정이며 군사협력 언급은 없는 외교 일정이다.",
+      "summary": "김정은이 전용열차로 방중해 12/1 오후 베이징 도착이 유력하며 군사협력 언급은 없는 정상 외교 일정이다.",
       "meaning": "북중 정상외교로 경협·대미 메시지 조율이 중심이라 군사 징후는 아니다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261130509449"
+          "url": "https://www.segye.com/newsView/20261130516340"
         },
         {
-          "name": "SBS",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869939"
+          "url": "https://www.segye.com/newsView/20261130516353"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "국정원이 국회 정보위에 일정 보고(12/1 새벽 단둥 경유, 12/3 귀북)",
-        "중국 대외연락부가 국빈방문 발표, 조선중앙통신 보도"
+        "12/1 오후 베이징역 도착 유력, 12/3 귀북 예정",
+        "군사협력·수행 군인사 언급 없음"
       ],
       "speculation": [
-        "대미 메시지 조율 목적(국정원 판단)"
+        "북미 협상 중재·주한미군 감축 논의 가능성(전문가 분석)"
       ]
     },
     "parade_massing": {
@@ -132,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T21:10:33+00:00",
+  "checked_at": "2026-11-30T22:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

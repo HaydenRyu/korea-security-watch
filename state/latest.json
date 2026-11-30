@@ -1,66 +1,54 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troop movement"
+      "North Korea Reuters missile troops November 30 2026"
     ],
     "nuclear": [
-      "북한 핵",
-      "North Korea nuclear Reuters"
+      "North Korea Reuters missile troops November 30 2026"
     ],
     "logistics": [
-      "북한 군수 수송",
-      "North Korea ammunition shipment"
+      "North Korea Reuters missile troops November 30 2026"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "합참 DMZ NLL 귀순",
-      "North Korea DMZ border"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "북한 GPS 교란 해킹 공격 사이버 랜섬웨어 공격 유출"
     ],
     "foreign_forces": [
-      "김정은 방중",
+      "김정은 방중 국빈 방문 예정 12월",
       "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "North Korea Kim Jong Un Dandong China summit preparations Kyodo",
+      "김정은 방중 단둥 가림막 호텔 예약",
+      "서해 구조물 주한미군 감축 간첩 혐의 구속 국가보안법"
     ],
     "parade_massing": [
-      "북한 열병식"
+      "국내 언론 수집기(news_kr.py) 결과"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "국내 언론 수집기(news_kr.py) 결과"
     ],
     "gov_warning": [
-      "합참 북한 미사일 발사",
-      "진돗개 데프콘 발령"
+      "국내 언론 수집기(news_kr.py) 결과"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "서해 구조물 주한미군 감축 간첩 혐의 구속 국가보안법"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261129509124",
     "https://www.segye.com/newsView/20261129510695",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261129509124",
+    "https://www.newspim.com/news/view/20261130000026",
+    "https://www.newspim.com/news/view/20261129000027",
+    "https://www.yna.co.kr/view/AKR20261129045900001"
   ],
-  "overall_summary": "김정은 12월 초 방중설이 이어지는 외교 국면이며 군사적 징후 변화는 없다. 접경 열점 신규 대조 대상 없음, 직전 회차와 동일.",
+  "overall_summary": "김정은 12월 초 방중 가능성(교도·요미우리 보도, 단둥 가림막·호텔 예약 중단)이 이어지나 대통령은 확정 아님을 밝혔고 외교 일정 범주다. 접경·핵·병력 등 다른 항목에 새 징후는 확인되지 않았다(검색 범위 제한적).",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "NK News 11/26 서해발사장 엔진시험대 정황은 24시간 경과한 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -72,26 +60,38 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "단둥·중국",
+      "region": "단둥",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신발 김정은 12월 초 방중 가능성과 단둥 호텔 예약 중단·가림막 설치 후 철거가 전해졌고, 이재명 대통령은 확정 아니라고 밝혔다(외교 일정).",
-      "meaning": "북중 정상 외교 일정으로 군사 협정·무기 협력 발표는 없다.",
+      "summary": "교도통신발 김정은 12월 초 방중·북중 정상회담 가능성과 단둥 호텔 예약 중단·가림막 설치 후 철거가 보도됐고, 이재명 대통령은 가능성은 있으나 확정 아니라고 밝혔다(외교 일정).",
+      "meaning": "북중 정상급 외교 일정 신호로, 군사 협정·무기 협력 발표는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261129509124"
+        },
+        {
+          "name": "뉴스핌",
+          "tier": "B",
+          "url": "https://www.newspim.com/news/view/20261129000027"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261129045900001"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "교도통신발 12월 초 방중 가능성 보도"
+        "교도통신: 12월 초 북중 정상회담 가능성",
+        "이 대통령: 방중 가능성 있으나 확정 아님",
+        "외교소식통: 단둥에 보안 강화 조치는 아직 없음"
       ],
       "speculation": [
-        "미중 정상 만남 전 사전 조율"
+        "요미우리는 G20 이전 조율 중이라고 보도"
       ]
     },
     "parade_massing": {
@@ -107,7 +107,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T00:10:02+00:00",
+  "checked_at": "2026-11-30T01:09:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

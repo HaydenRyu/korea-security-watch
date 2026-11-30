@@ -1,48 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "North Korea Reuters missile troops November 30 2026"
+      "North Korea Kim Jong Un China Russia visit",
+      "국내 언론 수집기 news_kr.py 결과"
     ],
     "nuclear": [
-      "North Korea Reuters missile troops November 30 2026"
+      "North Korea missile launch Japan Ministry of Defense Reuters"
     ],
     "logistics": [
-      "North Korea Reuters missile troops November 30 2026"
+      "김정은 방러 북러 군사협력 파병 12월"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 공격 사이버 랜섬웨어 공격 유출"
+      "북한 GPS 교란 합참 11월 30일",
+      "해킹 개인정보 유출 랜섬웨어 공격 11월"
     ],
     "foreign_forces": [
-      "김정은 방중 국빈 방문 예정 12월",
-      "Kim Jong Un China Russia visit",
-      "North Korea Kim Jong Un Dandong China summit preparations Kyodo",
-      "김정은 방중 단둥 가림막 호텔 예약",
-      "서해 구조물 주한미군 감축 간첩 혐의 구속 국가보안법"
+      "Kim Jong Un China state visit Xi Jinping invitation",
+      "김정은 방중 국빈 방문 뉴스핌 11월 30일",
+      "김정은 방러 북러 군사협력 파병 12월"
     ],
     "parade_massing": [
-      "국내 언론 수집기(news_kr.py) 결과"
+      "국내 언론 수집기 news_kr.py 결과"
     ],
     "nk_internal": [
-      "국내 언론 수집기(news_kr.py) 결과"
+      "국내 언론 수집기 news_kr.py 결과"
     ],
     "gov_warning": [
-      "국내 언론 수집기(news_kr.py) 결과"
+      "국내 언론 수집기 news_kr.py 결과"
     ],
     "hybrid_ops": [
-      "서해 구조물 주한미군 감축 간첩 혐의 구속 국가보안법"
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축 합참 지뢰 발견 귀순"
+    ],
+    "calm": [
+      "김정은 방중 국빈 방문 뉴스핌 11월 30일"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261129510695",
-    "https://www.segye.com/newsView/20261129509124",
-    "https://www.newspim.com/news/view/20261130000026",
-    "https://www.newspim.com/news/view/20261129000027",
-    "https://www.yna.co.kr/view/AKR20261129045900001"
+    "https://www.segye.com/newsView/20261130505961",
+    "https://www.segye.com/newsView/20261130505354",
+    "https://www.newspim.com/news/view/20261130000391"
   ],
-  "overall_summary": "김정은 12월 초 방중 가능성(교도·요미우리 보도, 단둥 가림막·호텔 예약 중단)이 이어지나 대통령은 확정 아님을 밝혔고 외교 일정 범주다. 접경·핵·병력 등 다른 항목에 새 징후는 확인되지 않았다(검색 범위 제한적).",
+  "overall_summary": "중국 대외연락부가 신화통신으로 김정은의 시진핑 초청 국빈방문을 공식 발표했다(올해 두 번째 방중, 시기·도시 미공개). 군 인사 동행·군사협정 언급은 없어 외교 일정 범주이며 다른 항목에 새 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -62,36 +63,30 @@
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "단둥",
+      "region": "단둥·베이징",
       "lat": 40.12,
       "lon": 124.38,
-      "summary": "교도통신발 김정은 12월 초 방중·북중 정상회담 가능성과 단둥 호텔 예약 중단·가림막 설치 후 철거가 보도됐고, 이재명 대통령은 가능성은 있으나 확정 아니라고 밝혔다(외교 일정).",
-      "meaning": "북중 정상급 외교 일정 신호로, 군사 협정·무기 협력 발표는 아직 없다.",
+      "summary": "중국 공산당 대외연락부(신화통신)가 11/30 김정은의 시진핑 초청 국빈방문을 공식 발표했고 압록강철교 인근 수역에 통항 금지가 시행됐으나 시기·도시는 미공개다.",
+      "meaning": "북중 정상급 외교 일정이며 군사 협정·군 수뇌 동행·무기 협력 발표는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261129509124"
+          "url": "https://www.segye.com/newsView/20261130505961"
         },
         {
           "name": "뉴스핌",
           "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261129000027"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261129045900001"
+          "url": "https://www.newspim.com/news/view/20261130000391"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "교도통신: 12월 초 북중 정상회담 가능성",
-        "이 대통령: 방중 가능성 있으나 확정 아님",
-        "외교소식통: 단둥에 보안 강화 조치는 아직 없음"
+        "신화통신이 대외연락부 대변인 발표를 인용해 국사방문 보도",
+        "랴오닝성 해사국 압록강철교 인근 11/30 00시 임시 통항 금지"
       ],
       "speculation": [
-        "요미우리는 G20 이전 조율 중이라고 보도"
+        "12월 초 베이징 정상회담 관측"
       ]
     },
     "parade_massing": {
@@ -107,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-11-30T01:09:47+00:00",
+  "checked_at": "2026-11-30T02:09:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

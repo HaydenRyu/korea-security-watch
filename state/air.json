@@ -1,24 +1,17 @@
 {
- "at": "2026-11-30T11:09:37+00:00",
- "south": 76,
- "area": 95,
- "baseline": 80,
- "ratio": 0.95,
- "samples": 3,
+ "at": "2026-11-30T12:29:18+00:00",
+ "south": 80,
+ "area": 94,
+ "baseline": 66,
+ "ratio": 1.21,
+ "samples": 5,
  "mil": [
   {
-   "type": "H60",
+   "type": "H64",
    "name": null,
-   "call": "CD",
-   "lat": 37.45,
-   "lon": 127.11
-  },
-  {
-   "type": "GLEX",
-   "name": "정찰용 비즈니스젯 가능",
-   "call": "",
-   "lat": 36.85,
-   "lon": 127.25
+   "call": "MERCS88",
+   "lat": 36.84,
+   "lon": 127.09
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

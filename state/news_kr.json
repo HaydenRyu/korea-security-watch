@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-11-30T09:56:44+00:00",
+ "fetched_at": "2026-11-30T11:09:52+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-11-30T09:56:44+00:00",
+ "last_ok_at": "2026-11-30T11:09:52+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1149,
+  "fetched": 1151,
   "hits": 69,
   "clusters": 41,
   "by_group": {
-   "summit": 31,
+   "alert": 3,
+   "summit": 32,
    "border": 2,
-   "alert": 4,
    "usfk": 1,
    "mine": 2,
    "gps": 1,
@@ -24,14 +24,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 590,
-   "hits": 63
+   "count": 592,
+   "hits": 64
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 6
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
@@ -55,25 +55,25 @@
    "feeds": 1,
    "failed": 0,
    "count": 60,
-   "hits": 2
+   "hits": 3
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "alert": {
+   "clusters": 3,
+   "max_independent": 2,
+   "latest": "2026-11-30T11:09:52+00:00"
+  },
   "summit": {
-   "clusters": 31,
+   "clusters": 32,
    "max_independent": 4,
-   "latest": "2026-11-30T10:05:44+00:00"
+   "latest": "2026-11-30T11:09:52+00:00"
   },
   "border": {
    "clusters": 2,
    "max_independent": 1,
    "latest": "2026-11-30T10:03:46+00:00"
-  },
-  "alert": {
-   "clusters": 4,
-   "max_independent": 1,
-   "latest": "2026-11-30T09:52:24+00:00"
   },
   "usfk": {
    "clusters": 1,
@@ -102,8 +102,8 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 110,
-   "hits": 46
+   "count": 112,
+   "hits": 47
   },
   {
    "outlet": "연합뉴스",
@@ -111,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 16
+   "hits": 15
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -159,7 +159,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "동아일보",
@@ -183,7 +183,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 9
+   "hits": 10
   },
   {
    "outlet": "국민일보",
@@ -191,7 +191,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",
@@ -215,7 +215,7 @@
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
    "ok": true,
    "count": 60,
-   "hits": 2
+   "hits": 3
   }
  ]
 }

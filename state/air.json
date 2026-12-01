@@ -1,52 +1,45 @@
 {
- "at": "2026-12-01T02:50:58+00:00",
+ "at": "2026-12-01T04:55:28+00:00",
  "south": 75,
- "area": 93,
- "baseline": 85.0,
- "ratio": 0.88,
- "samples": 6,
+ "area": 95,
+ "baseline": 77,
+ "ratio": 0.97,
+ "samples": 3,
  "mil": [
   {
-   "type": "BE20",
+   "type": "SURN",
    "name": null,
-   "call": "CATS88",
-   "lat": 36.84,
-   "lon": 126.97
+   "call": "KNP971",
+   "lat": 35.17,
+   "lon": 128.95
   },
   {
-   "type": "H60",
+   "type": "B350",
+   "name": null,
+   "call": "JGR3059",
+   "lat": 32.87,
+   "lon": 130.35
+  },
+  {
+   "type": "?",
    "name": null,
    "call": "",
-   "lat": 37.45,
-   "lon": 127.11
+   "lat": 33.68,
+   "lon": 130.4
   },
   {
    "type": "B190",
    "name": null,
    "call": "CATS00",
-   "lat": 34.04,
-   "lon": 130.04
-  },
-  {
-   "type": "C30J",
-   "name": "C-130J 수송기",
-   "call": "",
-   "lat": 32.85,
-   "lon": 131.7
-  },
-  {
-   "type": "B762",
-   "name": null,
-   "call": "TRSTY61",
-   "lat": 33.3,
-   "lon": 132.18
+   "lat": 34.09,
+   "lon": 131.62
   },
   {
    "type": "BE20",
    "name": null,
-   "call": "",
-   "lat": 33.71,
-   "lon": 132.26
+   "call": "HABU22",
+   "lat": 33.13,
+   "lon": 131.64
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

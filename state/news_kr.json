@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-01T11:24:50+00:00",
+ "fetched_at": "2026-12-01T11:54:23+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-01T11:24:50+00:00",
+ "last_ok_at": "2026-12-01T11:54:23+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1159,
-  "hits": 79,
+  "hits": 78,
   "clusters": 50,
   "by_group": {
    "summit": 43,
@@ -22,7 +22,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 75
+   "hits": 76
   },
   "SBS": {
    "feeds": 3,
@@ -34,13 +34,13 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 9
+   "hits": 8
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 9
+   "hits": 8
   },
   "세계일보": {
    "feeds": 2,
@@ -59,8 +59,8 @@
  "groups": {
   "summit": {
    "clusters": 43,
-   "max_independent": 4,
-   "latest": "2026-12-01T11:12:28+00:00"
+   "max_independent": 3,
+   "latest": "2026-12-01T11:34:23+00:00"
   },
   "border": {
    "clusters": 4,
@@ -117,7 +117,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 8
+   "hits": 9
   },
   {
    "outlet": "SBS",
@@ -149,7 +149,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 8
+   "hits": 7
   },
   {
    "outlet": "동아일보",
@@ -165,7 +165,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 9
+   "hits": 8
   },
   {
    "outlet": "국민일보",

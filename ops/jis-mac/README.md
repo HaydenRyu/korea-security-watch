@@ -27,7 +27,11 @@ push 6회 실패한 수집 커밋은 `refs/jis-unpushed/<시각>` 에 남는다.
 - **`JIS_LOCAL_CLAUDE=1` 일 때만 돈다(기본 off).** claude.ai 루틴이 켜져 있는지는 run.sh 가 판정할 수 없어서다. off 인 동안은 「[대기] … claude.ai 루틴 몫」 기록만 한다.
 - 계정 = 항상 `CLAUDE_CONFIG_DIR=~/.claude-platform`(개인 계정 — 루틴과 같은 버킷). `ANTHROPIC_API_KEY`·`CLAUDE_CODE_OAUTH_TOKEN`·`ANTHROPIC_AUTH_TOKEN` 은 지우고 부른다(호스트 계정으로 새지 않게).
   **인증**: 키체인 로그인은 launchd(gui) 문맥에서만 읽히고(ssh 세션은 「Not logged in」) 수명이 짧다 — 2호기 12/01 실측 「this sign-in ends between 2026-12-06 and 12-09」.
-  그래서 같은 개인 계정으로 `CLAUDE_CONFIG_DIR=~/.claude-platform ~/.local/bin/claude setup-token`(브라우저 승인, 사람) → 1년 토큰을 env 파일 `JIS_CLAUDE_OAUTH_TOKEN` 에 넣는다. run.sh 는 그 값만 claude 에 `CLAUDE_CODE_OAUTH_TOKEN` 으로 넘긴다(서브셸 env, 인자 노출 없음).
+  그래서 1년 토큰을 쓴다 — 토큰 파일 = `~/.config/impactflow/claude_oauth_token.platform`(600). impactflow-agents 의 계정 디렉터리 단위 장기 토큰과
+  **같은 파일**이다(발급·갱신 = 2호기 GUI 터미널 `~/impactflow-agents-runner/agents/shared/workspace/scripts/rotate_claude_token.sh --issue --key platform`,
+  사람은 브라우저 승인만 · 만료 경보 = 그 레포 헬스체크, 역할표 `pinned_accounts`). run.sh 는 그 파일을 읽어 claude 에 `CLAUDE_CODE_OAUTH_TOKEN` 으로만 넘긴다
+  (서브셸 env, 인자 노출 없음 · 로그엔 `auth=token_file|env_token|config_dir` 경로 라벨만). env 파일 `JIS_CLAUDE_OAUTH_TOKEN` 은 토큰 파일이 없을 때만 쓰는 폴백.
+  `JIS_CLAUDE_CONFIG_DIR` 로 디렉터리를 바꾸면 platform 파일은 싣지 않는다 — 그 계정 파일을 `JIS_CLAUDE_TOKEN_FILE` 로 지정한다(다른 계정 토큰 혼입 금지).
   바이너리 `~/.local/bin/claude`, `--model sonnet`, `--allowedTools WebSearch WebFetch Bash Read Write Edit Glob Grep` + git 쓰기 명령 금지, MCP 없음.
 - claude 는 지시문의 판정 단계까지만 하고(5절 git 단계 금지) **커밋·push 는 run.sh 가 소유 파일만** `push_commit`(-X theirs 6회)으로 한다 — 파일 소유는 상위 README 「루틴과 파일 소유」. claude 가 HEAD 를 옮겼으면 soft reset 후 소유 파일만 싣는다.
 - 결과: 성공 → stamp · **보류**(rc≠0 이고 출력 말미에 한도·인증 문구) → stamp 유지, 15분 쉰 뒤 다음 틱 재시도(같은 회차 중복 없음) ·

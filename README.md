@@ -33,6 +33,7 @@
 | 매시간 | 매시 :07 | `prompts/monitor.md` → `diff_state.py`·`ews.py` | `state/latest.json`·`events.jsonl`·`signals.json`·`ladder.json`·`scenarios.json`·`ews.json`·`outbox.json` |
 | 배경 | KST 08:37·14:37·20:37 | `prompts/background.md` → `background.py` | `state/world.json`·`factors.json`·`linkage.json`·`theaters.json`·`incidents.json`·`background.json` |
 
+- 실행 위치: 지금은 claude.ai 루틴. 2호기 launchd `kr.impactflow.jis-jobs`(`ops/jis-mac/run.sh` monitor·background)로 옮길 준비가 끝나 있다 — `JIS_LOCAL_CLAUDE=1` 일 때만 돌고, 그때 커밋·push 는 run.sh 가 위 소유 파일만 한다(`ops/jis-mac/README.md`).
 - 서로의 파일은 읽기만 한다(`ews.py` 가 `theaters.json` 을, 화면이 전부를). 배경 파일의 시간 경과 만료도 배경 회차에만 반영된다(8시간 단위).
 - 블록 수행 기록: 루틴이 `blocks: {블록: checked|no_findings|failed}` 를 내고, 키가 없으면 코드가 `skipped` 로 적는다. 배경 블록은 코드가 자기 신고를 결과와 대조한다 — `no_findings` 는 coverage 검색어 키가 있어야 인정(없으면 `failed`), `theaters` 는 관측 전역이 `min_observed_theaters`(3) 미만이면 `partial`. 루틴은 쓰기 전에 `background.py --check` 로 예상 상태를 보고 모자란 블록·전역을 한 번 더 시도한다. 매시간 블록(`signals`·`ladder`·`calm`)은 `events.jsonl` 의 `blocks`, 배경 블록은 `state/background.json` 의 `blocks{키: {status, last_ok}}`.
 - 세계 브리핑은 2026-11-05 부터 `state/world.json` 이다(`latest.json` 에서 뺐다). 화면은 `world.json` 이 없거나 비면 `latest.world` 로 폴백한다.

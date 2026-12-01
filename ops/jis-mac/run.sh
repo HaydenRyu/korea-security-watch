@@ -8,10 +8,14 @@
 #   calendar UTC 03·09·15·21시 :10  위험 달력·UCDP(매달 21~28일)·위성영상 글 → data/* 커밋·push  (weekly.yml calendar)
 #   watchdog UTC 00·06·12·18시 :23  state/events.jsonl 정체(3~9h) 경보                            (watchdog.yml)
 #   summary  UTC 일 11:00           주간 요약 ntfy                                                  (weekly.yml summary)
+#   monitor     매시 :07(KST=UTC 분)          무인 claude 가 prompts/monitor.md 수행 → 매시간 소유 파일 커밋·push   (claude.ai 매시간 루틴)
+#   background  KST 08:37·14:37·20:37        무인 claude 가 prompts/background.md 수행 → 배경 소유 파일 커밋·push (claude.ai 배경 루틴)
+#     두 claude 잡은 JIS_LOCAL_CLAUDE=1 일 때만 돈다(기본 off — claude.ai 루틴이 켜져 있는지 run.sh 는 알 수 없다. 사람이 루틴을 멈추는 순간 켠다).
+#     계정은 항상 CLAUDE_CONFIG_DIR=~/.claude-platform(개인 계정 — 루틴과 같은 버킷). 한도·인증 거부는 「보류」: stamp 를 넘기지 않고 다음 틱 재시도.
 #
 # 수동: run.sh <job> — 그 잡 하나만 즉시(일정 무시). run.sh notify --init = 현재 origin 을 '보낸 지점'으로만 기록.
-# 일정 판정은 「마지막 예정 시각 ≤ 지금」과 기록(stamp)을 비교한다 — 맥이 잠들어 지나친 회차는 깨어난 틱에서 한 번 돈다.
-# 처음 설치(기록 없음)에는 notify·calendar·watchdog·summary 를 돌리지 않고 현재 지점만 기록한다(옛 알림 재발송 방지).
+# 일정 판정(ops/jis-mac/schedule.py)은 「마지막 예정 시각 ≤ 지금」과 기록(stamp)을 비교한다 — 맥이 잠들어 지나친 회차는 깨어난 틱에서 한 번 돈다.
+# 처음 설치(기록 없음)에는 notify·calendar·watchdog·summary·monitor·background 를 돌리지 않고 현재 지점만 기록한다(옛 알림 재발송 방지).
 #
 # 전환 안전장치(이중 실행 방지): 잡마다 대체한 GitHub 워크플로가 켜져 있거나 회차가 진행·대기 중이면 그 잡은 GitHub 몫이다 —
 # 돌리지 않고 「했다」로만 기록한다(notify 는 지점을 origin/main 끝으로, 나머지는 stamp). 워크플로를 끄는 순간 그 잡이 넘어온다.
@@ -78,7 +82,8 @@ push_commit() {
   local add=() p
   for p in "$@"; do [ -e "$p" ] && add+=("$p"); done
   [ ${#add[@]} -gt 0 ] && git add ${add[@]+"${add[@]}"}
-  git add -u -- "$@"   # 지워진 경로도 반영
+  local tracked; tracked=$(git ls-files -- "$@")   # 지워진 경로도 반영(추적 안 된 경로를 넘기면 git add -u 가 통째로 거부한다)
+  [ -n "$tracked" ] && git add -u -- $tracked
   git -c user.name="jis-jobs[bot]" -c user.email="jis-jobs@users.noreply.github.com" commit -q -m "$msg" || return 1
   local left own i
   left=$(git status --porcelain --untracked-files=no)
@@ -95,33 +100,8 @@ push_commit() {
 }
 
 # due <job> — 이번 틱에 돌 차례인가. 마지막 예정 시각(UTC) 키를 출력하고 rc 0(돌 차례)/1(아님)/2(첫 실행: 기록만)
-due() {
-  "$PY" - "$1" "$STATE/$1.stamp" <<'PY'
-import datetime as dt, pathlib, sys
-job, stamp = sys.argv[1], pathlib.Path(sys.argv[2])
-now = dt.datetime.now(dt.timezone.utc).replace(second=0, microsecond=0)
-def last(hours, minute, weekday=None):
-    t = now.replace(minute=minute)
-    for _ in range(24 * 8):
-        if t <= now and t.hour in hours and (weekday is None or t.weekday() == weekday):
-            return t
-        t -= dt.timedelta(hours=1)
-if job == "firms":
-    key = now.replace(minute=now.minute // 15 * 15)
-elif job == "calendar":
-    key = last({3, 9, 15, 21}, 10)
-elif job == "watchdog":
-    key = last({0, 6, 12, 18}, 23)
-elif job == "summary":
-    key = last({11}, 0, weekday=6)
-else:
-    sys.exit(3)
-k = key.strftime("%Y-%m-%dT%H:%MZ")
-print(k)
-prev = stamp.read_text().strip() if stamp.exists() else ""
-sys.exit(2 if (not prev and job != "firms") else (0 if prev != k else 1))
-PY
-}
+# 판정 정본 = ops/jis-mac/schedule.py(회귀 tests/test_jis_schedule.py). cwd = 잡 클론.
+due() { "$PY" ops/jis-mac/schedule.py "$1" "$STATE/$1.stamp"; }
 
 run_firms() {
   "$PY" scripts/firms.py; local fetch=$?
@@ -172,6 +152,77 @@ run_summary() {
   local w; w="$("$PY" scripts/weekly_summary.py)" || return 1
   "$PY" scripts/ntfy_send.py me "$(printf '%s' "$w" | "$PY" -c 'import json,sys; print(json.load(sys.stdin)["title"])')" \
     "$(printf '%s' "$w" | "$PY" -c 'import json,sys; print(json.load(sys.stdin)["message"])')" 2
+}
+
+# ── 무인 claude 잡(monitor·background) ─────────────────────────────────────────────────────────────
+# claude.ai 클라우드 루틴 2개를 대체한다. 분석·판정은 claude 가 지시문대로 하고, 커밋·push 는 run.sh 가 소유 파일만 push_commit 으로 한다
+# (지시문 5절의 git add·commit·pull·push 단계는 claude 에게 금지 — 잡 클론의 HEAD·브랜치를 claude 가 옮기지 않게).
+# 계정 고정: CLAUDE_CONFIG_DIR=~/.claude-platform(개인 계정). 호스트 계정·토큰 env 를 물려받지 않게 지운다.
+# 결과 3갈래: 성공 → stamp · 보류(한도·인증 거부) → stamp 그대로(다음 틱 재시도, CLAUDE_HOLD_MIN 동안 claude 잡 쉼) ·
+# 실패(그 밖 rc≠0·상한 초과·산출물 없음) → 같은 회차 CLAUDE_MAX_TRIES 회까지 다음 틱 재시도, 다 쓰면 포기 기록 후 stamp 를 넘긴다.
+CLAUDE_BIN="${JIS_CLAUDE_BIN:-$HOME/.local/bin/claude}"
+CLAUDE_CFG="${JIS_CLAUDE_CONFIG_DIR:-$HOME/.claude-platform}"
+CLAUDE_MODEL="${JIS_CLAUDE_MODEL:-sonnet}"
+CLAUDE_MAX_TRIES=2
+CLAUDE_HOLD_MIN=15
+MONITOR_OWNED=(state/latest.json state/events.jsonl state/signals.json state/ladder.json state/scenarios.json state/ews.json
+               state/outbox.json data/sources.json state/req_cursor data/source_requests.jsonl)   # README 「루틴과 파일 소유」·monitor.md 5절 3
+BACKGROUND_OWNED=(state/world.json state/factors.json state/linkage.json state/incidents.json state/theaters.json state/background.json)
+# 한도·인증 문구(impactflow-agents src/claude_runner.py _RATE_LIMIT_MARKERS·_ENV_BROKEN_MARKERS 실측 문구에서 옮김) — rc≠0 일 때 출력 말미만 본다
+CLAUDE_LIMIT_RE='usage limit|hit your org|out of extra usage|weekly limit|session limit|5-hour limit|five_hour|resets at'
+CLAUDE_AUTH_RE='please run /login|invalid api key|oauth token has expired|oauth session expired|failed to authenticate|not logged in|issue with the selected model|does not support this model|no such file or directory'
+
+claude_held() {  # 직전 보류의 쉼 시간 안인가
+  local until; until=$(cat "$STATE/claude.hold" 2>/dev/null) || return 1
+  [ -n "$until" ] && [ "$(date +%s)" -lt "$until" ]
+}
+
+# run_claude_job <job> <지시문> <상한 초> <커밋 메시지 파일> <소유 파일…> — rc 0 성공 · 1 실패 · 4 보류
+run_claude_job() {
+  local job="$1" prompt="$2" limit="$3" msgf="$4"; shift 4
+  local out="$LOGDIR/jis-claude-$job.out" base t0 r el tailtxt
+  [ -x "$CLAUDE_BIN" ] || { echo "[보류] claude 바이너리 없음: $CLAUDE_BIN"; return 4; }
+  [ -d "$CLAUDE_CFG" ] || { echo "[보류] 계정 디렉터리 없음: $CLAUDE_CFG"; return 4; }
+  base=$(git rev-parse HEAD) || return 1
+  rm -f run.json bg_run.json .commit_msg .bg_commit_msg   # 지난 회차 찌꺼기(.gitignore — sync_main 의 clean 범위 밖)
+  t0=$(date +%s)
+  timeout_run "$limit" env -u ANTHROPIC_API_KEY -u CLAUDE_CODE_OAUTH_TOKEN -u ANTHROPIC_AUTH_TOKEN \
+      CLAUDE_CONFIG_DIR="$CLAUDE_CFG" ENABLE_CLAUDEAI_MCP_SERVERS=false PATH="$VENV/bin:$PATH" \
+      "$CLAUDE_BIN" -p "$prompt" --model "$CLAUDE_MODEL" --output-format text --strict-mcp-config --no-session-persistence \
+      --allowedTools WebSearch WebFetch Bash Read Write Edit Glob Grep \
+      --disallowedTools 'Bash(git add:*)' 'Bash(git commit:*)' 'Bash(git push:*)' 'Bash(git pull:*)' 'Bash(git reset:*)' \
+                        'Bash(git checkout:*)' 'Bash(git rebase:*)' 'Bash(git stash:*)' 'Bash(git switch:*)' 'Bash(git merge:*)' \
+      </dev/null >"$out" 2>&1
+  r=$?; el=$(( $(date +%s) - t0 ))
+  tailtxt=$(tail -n 15 "$out")
+  echo "claude $job rc=$r 경과=${el}s 상한=${limit}s 출력 말미:"; printf '%s\n' "$tailtxt" | sed 's/^/  | /'
+  if [ "$r" -ne 0 ]; then
+    if printf '%s' "$tailtxt" | grep -qiE "$CLAUDE_LIMIT_RE"; then
+      echo $(( $(date +%s) + CLAUDE_HOLD_MIN * 60 )) > "$STATE/claude.hold"; echo "[보류] claude 한도 — 회차 미소진, ${CLAUDE_HOLD_MIN}분 뒤 재시도"; return 4
+    fi
+    if printf '%s' "$tailtxt" | grep -qiE "$CLAUDE_AUTH_RE"; then
+      echo $(( $(date +%s) + CLAUDE_HOLD_MIN * 60 )) > "$STATE/claude.hold"; echo "[보류] claude 인증·환경 거부(사람 확인 필요) — 회차 미소진"; return 4
+    fi
+    if [ "$r" -ge 128 ]; then echo "[실패] claude $job 상한 ${limit}s 초과로 종료(rc=$r)"; else echo "[실패] claude $job rc=$r"; fi
+    return 1
+  fi
+  : > "$STATE/claude.hold"
+  # claude 가 금지를 어기고 커밋했으면 커밋을 풀어 변경만 남긴다(push 는 아래에서 소유 파일만)
+  [ "$(git rev-parse HEAD)" = "$base" ] || { echo "[경고] claude 가 HEAD 를 옮김 — soft reset 후 소유 파일만 커밋"; git reset -q --soft "$base"; git reset -q; }
+  [ -s "$msgf" ] || { echo "[실패] $msgf 없음 — 판정 스크립트가 돌지 않았다"; return 1; }
+  rm -f run.json bg_run.json
+  push_commit "$(cat "$msgf")" "$@"
+}
+
+monitor_prompt='한국어로 작업한다. 레포의 prompts/monitor.md 를 읽고 그대로 수행하라. 단 이 회차는 로컬 러너(ops/jis-mac/run.sh)가 실행한다: 5절 3단계(git add·commit)와 4단계(pull·push)는 하지 말고 2-2단계(ews.py)까지 끝낸 뒤 멈춘다 — 커밋·push 는 러너가 매시간 소유 파일만 한다. run.json 과 .commit_msg 는 지우지 말고 둔다. git 으로 브랜치·HEAD 를 바꾸지 않는다. 마지막에 diff_state 출력 한 줄을 출력한다.'
+background_prompt='한국어로 작업한다. 레포의 prompts/background.md 를 읽고 그대로 수행하라. 단 이 회차는 로컬 러너(ops/jis-mac/run.sh)가 실행한다: 5절 3단계(git add·commit)와 4단계(pull·push)는 하지 말고 2단계(background.py)까지 끝낸 뒤 멈춘다 — 커밋·push 는 러너가 배경 소유 파일만 한다. bg_run.json 과 .bg_commit_msg 는 지우지 말고 둔다. git 으로 브랜치·HEAD 를 바꾸지 않는다. 마지막에 background.py 출력 한 줄을 출력한다.'
+run_monitor()    { run_claude_job monitor "$monitor_prompt" "${JIS_MONITOR_LIMIT_S:-2400}" .commit_msg "${MONITOR_OWNED[@]}"; }
+run_background() { run_claude_job background "$background_prompt" "${JIS_BACKGROUND_LIMIT_S:-3000}" .bg_commit_msg "${BACKGROUND_OWNED[@]}"; }
+
+claude_try() {  # claude_try <job> <key> — 같은 회차 실패 횟수 +1 후 출력(<job>.fail = "키 횟수")
+  local n=0 f="$STATE/$1.fail"
+  [ "$(cut -d' ' -f1 "$f" 2>/dev/null)" = "$2" ] && n=$(cut -d' ' -f2 "$f")
+  n=$((n + 1)); echo "$2 $n" > "$f"; echo "$n"
 }
 
 # notify — 보낸 지점(notify.sha) 이후 origin/main 커밋 중 outbox·보고서를 바꾼 것을 커밋 순서대로 보낸다.
@@ -256,6 +307,7 @@ gha_owned() {
     calendar|summary) set -- weekly.yml ;;
     watchdog) set -- watchdog.yml ;;
     notify) return 1 ;;   # notify 는 단위마다 워크플로별로 가른다(notify_unit)
+    monitor|background) return 1 ;;   # GitHub 워크플로가 아니라 claude.ai 루틴 몫 — JIS_LOCAL_CLAUDE 로 가른다
   esac
   for wf in "$@"; do
     gha_wf_owned "$wf" && return 0
@@ -284,19 +336,40 @@ if [ -n "$ONLY" ]; then
     firms|calendar|watchdog|summary)
             if gha_owned "$ONLY"; then echo "[대기] $ONLY 는 아직 GitHub 몫 — 건너뜀"; exit 0; fi
             "run_$ONLY" || rc=1 ;;
-    *) echo "[!] 알 수 없는 job '$ONLY' (notify|firms|calendar|watchdog|summary)"; exit 2 ;;
+    monitor|background)
+            if [ "${JIS_LOCAL_CLAUDE:-0}" != 1 ] && [ "${1:-}" != --force ]; then
+              echo "[대기] JIS_LOCAL_CLAUDE≠1 — claude.ai 루틴 몫(이중 실행 방지). 루틴을 멈췄으면 env 에 JIS_LOCAL_CLAUDE=1 또는 --force"; exit 0
+            fi
+            "run_$ONLY"; r=$?; [ $r -eq 0 ] || rc=$r ;;
+    *) echo "[!] 알 수 없는 job '$ONLY' (notify|firms|calendar|watchdog|summary|monitor|background)"; exit 2 ;;
   esac
   echo "=== $(date '+%F %T') 종료 rc=$rc"; exit $rc
 fi
 
 run_notify || { echo "[실패] notify"; rc=1; }
-for job in firms calendar watchdog summary; do
+# claude 잡은 마지막(한 회차가 수십 분 — 그동안 잠금을 쥐어 다음 틱들은 건너뛴다. 수집 잡이 먼저 돌아 claude 가 새 state 를 읽는다)
+for job in firms calendar watchdog summary monitor background; do
   key=$(due "$job"); d=$?
   if [ $d -eq 0 ] && gha_owned "$job"; then echo "$key" > "$STATE/$job.stamp"; echo "[대기] $job ($key) 은 GitHub 몫 — 기록만"; continue; fi
+  case "$job" in monitor|background)
+    if [ $d -eq 0 ] && [ "${JIS_LOCAL_CLAUDE:-0}" != 1 ]; then echo "$key" > "$STATE/$job.stamp"; echo "[대기] $job ($key) 은 claude.ai 루틴 몫(JIS_LOCAL_CLAUDE≠1) — 기록만"; continue; fi
+    if [ $d -eq 0 ] && claude_held; then echo "[보류] $job ($key) — 직전 claude 보류 쉼 시간 안, 다음 틱에"; continue; fi ;;
+  esac
   case $d in
     0) echo "--- $job ($key)"
-       if "run_$job"; then echo "$key" > "$STATE/$job.stamp"; else echo "[실패] $job"; rc=1; fi
-       sync_main || { echo "[실패] origin 동기화 실패 — 남은 잡은 다음 틱에"; rc=1; break; } ;;
+       "run_$job"; r=$?
+       case "$job:$r" in
+         *:0) echo "$key" > "$STATE/$job.stamp"; : > "$STATE/$job.fail" ;;
+         monitor:4|background:4) echo "[보류] $job ($key) — stamp 유지, 다음 틱 재시도" ;;
+         monitor:*|background:*)
+            n=$(claude_try "$job" "$key"); rc=1
+            if [ "$n" -ge "$CLAUDE_MAX_TRIES" ]; then echo "$key" > "$STATE/$job.stamp"; echo "[실패] $job ($key) ${n}회 실패 — 이 회차 포기, 다음 예정 시각에"
+            else echo "[실패] $job ($key) ${n}/${CLAUDE_MAX_TRIES} — 다음 틱 재시도"; fi ;;
+         *) echo "[실패] $job"; rc=1 ;;
+       esac
+       sync_main || { echo "[실패] origin 동기화 실패 — 남은 잡은 다음 틱에"; rc=1; break; }
+       # claude 회차가 outbox 를 push 했으면 다음 틱(≥3분 + 남은 잡 시간)까지 기다리지 않고 바로 보낸다
+       case "$job" in monitor|background) run_notify || { echo "[실패] notify(claude 회차 뒤)"; rc=1; } ;; esac ;;
     2) echo "$key" > "$STATE/$job.stamp"; echo "$job 첫 실행 — 지점 $key 만 기록" ;;
   esac
 done

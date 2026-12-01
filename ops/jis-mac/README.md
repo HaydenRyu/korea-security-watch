@@ -10,6 +10,8 @@
 | weekly.yml calendar | calendar | UTC 03·09·15·21시 :10 |
 | weekly.yml summary | summary | UTC 일 11:00 |
 | watchdog.yml | watchdog | UTC 00·06·12·18시 :23 |
+| claude.ai 매시간 루틴 | monitor(무인 claude, `JIS_LOCAL_CLAUDE=1` 일 때만) | 매시 :07 |
+| claude.ai 배경 루틴 | background(무인 claude, `JIS_LOCAL_CLAUDE=1` 일 때만) | KST 08:37·14:37·20:37 (UTC 23·05·11시 :37) |
 | notify.yml · reports-notify.yml (push 트리거) | notify | 3분 틱마다 origin/main 의 새 커밋을 커밋 단위로(first-parent · 지연 = 틱 + 같은 틱 수집 잡 시간) |
 
 ## 전환 안전장치
@@ -20,6 +22,18 @@ gh 로 판정이 안 되면 그 틱 전체를 건너뛴다(rc 3). 그래서 설�
 notify 는 커밋 × 수신처(ntfy 본인 · ntfy 지인 · 웹 푸시 · 보고서) 단위로 완료를 적어 실패한 단위만 다시 보낸다(10틱 연속 실패하면 포기 기록 후 다음 커밋).
 push 6회 실패한 수집 커밋은 `refs/jis-unpushed/<시각>` 에 남는다. 잡 클론이 main 으로 옮겨지지 않으면 hard reset 하지 않고 멈춘다.
 
+## 무인 claude 잡(monitor·background) — claude.ai 루틴 대체
+- 일정 판정 정본 `schedule.py`(회귀 `tests/test_jis_schedule.py`). 다른 잡과 같은 stamp 방식 — 잠든 회차는 깨어난 틱에서 1회.
+- **`JIS_LOCAL_CLAUDE=1` 일 때만 돈다(기본 off).** claude.ai 루틴이 켜져 있는지는 run.sh 가 판정할 수 없어서다. off 인 동안은 「[대기] … claude.ai 루틴 몫」 기록만 한다.
+- 계정 = 항상 `CLAUDE_CONFIG_DIR=~/.claude-platform`(개인 계정 — 루틴과 같은 버킷). `ANTHROPIC_API_KEY`·`CLAUDE_CODE_OAUTH_TOKEN`·`ANTHROPIC_AUTH_TOKEN` 은 지우고 부른다(호스트 계정으로 새지 않게).
+  바이너리 `~/.local/bin/claude`, `--model sonnet`, `--allowedTools WebSearch WebFetch Bash Read Write Edit Glob Grep` + git 쓰기 명령 금지, MCP 없음.
+- claude 는 지시문의 판정 단계까지만 하고(5절 git 단계 금지) **커밋·push 는 run.sh 가 소유 파일만** `push_commit`(-X theirs 6회)으로 한다 — 파일 소유는 상위 README 「루틴과 파일 소유」. claude 가 HEAD 를 옮겼으면 soft reset 후 소유 파일만 싣는다.
+- 결과: 성공 → stamp · **보류**(rc≠0 이고 출력 말미에 한도·인증 문구) → stamp 유지, 15분 쉰 뒤 다음 틱 재시도(같은 회차 중복 없음) ·
+  **실패**(그 밖 rc≠0, 상한 초과 — 매시간 40분 · 배경 50분, 판정 파일 없음) → 같은 회차 2회까지 재시도 후 포기 기록. 로그에 rc·경과초·출력 말미 15줄, 전문은 `~/Library/Logs/impactflow/jis-claude-<job>.out`(마지막 회차).
+- 매시간·배경은 기존 잠금(shlock) 안에서 수집 잡 뒤에 순차로 돈다. 회차가 끝나면 notify 를 바로 한 번 더 돌린다(outbox 지연 최소화).
+  대가: claude 회차(보통 10~30분) 동안 다음 틱들은 「다른 회차 진행 중」으로 건너뛰어 firms(15분)·notify 가 그만큼 늦는다.
+- 수동: `run.sh monitor --force` / `run.sh background --force`(플래그 off 에서도 한 번 — 루틴과 겹치지 않을 때만).
+
 ## 설치(2호기, 사람)
 선행: impactflow-agents PR #218(provision_runner REPOS·PLIST_SRC·remote_of 등재, host_roles worker 라벨) 머지 + 2호기 러너 클론 pull.
 1. 시크릿: `jis-jobs.env.example` 을 `~/.config/impactflow/jis-jobs.env` 로 복사해 레포 시크릿과 같은 값을 채우고 `chmod 600`.
@@ -27,7 +41,10 @@ push 6회 실패한 수집 커밋은 `refs/jis-unpushed/<시각>` 에 남는다.
    (REPOS 의 `korea-security-watch-jobbot` 을 받는다 — 원격 HaydenRyu/korea-security-watch). push·워크플로 상태 조회 자격 = 그 맥의 gh 신원.
 3. 첫 지점 기록(옛 알림 재발송 방지): `bash ~/korea-security-watch-jobbot/ops/jis-mac/run.sh notify --init`
 4. 설치: `scripts/provision_runner.sh --install-one kr.impactflow.jis-jobs` — 워크플로가 켜져 있는 동안 틱은 「[대기]」 기록만 한다.
-5. 전환: 워크플로 5개를 끈다(`gh workflow disable <파일> -R HaydenRyu/korea-security-watch`) → `tail -f ~/Library/Logs/impactflow/jis-jobs.log` 에서
+5. 전환(워크플로): 워크플로 5개를 끈다(`gh workflow disable <파일> -R HaydenRyu/korea-security-watch`) → `tail -f ~/Library/Logs/impactflow/jis-jobs.log` 에서
    firms 커밋 1회 확인.
+
+6. 전환(claude 루틴): claude.ai(hyokwon.ryu 계정)에서 매시간·배경 루틴 2개를 일시중지 → 같은 때 `jis-jobs.env` 에 `JIS_LOCAL_CLAUDE=1` →
+   다음 :07 회차에 로그 `claude monitor rc=0` 와 `watch:` 커밋 확인(배경은 다음 :37 회차). 되돌리기 = 플래그를 지우고 루틴을 다시 켠다.
 
 롤백 = `launchctl bootout gui/$(id -u)/kr.impactflow.jis-jobs` 후 워크플로를 다시 켠다(켜기만 해도 그 잡은 다시 GitHub 몫으로 물러난다).

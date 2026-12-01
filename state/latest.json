@@ -1,55 +1,48 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 미사일 발사 합참",
-      "North Korea troops Reuters"
-    ],
-    "nuclear": [
-      "38 North 최근 글",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한 MDL",
-      "북한 귀순 NLL 월선"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ 귀순"
     ],
     "electronic_cyber": [
-      "北 GPS 교란 서북도서",
-      "해킹 공격 개인정보 유출 12월",
-      "Kim Jong Un GPS jamming"
+      "북한 GPS 교란 합참 발표",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 시진핑 정상회담",
-      "Kim Jong Un China Russia Xi summit Beijing",
-      "서해 구조물 주한미군 감축 12월"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 등화관제 준전시"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 상향"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "Kim Jong Un China Russia visit Xi summit Beijing"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon December 2026"
+    ],
+    "logistics": [
+      "North Korea ammunition shipment Russia troops parade"
+    ],
+    "parade_massing": [
+      "North Korea ammunition shipment Russia troops parade"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201516655",
-    "https://www.segye.com/newsView/20261201516620",
     "https://www.segye.com/newsView/20261201516661",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261201516655",
+    "https://www.segye.com/newsView/20261201516660",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은의 12/1 첫 국빈 방중(시진핑 회담)은 외교 일정으로 군 인사·군사협정 언급이 없어 정례로 본다. 군사 도발·핵·접경 신규 징후는 확인되지 않았고 직전 회차와 같은 수준이다.",
+  "overall_summary": "김정은 12/1 국빈 방중은 군사 합의 언급 없는 외교 일정으로 정례로 본다. 군사 도발·핵·접경 신규 징후는 확인되지 않았고 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,27 +65,26 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 수행단은 조용원·최선희 등 당·정 간부이며 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "북중 정상 외교로 대미 전략 조율·경제 지원이 의제이며 군사 협력 신규 발표는 아직 없다.",
+      "summary": "김정은의 12/1 첫 국빈 방중(시진핑 회담)은 외교 일정이며 세계일보·연합 등이 군사협정·군 인사 동행 언급 없이 핵보유국 인정·대미 전략 조율을 전망했다.",
+      "meaning": "북중 정상 외교로 군사 협력 신규 발표는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201516620"
+          "url": "https://www.segye.com/newsView/20261201516661"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261201516655"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "12/1 베이징 도착, 조용원·최선희 수행",
-        "군 인사 동행 언급 없음"
+        "12/1 베이징 도착, 군사 합의 언급 없음"
       ],
       "speculation": [
-        "북한이 핵보유국 지위 인정을 요구할 것이라는 전문가 전망"
+        "핵보유국 지위 인정 요구 전망"
       ]
     },
     "parade_massing": {
@@ -108,7 +100,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T10:10:17+00:00",
+  "checked_at": "2026-12-01T11:10:27+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

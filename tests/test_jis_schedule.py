@@ -99,6 +99,57 @@ def test_run_sh_wiring():
     assert 'CLAUDE_CFG="${JIS_CLAUDE_CONFIG_DIR:-$HOME/.claude-platform}"' in s
     assert "unset CLAUDE_CODE_OAUTH_TOKEN" in s and "-u ANTHROPIC_API_KEY" in s and "-u JIS_CLAUDE_OAUTH_TOKEN" in s
     assert 'export CLAUDE_CODE_OAUTH_TOKEN="$JIS_CLAUDE_OAUTH_TOKEN"' in s      # 토큰은 env 로만(인자 노출 금지)
+    assert 'CLAUDE_TOKEN_FILE="$HOME/.config/impactflow/claude_oauth_token.platform"' in s   # impactflow-agents 와 같은 파일
+    assert '"$CLAUDE_BIN" -p "$prompt"' in s and "$CLAUDE_TOKEN_FILE\"" not in s.split('"$CLAUDE_BIN" -p')[1].split("\n")[0]
     assert ">/dev/null" not in s.split("run_claude_job() {")[1].split("\n}\n")[0]   # 출력 캡처(한도 감지)
     r = subprocess.run(["bash", "-n", str(RUN_SH)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr
+
+
+def _auth_label(env_extra, tmp_path, token_file_content=None, mode=0o600):
+    """run.sh 의 토큰 파일 결정부 + claude_auth_label 만 떼어 돌린다(run.sh 전체는 잠금·로그·클론을 건드린다)."""
+    s = RUN_SH.read_text()
+    pick = s[s.index('if [ -n "${JIS_CLAUDE_TOKEN_FILE:-}" ]'):s.index("CLAUDE_MODEL=")]
+    fn = s[s.index("claude_auth_label() {"):s.index("claude_held() {")]
+    home = tmp_path / "home"
+    (home / ".config/impactflow").mkdir(parents=True, exist_ok=True)
+    if token_file_content is not None:
+        f = home / ".config/impactflow/claude_oauth_token.platform"
+        f.write_text(token_file_content)
+        f.chmod(mode)
+    env = {"HOME": str(home), "PATH": "/usr/bin:/bin", **env_extra}
+    r = subprocess.run(["bash", "-c", pick + fn + 'claude_auth_label; printf "%s\\n" "$CLAUDE_TOKEN_FILE"'],
+                       capture_output=True, text=True, env=env)
+    assert r.returncode == 0, r.stderr
+    label, path = r.stdout.splitlines()
+    return label, path
+
+
+def test_claude_auth_token_file_shared(tmp_path):
+    # 기본 = impactflow-agents 와 같은 platform 토큰 파일이 이긴다(env 폴백보다 먼저)
+    label, path = _auth_label({"JIS_CLAUDE_OAUTH_TOKEN": "sk-ant-oat01-ENV"}, tmp_path, "sk-ant-oat01-FILE\n")
+    assert label == "token_file" and path.endswith("/.config/impactflow/claude_oauth_token.platform")
+    # 파일 없음 → env 폴백 → 둘 다 없음 → 키체인 로그인
+    assert _auth_label({"JIS_CLAUDE_OAUTH_TOKEN": "sk-ant-oat01-ENV"}, tmp_path / "b")[0] == "env_token"
+    assert _auth_label({}, tmp_path / "c")[0] == "config_dir"
+    # 빈 파일은 토큰이 아니다
+    assert _auth_label({}, tmp_path / "d", "")[0] == "config_dir"
+
+
+def test_claude_auth_other_dir_never_loads_platform_token(tmp_path):
+    # 디렉터리를 바꾸면(다른 계정) platform 파일을 싣지 않는다 — 지정한 파일만
+    label, path = _auth_label({"JIS_CLAUDE_CONFIG_DIR": str(tmp_path / "other")}, tmp_path, "sk-ant-oat01-FILE\n")
+    assert label == "config_dir" and path == ""
+    other = tmp_path / "other.tok"
+    other.write_text("sk-ant-oat01-OTHER")
+    label, path = _auth_label({"JIS_CLAUDE_CONFIG_DIR": str(tmp_path / "other"), "JIS_CLAUDE_TOKEN_FILE": str(other)},
+                              tmp_path / "e")
+    assert label == "token_file" and path == str(other)
+
+
+def test_claude_token_passed_via_env_only():
+    s = RUN_SH.read_text()
+    body = s.split("run_claude_job() {")[1].split("\n}\n")[0]
+    assert "tr -d '[:space:]' < \"$CLAUDE_TOKEN_FILE\"" in body           # 파일 → 서브셸 env
+    assert 'stat -f %Lp "$CLAUDE_TOKEN_FILE"' in body and '-O "$CLAUDE_TOKEN_FILE"' in body   # 600·소유자 아니면 보류
+    assert "auth=$auth" in body                                             # 로그엔 경로 라벨만

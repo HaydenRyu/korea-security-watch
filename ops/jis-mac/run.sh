@@ -158,12 +158,19 @@ run_summary() {
 # claude.ai 클라우드 루틴 2개를 대체한다. 분석·판정은 claude 가 지시문대로 하고, 커밋·push 는 run.sh 가 소유 파일만 push_commit 으로 한다
 # (지시문 5절의 git add·commit·pull·push 단계는 claude 에게 금지 — 잡 클론의 HEAD·브랜치를 claude 가 옮기지 않게).
 # 계정 고정: CLAUDE_CONFIG_DIR=~/.claude-platform(개인 계정). 호스트 계정·토큰 env 를 물려받지 않게 지운다.
-# 무인 인증: 키체인 로그인은 수명이 짧다(2호기 실측 12/01 — 「this sign-in ends between 12-06 and 12-09」) →
-# 같은 개인 계정으로 `claude setup-token` 한 1년 토큰을 env 파일 JIS_CLAUDE_OAUTH_TOKEN 에 두면 그것만 CLAUDE_CODE_OAUTH_TOKEN 으로 넘긴다.
+# 무인 인증: 키체인 로그인은 수명이 짧다(2호기 실측 12/01 — 「this sign-in ends between 12-06 and 12-09」) → 1년 토큰.
+# 토큰 파일 = impactflow-agents 의 계정 디렉터리 단위 장기 토큰과 **같은 파일**(그 레포 claude_runner.token_file("platform") =
+# ~/.config/impactflow/claude_oauth_token.platform, 600 — 발급·갱신 = 그 레포 rotate_claude_token.sh --issue --key platform, 만료 경보 =
+# 그 레포 헬스체크가 역할표 pinned_accounts 로 이 잡을 범위에 넣는다). 같은 계정 토큰을 두 군데에 두지 않는다.
+# JIS_CLAUDE_OAUTH_TOKEN(env 파일)은 토큰 파일이 없을 때만 쓰는 폴백. 디렉터리를 바꿨으면(JIS_CLAUDE_CONFIG_DIR) 그 계정 파일을
+# JIS_CLAUDE_TOKEN_FILE 로 직접 지정해야 한다 — 지정이 없으면 platform 파일을 싣지 않는다(다른 계정 토큰이 그 디렉터리를 덮지 않게).
 # 결과 3갈래: 성공 → stamp · 보류(한도·인증 거부) → stamp 그대로(다음 틱 재시도, CLAUDE_HOLD_MIN 동안 claude 잡 쉼) ·
 # 실패(그 밖 rc≠0·상한 초과·산출물 없음) → 같은 회차 CLAUDE_MAX_TRIES 회까지 다음 틱 재시도, 다 쓰면 포기 기록 후 stamp 를 넘긴다.
 CLAUDE_BIN="${JIS_CLAUDE_BIN:-$HOME/.local/bin/claude}"
 CLAUDE_CFG="${JIS_CLAUDE_CONFIG_DIR:-$HOME/.claude-platform}"
+if [ -n "${JIS_CLAUDE_TOKEN_FILE:-}" ]; then CLAUDE_TOKEN_FILE="$JIS_CLAUDE_TOKEN_FILE"
+elif [ -z "${JIS_CLAUDE_CONFIG_DIR:-}" ]; then CLAUDE_TOKEN_FILE="$HOME/.config/impactflow/claude_oauth_token.platform"
+else CLAUDE_TOKEN_FILE=""; fi
 CLAUDE_MODEL="${JIS_CLAUDE_MODEL:-sonnet}"
 CLAUDE_MAX_TRIES=2
 CLAUDE_HOLD_MIN=15
@@ -174,6 +181,12 @@ BACKGROUND_OWNED=(state/world.json state/factors.json state/linkage.json state/i
 CLAUDE_LIMIT_RE='usage limit|hit your org|out of extra usage|weekly limit|session limit|5-hour limit|five_hour|resets at'
 CLAUDE_AUTH_RE='please run /login|invalid api key|oauth token has expired|oauth session expired|failed to authenticate|not logged in|issue with the selected model|does not support this model|no such file or directory'
 
+claude_auth_label() {  # 이번 회차 인증 경로(값은 찍지 않는다): token_file · env_token · config_dir(키체인 로그인)
+  if [ -n "$CLAUDE_TOKEN_FILE" ] && [ -s "$CLAUDE_TOKEN_FILE" ]; then echo token_file
+  elif [ -n "${JIS_CLAUDE_OAUTH_TOKEN:-}" ]; then echo env_token
+  else echo config_dir; fi
+}
+
 claude_held() {  # 직전 보류의 쉼 시간 안인가
   local until; until=$(cat "$STATE/claude.hold" 2>/dev/null) || return 1
   [ -n "$until" ] && [ "$(date +%s)" -lt "$until" ]
@@ -182,14 +195,23 @@ claude_held() {  # 직전 보류의 쉼 시간 안인가
 # run_claude_job <job> <지시문> <상한 초> <커밋 메시지 파일> <소유 파일…> — rc 0 성공 · 1 실패 · 4 보류
 run_claude_job() {
   local job="$1" prompt="$2" limit="$3" msgf="$4"; shift 4
-  local out="$LOGDIR/jis-claude-$job.out" base t0 r el tailtxt
+  local out="$LOGDIR/jis-claude-$job.out" base t0 r el tailtxt auth
   [ -x "$CLAUDE_BIN" ] || { echo "[보류] claude 바이너리 없음: $CLAUDE_BIN"; return 4; }
   [ -d "$CLAUDE_CFG" ] || { echo "[보류] 계정 디렉터리 없음: $CLAUDE_CFG"; return 4; }
+  auth=$(claude_auth_label)
+  if [ "$auth" = token_file ]; then
+    [ "$(stat -f %Lp "$CLAUDE_TOKEN_FILE")" = 600 ] && [ -O "$CLAUDE_TOKEN_FILE" ] \
+      || { echo "[보류] 토큰 파일은 이 계정 소유·권한 600 이어야 한다: $CLAUDE_TOKEN_FILE"; return 4; }
+  fi
   base=$(git rev-parse HEAD) || return 1
   rm -f run.json bg_run.json .commit_msg .bg_commit_msg   # 지난 회차 찌꺼기(.gitignore — sync_main 의 clean 범위 밖)
   t0=$(date +%s)
   ( # 토큰은 이 서브셸 env 로만(명령행 인자에 싣지 않는다 — ps 노출). 원본 변수는 claude 에게 넘기지 않는다
-    unset CLAUDE_CODE_OAUTH_TOKEN; [ -n "${JIS_CLAUDE_OAUTH_TOKEN:-}" ] && export CLAUDE_CODE_OAUTH_TOKEN="$JIS_CLAUDE_OAUTH_TOKEN"
+    unset CLAUDE_CODE_OAUTH_TOKEN
+    case "$auth" in
+      token_file) CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$CLAUDE_TOKEN_FILE")"; export CLAUDE_CODE_OAUTH_TOKEN ;;
+      env_token) export CLAUDE_CODE_OAUTH_TOKEN="$JIS_CLAUDE_OAUTH_TOKEN" ;;
+    esac
     timeout_run "$limit" env -u ANTHROPIC_API_KEY -u ANTHROPIC_AUTH_TOKEN -u JIS_CLAUDE_OAUTH_TOKEN \
       CLAUDE_CONFIG_DIR="$CLAUDE_CFG" ENABLE_CLAUDEAI_MCP_SERVERS=false PATH="$VENV/bin:$PATH" \
       "$CLAUDE_BIN" -p "$prompt" --model "$CLAUDE_MODEL" --output-format text --strict-mcp-config --no-session-persistence \
@@ -199,7 +221,7 @@ run_claude_job() {
       </dev/null >"$out" 2>&1 )
   r=$?; el=$(( $(date +%s) - t0 ))
   tailtxt=$(tail -n 15 "$out")
-  echo "claude $job rc=$r 경과=${el}s 상한=${limit}s 출력 말미:"; printf '%s\n' "$tailtxt" | sed 's/^/  | /'
+  echo "claude $job rc=$r auth=$auth 경과=${el}s 상한=${limit}s 출력 말미:"; printf '%s\n' "$tailtxt" | sed 's/^/  | /'
   if [ "$r" -ne 0 ]; then
     if printf '%s' "$tailtxt" | grep -qiE "$CLAUDE_LIMIT_RE"; then
       echo $(( $(date +%s) + CLAUDE_HOLD_MIN * 60 )) > "$STATE/claude.hold"; echo "[보류] claude 한도 — 회차 미소진, ${CLAUDE_HOLD_MIN}분 뒤 재시도"; return 4

@@ -1,49 +1,58 @@
 {
   "coverage": {
-    "foreign_forces": [
-      "김정은 방중 시진핑 군사",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 서북도서",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+    "troop_movement": [
+      "북한 병력 이동",
+      "North Korea troops deployment"
     ],
     "nuclear": [
-      "North Korea Kim Jong Un China Russia visit missile Reuters"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 FBI 귀속"
-    ],
-    "calm": [
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 확성기"
-    ],
-    "gov_warning": [
-      "북한 합참 지뢰 발견 DMZ 귀순 12월 1일"
-    ],
-    "troop_movement": [
-      "국내 언론 수집기 news_kr"
+      "북한 핵 풍계리",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "국내 언론 수집기 news_kr"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
-    "nk_internal": [
-      "국내 언론 수집기 news_kr"
+    "border_clash": [
+      "지뢰 발견 DMZ NLL 귀순 군 발표",
+      "DMZ NLL North Korea clash"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출 12월 1일"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit Xi",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "국내 언론 수집기 news_kr"
+      "북한 열병식 병력 집결",
+      "North Korea parade"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제",
+      "North Korea wartime"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘",
+      "North Korea warning"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201520543",
-    "https://cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
-    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+    "https://www.segye.com/newsView/20261201520358",
+    "https://www.segye.com/newsView/20261201519407",
     "https://m.news.nate.com/view/20261201n00485"
   ],
-  "overall_summary": "김정은 방중·시진핑 회담은 군사협력 언급 없는 외교 일정이고 접경·핵·정부 경고 신규 징후는 없다. 국내 인터넷우체국·한화생명 해킹은 귀속 미확인이다. 접경 열점 후보는 보도 대조하지 않았다.",
+  "overall_summary": "김정은의 국빈 방중(시진핑 정상회담)이 핵심 동향이나 군사협력 징후는 없어 정례 외교로 본다. 미사일·접경 충돌 신규 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,47 +66,34 @@
     "border_clash": {
       "status": "none"
     },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none",
-      "summary": "진돗개·데프콘 상향 보도는 없다."
-    },
-    "hybrid_ops": {
-      "status": "none"
-    },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 인터넷우체국 해킹 유출이 73만명으로 늘고 한화생명 288명 유출이 12/1 보도됐으나 북한·중국 소행 발표는 없다.",
-      "meaning": "귀속이 없어 등급에 반영하지 않는 국내 사이버 사고다.",
+      "region": "국내",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹 유출이 73만명으로 늘었으나 북한·중국 소행 발표는 없다.",
+      "meaning": "공공 서비스 해킹이나 귀속이 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "네이트뉴스(인터넷우체국)",
+          "name": "네이트뉴스(디지털투데이)",
           "tier": "B",
           "url": "https://m.news.nate.com/view/20261201n00485"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "해외 IP 접근, 개인정보위가 IP 차단·서비스 중단 조치"
+        "해외 IP 접근, 11/17~24 발송인·수취인 정보 유출"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
       "region": "베이징",
       "lat": 39.9,
-      "lon": 116.39,
-      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담을 했고 군 수뇌 동행·군사협정·무기 협력 보도는 없다.",
-      "meaning": "외교 일정이며 군사 협력 발표가 없어 routine 이다.",
+      "lon": 116.4,
+      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담을 했고 수행단에 군 인사·군사협정·무기 협력 보도는 없다.",
+      "meaning": "북중 정치·외교 밀착 신호이나 군사협력 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -105,24 +101,39 @@
           "url": "https://www.segye.com/newsView/20261201520543"
         },
         {
-          "name": "CNBC",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+          "url": "https://www.segye.com/newsView/20261201520358"
         },
         {
-          "name": "알자지라",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
+          "url": "https://www.segye.com/newsView/20261201519407"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "CNBC 기사에 군사협력·국방 인사·무기·협정 언급 없음"
+        "44년 만의 북한 최고지도자 국빈 방중, 예포 21발",
+        "수행단은 당·외교 인사 중심, 국방 인사 미언급"
       ],
-      "speculation": []
+      "speculation": [
+        "북중 경제·정치 협력 확대 가능성"
+      ]
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-01T15:11:18+00:00",
+  "checked_at": "2026-12-01T16:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

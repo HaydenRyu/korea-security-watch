@@ -1,49 +1,55 @@
 {
   "coverage": {
-    "foreign_forces": [
-      "Kim Jong Un China Russia visit Xi Jinping Beijing",
-      "Kim Jong Un state visit Beijing Xi summit December 1 Reuters"
-    ],
-    "border_clash": [
-      "북한 지뢰 발견 DMZ 합참",
-      "North Korea troop movement DMZ defector NLL"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격"
-    ],
     "troop_movement": [
       "북한 병력 이동 전방 증강 합참",
-      "North Korea troop movement DMZ defector NLL"
+      "North Korea troop movement DMZ"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri activity"
+      "North Korea nuclear Yongbyon Punggye-ri December 2026",
+      "북한 핵 영변 풍계리"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "북한 지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안",
+      "North Korea DMZ NLL"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "Kim Jong Un China Russia visit Xi summit",
+      "김정은 방중",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 위성사진"
+      "북한 열병식 12월",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 최고인민회의 열병식 노농적위군 준전시 등화관제 12월"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 경고"
+      "미군 전략자산 한반도 전개 진돗개 데프콘 합참 12월 1일",
+      "North Korea missile launch OR drill OR DEFCON OR evacuation Korea news today"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201519407",
-    "https://www.segye.com/newsView/20261201516660",
-    "https://www.segye.com/newsView/20261201516655",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://en.sedaily.com/world/2026/12/01/kim-vows-most-special-ties-with-china-as-xi-cites-shared",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+    "https://m.news.nate.com/view/20261201n01053"
   ],
-  "overall_summary": "김정은의 첫 국빈 방중(12/1 시진핑 정상회담)이 외교 일정으로 진행 중이며 군 인사 동행·군사협정 보도는 없다. 접경·핵·병력 등 다른 항목에서 새 징후는 확인되지 않았다.",
+  "overall_summary": "김정은의 12/1 국빈 방중·시진핑 정상회담이 진행 중이나 군 인사 동행·군사협정 보도는 없고, 접경·핵·정부 경고에 새 징후는 없다. 국내 우체국 해킹(73만 명)은 귀속 미확인이다. 접경 열점 후보는 확인하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,39 +64,54 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "대한민국",
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary": "귀속 미확인 — 인터넷우체국이 해킹돼 73만여 명의 성명·주소·전화번호가 유출됐다고 우정사업본부가 밝혔다.",
+      "meaning": "북한 소행으로 밝혀지지 않은 국내 공공 서비스 대상 사고로 등급에는 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "동아일보(네이트 전재)",
+          "tier": "B",
+          "url": "https://m.news.nate.com/view/20261201n01053"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "우정사업본부가 개인정보 유출 규모를 73만여 명으로 밝혔다."
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
       "region": "베이징",
       "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은이 12/1 첫 국빈 방중으로 시진핑과 정상회담을 했고 수행단은 조용원·김여정·최선희 등 당·정 간부이며 군 인사 동행·군사협정 보도는 없다.",
-      "meaning": "외교 일정이며 북중 군사협력 신규 확인은 없다.",
+      "lon": 116.39,
+      "summary": "김정은이 12/1 국빈 방중해 베이징에서 시진핑과 정상회담을 했고 군 인사 동행·군사협정 보도는 없으며 12/3~4경 귀북 예정이다.",
+      "meaning": "외교 일정으로 군사 협력 발표가 없어 routine 이다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "서울경제",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201519407"
+          "url": "https://en.sedaily.com/world/2026/12/01/kim-vows-most-special-ties-with-china-as-xi-cites-shared"
         },
         {
-          "name": "The Korea Times",
+          "name": "알자지라",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 북중 정상회담",
-        "군사협정 발표 없음"
+        "양측 보도 모두 군사협정·군 인사 동행을 언급하지 않았다."
       ],
-      "speculation": []
+      "speculation": [
+        "북미 대화 조건 관련 조율이 있을 것이라는 관측."
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -105,7 +126,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T12:10:55+00:00",
+  "checked_at": "2026-12-01T13:10:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

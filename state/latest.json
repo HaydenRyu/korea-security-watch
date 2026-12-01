@@ -1,52 +1,52 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 합참",
-      "North Korea troop movement DMZ"
-    ],
-    "nuclear": [
-      "북한 핵 영변 풍계리",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+    "foreign_forces": [
+      "김정은 방중 시진핑 정상회담 군사",
+      "Kim Jong Un China Russia visit Xi summit",
+      "서해 구조물 주한미군 감축"
     ],
     "border_clash": [
-      "북한 지뢰 발견 목함지뢰 귀순 DMZ"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
     ],
-    "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un Beijing Xi summit military",
-      "서해 구조물"
-    ],
-    "parade_massing": [
-      "북한 열병식",
-      "North Korea parade"
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향 12월",
+      "North Korea nuclear test site Yongbyon 38 North December 2026"
     ],
     "nk_internal": [
-      "북한 노농적위군 준전시"
+      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
+    ],
+    "troop_movement": [
+      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
+    ],
+    "logistics": [
+      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
     ],
     "gov_warning": [
-      "진돗개 데프콘 합참"
+      "진돗개 데프콘 상향 한미일 경고 North Korea troops mobilization logistics",
+      "북한 미사일 발사 합참 NHK 北朝鮮"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 병력 집결 위성사진"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201520358",
+    "https://www.segye.com/newsView/20261201519407",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
     "https://en.sedaily.com/world/2026/12/01/kim-vows-most-special-ties-with-china-as-xi-cites-shared",
     "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
   ],
-  "overall_summary": "김정은 12/1 국빈 방중·시진핑 회담은 군사협력·군 인사 동행 언급이 없는 외교 일정이고 접경·핵·정부 경고 신규 징후는 없다. 접경 열점 후보는 보도 대조하지 않았다.",
+  "overall_summary": "김정은 12/1 국빈 방중·시진핑 회담은 군사협력 언급이 없는 외교 일정이고 접경·핵·정부 경고 신규 징후는 없다. 접경 열점 후보는 보도 대조하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,8 +61,7 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "우체국 해킹(귀속 미확인)은 이번 회차 원문 재열람 실패로 근거를 다시 확인하지 못해 배경으로 내림."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -71,7 +70,8 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "신임 합참의장 내정 등 정례 인사 발표뿐이고 진돗개·데프콘 상향 보도는 없다."
     },
     "hybrid_ops": {
       "status": "none"
@@ -82,13 +82,18 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.39,
-      "summary": "김정은이 12/1 국빈 방중해 베이징에서 시진핑과 정상회담을 했고 군 인사 동행·군사협정 보도는 없다.",
-      "meaning": "외교 일정으로 군사 협력 발표가 없어 routine 이다.",
+      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담을 했고 군 수뇌 동행·군사협정·무기 협력 보도는 없다.",
+      "meaning": "외교 일정이며 군사 협력 발표가 없어 routine 이다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261201520358"
+        },
+        {
+          "name": "세계일보(수행단)",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261201519407"
         },
         {
           "name": "서울경제",
@@ -103,12 +108,13 @@
       ],
       "confidence": "높음",
       "facts": [
-        "세계일보·서울경제 모두 군사협력·군 인사 동행·구체 협정을 언급하지 않았다."
+        "세계일보·서울경제·알자지라 모두 군사협정·군 수뇌 동행·무기 협력을 언급하지 않았다.",
+        "수행단은 당·외교 인사 중심이고 국방무관만 환영식에 참석했다."
       ],
       "speculation": []
     }
   },
-  "checked_at": "2026-12-01T13:12:46+00:00",
+  "checked_at": "2026-12-01T14:10:26+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

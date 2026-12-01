@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T23:09:16+00:00",
+  "updated_at": "2026-12-01T00:10:11+00:00",
   "active": [
-    {
-      "id": "scheduled_event-20261122-96568d6a",
-      "kind": "scheduled_event",
-      "summary": "조선중앙통신이 11월 하순 평양에서 노동당 세포비서대회를 연다고 11/19 보도했다.",
-      "window": {
-        "start": "2026-11-22",
-        "end": "2026-11-30"
-      },
-      "level": "report",
-      "first_seen": "2026-11-22T00:09:44+00:00",
-      "expires": "2026-11-30",
-      "source": {
-        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261119/n-korea-to-hold-meeting-of-grassroots-leaders-of-ruling-party-this-month",
-        "title": "N. Korea to hold meeting of grassroots leaders of ruling party this month",
-        "publisher": "The Korea Times"
-      },
-      "also": [
-        {
-          "url": "https://www.segye.com/newsView/20261130505961",
-          "title": "中 “김정은, 시진핑 초청으로 국빈 방중”…새벽 압록강 건넌 듯",
-          "publisher": "세계일보"
-        },
-        {
-          "url": "https://www.segye.com/newsView/20261130509449",
-          "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
-          "publisher": "세계일보"
-        }
-      ]
-    },
     {
       "id": "site_activity-20261125-8a0292c5",
       "kind": "site_activity",
@@ -148,6 +119,36 @@
         }
       ],
       "expired_at": "2026-11-27T00:10:02+00:00"
+    },
+    {
+      "id": "scheduled_event-20261122-96568d6a",
+      "kind": "scheduled_event",
+      "summary": "조선중앙통신이 11월 하순 평양에서 노동당 세포비서대회를 연다고 11/19 보도했다.",
+      "window": {
+        "start": "2026-11-22",
+        "end": "2026-11-30"
+      },
+      "level": "report",
+      "first_seen": "2026-11-22T00:09:44+00:00",
+      "expires": "2026-11-30",
+      "source": {
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261119/n-korea-to-hold-meeting-of-grassroots-leaders-of-ruling-party-this-month",
+        "title": "N. Korea to hold meeting of grassroots leaders of ruling party this month",
+        "publisher": "The Korea Times"
+      },
+      "also": [
+        {
+          "url": "https://www.segye.com/newsView/20261130505961",
+          "title": "中 “김정은, 시진핑 초청으로 국빈 방중”…새벽 압록강 건넌 듯",
+          "publisher": "세계일보"
+        },
+        {
+          "url": "https://www.segye.com/newsView/20261130509449",
+          "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+          "publisher": "세계일보"
+        }
+      ],
+      "expired_at": "2026-12-01T00:10:11+00:00"
     }
   ]
 }

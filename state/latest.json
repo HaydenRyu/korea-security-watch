@@ -1,59 +1,47 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troops deployment"
+      "북한 병력 이동"
     ],
     "nuclear": [
-      "북한 핵 풍계리",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 탄약 수송"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 합참",
       "DMZ NLL North Korea clash"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 공격 사이버 공격 랜섬웨어"
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit Xi",
-      "서해 구조물 주한미군 감축"
+      "Kim Jong Un China Russia visit Reuters"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea wartime"
+      "북한 준전시"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "북한 미사일 발사 합참"
+      "북한 미사일 발사 합참 12월"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "국가보안법 구속"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261201520985",
     "https://www.segye.com/newsView/20261201520543",
     "https://www.segye.com/newsView/20261201520358",
-    "https://www.segye.com/newsView/20261201519407",
     "https://m.news.nate.com/view/20261201n00485",
     "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은의 국빈 방중(12/1 시진핑 정상회담)이 핵심 동향이나 수행단에 군부가 없어 정례 외교로 본다. 미사일·접경 충돌 신규 징후는 없고 접경 열점 후보는 산불 위주로 관련 보도가 없다.",
+  "overall_summary": "김정은 국빈 방중(12/1 시진핑 정상회담)은 경제·정치 밀착 중심이고 군사협력·군부 수행 보도는 없어 정례 외교로 본다. 미사일·접경 충돌 신규 징후는 없다(DMZ 지뢰는 9~10월 사건으로 배경).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,18 +60,18 @@
       "routine": true,
       "attribution": "unknown",
       "region": "국내",
-      "summary": "귀속 미확인 — 인터넷우체국 해킹 유출이 73만명으로 늘었으나 북한·중국 소행 발표는 없다.",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹 유출이 73만건으로 확인됐으나 북한·중국 소행 발표는 없다.",
       "meaning": "공공 서비스 해킹이나 귀속이 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "네이트뉴스(디지털투데이)",
+          "name": "네이트뉴스",
           "tier": "B",
           "url": "https://m.news.nate.com/view/20261201n00485"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "해외 IP 접근, 11/17~24 발송인·수취인 정보 유출"
+        "해외 IP 접근, 11/17~24 개인정보 유출"
       ],
       "speculation": []
     },
@@ -93,8 +81,8 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담을 했고 수행단에 군 인사·군사협정·무기 협력 보도는 없다.",
-      "meaning": "북중 정치·외교 밀착 신호이나 군사협력 확인은 없다.",
+      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담을 했고 군사협력·무기 협력 언급은 없다.",
+      "meaning": "북중 정치·경제 밀착이나 군사협력 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -105,21 +93,14 @@
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261201520358"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201519407"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "44년 만의 북한 최고지도자 국빈 방중, 예포 21발",
-        "수행단은 당·외교 인사 중심, 국방 인사 미언급"
+        "44년 만의 국빈 방중, 예포 21발",
+        "경제·국경 인프라 협력 합의, 군사 언급 없음"
       ],
-      "speculation": [
-        "북중 경제·정치 협력 확대 가능성"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -134,8 +115,8 @@
       "status": "none"
     }
   },
+  "checked_at": "2026-12-01T18:10:34+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "checked_at": "2026-12-01T17:10:43+00:00"
+  "active": []
 }

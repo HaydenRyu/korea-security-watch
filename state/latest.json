@@ -1,52 +1,49 @@
 {
   "coverage": {
     "foreign_forces": [
-      "김정은 방중 시진핑 정상회담 군사",
-      "Kim Jong Un China Russia visit Xi summit",
+      "김정은 방중 시진핑 군사",
+      "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 합참"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
+      "북한 GPS 교란 서북도서",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 12월",
-      "North Korea nuclear test site Yongbyon 38 North December 2026"
-    ],
-    "nk_internal": [
-      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
-    ],
-    "troop_movement": [
-      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
-    ],
-    "logistics": [
-      "북한 전시태세 준전시 노농적위군 병력 이동 군수 비축"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 상향 한미일 경고 North Korea troops mobilization logistics",
-      "북한 미사일 발사 합참 NHK 北朝鮮"
+      "North Korea Kim Jong Un China Russia visit missile Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 FBI 귀속"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 확성기"
+    ],
+    "gov_warning": [
+      "북한 합참 지뢰 발견 DMZ 귀순 12월 1일"
+    ],
+    "troop_movement": [
+      "국내 언론 수집기 news_kr"
+    ],
+    "logistics": [
+      "국내 언론 수집기 news_kr"
+    ],
+    "nk_internal": [
+      "국내 언론 수집기 news_kr"
     ],
     "parade_massing": [
-      "북한 열병식 준비 병력 집결 위성사진"
+      "국내 언론 수집기 news_kr"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201520358",
-    "https://www.segye.com/newsView/20261201519407",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://en.sedaily.com/world/2026/12/01/kim-vows-most-special-ties-with-china-as-xi-cites-shared",
-    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
+    "https://www.segye.com/newsView/20261201520543",
+    "https://cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+    "https://m.news.nate.com/view/20261201n00485"
   ],
-  "overall_summary": "김정은 12/1 국빈 방중·시진핑 회담은 군사협력 언급이 없는 외교 일정이고 접경·핵·정부 경고 신규 징후는 없다. 접경 열점 후보는 보도 대조하지 않았다.",
+  "overall_summary": "김정은 방중·시진핑 회담은 군사협력 언급 없는 외교 일정이고 접경·핵·정부 경고 신규 징후는 없다. 국내 인터넷우체국·한화생명 해킹은 귀속 미확인이다. 접경 열점 후보는 보도 대조하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,9 +57,6 @@
     "border_clash": {
       "status": "none"
     },
-    "electronic_cyber": {
-      "status": "none"
-    },
     "parade_massing": {
       "status": "none"
     },
@@ -71,10 +65,30 @@
     },
     "gov_warning": {
       "status": "none",
-      "summary": "신임 합참의장 내정 등 정례 인사 발표뿐이고 진돗개·데프콘 상향 보도는 없다."
+      "summary": "진돗개·데프콘 상향 보도는 없다."
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "전국",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹 유출이 73만명으로 늘고 한화생명 288명 유출이 12/1 보도됐으나 북한·중국 소행 발표는 없다.",
+      "meaning": "귀속이 없어 등급에 반영하지 않는 국내 사이버 사고다.",
+      "sources": [
+        {
+          "name": "네이트뉴스(인터넷우체국)",
+          "tier": "B",
+          "url": "https://m.news.nate.com/view/20261201n00485"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "해외 IP 접근, 개인정보위가 IP 차단·서비스 중단 조치"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "corroborated",
@@ -88,17 +102,12 @@
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201520358"
+          "url": "https://www.segye.com/newsView/20261201520543"
         },
         {
-          "name": "세계일보(수행단)",
+          "name": "CNBC",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201519407"
-        },
-        {
-          "name": "서울경제",
-          "tier": "B",
-          "url": "https://en.sedaily.com/world/2026/12/01/kim-vows-most-special-ties-with-china-as-xi-cites-shared"
+          "url": "https://cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
         },
         {
           "name": "알자지라",
@@ -108,13 +117,12 @@
       ],
       "confidence": "높음",
       "facts": [
-        "세계일보·서울경제·알자지라 모두 군사협정·군 수뇌 동행·무기 협력을 언급하지 않았다.",
-        "수행단은 당·외교 인사 중심이고 국방무관만 환영식에 참석했다."
+        "CNBC 기사에 군사협력·국방 인사·무기·협정 언급 없음"
       ],
       "speculation": []
     }
   },
-  "checked_at": "2026-12-01T14:10:26+00:00",
+  "checked_at": "2026-12-01T15:11:18+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

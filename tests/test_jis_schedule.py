@@ -97,7 +97,8 @@ def test_run_sh_wiring():
     assert "for job in firms calendar watchdog summary monitor background; do" in s
     assert '"${JIS_LOCAL_CLAUDE:-0}" != 1' in s                      # 기본 off
     assert 'CLAUDE_CFG="${JIS_CLAUDE_CONFIG_DIR:-$HOME/.claude-platform}"' in s
-    assert "-u CLAUDE_CODE_OAUTH_TOKEN" in s and "-u ANTHROPIC_API_KEY" in s
+    assert "unset CLAUDE_CODE_OAUTH_TOKEN" in s and "-u ANTHROPIC_API_KEY" in s and "-u JIS_CLAUDE_OAUTH_TOKEN" in s
+    assert 'export CLAUDE_CODE_OAUTH_TOKEN="$JIS_CLAUDE_OAUTH_TOKEN"' in s      # 토큰은 env 로만(인자 노출 금지)
     assert ">/dev/null" not in s.split("run_claude_job() {")[1].split("\n}\n")[0]   # 출력 캡처(한도 감지)
     r = subprocess.run(["bash", "-n", str(RUN_SH)], capture_output=True, text=True)
     assert r.returncode == 0, r.stderr

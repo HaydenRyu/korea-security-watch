@@ -1,30 +1,29 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 서해발사장 풍계리",
+      "North Korea nuclear test site"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ",
-      "North Korea DMZ NLL defector"
+      "지뢰 발견 DMZ 귀순 합참 12월",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격",
-      "North Korea GPS jamming hacking"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월 1일 2026"
     ],
     "foreign_forces": [
-      "김정은 방중 시진핑 베이징",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물"
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결",
@@ -32,27 +31,26 @@
     ],
     "nk_internal": [
       "북한 준전시 등화관제",
-      "North Korea wartime mobilization"
+      "North Korea blackout mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "South Korea DEFCON alert"
+      "진돗개 데프콘 발령",
+      "DEFCON Korea alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 간첩 혐의 구속",
+      "북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201510049",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871975",
+    "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/",
     "https://www.yna.co.kr/view/AKR20261201095200504"
   ],
-  "overall_summary": "김정은의 국빈 방중(외교 일정, 군 인사 동행 미확인)이 진행 중이며 그 밖의 군사 징후는 확인되지 않았다. 직전 회차와 같은 수준이다.",
+  "overall_summary": "김정은이 12/1 시진핑 초청 국빈 방중으로 베이징에 도착했으나 군사 협력 발표는 없는 정상 외교 일정이다. 접경에서는 북한군 MDL 근접작업이 줄었고 신규 도발 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,7 +62,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참이 겨울철 북한군 MDL 근접작업 인원이 감소했다고 밝혔으며 신규 충돌·지뢰 발견 보도는 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -72,11 +71,11 @@
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "베이징·단둥",
+      "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 국빈 방중으로 12/1 베이징에 도착 예정이며 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "북중 정상 외교 일정으로 미중 회담을 앞둔 조율 성격이다.",
+      "summary": "김정은이 시진핑 초청 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 군 인사 동행·군사협정 언급은 없다.",
+      "meaning": "북중 정상 외교 일정으로 군사협력 발표가 없어 정례로 본다.",
       "sources": [
         {
           "name": "세계일보",
@@ -84,18 +83,17 @@
           "url": "https://www.segye.com/newsView/20261201510049"
         },
         {
-          "name": "SBS",
-          "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871975"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "11/30 전용열차 평양 출발(조선중앙통신 인용)",
-        "1982년 이후 44년 만의 북한 지도자 국빈 방중"
+        "12/1 베이징 경계 강화, 전용열차 방중"
       ],
       "speculation": [
-        "미중 회담 전 사전 조율 가능성"
+        "미중 회담 전 조율 가능성(분석)"
       ]
     },
     "parade_massing": {
@@ -111,7 +109,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T06:10:32+00:00",
+  "checked_at": "2026-12-01T07:10:20+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,54 +1,49 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 미사일 발사 12월 1일",
-      "North Korea troops Reuters"
-    ],
-    "nuclear": [
-      "38 North 최근 글",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+    "foreign_forces": [
+      "Kim Jong Un China Russia visit Xi Jinping Beijing",
+      "Kim Jong Un state visit Beijing Xi summit December 1 Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL 북한",
-      "North Korea border DMZ defector"
+      "북한 지뢰 발견 DMZ 합참",
+      "North Korea troop movement DMZ defector NLL"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "North Korea GPS jamming"
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출 사이버 공격"
     ],
-    "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit Xi Beijing",
-      "서해 구조물 주한미군 감축"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 합참",
+      "North Korea troop movement DMZ defector NLL"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon Punggye-ri activity"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 러시아"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결 위성사진"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향"
+      "진돗개 발령 데프콘 상향 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261201519407",
     "https://www.segye.com/newsView/20261201516660",
-    "https://www.segye.com/newsView/20261201516661",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261201516655",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
   ],
-  "overall_summary": "김정은의 12/1 첫 국빈 방중(베이징 도착, 시진핑 회담 예정)은 당·외교 인사 수행의 외교 일정으로 군 인사 동행·군사협정 언급이 없어 정례다. 군사 도발·핵·접경 신규 징후는 확인되지 않았고 직전 회차와 같은 수준이다.",
+  "overall_summary": "김정은의 첫 국빈 방중(12/1 시진핑 정상회담)이 외교 일정으로 진행 중이며 군 인사 동행·군사협정 보도는 없다. 접경·핵·병력 등 다른 항목에서 새 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,28 +66,31 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 수행단은 조용원·최선희 등 당·정 간부이며 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "북중 정상 외교로 대미 전략 조율·핵보유국 지위 문제가 의제이며 군사 협력 신규 발표는 아직 없다.",
+      "summary": "김정은이 12/1 첫 국빈 방중으로 시진핑과 정상회담을 했고 수행단은 조용원·김여정·최선희 등 당·정 간부이며 군 인사 동행·군사협정 보도는 없다.",
+      "meaning": "외교 일정이며 북중 군사협력 신규 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201516660"
+          "url": "https://www.segye.com/newsView/20261201519407"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "The Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-xi-hold-talks-in-beijing-on-1st-state-visit"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 베이징 도착, 조용원·최선희 수행",
-        "군 인사 동행 언급 없음"
+        "12/1 북중 정상회담",
+        "군사협정 발표 없음"
       ],
-      "speculation": [
-        "북한이 핵보유국 지위 인정을 요구할 것이라는 전문가 전망"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -107,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T11:10:15+00:00",
+  "checked_at": "2026-12-01T12:10:55+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

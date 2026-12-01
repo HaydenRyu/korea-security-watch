@@ -13,17 +13,17 @@
       "North Korea logistics munitions"
     ],
     "border_clash": [
-      "북한 합참 미사일 DMZ 지뢰 발견 귀순",
+      "목함지뢰 발견 DMZ 귀순 합참",
       "North Korea DMZ mine defector"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
       "North Korea hacking GPS jamming"
     ],
     "foreign_forces": [
-      "김정은 방중 베이징 도착 시진핑",
-      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방중",
+      "North Korea Kim Jong Un China Russia visit Beijing Xi",
       "서해 구조물",
       "주한미군 감축"
     ],
@@ -34,20 +34,25 @@
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 발령 데프콘",
+      "북한 미사일 발사 합참 12월"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
+      "간첩 혐의",
       "북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201504279",
-    "https://www.segye.com/newsView/20261201502187",
+    "https://www.segye.com/newsView/20261201502661",
     "https://www.nknews.org/feed/",
-    "https://www3.nhk.or.jp/rss/news/cat6.xml"
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은의 국빈 방중(외교 일정)이 진행 중이며 그 밖의 군사 징후는 확인되지 않았다. 직전 회차와 같은 경계(1) 수준이다.",
+  "overall_summary": "김정은 국빈 방중(외교 일정)이 계속 진행 중이며 그 밖의 군사 징후는 확인되지 않았다. 접경 남측 열점 후보는 관련 보도가 없어 징후로 올리지 않았고, 직전 회차와 같은 경계(1) 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +65,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "귀순 여성 체포는 11/26로 24시간 경과, 새 접경 사건 없음."
+      "summary": "군이 겨울철 MDL 근접작업 감소를 밝힌 것은 정례 동향이며 새 접경 사건은 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -71,14 +76,14 @@
       "region": "평양-단둥-베이징",
       "lat": 40.12,
       "lon": 124.39,
-      "summary": "김정은이 시진핑 초청 국빈 방중으로 11/30 전용열차로 평양을 출발해 12/1 새벽 단둥을 거쳐 베이징으로 향하며 12/3 귀북 예정이다.",
+      "summary": "김정은이 시진핑 초청 국빈 방중으로 11/30 전용열차로 평양을 출발해 베이징으로 향하며 12/3 귀북 예정이다.",
       "meaning": "북중 정상 외교 일정이며 군사협정·무기협력 발표는 없다.",
       "confidence": "높음",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201502187"
+          "url": "https://www.segye.com/newsView/20261201502661"
         },
         {
           "name": "NK News",
@@ -87,12 +92,11 @@
         }
       ],
       "facts": [
-        "조선중앙통신·노동신문이 11/30 저녁 출발 보도",
-        "조용원·최선희 수행, 리설주 동행",
-        "국정원 12/3 귀북 전망"
+        "NK News 11/30 21:59 UTC 전용열차 출발 보도",
+        "세계일보 12/1 방중길 보도"
       ],
       "speculation": [
-        "베이징 회담 내용은 아직 공식 확인 전"
+        "베이징 회담 내용은 공식 확인 전"
       ]
     },
     "parade_massing": {
@@ -108,7 +112,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T02:10:12+00:00",
+  "checked_at": "2026-12-01T03:09:10+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,55 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 DMZ 귀순",
-      "합참 북한 발사 NLL",
-      "North Korea DMZ border"
+      "지뢰 발견 DMZ",
+      "북한 합참 귀순 NLL"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
+      "GPS 교란",
+      "해킹 공격",
       "사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "북한 군사 동향 12월 1일",
+      "North Korea military Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201502187",
     "https://www.segye.com/newsView/20261201502661",
-    "https://www.koreaherald.com/"
+    "https://www.nknews.org/",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/2026/11/north-korean-defector-apprehended-while-moving-toward-inter-korean-border-fence/",
+    "https://www.nknews.org/2026/11/kim-jong-un-visits-missile-school-watches-drone-demo-on-aviation-holiday/"
   ],
-  "overall_summary": "김정은 국빈 방중(12/3 귀북 예정)이 전용열차로 진행 중인 외교 일정이며 군사 도발 징후는 확인되지 않았다. 접경 열점 후보는 관련 보도를 확인하지 못했고, 인터넷우체국 해킹(73만 명 유출)은 귀속 미확인이라 원문을 열지 못해 등급에 반영하지 않았다.",
+  "overall_summary": "김정은 방중(외교 일정)이 진행 중이며 그 밖의 군사 징후는 없다. 전 회차와 같은 경계(1) 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,7 +66,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "귀순 여성 체포는 11/26로 24시간 경과, 새 접경 사건 없음."
     },
     "electronic_cyber": {
       "status": "none"
@@ -72,27 +78,28 @@
       "region": "평양-단둥-베이징",
       "lat": 40.12,
       "lon": 124.39,
-      "summary": "김정은이 시진핑 초청 국빈 방중으로 11/30 전용열차로 평양을 출발했고 12/3 귀북 예정이며, 조용원·최선희 등 당정 간부가 수행한 외교 일정으로 보도됐다.",
-      "meaning": "북중 정상외교로 군사협정·무기 협력 발표는 없어 정례 외교 일정으로 본다.",
+      "summary": "김정은이 시진핑 초청 국빈 방중으로 11/30 전용열차로 평양을 출발해 12/1 단둥을 거쳐 베이징으로 향하며 12/3 귀북 예정이다.",
+      "meaning": "북중 정상 외교 일정으로 군사협정·무기협력 발표는 없다.",
+      "confidence": "높음",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201502187"
+          "url": "https://www.segye.com/newsView/20261201502661"
         },
         {
-          "name": "코리아헤럴드",
-          "tier": "B",
-          "url": "https://www.koreaherald.com/"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/"
         }
       ],
-      "confidence": "높음",
       "facts": [
-        "조선중앙통신이 12/1 전용열차 출발을 보도",
-        "수행단에 조용원·최선희 포함"
+        "조선중앙통신이 11/30 저녁 출발 보도",
+        "조용원·최선희·리설주 동행",
+        "국정원 12/3 귀북 전망"
       ],
       "speculation": [
-        "대미 메시지 조율 가능성(국정원 발표 보도)"
+        "베이징 도착·회담은 아직 공식 확인 전"
       ]
     },
     "parade_massing": {
@@ -108,7 +115,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T00:10:11+00:00",
+  "checked_at": "2026-12-01T01:09:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

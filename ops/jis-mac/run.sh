@@ -158,6 +158,8 @@ run_summary() {
 # claude.ai 클라우드 루틴 2개를 대체한다. 분석·판정은 claude 가 지시문대로 하고, 커밋·push 는 run.sh 가 소유 파일만 push_commit 으로 한다
 # (지시문 5절의 git add·commit·pull·push 단계는 claude 에게 금지 — 잡 클론의 HEAD·브랜치를 claude 가 옮기지 않게).
 # 계정 고정: CLAUDE_CONFIG_DIR=~/.claude-platform(개인 계정). 호스트 계정·토큰 env 를 물려받지 않게 지운다.
+# 무인 인증: 키체인 로그인은 수명이 짧다(2호기 실측 12/01 — 「this sign-in ends between 12-06 and 12-09」) →
+# 같은 개인 계정으로 `claude setup-token` 한 1년 토큰을 env 파일 JIS_CLAUDE_OAUTH_TOKEN 에 두면 그것만 CLAUDE_CODE_OAUTH_TOKEN 으로 넘긴다.
 # 결과 3갈래: 성공 → stamp · 보류(한도·인증 거부) → stamp 그대로(다음 틱 재시도, CLAUDE_HOLD_MIN 동안 claude 잡 쉼) ·
 # 실패(그 밖 rc≠0·상한 초과·산출물 없음) → 같은 회차 CLAUDE_MAX_TRIES 회까지 다음 틱 재시도, 다 쓰면 포기 기록 후 stamp 를 넘긴다.
 CLAUDE_BIN="${JIS_CLAUDE_BIN:-$HOME/.local/bin/claude}"
@@ -186,13 +188,15 @@ run_claude_job() {
   base=$(git rev-parse HEAD) || return 1
   rm -f run.json bg_run.json .commit_msg .bg_commit_msg   # 지난 회차 찌꺼기(.gitignore — sync_main 의 clean 범위 밖)
   t0=$(date +%s)
-  timeout_run "$limit" env -u ANTHROPIC_API_KEY -u CLAUDE_CODE_OAUTH_TOKEN -u ANTHROPIC_AUTH_TOKEN \
+  ( # 토큰은 이 서브셸 env 로만(명령행 인자에 싣지 않는다 — ps 노출). 원본 변수는 claude 에게 넘기지 않는다
+    unset CLAUDE_CODE_OAUTH_TOKEN; [ -n "${JIS_CLAUDE_OAUTH_TOKEN:-}" ] && export CLAUDE_CODE_OAUTH_TOKEN="$JIS_CLAUDE_OAUTH_TOKEN"
+    timeout_run "$limit" env -u ANTHROPIC_API_KEY -u ANTHROPIC_AUTH_TOKEN -u JIS_CLAUDE_OAUTH_TOKEN \
       CLAUDE_CONFIG_DIR="$CLAUDE_CFG" ENABLE_CLAUDEAI_MCP_SERVERS=false PATH="$VENV/bin:$PATH" \
       "$CLAUDE_BIN" -p "$prompt" --model "$CLAUDE_MODEL" --output-format text --strict-mcp-config --no-session-persistence \
       --allowedTools WebSearch WebFetch Bash Read Write Edit Glob Grep \
       --disallowedTools 'Bash(git add:*)' 'Bash(git commit:*)' 'Bash(git push:*)' 'Bash(git pull:*)' 'Bash(git reset:*)' \
                         'Bash(git checkout:*)' 'Bash(git rebase:*)' 'Bash(git stash:*)' 'Bash(git switch:*)' 'Bash(git merge:*)' \
-      </dev/null >"$out" 2>&1
+      </dev/null >"$out" 2>&1 )
   r=$?; el=$(( $(date +%s) - t0 ))
   tailtxt=$(tail -n 15 "$out")
   echo "claude $job rc=$r 경과=${el}s 상한=${limit}s 출력 말미:"; printf '%s\n' "$tailtxt" | sed 's/^/  | /'

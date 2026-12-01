@@ -1,59 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea missile launch Reuters December 2026"
+      "북한 미사일 발사 합참",
+      "North Korea troops Reuters"
     ],
     "nuclear": [
-      "북한 영변 풍계리 핵 시설 38 North",
-      "North Korea missile launch Reuters December 2026"
+      "38 North 최근 글",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea missile launch Reuters December 2026"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ 귀순 북한군 MDL 경고사격"
+      "지뢰 발견 DMZ 북한 MDL",
+      "북한 귀순 NLL 월선"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "北 GPS 교란 서북도서",
+      "해킹 공격 개인정보 유출 12월",
+      "Kim Jong Un GPS jamming"
     ],
     "foreign_forces": [
-      "김정은 방중 시진핑 회담 군 수행",
-      "Kim Jong Un China Russia visit Beijing Xi",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 시진핑 정상회담",
+      "Kim Jong Un China Russia Xi summit Beijing",
+      "서해 구조물 주한미군 감축 12월"
     ],
     "parade_massing": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea missile launch Reuters December 2026"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 노농적위군 동원 진돗개 데프콘",
-      "Kim Jong Un China Russia visit Beijing Xi"
+      "북한 등화관제 준전시"
     ],
     "gov_warning": [
-      "북한 준전시 노농적위군 동원 진돗개 데프콘",
-      "North Korea missile launch Reuters December 2026"
+      "진돗개 데프콘 상향"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers cryptocurrency"
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer Trump Kim"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201510049",
-    "https://www.etoday.co.kr/news/view/2655412",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://www.fnnews.com/news/202612011610463913",
-    "https://www.nbcnews.com/world/asia/north-korea-fires-multiple-missiles-fourth-weapons-launch-month-rcna607364"
+    "https://www.segye.com/newsView/20261201516655",
+    "https://www.segye.com/newsView/20261201516620",
+    "https://www.segye.com/newsView/20261201516661",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 첫 국빈 방중이 12/1 베이징 도착으로 진행 중이며 수행단은 당·정 간부 중심이고 군 인사·군사협정 언급은 없다. 접경 열점 후보·미사일 발사·지뢰 신규 발견 등 군사적 이상 징후는 확인되지 않았다(직전 회차와 같은 정례 외교 일정 판정).",
+  "overall_summary": "김정은의 12/1 첫 국빈 방중(시진핑 회담)은 외교 일정으로 군 인사·군사협정 언급이 없어 정례로 본다. 군사 도발·핵·접경 신규 징후는 확인되지 않았고 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -70,6 +66,35 @@
     "electronic_cyber": {
       "status": "none"
     },
+    "foreign_forces": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "베이징",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 수행단은 조용원·최선희 등 당·정 간부이며 군 인사 동행·군사협정 언급은 없다.",
+      "meaning": "북중 정상 외교로 대미 전략 조율·경제 지원이 의제이며 군사 협력 신규 발표는 아직 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261201516620"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "12/1 베이징 도착, 조용원·최선희 수행",
+        "군 인사 동행 언급 없음"
+      ],
+      "speculation": [
+        "북한이 핵보유국 지위 인정을 요구할 것이라는 전문가 전망"
+      ]
+    },
     "parade_massing": {
       "status": "none"
     },
@@ -81,47 +106,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "foreign_forces": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "베이징",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 수행단은 조용원·최선희 등 당·정 간부이며 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "외교 일정이며 미중·북미 대화 조율 성격이 크고 군사 협력 발표는 아직 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201510049"
-        },
-        {
-          "name": "이투데이",
-          "tier": "B",
-          "url": "https://www.etoday.co.kr/news/view/2655412"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-        },
-        {
-          "name": "파이낸셜뉴스",
-          "tier": "B",
-          "url": "https://www.fnnews.com/news/202612011610463913"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "12/1 오후 베이징 도착(신화통신), 12/2 정상회담 전망, 12/3 귀북 예정(국정원)"
-      ],
-      "speculation": [
-        "북미대화 중재 가능성(전문가)"
-      ]
     }
   },
-  "checked_at": "2026-12-01T09:11:00+00:00",
+  "checked_at": "2026-12-01T10:10:17+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

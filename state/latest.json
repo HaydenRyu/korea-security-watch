@@ -1,56 +1,63 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 병력 이동",
+      "North Korea troops movement"
     ],
     "nuclear": [
-      "북한 핵 서해발사장 풍계리",
-      "North Korea nuclear test site"
+      "북한 핵 풍계리",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
+      "북한 군수 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참 12월",
-      "North Korea DMZ NLL"
+      "지뢰 발견",
+      "DMZ 북한 MDL",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월 1일 2026"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea GPS jamming hacking"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit Reuters",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
+      "북한 열병식",
       "North Korea parade"
     ],
     "nk_internal": [
       "북한 준전시 등화관제",
-      "North Korea blackout mobilization"
+      "North Korea martial"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "DEFCON Korea alert"
+      "진돗개 발령",
+      "North Korea warning DEFCON"
     ],
     "hybrid_ops": [
-      "국가보안법 간첩 혐의 구속",
-      "북한 해킹 귀속 FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201510049",
-    "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/",
+    "https://www.yna.co.kr/view/AKR20261201102700083",
+    "https://www.yna.co.kr/view/AKR20261201098700083",
+    "https://www.yna.co.kr/view/AKR20261201008300504",
     "https://www.yna.co.kr/view/AKR20261201095200504"
   ],
-  "overall_summary": "김정은이 12/1 시진핑 초청 국빈 방중으로 베이징에 도착했으나 군사 협력 발표는 없는 정상 외교 일정이다. 접경에서는 북한군 MDL 근접작업이 줄었고 신규 도발 징후는 확인되지 않았다.",
+  "overall_summary": "김정은 첫 국빈 방중이 진행 중이며 군사적 이상 징후는 확인되지 않았다. 직전 회차와 같은 정례 외교 일정 판정이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,7 +70,14 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "합참이 겨울철 북한군 MDL 근접작업 인원이 감소했다고 밝혔으며 신규 충돌·지뢰 발견 보도는 없다."
+      "summary": "군이 겨울철 북 MDL 근접작업 인원 감소를 밝혔고 새 충돌·월선 보도는 없다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261201095200504"
+        }
+      ]
     },
     "electronic_cyber": {
       "status": "none"
@@ -74,8 +88,8 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "북중 정상 외교 일정으로 군사협력 발표가 없어 정례로 본다.",
+      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 군 인사 동행·군사협정 언급은 없다.",
+      "meaning": "외교 일정이며 미중·북미 대화 조율 성격이 크고 군사 협력 발표는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -83,17 +97,27 @@
           "url": "https://www.segye.com/newsView/20261201510049"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/kim-jong-un-departs-north-korea-by-train-for-state-visit-to-china/"
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261201102700083"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261201098700083"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261201008300504"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 베이징 경계 강화, 전용열차 방중"
+        "12/1 베이징 경계 강화, 12/3 귀북 예정(국정원)"
       ],
       "speculation": [
-        "미중 회담 전 조율 가능성(분석)"
+        "북미대화 중재 가능성(전문가)"
       ]
     },
     "parade_massing": {
@@ -109,7 +133,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T07:10:20+00:00",
+  "checked_at": "2026-12-01T08:10:45+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

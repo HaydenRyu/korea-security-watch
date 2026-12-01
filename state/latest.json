@@ -13,51 +13,43 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "DMZ 북한 MDL",
-      "North Korea DMZ"
+      "지뢰 발견 DMZ 북한 MDL",
+      "북 MDL 근접작업 인원 감소"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "North Korea GPS jamming hacking"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
+      "김정은 시진핑 정상회담 12월 1일 환영식",
       "North Korea Kim Jong Un China Russia visit Reuters",
-      "서해 구조물",
-      "주한미군 감축"
+      "Kim Jong Un Beijing state visit arrives Xi Jinping",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식",
-      "North Korea parade"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea martial"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
       "진돗개 발령",
-      "North Korea warning DEFCON"
+      "North Korea missile launch Japan Ministry of Defense December 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 12월"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201510049",
-    "https://www.yna.co.kr/view/AKR20261201102700083",
-    "https://www.yna.co.kr/view/AKR20261201098700083",
-    "https://www.yna.co.kr/view/AKR20261201008300504",
-    "https://www.yna.co.kr/view/AKR20261201095200504"
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreajoongangdaily.com/korea/xi-to-welcome-kim-to-beijing-at-the-great-hall-of-the-people/13000864",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
   ],
-  "overall_summary": "김정은 첫 국빈 방중이 진행 중이며 군사적 이상 징후는 확인되지 않았다. 직전 회차와 같은 정례 외교 일정 판정이다.",
+  "overall_summary": "김정은 첫 국빈 방중(12/1 베이징 도착, 12/3 귀북 예정)이 진행 중이며 군 인사 동행·군사협정 언급은 없다. 접경 열점 후보(철원 인근 1건)는 직전 회차 이전 것이고 새 후보는 없다. 직전 회차와 같은 정례 외교 일정 판정이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -70,14 +62,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "군이 겨울철 북 MDL 근접작업 인원 감소를 밝혔고 새 충돌·월선 보도는 없다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261201095200504"
-        }
-      ]
+      "summary": "새 충돌·월선·지뢰 발견 보도는 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -88,8 +73,8 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 군 인사 동행·군사협정 언급은 없다.",
-      "meaning": "외교 일정이며 미중·북미 대화 조율 성격이 크고 군사 협력 발표는 아직 없다.",
+      "summary": "김정은이 시진핑 초청 첫 국빈 방중으로 12/1 전용열차로 베이징에 도착했고 수행단은 당·외교 인사이며 군 인사·군사협정 언급은 없다.",
+      "meaning": "외교 일정이며 G20 앞 북미 대화 조율 성격이 크고 군사 협력 발표는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -97,27 +82,23 @@
           "url": "https://www.segye.com/newsView/20261201510049"
         },
         {
-          "name": "연합뉴스",
+          "name": "코리아중앙데일리",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261201102700083"
+          "url": "https://www.koreajoongangdaily.com/korea/xi-to-welcome-kim-to-beijing-at-the-great-hall-of-the-people/13000864"
         },
         {
-          "name": "연합뉴스",
+          "name": "코리아타임스",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261201098700083"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261201008300504"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/kim-jong-un-arrives-in-beijing-for-1st-state-visit-to-china"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 베이징 경계 강화, 12/3 귀북 예정(국정원)"
+        "12/1 베이징 도착, 최선희·조용원·리설주 동행",
+        "군 인사·군사협정 언급 없음"
       ],
       "speculation": [
-        "북미대화 중재 가능성(전문가)"
+        "북미 대화 중재 가능성(관측통)"
       ]
     },
     "parade_massing": {
@@ -133,7 +114,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-01T08:10:45+00:00",
+  "checked_at": "2026-12-01T09:10:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,54 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea military troops mobilization artillery ammunition shipment December 2026",
+      "북한 전시태세 준전시 노농적위군 동원 열병식 집결"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 38 North 12월",
+      "North Korea nuclear test missile launch Japan Ministry of Defense NHK 北朝鮮"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea military troops mobilization artillery ammunition shipment December 2026",
+      "북한 전시태세 준전시 노농적위군 동원 열병식 집결"
     ],
     "border_clash": [
-      "강화도 목함지뢰 발견 해병대 12월 2일",
-      "DMZ 귀순 NLL",
-      "nknews North Korean mine washed ashore"
+      "강화도 지뢰 발견 목함지뢰 해안 12월",
+      "합참 북한 DMZ NLL 귀순 12월 2일",
+      "North Korea DMZ border incident hacking cyber attack South Korea"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 12월",
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 공격 12월",
+      "North Korea DMZ border incident hacking cyber attack South Korea"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit Xi military",
-      "서해 구조물 주한미군 감축"
+      "북한 김정은 방중 정상회담 군사",
+      "North Korea Kim Jong Un China Russia visit Reuters",
+      "서해 구조물 주한미군 감축 중국"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 전시태세 준전시 노농적위군 동원 열병식 집결",
+      "North Korea military troops mobilization artillery ammunition shipment December 2026"
     ],
     "nk_internal": [
-      "북한 준전시 노농적위군"
+      "북한 전시태세 준전시 노농적위군 동원 열병식 집결",
+      "North Korea DMZ border incident hacking cyber attack South Korea"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 데프콘 합참 경고 북한 도발 대비 12월",
+      "North Korea nuclear test missile launch Japan Ministry of Defense NHK 北朝鮮"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
+      "North Korea DMZ border incident hacking cyber attack South Korea"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201520358",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/"
+    "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
+    "https://www.mt.co.kr/finance/2026/12/01/2026120115243873238",
+    "https://www.khan.co.kr/article/202612012147015/",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+    "https://www.nbcnews.com/world/asia/kim-jong-un-north-korea-state-visit-china-xi-jinping-trump-rcna611927"
   ],
-  "overall_summary": "김정은 국빈 방중 외교 일정 외에 24시간 내 새 군사 징후는 확인되지 않았다. 접경 북측 열점 1건(1점, 산불 추정)은 관련 보도가 없어 징후로 올리지 않는다.",
+  "overall_summary": "김정은 국빈 방중(12/1 시진핑 정상회담) 외교 일정 외에 24시간 내 새 군사 징후는 없고, 강화 해안 유실 추정 지뢰 1점(말도)과 한화생명 해킹(귀속 미확인)만 정례·배경 수준으로 확인됐다. 접경 열점 후보 1건(11/30 첫 관측)은 관련 보도가 없어 징후로 올리지 않는다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,33 +66,78 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "강화 해안 지뢰 누적 22점(연합·NK News 12/2) 보도는 새 발견이 아닌 누적 집계로 배경 처리한다."
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "GPS 교란 대응 항법 기지국 설치 계획(NK News 12/1)은 정책 보도이고 새 교란·국내 사고 보도는 없다."
-    },
-    "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "베이징",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은 국빈 방중 이틀째(12/1 정상회담, 12/2 추가 일정 가능성)이며 군사·무기 협력 발표는 없다.",
-      "meaning": "외교 일정이며 군 수뇌 동행·군사 협정 발표가 없어 정례로 본다.",
+      "region": "인천 강화 서도면 말도",
+      "lat": 37.72,
+      "lon": 126.03,
+      "summary": "강화 서도면 말도 해변에서 반보병지뢰 1점이 발견됐고 군은 북한 유실 추정으로 보며 하반기 누적 21점이다(인명 피해 없음).",
+      "meaning": "군이 유실로 추정하고 의도적 살포·매설 근거가 없어 정례 범위의 해안 표류 지뢰다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "서울신문",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201520358"
+          "url": "https://seoul.co.kr/news/society/2026/12/02/20261202500129"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "세계일보: 북중 정상회담, 경제협력·국경 인프라 논의, 군사협력 언급 없음"
+        "말도 해변 반보병지뢰 1점 발견",
+        "하반기 누적 21점(연합뉴스 22점 표기)"
+      ],
+      "speculation": [
+        "북측 호우 유실 후 해류 표류"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — 한화생명 다이렉트 홈페이지가 외부 비인가 접근을 당해 고객·설계사 288명의 개인정보가 유출됐다.",
+      "meaning": "소규모 유출이고 북한 등 귀속 발표가 없어 등급 근거가 아니다.",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "tier": "B",
+          "url": "https://www.mt.co.kr/finance/2026/12/01/2026120115243873238"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/1 유출 확인, 288명",
+        "홈페이지 접속 중단"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "베이징",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은 국빈 방중(12/1 베이징 도착·시진핑 정상회담)이 진행 중이나 군사·무기 협력 발표는 없다.",
+      "meaning": "정상 외교 일정이며 군 수뇌 배석·군사 협정 서명이 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "경향신문",
+          "tier": "B",
+          "url": "https://www.khan.co.kr/article/202612012147015/"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "12/1 정상회담, 3박4일 일정",
+        "북핵·북미대화 언급 없음"
+      ],
+      "speculation": [
+        "경제·군사 협력 구체화 관측"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -101,7 +152,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T05:09:58+00:00",
+  "checked_at": "2026-12-02T05:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

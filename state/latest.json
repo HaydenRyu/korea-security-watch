@@ -6,49 +6,53 @@
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
-      "North Korea nuclear"
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition"
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "북한 합참 DMZ 귀순"
+      "강화도 지뢰 22점 발견 하반기",
+      "DMZ 귀순 NLL",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "북한 GPS 교란 12월",
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea GPS jamming"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Kim Jong Un China visit Xi Jinping military",
-      "서해 구조물"
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 노농적위군",
+      "North Korea civil defense"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향"
+      "진돗개 데프콘 발령",
+      "北朝鮮 ミサイル 発射 12月 防衛省"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안 통신선 복원 12월"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201520543",
-    "https://www.nknews.org",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 국빈 방중·북중 정상회담은 외교 일정이며 군사 합의 보도는 없다. 접경·사이버 등 새 군사 징후는 확인되지 않았다.",
+  "overall_summary": "김정은 국빈 방중 외교 일정 외에 24시간 내 새 군사 징후는 확인되지 않았다. 접경 열점 후보는 관련 보도가 없어 징후로 올리지 않는다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,35 +64,32 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "강화 해안 지뢰 누적 22점(연합 12/2 제목) 보도는 새 발견이 아닌 누적 집계로 배경 처리(연합 원문은 ai_use라 열지 않음)."
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "GPS 교란 대응 항법 기지국 설치 계획(NK News 12/1)은 정책 보도이고 새 교란·국내 사고 보도는 확인되지 않았다."
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 베이징",
+      "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은 국빈 방중·북중 정상회담이 진행됐고 주권·안보 전략 소통 합의 외 군사·무기 협력 발표는 없다.",
-      "meaning": "외교 일정이며 군사 협력 합의는 확인되지 않았다.",
+      "summary": "김정은 국빈 방중(12/1 베이징 도착, 예포 21발·정상회담)이 진행 중이나 군사·무기 협력 발표는 없다.",
+      "meaning": "외교 일정이며 군 수뇌 동행·군사 협정 발표가 없어 정례로 본다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261201520543"
-        },
-        {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/1 국빈 방중",
-        "군사 합의 보도 없음"
+        "12/1 오후 베이징 도착, 인민대회당 환영식·정상회담",
+        "기사에 군사 협력 발표 없음"
       ],
       "speculation": []
     },
@@ -105,7 +106,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T03:09:49+00:00",
+  "checked_at": "2026-12-02T04:10:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

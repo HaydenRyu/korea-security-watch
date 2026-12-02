@@ -1,21 +1,20 @@
 {
- "fetched_at": "2026-12-02T18:47:26+00:00",
+ "fetched_at": "2026-12-02T20:02:54+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-02T18:47:26+00:00",
+ "last_ok_at": "2026-12-02T20:02:54+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 100,
-  "clusters": 74,
+  "hits": 94,
+  "clusters": 71,
   "by_group": {
-   "summit": 63,
+   "fire": 3,
+   "summit": 61,
    "alert": 3,
    "drone_balloon": 1,
-   "fire": 2,
-   "mine": 2,
    "border": 3
   }
  },
@@ -24,19 +23,19 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 86
+   "hits": 85
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 8
+   "hits": 7
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 10
+   "hits": 6
   },
   "국민일보": {
    "feeds": 2,
@@ -59,10 +58,15 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "fire": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-02T19:30:00+00:00"
+  },
   "summit": {
-   "clusters": 63,
+   "clusters": 61,
    "max_independent": 3,
-   "latest": "2026-12-02T17:03:53+00:00"
+   "latest": "2026-12-02T19:13:20+00:00"
   },
   "alert": {
    "clusters": 3,
@@ -71,18 +75,8 @@
   },
   "drone_balloon": {
    "clusters": 1,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-02T09:54:01+00:00"
-  },
-  "fire": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-02T09:42:45+00:00"
-  },
-  "mine": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-02T02:30:00+00:00"
   },
   "border": {
    "clusters": 3,
@@ -129,7 +123,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 8
+   "hits": 7
   },
   {
    "outlet": "SBS",
@@ -153,7 +147,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 6
+   "hits": 5
   },
   {
    "outlet": "동아일보",
@@ -161,7 +155,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 9
+   "hits": 5
   },
   {
    "outlet": "동아일보",

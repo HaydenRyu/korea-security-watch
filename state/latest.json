@@ -1,52 +1,57 @@
 {
   "coverage": {
     "troop_movement": [
-      "합참 북한 발사 DMZ 귀순 12월 2일",
-      "North Korea Kim Jong Un China Russia visit military"
+      "북한 병력 이동 전방 증강",
+      "North Korea troops mobilization wartime footing"
     ],
     "nuclear": [
-      "합참 북한 발사 DMZ 귀순 12월 2일",
-      "North Korea Kim Jong Un China Russia visit military"
+      "North Korea Reuters nuclear Yongbyon Punggye-ri 38 North",
+      "북한 핵 영변 풍계리"
     ],
     "logistics": [
-      "North Korea Kim Jong Un China Russia visit military"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition transfer"
     ],
     "border_clash": [
-      "합참 북한 발사 DMZ 귀순 12월 2일",
-      "강화도서 올하반기 지뢰 22점 발견(수집기·서울신문 원문)"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "합참 북한 미사일 발표"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월 2일",
-      "북한 GPS 교란(수집기)"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit military",
-      "김정은 방중(수집기 묶음)"
+      "김정은 방중 시진핑 정상회담",
+      "Kim Jong Un China Russia visit Xi summit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "합참 북한 발사 DMZ 귀순 12월 2일"
+      "북한 열병식 준비"
     ],
     "nk_internal": [
-      "North Korea Kim Jong Un China Russia visit military"
+      "North Korea blackout wartime footing"
     ],
     "gov_warning": [
-      "합참 북한 발사 DMZ 귀순 12월 2일"
+      "진돗개 데프콘 경보 대피"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 FBI 귀속"
+      "국가보안법 구속 간첩 혐의",
+      "북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261202511384",
     "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
-    "https://www.nhk.or.jp/rss/news/cat6.xml",
+    "https://www.fnnews.com/news/202612021501331397",
     "https://www.fnnews.com/news/202612020601544817",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008873776"
+    "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은 국빈 방중(12/1~) 외교 일정이 이어지나 군부 배석·군사협정 발표는 없고, 24시간 내 새 군사 징후는 없다. 강화 해안 유실 추정 지뢰(말도)와 귀속 미확인 해킹(우체국 73만 명)만 정례·배경 수준이다. 접경 열점 후보 1건(북측, 11/30 첫 관측)은 관련 보도가 없어 징후로 올리지 않는다.",
+  "overall_summary": "김정은 국빈 방중 이틀째 중난하이 추가 회동이 보도됐으나 군부 동행·군사협력 발표는 없고 정례 범위다. 강화 해안 유실 추정 지뢰 1점 추가 발견, 접경 열점 신규 후보와 직접 대조할 보도는 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,10 +66,10 @@
       "status": "single",
       "routine": true,
       "region": "인천 강화 서도면 말도",
-      "lat": 37.72,
-      "lon": 126.03,
-      "summary": "강화 서도면 말도 해변에서 반보병지뢰 1점이 발견됐고 군은 북한 유실 추정으로 보며 하반기 누적 21점이다(인명 피해 없음).",
-      "meaning": "군이 유실로 추정하고 의도적 살포·매설 근거가 없어 정례 범위의 해안 표류 지뢰다.",
+      "lat": 37.64,
+      "lon": 126.2,
+      "summary": "강화 서도면 말도 해변에서 12/2 오전 반보병지뢰 1점이 발견돼 군이 북한 유실 추정으로 처리했다(인명 피해 없음).",
+      "meaning": "여름 호우로 유실된 지뢰의 반복 표착으로 의도된 도발 근거는 없다.",
       "sources": [
         {
           "name": "서울신문",
@@ -74,20 +79,16 @@
       ],
       "confidence": "중간",
       "facts": [
-        "말도 해변 반보병지뢰 1점 발견",
-        "하반기 누적 21점(연합뉴스 22점 표기)"
+        "12/2 08:30경 해병대 정찰 중 발견·안전조치"
       ],
-      "speculation": [
-        "북측 호우 유실 후 해류 표류"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "서울",
       "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 약 73만 명의 이름·주소·전화번호가 유출됐다.",
-      "meaning": "금융정보는 제외됐고 북한 등 귀속 발표가 없어 등급 근거가 아니다.",
+      "meaning": "북한 소행 발표가 없어 등급 근거가 아니다.",
       "sources": [
         {
           "name": "파이낸셜뉴스",
@@ -97,8 +98,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "우체국 수취인 73만여 명 정보 유출",
-        "거래소·대학 등 국내 해킹 잇따름"
+        "배달장소 변경 서비스 무단 접근"
       ],
       "speculation": []
     },
@@ -108,28 +108,25 @@
       "region": "베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은 국빈 방중 이틀째로 청와대가 동향을 주목한다고 밝혔으며 군부 배석·군사 협력 발표는 없다.",
-      "meaning": "정상 외교 일정이며 군사 협정 서명이 확인되지 않았다.",
+      "summary": "김정은 국빈 방중 이틀째 시진핑과 중난하이에서 2차 회담했으며 군부 배석·군사협력 발표는 없다.",
+      "meaning": "외교 일정이며 군사 협정·무기 협력 발표가 없어 정례 범위다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "파이낸셜뉴스",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261202511384"
+          "url": "https://www.fnnews.com/news/202612021501331397"
         },
         {
-          "name": "SBS",
+          "name": "ABC News",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873776"
+          "url": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 정상회담, 방중 이틀째",
-        "수행단에 군부 없음(연합 보도)"
+        "회담문에 핵·군사협력 언급 없음"
       ],
-      "speculation": [
-        "경제·군사 협력 구체화 관측"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -144,7 +141,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T06:11:12+00:00",
+  "checked_at": "2026-12-02T07:10:28+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

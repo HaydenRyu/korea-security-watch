@@ -2,41 +2,41 @@
   "coverage": {
     "border_clash": [
       "지뢰 발견 목함지뢰 해안",
-      "북한 합참 DMZ 귀순 NLL"
+      "북한 합참 DMZ 귀순 NLL 지뢰 발견"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출 공격"
+      "해킹 개인정보 유출 공격",
+      "사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 귀국",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
+    ],
+    "nuclear": [
+      "North Korea nuclear missile launch December 2026"
+    ],
+    "gov_warning": [
+      "북한 합참 DMZ 귀순 NLL"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원"
-    ],
-    "gov_warning": [
-      "북한 합참 DMZ 귀순 NLL",
-      "North Korea Reuters December 2 2026"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "북한 병력 이동 전방 증강"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri December"
+      "북한 군수 탄약 수송"
     ],
     "parade_massing": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
+      "북한 열병식 준비"
     ],
     "nk_internal": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
+      "북한 등화관제 준전시"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
@@ -45,7 +45,7 @@
     "https://www.fnnews.com/news/202612020601544817",
     "https://www.segye.com/newsView/20261203500379"
   ],
-  "overall_summary": "김정은이 12/2 톈진에서 귀국길에 올라 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰(누적 22개)와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 신규 위험 징후는 확인되지 않았다.",
+  "overall_summary": "신규 위험 징후는 없고 직전 회차와 판정이 같다. 강화 말도 유실 추정 지뢰·귀속 미확인 해킹·김정은 귀국은 정례 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -132,7 +132,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T22:10:08+00:00",
+  "checked_at": "2026-12-02T23:09:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

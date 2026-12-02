@@ -1,11 +1,11 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
+      "북한 핵 풍계리 영변 동향",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
@@ -13,53 +13,49 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "목함지뢰 해안",
-      "DMZ 귀순",
-      "North Korea DMZ mine"
+      "목함지뢰 해안 지뢰 발견",
+      "합참 DMZ NLL 귀순",
+      "North Korea mine washed ashore"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 공격 개인정보 유출",
-      "사이버 공격"
+      "북한 GPS 교란 서해 12월",
+      "해킹 개인정보 유출 인터넷우체국",
+      "해킹 공격",
+      "North Korea hack attribution"
     ],
     "foreign_forces": [
       "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결",
-      "North Korea parade"
+      "North Korea parade preparation"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
+      "북한 준전시 대피 훈련",
       "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "합참 북한 발표"
+      "합참 진돗개 데프콘 경고",
+      "North Korea warning Japan J-Alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "확성기 방송 중단"
+      "남북 대화 제안 통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261202518848",
-    "https://www.segye.com/newsView/20261202517268",
-    "https://www.segye.com/newsView/20261202517282",
+    "https://www.segye.com/newsView/20261203500519",
     "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
-    "https://www.fnnews.com/news/202612020601544817"
+    "https://www.fnnews.com/news/202612020601544817",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 방중 2일차 일정(중앙당교 방문 등)에도 군사협력 언급은 없고, 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹이 정례 수준으로 이어진다. 접경 신규 열점 후보는 없어 직전 회차와 판정이 같다.",
+  "overall_summary": "김정은 방중은 12/2 톈진에서 귀국길에 오르며 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰(10/19 이후 44일 만)와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 접경 열점 후보 1건은 북측이라 대조 대상이 아니다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -73,11 +69,11 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "region": "인천 강화 서도면 말도",
-      "lat": 37.62,
-      "lon": 126.25,
-      "summary": "강화 말도 해변에서 12/2 오전 8시30분께 반보병지뢰 1점이 발견돼 해병대가 안전조치했다(군 유실 추정, 하반기 누적 21점, 인명 피해 없음).",
-      "meaning": "여름 호우로 북에서 떠내려온 유실 지뢰로 의도된 도발 근거는 없다.",
+      "region": "인천 강화 말도",
+      "lat": 37.64,
+      "lon": 126.28,
+      "summary": "강화 말도 해변에서 12/2 오전 8시30분께 반보병지뢰 1점이 발견돼 해병대가 안전조치했다(군 유실 추정, 인명 피해 없음).",
+      "meaning": "여름 호우로 북측에서 떠내려온 유실 지뢰로 의도된 도발 근거는 없다.",
       "sources": [
         {
           "name": "서울신문",
@@ -87,59 +83,50 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/2 08:30경 말도 해변 발견",
-        "군 유실 추정",
-        "인명 피해 없음"
+        "12/2 08:30 말도 해변 발견, 해병대 처리",
+        "10/19 이후 44일 만"
       ],
-      "speculation": []
+      "speculation": [
+        "호우 유실 추정"
+      ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 약 73만 명의 이름·주소·전화번호가 유출됐고 거래소 KIND 등 금융권 유출도 보도됐으나 북한 등 배후 발표는 없다.",
-      "meaning": "대규모 개인정보 유출이지만 귀속이 없어 등급 근거로 쓰지 않는다.",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 약 73만 명 정보와 KIND 등 금융권 정보가 유출됐으나 배후 발표는 없다.",
+      "meaning": "귀속이 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "파이낸셜뉴스(뉴시스)",
+          "name": "파이낸셜뉴스",
           "tier": "B",
           "url": "https://www.fnnews.com/news/202612020601544817"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "수취인 약 73만 명 정보 유출",
-        "KIND 담당자 138명 유출"
+        "11/30 유출, 배후 언급 없음"
       ],
-      "speculation": [
-        "AI 활용 가능성(업계 추정)"
-      ]
+      "speculation": []
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 베이징·톈진",
-      "summary": "김정은 국빈 방중 이틀째 시진핑과 차담·오찬 후 중앙당교를 방문했으나 군사협력 언급은 없고 경제·당 교류 중심이다.",
-      "meaning": "정상 외교 일정이며 군사협정·무기 이전 발표는 확인되지 않았다.",
+      "summary": "김정은이 12/2 오후 톈진에서 특별열차로 귀국길에 올라 첫 국빈 방중이 마무리된 것으로 보이며 군사 관련 언급은 없다.",
+      "meaning": "외교 일정이며 군사협력 발표가 없어 정례다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261202518848"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261202517268"
+          "url": "https://www.segye.com/newsView/20261203500519"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/2 중앙당교 방문",
-        "기사에 군사협력 언급 없음"
+        "귀국길 보도는 미확인 정황"
       ],
       "speculation": [
-        "북중 전략적 재설정 평가는 언론 분석"
+        "12/3 오전 단둥 통과 가능"
       ]
     },
     "parade_massing": {
@@ -155,7 +142,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T16:11:28+00:00",
+  "checked_at": "2026-12-02T17:10:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

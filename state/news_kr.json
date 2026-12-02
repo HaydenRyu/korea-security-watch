@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-02T09:08:29+00:00",
+ "fetched_at": "2026-12-02T10:10:34+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-02T09:08:29+00:00",
+ "last_ok_at": "2026-12-02T10:10:34+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1159,
-  "hits": 99,
-  "clusters": 67,
+  "hits": 105,
+  "clusters": 72,
   "by_group": {
+   "alert": 3,
    "drone_balloon": 1,
-   "summit": 58,
-   "fire": 1,
+   "fire": 2,
+   "summit": 61,
    "mine": 2,
-   "border": 3,
-   "alert": 2
+   "border": 3
   }
  },
  "outlets": {
@@ -30,25 +30,25 @@
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 11
+   "hits": 12
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 9
+   "hits": 8
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 11
+   "hits": 10
   },
   "세계일보": {
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 3
+   "hits": 7
   },
   "국방일보": {
    "feeds": 1,
@@ -59,20 +59,25 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "alert": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-02T10:04:00+00:00"
+  },
   "drone_balloon": {
    "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-02T09:01:51+00:00"
-  },
-  "summit": {
-   "clusters": 58,
-   "max_independent": 3,
-   "latest": "2026-12-02T09:00:10+00:00"
+   "max_independent": 2,
+   "latest": "2026-12-02T09:54:01+00:00"
   },
   "fire": {
-   "clusters": 1,
+   "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-02T06:39:02+00:00"
+   "latest": "2026-12-02T09:42:45+00:00"
+  },
+  "summit": {
+   "clusters": 61,
+   "max_independent": 3,
+   "latest": "2026-12-02T09:35:44+00:00"
   },
   "mine": {
    "clusters": 2,
@@ -83,11 +88,6 @@
    "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-01T10:41:29+00:00"
-  },
-  "alert": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-11-30T15:00:00+00:00"
   }
  },
  "feeds": [
@@ -97,7 +97,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 73
+   "hits": 72
   },
   {
    "outlet": "연합뉴스",
@@ -129,7 +129,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 4
   },
   {
    "outlet": "SBS",
@@ -153,7 +153,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 8
+   "hits": 9
   },
   {
    "outlet": "동아일보",
@@ -169,7 +169,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "국민일보",
@@ -177,7 +177,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 11
+   "hits": 10
   },
   {
    "outlet": "국민일보",
@@ -193,7 +193,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 3
+   "hits": 6
   },
   {
    "outlet": "세계일보",
@@ -201,7 +201,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
    "ok": true,
    "count": 20,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "국방일보",

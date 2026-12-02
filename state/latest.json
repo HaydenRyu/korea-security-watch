@@ -2,10 +2,10 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop movement border"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
+      "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
@@ -13,47 +13,42 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 해안 지뢰 발견",
-      "합참 DMZ NLL 귀순 12월 2일",
-      "North Korea mine washed ashore"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순 12월 2일"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 서해 12월",
-      "해킹 개인정보 유출 인터넷우체국",
-      "해킹 공격",
-      "North Korea hack attribution"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit Reuters",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade preparation"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 대피 훈련",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘 경고",
-      "North Korea warning Japan J-Alert"
+      "진돗개 데프콘 상향 경고"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
+    "https://www.newspim.com/news/view/20261202001075",
+    "https://www.kyeongin.com/article/1775827",
+    "https://www.dt.co.kr/article/12098498",
     "https://www.segye.com/newsView/20261203500519",
-    "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
-    "https://www.fnnews.com/news/202612020601544817",
-    "https://www.nknews.org/"
+    "https://www.fnnews.com/news/202612020601544817"
   ],
   "overall_summary": "김정은은 12/2 톈진에서 귀국길에 올라 첫 국빈 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다.",
   "items": {
@@ -67,34 +62,39 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "인천 강화 말도",
-      "lat": 37.64,
-      "lon": 126.28,
-      "summary": "강화 말도 해변에서 12/2 오전 8시30분께 반보병지뢰 1점이 발견돼 해병대가 안전조치했다(군 유실 추정, 인명 피해 없음).",
-      "meaning": "여름 호우로 북측에서 떠내려온 유실 지뢰로 의도된 도발 근거는 없다.",
+      "lat": 37.63,
+      "lon": 126.25,
+      "summary": "강화 말도 해변에서 12/2 오전 반보병지뢰 1점이 발견돼 해병대가 현장 폭파했다(북한 유실 추정, 인명 피해 없음).",
+      "meaning": "반복되는 유실 추정 지뢰이며 의도된 도발 근거는 없다.",
       "sources": [
         {
-          "name": "서울신문",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://seoul.co.kr/news/society/2026/12/02/20261202500129"
+          "url": "https://www.newspim.com/news/view/20261202001075"
+        },
+        {
+          "name": "경인일보",
+          "tier": "B",
+          "url": "https://www.kyeongin.com/article/1775827"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "12/2 08:30 말도 해변 발견, 해병대 처리",
-        "10/19 이후 44일 만"
+        "해병대가 지뢰를 폭파 처리했고 다친 사람은 없다"
       ],
       "speculation": [
-        "호우 유실 추정"
+        "북측에서 떠내려온 것으로 추정"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 약 73만 명 정보와 KIND 등 금융권 정보가 유출됐으나 배후 발표는 없다.",
+      "region": "전국",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 정보 등이 유출됐으나 배후 발표는 없다.",
       "meaning": "귀속이 없어 등급에 반영하지 않는다.",
       "sources": [
         {
@@ -105,15 +105,18 @@
       ],
       "confidence": "중간",
       "facts": [
-        "11/30 유출, 배후 언급 없음"
+        "정보 유출 보도"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/2 오후 톈진에서 특별열차로 귀국길에 올라 첫 국빈 방중이 마무리된 것으로 보이며 군사 관련 언급은 없다.",
-      "meaning": "외교 일정이며 군사협력 발표가 없어 정례다.",
+      "region": "중국 톈진",
+      "lat": 39.13,
+      "lon": 117.2,
+      "summary": "김정은이 12/2 톈진에서 열차로 귀국길에 올라 첫 국빈 방중이 마무리된 것으로 보이며 군사 관련 언급은 없다.",
+      "meaning": "외교 일정이며 군사협정 징후는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -123,11 +126,9 @@
       ],
       "confidence": "중간",
       "facts": [
-        "귀국길 보도는 미확인 정황"
+        "수행단에 군부 인사 없음(연합 보도)"
       ],
-      "speculation": [
-        "12/3 오전 단둥 통과 가능"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -142,7 +143,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T18:09:37+00:00",
+  "checked_at": "2026-12-02T19:10:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,50 +1,52 @@
 {
   "coverage": {
-    "border_clash": [
-      "합참 발표 지뢰 발견 DMZ 귀순"
-    ],
-    "foreign_forces": [
-      "Kim Jong Un China Russia visit North Korea Reuters",
-      "김정은 방중"
-    ],
-    "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 탄약 군수 수송 합참",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향"
-    ],
-    "troop_movement": [
-      "North Korea troops border military mobilization"
+      "북한 핵 풍계리 영변 동향 38 North",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
     ],
     "logistics": [
-      "North Korea troops border military mobilization"
+      "북한 병력 이동 전방 증강 탄약 군수 수송 합참",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
     ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    "border_clash": [
+      "북한 지뢰 발견 목함지뢰 해안 DMZ 귀순 12월 2일",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
     ],
-    "gov_warning": [
-      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란",
+      "North Korea attributed FBI hack"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+      "북한 열병식 준비 등화관제 준전시 노농적위군 동원"
     ],
     "nk_internal": [
-      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+      "북한 열병식 준비 등화관제 준전시 노농적위군 동원",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 한미일 긴급 경고 북한",
+      "North Korea troops mobilization nuclear Reuters AP December 2026"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
+      "North Korea attributed FBI hack"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261203500519",
+    "https://www.segye.com/newsView/20261203500379",
     "https://www.newspim.com/news/view/20261202001075",
     "https://www.kyeongin.com/article/1775827",
-    "https://www.dt.co.kr/article/12098498",
-    "https://www.fnnews.com/news/202612020601544817"
+    "https://www.fnnews.com/news/202612020601544817",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은이 12/2 톈진에서 귀국길에 올라 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 신규 접경 열점 보도 대조 대상 없음.",
+  "overall_summary": "김정은이 12/2 톈진에서 귀국길에 올라 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 신규 접경 열점 후보는 북측 산불 1건(남측 아님)이라 대조 대상 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,10 +61,10 @@
       "status": "corroborated",
       "routine": true,
       "region": "인천 강화 말도",
-      "lat": 37.63,
-      "lon": 126.25,
+      "lat": 37.64,
+      "lon": 126.2,
       "summary": "강화 말도 해변에서 12/2 오전 반보병지뢰 1점이 발견돼 해병대가 현장 폭파했다(북한 유실 추정, 인명 피해 없음).",
-      "meaning": "반복되는 유실 추정 지뢰이며 의도된 도발 근거는 없다.",
+      "meaning": "반복되는 해안 유실 지뢰로 의도된 도발 근거는 없다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -73,29 +75,22 @@
           "name": "경인일보",
           "tier": "B",
           "url": "https://www.kyeongin.com/article/1775827"
-        },
-        {
-          "name": "디지털타임스",
-          "tier": "B",
-          "url": "https://www.dt.co.kr/article/12098498"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "해병대가 지뢰를 폭파 처리했고 다친 사람은 없다",
-        "7월 이후 강화 해안 지뢰 22점"
+        "12/2 오전 8시30분께 말도 해안에서 해병대가 반보병지뢰 1점 발견·폭파"
       ],
       "speculation": [
-        "북측에서 떠내려온 것으로 추정"
+        "북측에서 유실된 것으로 군이 추정"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 정보 등이 유출됐으나 배후 발표는 없다.",
-      "meaning": "귀속이 없어 등급에 반영하지 않는다.",
+      "summary": "귀속 미확인 — 인터넷우체국 해킹으로 등기우편 수취인 73만여명 정보 등이 유출됐으나 배후 발표는 없다.",
+      "meaning": "북한 소행 발표가 없어 등급에 반영하지 않는다.",
       "sources": [
         {
           "name": "파이낸셜뉴스",
@@ -105,7 +100,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "정보 유출 보도"
+        "등기우편 수취인 73만여명 개인정보 유출"
       ],
       "speculation": []
     },
@@ -116,17 +111,17 @@
       "lat": 39.13,
       "lon": 117.2,
       "summary": "김정은이 12/2 톈진에서 열차로 귀국길에 올라 첫 국빈 방중이 마무리된 것으로 보이며 군사 관련 언급은 없다.",
-      "meaning": "외교 일정이며 군사협정 징후는 없다.",
+      "meaning": "외교 일정 종료로 군사협력 신규 징후는 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261203500519"
+          "url": "https://www.segye.com/newsView/20261203500379"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "귀국 열차 탑승(소식통 전언)"
+        "수행단에 군부 없음(연합 12/1)"
       ],
       "speculation": []
     },
@@ -143,7 +138,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T21:10:20+00:00",
+  "checked_at": "2026-12-02T21:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -5,41 +5,38 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵시설 풍계리 영변",
-      "North Korea nuclear site"
+      "풍계리 영변 핵 동향",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 물자 수송",
-      "North Korea ammunition transport"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 12월",
-      "합참 DMZ NLL 귀순 북한",
-      "강화 말도 반보병지뢰 발견 해병대"
+      "지뢰 발견",
+      "DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 서해",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격",
-      "인터넷우체국 해킹 개인정보 유출 73만"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 군사협력 시진핑 12월 2일",
-      "Kim Jong Un China Russia visit",
-      "김덕훈 방러 북러 대표단",
+      "김정은 방중",
+      "Kim Jong Un China visit Xi",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 전시태세 등화관제 준전시"
+      "북한 등화관제 준전시"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향",
-      "North Korea missile launch Japan Ministry of Defense December 2026"
+      "진돗개 데프콘",
+      "한미일 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 간첩 혐의 구속",
       "North Korea attributed FBI"
     ],
     "calm": [
@@ -47,13 +44,13 @@
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261202517300",
+    "https://www.segye.com/newsView/20261202517122",
     "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
     "https://www.fnnews.com/news/202612020601544817",
-    "https://www.segye.com/newsView/20261202517300",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
-    "https://www.segye.com/newsView/20261202517122"
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641"
   ],
-  "overall_summary": "김정은 방중 2일차에도 군사협력 발표는 없고 경제·당 교류 중심이며, 강화 말도 해변 유실 반보병지뢰 1점과 귀속 미확인 국내 해킹(우체국)이 정례 수준으로 이어진다. 접경 신규 열점 후보는 보도 대조 결과 관련 보도가 없어 징후로 올리지 않았고 직전 회차와 판정은 같다.",
+  "overall_summary": "김정은 방중 2일차에도 군사협력 발표는 없고 경제·당 교류 중심이며, 강화 말도 유실 추정 반보병지뢰와 귀속 미확인 국내 해킹(우체국)이 정례 수준으로 이어진다. 접경 신규 열점 후보는 없고(기존 후보는 북측 산불성 1점) 직전 회차와 판정은 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -62,18 +59,6 @@
       "status": "none"
     },
     "logistics": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "border_clash": {
@@ -123,7 +108,7 @@
       "region": "중국 베이징",
       "lat": 39.9,
       "lon": 116.4,
-      "summary": "김정은 국빈 방중 이틀째 시진핑과 중난하이 차담·오찬에서 고위급 교류·실용 협력 이행에 합의했으나 군사협력 발표는 없다.",
+      "summary": "김정은 국빈 방중 이틀째 시진핑과 중난하이 차담·오찬에서 고위급 교류·실용 협력 이행에 합의했으나 군사협력 발표는 없고, 김덕훈 내각 제1부총리 대표단이 방러한다.",
       "meaning": "외교 일정이며 군사 협정 징후는 없다.",
       "sources": [
         {
@@ -142,9 +127,21 @@
         "12/2 시진핑 회동·중앙당교 방문"
       ],
       "speculation": []
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-02T14:11:35+00:00",
+  "checked_at": "2026-12-02T15:10:32+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

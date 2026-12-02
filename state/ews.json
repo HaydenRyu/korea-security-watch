@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-02T11:10:42+00:00",
+  "computed_at": "2026-12-02T12:10:49+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 29,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-02T05:39:30+00:00",
-    "latest_updated_at": "2026-12-02T11:10:42+00:00"
+    "linkage_judged_at": "2026-12-02T11:39:16+00:00",
+    "latest_updated_at": "2026-12-02T12:10:49+00:00"
   },
   "theaters": [
     {
@@ -39,7 +39,7 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "러시아가 우크라이나를 탄도·순항미사일과 드론으로 공습해 키이우에서 5명이 숨졌다고 우크라이나 당국이 밝혔다.",
+      "summary": "러시아가 탄도미사일 4발·순항미사일 36발·드론 최대 100기로 우크라이나를 공습해 키이우에서 5명이 숨졌다고 젤렌스키 대통령이 밝혔다.",
       "sources": [
         {
           "name": "BBC",
@@ -48,7 +48,7 @@
           "published_at": "2026-12-01T15:58:01+00:00"
         }
       ],
-      "judged_at": "2026-12-02T05:39:30+00:00"
+      "judged_at": "2026-12-02T11:39:16+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,7 +75,7 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티가 사우디 가스시설·제다항 공격을 주장했고 유엔은 레바논 분쟁에서 양측의 전쟁범죄 가능성을 지적했다.",
+      "summary": "후티가 사우디 가스시설·제다항 공격을 주장했고 유엔은 레바논 분쟁에서 이스라엘과 헤즈볼라의 전쟁범죄 가능성을 지적했다.",
       "sources": [
         {
           "name": "BBC",
@@ -90,7 +90,7 @@
           "published_at": "2026-12-01T17:47:29+00:00"
         }
       ],
-      "judged_at": "2026-12-02T05:39:30+00:00"
+      "judged_at": "2026-12-02T11:39:16+00:00"
     },
     {
       "key": "us_posture",
@@ -103,17 +103,17 @@
         {
           "name": "Stars and Stripes",
           "url": "https://www.stripes.com/theaters/asia_pacific/",
-          "published_at": "2026-12-01T12:00:00+00:00",
+          "published_at": "2026-12-02T00:00:00+00:00",
           "kind": "feed"
         },
         {
           "name": "DVIDS",
           "url": "https://www.dvidshub.net/rss/news",
-          "published_at": "2026-12-01T22:58:41+00:00",
+          "published_at": "2026-12-02T10:41:41+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-01T23:39:46+00:00"
+      "judged_at": "2026-12-02T11:39:16+00:00"
     }
   ],
   "channels": [
@@ -146,6 +146,6 @@
   "last_good": {
     "ews": 29,
     "band": "관찰",
-    "computed_at": "2026-12-02T11:10:42+00:00"
+    "computed_at": "2026-12-02T12:10:49+00:00"
   }
 }

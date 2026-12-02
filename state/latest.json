@@ -1,50 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "김정은 방중 병력 이동",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 2일",
+      "North Korea Kim Jong Un China visit Xi Jinping"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리",
-      "North Korea nuclear site 38 North"
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear Punggye-ri"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment"
+      "북한 합참 발표 12월 2일",
+      "North Korea Kim Jong Un China visit Xi Jinping"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ NLL 귀순 합참"
+      "지뢰 발견 DMZ 귀순 NLL",
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서해 구조물 주한미군 감축",
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit Xi Reuters",
-      "GPS 교란 북한 서해 구조물 주한미군 감축"
+      "김정은 방중",
+      "Kim Jong Un China visit Xi Jinping",
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 합참 발표 12월 2일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 합참 발표 12월 2일"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향"
+      "북한 합참 발표 12월 2일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201520358",
-    "https://www.segye.com/newsView/20261201520985",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do"
+    "https://www.segye.com/newsView/20261201520543",
+    "https://www.yna.co.kr/view/AKR20261202018800504",
+    "https://www.yna.co.kr/view/AKR20261202025100504"
   ],
-  "overall_summary": "김정은 방중 정상회담(12/1~3)은 외교 일정이고 군사·무기 협력 언급이 없어 직전 회차와 같은 수준이다. 접경 열점 후보 관련 보도와 신규 군사 징후는 찾지 못했다.",
+  "overall_summary": "김정은 방중 정상회담(12/1~3)은 외교 일정이며 군사·무기 협력 발표는 없어 직전 회차와 같다. 접경 열점 후보 2건은 관련 보도를 찾지 못해 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,35 +64,6 @@
     "electronic_cyber": {
       "status": "none"
     },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "region": "베이징",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담(12/3까지)을 했고 군사·무기 협력과 비핵화 언급은 없었다.",
-      "meaning": "외교 일정이며 군사 협정·무기 이전 징후는 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201520358"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201520985"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "12/1 정상회담, 방문 12/3까지",
-        "북중관계를 제1전략사업으로 규정, 군사협력 언급 없음"
-      ],
-      "speculation": [
-        "핵 동결 수용 가능성은 분석가 추정"
-      ]
-    },
     "parade_massing": {
       "status": "none"
     },
@@ -101,9 +75,38 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "베이징",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은이 12/1 국빈 방중해 시진핑과 정상회담(12/3까지)을 했고 조선중앙통신은 주권·안보 공동 수호에 견해가 일치했다고 전했으나 군사·무기 협력 합의는 확인되지 않았다.",
+      "meaning": "북중 전략적 결속 강화를 보여주는 외교 일정이다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261201520543"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261202018800504"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/1 베이징 정상회담",
+        "KCNA: 주권·안전 공동 수호 견해 일치"
+      ],
+      "speculation": [
+        "동맹 재정립 해석(연합 분석)"
+      ]
     }
   },
-  "checked_at": "2026-12-01T23:09:48+00:00",
+  "checked_at": "2026-12-02T00:10:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

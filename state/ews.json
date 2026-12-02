@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-01T23:09:48+00:00",
+  "computed_at": "2026-12-02T00:10:36+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-01T11:39:50+00:00",
-    "latest_updated_at": "2026-12-01T23:09:48+00:00"
+    "linkage_judged_at": "2026-12-01T23:39:46+00:00",
+    "latest_updated_at": "2026-12-02T00:10:36+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 국방부는 중공 군사훈련 징후가 없고 다청만 민간선 도하 훈련을 파악했다고 밝혔다.",
+      "summary": "중국 해경이 대만 동부 해역에서 순찰했고 미 국무부가 의도적 강압·불안정 조성이라고 비판했다.",
       "sources": [
         {
           "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202612010102.aspx",
-          "published_at": "2026-12-01T12:36:37+08:00"
+          "url": "https://www.cna.com.tw/news/aipl/202612020010.aspx",
+          "published_at": "2026-12-02T04:38:38+08:00"
         }
       ],
-      "judged_at": "2026-12-01T11:39:50+00:00"
+      "judged_at": "2026-12-01T23:39:46+00:00"
     },
     {
       "key": "ukraine",
@@ -39,16 +39,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "러시아의 공습이 계속되는 가운데 우크라이나가 공습 보도 제한을 추진해 언론자유 단체가 비판했다.",
+      "summary": "러시아가 우크라이나를 탄도·순항미사일과 드론으로 공습해 키이우에서 5명이 숨졌다고 우크라이나 당국이 밝혔다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro",
-          "published_at": "2026-11-30T14:28:39+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo",
+          "published_at": "2026-12-01T15:58:01+00:00"
         }
       ],
-      "judged_at": "2026-12-01T11:39:50+00:00"
+      "judged_at": "2026-12-01T23:39:46+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,16 +75,22 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티가 사우디 가스시설·제다항 공격을 주장했다.",
+      "summary": "후티가 사우디 가스시설·제다항 공격을 주장했고 유엔은 레바논 분쟁의 전쟁범죄 가능성을 지적했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
           "published_at": "2026-11-29T21:25:49+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+          "published_at": "2026-12-01T17:47:29+00:00"
         }
       ],
-      "judged_at": "2026-12-01T11:39:50+00:00"
+      "judged_at": "2026-12-01T23:39:46+00:00"
     },
     {
       "key": "us_posture",
@@ -92,16 +98,22 @@
       "state": 0,
       "contribution": 0,
       "channels": [],
-      "summary": "스타스앤스트라이프스가 미 육군 아파치 대대의 한국 비활성화를 보도했다.",
+      "summary": "Stars and Stripes·DVIDS 피드에 72시간 안 미 전략자산 전개 기사 없음",
       "sources": [
         {
           "name": "Stars and Stripes",
-          "tier": "B",
-          "url": "https://www.stripes.com/branches/army/2026-11-30/army-apache-squadron-korea-deactivated-23619515.html",
-          "published_at": "2026-11-30T12:00:00+00:00"
+          "url": "https://www.stripes.com/theaters/asia_pacific/",
+          "published_at": "2026-12-01T12:00:00+00:00",
+          "kind": "feed"
+        },
+        {
+          "name": "DVIDS",
+          "url": "https://www.dvidshub.net/rss/news",
+          "published_at": "2026-12-01T22:58:41+00:00",
+          "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-01T11:39:50+00:00"
+      "judged_at": "2026-12-01T23:39:46+00:00"
     }
   ],
   "channels": [
@@ -134,6 +146,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-01T23:09:48+00:00"
+    "computed_at": "2026-12-02T00:10:36+00:00"
   }
 }

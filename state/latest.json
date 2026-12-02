@@ -1,48 +1,50 @@
 {
   "coverage": {
     "border_clash": [
-      "강화 말도 대인지뢰 발견 해병대 폭파",
-      "목함지뢰 해안 발견 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "인터넷우체국 해킹 등기우편 수취인 정보 유출"
+      "합참 발표 지뢰 발견 DMZ 귀순"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 톈진 귀국 방중 마무리"
+      "Kim Jong Un China Russia visit North Korea Reuters",
+      "김정은 방중"
     ],
-    "troop_movement": [
-      "북한 속보 합참 12월 2일"
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 12월",
-      "North Korea nuclear Yongbyon 38 North December 2026"
+      "북한 핵 풍계리 영변 동향"
     ],
-    "nk_internal": [
-      "북한 전시태세 준전시 노농적위군 동원"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 한미 정부 경고 북한 열병식 병력 집결 군수 탄약"
-    ],
-    "parade_massing": [
-      "진돗개 데프콘 한미 정부 경고 북한 열병식 병력 집결 군수 탄약"
+    "troop_movement": [
+      "North Korea troops border military mobilization"
     ],
     "logistics": [
-      "진돗개 데프콘 한미 정부 경고 북한 열병식 병력 집결 군수 탄약"
+      "North Korea troops border military mobilization"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    ],
+    "gov_warning": [
+      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+    ],
+    "parade_massing": [
+      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+    ],
+    "nk_internal": [
+      "진돗개 발령 북한 열병식 노농적위군 전시태세"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261203500519",
     "https://www.newspim.com/news/view/20261202001075",
     "https://www.kyeongin.com/article/1775827",
     "https://www.dt.co.kr/article/12098498",
-    "https://www.segye.com/newsView/20261203500519",
     "https://www.fnnews.com/news/202612020601544817"
   ],
-  "overall_summary": "김정은은 12/2 톈진에서 귀국길에 올라 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 신규 접경 열점 보도 대조 대상 없음.",
+  "overall_summary": "김정은이 12/2 톈진에서 귀국길에 올라 방중이 마무리됐고 군사협력 언급은 없다. 강화 말도 유실 추정 지뢰와 귀속 미확인 국내 해킹은 정례 수준이며 직전 회차와 판정이 같다. 신규 접경 열점 보도 대조 대상 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -80,7 +82,8 @@
       ],
       "confidence": "높음",
       "facts": [
-        "해병대가 지뢰를 폭파 처리했고 다친 사람은 없다"
+        "해병대가 지뢰를 폭파 처리했고 다친 사람은 없다",
+        "7월 이후 강화 해안 지뢰 22점"
       ],
       "speculation": [
         "북측에서 떠내려온 것으로 추정"
@@ -123,7 +126,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "수행단에 군부 인사 없음(연합 보도)"
+        "귀국 열차 탑승(소식통 전언)"
       ],
       "speculation": []
     },
@@ -140,7 +143,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T20:10:20+00:00",
+  "checked_at": "2026-12-02T21:10:20+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

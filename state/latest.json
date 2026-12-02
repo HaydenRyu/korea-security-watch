@@ -1,54 +1,54 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
     "border_clash": [
-      "목함지뢰 발견 해안 DMZ 귀순 합참",
-      "목함지뢰 발견 해안",
-      "DMZ NLL 귀순"
+      "강화도 지뢰 발견 목함지뢰 해안",
+      "합참 북한 오늘 발표 12월 2일"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 공격",
-      "랜섬웨어 공격"
+      "해킹 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 정상회담",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "calm": [
-      "남북 대화 제안"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 상향"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향 한미일 경고 대피",
+      "North Korea missile launch Japan Ministry of Defense NK News"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "nuclear": [
+      "North Korea nuclear test Punggye-ri Yongbyon 38 North satellite imagery"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 노농적위군 준전시 등화관제"
+    ],
+    "nk_internal": [
+      "북한 열병식 준비 노농적위군 준전시 등화관제"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261201520543",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org"
+    "https://www.segye.com/newsView/20261201520358",
+    "https://www.segye.com/newsView/20261201520985",
+    "https://www.yna.co.kr/view/AKR20261202089500065",
+    "https://fnnews.com/news/202612011401409701",
+    "https://www.newspim.com/news/view/20261201001352",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now",
+    "https://ajunews.com/view/20261127134615485",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008873776"
   ],
-  "overall_summary": "김정은 방중 외교 일정 외 새 군사 징후는 없다. 접경·사이버 신규 보도도 확인되지 않았다.",
+  "overall_summary": "김정은 국빈 방중·북중 정상회담(12/1~3)이 이어지나 군사·무기 협력 합의 보도는 없고, 접경 새 도발·발사 징후도 확인되지 않았다. 국내 금융권 해킹(NH투자증권·한화생명)은 귀속 미확인이며, 강화 지뢰는 누적 보도뿐이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,35 +60,70 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "강화 해안 올 하반기 지뢰 22점 누적 보도(연합 12/2)는 새 발견 없는 배경이며 11/27 MDL 침범 대응 회담 제안에 북한 무응답도 배경이다."
     },
     "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 베이징",
-      "summary": "김정은 국빈 방중·북중 정상회담(12/3까지)이 이어지며 군사·무기 협력 합의 보도는 없다.",
-      "meaning": "외교 일정이며 군사 협력 합의는 확인되지 않았다.",
+      "attribution": "unknown",
+      "region": "서울",
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary": "귀속 미확인 — NH투자증권(11/28~30, 5042명)·한화생명(288명) 등 국내 금융사가 외부 해킹으로 개인정보가 유출됐다.",
+      "meaning": "금융권 대상 공격이 이어지나 정부가 북한 소행으로 발표하지 않아 등급에는 반영하지 않는다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "파이낸셜뉴스",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261201520543"
+          "url": "https://fnnews.com/news/202612011401409701"
         },
         {
-          "name": "Korea Times",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+          "url": "https://www.newspim.com/news/view/20261201001352"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/1 국빈 방중",
-        "군사 합의 보도 없음"
+        "NH투자증권 11/28~30 두 차례 외부 공격, 고객 60명·임직원 등 5042명 정보 유출",
+        "한화생명 다이렉트 홈페이지 해킹, 288명 정보 유출"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "베이징",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은이 12/1 시진핑과 정상회담을 하며 국빈 방중 중(12/3까지)이고 군사·무기 협력 합의 보도는 없다.",
+      "meaning": "외교 일정이며 수행단에 군부가 없고 비핵화 언급이 빠져 중국의 북핵 묵인 해석이 나오나 군사 행동 신호는 아니다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261201520358"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008873776"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "12/1 북중 정상회담, 김정은 '북중관계 제1전략사업' 발언",
+        "발표문에 한반도 비핵화 언급 없음"
+      ],
+      "speculation": [
+        "북러 밀착 균열 시사(미 전문가 해석)"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -103,7 +138,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T02:09:40+00:00",
+  "checked_at": "2026-12-02T03:11:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -4,23 +4,6 @@
       "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
-    "border_clash": [
-      "목함지뢰 발견 해안 DMZ 귀순 합참",
-      "목함지뢰 발견 해안",
-      "DMZ NLL 귀순"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 공격",
-      "랜섬웨어 공격"
-    ],
-    "foreign_forces": [
-      "김정은 방중 정상회담",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "calm": [
-      "남북 대화 제안"
-    ],
     "nuclear": [
       "북한 핵 풍계리 영변",
       "North Korea nuclear"
@@ -28,6 +11,20 @@
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition"
+    ],
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안",
+      "북한 합참 DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "North Korea Kim Jong Un China visit Xi Jinping military",
+      "서해 구조물"
     ],
     "parade_massing": [
       "북한 열병식 집결"
@@ -41,14 +38,17 @@
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261201520543",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org"
+    "https://www.nknews.org",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "김정은 방중 외교 일정 외 새 군사 징후는 없다. 접경·사이버 신규 보도도 확인되지 않았다.",
+  "overall_summary": "김정은 국빈 방중·북중 정상회담은 외교 일정이며 군사 합의 보도는 없다. 접경·사이버 등 새 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -69,7 +69,9 @@
       "status": "single",
       "routine": true,
       "region": "중국 베이징",
-      "summary": "김정은 국빈 방중·북중 정상회담(12/3까지)이 이어지며 군사·무기 협력 합의 보도는 없다.",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은 국빈 방중·북중 정상회담이 진행됐고 주권·안보 전략 소통 합의 외 군사·무기 협력 발표는 없다.",
       "meaning": "외교 일정이며 군사 협력 합의는 확인되지 않았다.",
       "sources": [
         {
@@ -103,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-02T02:09:40+00:00",
+  "checked_at": "2026-12-02T03:09:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

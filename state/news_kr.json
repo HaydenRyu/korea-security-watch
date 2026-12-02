@@ -1,17 +1,17 @@
 {
- "fetched_at": "2026-12-02T12:38:21+00:00",
+ "fetched_at": "2026-12-02T13:51:12+00:00",
  "status": "partial",
- "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: RemoteDisconnected: Remote end closed connection without response",
+ "status_detail": "동아일보/정치: RemoteDisconnected: Remote end closed connection without response; 동아일보/사회: TimeoutError: The read operation timed out",
  "last_ok_at": "2026-12-02T10:10:34+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 2,
   "fetched": 1059,
-  "hits": 90,
-  "clusters": 67,
+  "hits": 91,
+  "clusters": 68,
   "by_group": {
-   "summit": 58,
+   "summit": 59,
    "alert": 3,
    "drone_balloon": 1,
    "fire": 2,
@@ -23,7 +23,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 80
+   "hits": 82
   },
   "SBS": {
    "feeds": 3,
@@ -59,9 +59,9 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "summit": {
-   "clusters": 58,
+   "clusters": 59,
    "max_independent": 3,
-   "latest": "2026-12-02T12:19:00+00:00"
+   "latest": "2026-12-02T13:29:37+00:00"
   },
   "alert": {
    "clusters": 3,
@@ -91,7 +91,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 71
+   "hits": 72
   },
   {
    "outlet": "연합뉴스",
@@ -123,7 +123,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 5
   },
   {
    "outlet": "SBS",
@@ -154,14 +154,14 @@
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
    "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RemoteDisconnected: Remote end closed connection without response"
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
    "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "국민일보",

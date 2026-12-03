@@ -1,47 +1,49 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 지뢰 발견 목함지뢰 해안 12월",
-      "합참 북한 DMZ NLL 귀순 12월 3일",
-      "North Korean mine found washed ashore South Korean border island",
-      "강화 해안 지뢰 발견 해병대 폭파 12월 2일"
+      "북한 지뢰 발견 목함지뢰 해안 12월 3일",
+      "DMZ NLL 귀순 (news_kr 수집 border 묶음 확인)"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit military"
+      "North Korea Reuters Kim Jong Un China Russia visit December 3",
+      "북한 GPS 교란 서해 구조물 주한미군 감축"
     ],
     "electronic_cyber": [
-      "북한 해킹 개인정보 유출 사이버 공격 GPS 교란 항법 기지국"
+      "해킹 개인정보 유출 사이버 공격 12월 3일",
+      "북한 GPS 교란 서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
-    "calm": [],
-    "troop_movement": [
-      "북한 전방 병력 증강 예비군 동원 troop movement North Korea"
-    ],
     "nuclear": [
-      "북한 핵 풍계리 영변 North Korea nuclear site activity December"
+      "북한 핵 풍계리 영변 North Korea nuclear site December 2026"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "troop_movement": [
+      "NK News 최근 기사 열람, 국방일보 인사 기사"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 North Korea munitions shipment Russia"
+      "NK News 최근 기사 열람"
     ],
     "parade_massing": [
-      "북한 열병식 집결 parade North Korea Pyongyang massing"
+      "NK News 최근 기사 열람"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 nk internal wartime North Korea civil defense drill"
+      "NK News 최근 기사 열람"
     ],
     "gov_warning": [
-      "진돗개 데프콘 한미일 긴급 경고 합참 North Korea warning Japan J-Alert"
+      "국방일보 합참 인사 기사 열람"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203500379",
     "https://www.nknews.org/",
-    "https://www.koreaherald.com/",
+    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
     "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/"
   ],
-  "overall_summary": "김정은이 첫 국빈 방중을 마치고 귀국길에 올랐고 군사협정·무기 협력 언급은 없다. 12/2 강화 말도 해안에 표류 기뢰가 발견됐으나 유실 추정·인명피해 없는 정례 사안이며, 그 밖의 새 비정례 징후는 확인하지 못했다.",
+  "overall_summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다. 12/2 강화 말도 표류 기뢰는 24시간이 지나 배경으로 내렸고, 새 비정례 징후는 확인하지 못했다. 접경 열점 후보는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,28 +55,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "인천 강화군 말도",
-      "lat": 37.62,
-      "lon": 126.2,
-      "summary": "12/2 오전 8시 30분경 강화 말도 해안에 북한산 추정 표류 기뢰가 밀려와 군이 처리에 나섰고 부상자는 없다.",
-      "meaning": "여름 호우 이후 이어진 유실 지뢰 표류의 반복으로 의도된 도발 근거는 없다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "강화군 공무원이 밀물에 떠밀려 온 것으로 보인다고 NK News에 밝힘",
-        "군·군청이 주민에게 의심 물체 신고 문자 발송, 부상자 없음"
-      ],
-      "speculation": [
-        "북측 유실로 추정(군 공식 발표는 이번 원문에서 확인 못함)"
-      ]
+      "status": "none",
+      "summary": "24시간 경과 — 12/2 오전 강화 말도 표류 기뢰 첫 보도, 새 발견 보도 없음."
     },
     "electronic_cyber": {
       "status": "none"
@@ -85,27 +67,21 @@
       "region": "중국 톈진·북중 접경",
       "lat": 39.1,
       "lon": 117.2,
-      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
+      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 열차로 귀국길에 오른 것으로 보도됐으며 군사협정·무기 협력 언급은 없다.",
       "meaning": "북중 고위급 외교 일정으로 군사 협력 확대 근거는 확인되지 않았다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261203500379"
-        },
-        {
-          "name": "Korea Herald",
-          "tier": "B",
-          "url": "https://www.koreaherald.com/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "세계일보 12/3: 김정은 톈진서 귀국길(연합 전재)"
+        "세계일보(연합 전재) 12/3 속보: 톈진서 귀국길 오른 듯",
+        "방중 수행단에 군부 인사 없음(연합 보도 제목 기준)"
       ],
-      "speculation": [
-        "북한의 대중 경사 관측은 전문가 분석"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -120,7 +96,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T03:10:27+00:00",
+  "checked_at": "2026-12-03T04:10:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

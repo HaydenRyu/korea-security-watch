@@ -1,51 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 3일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 병력 이동 12월",
+      "North Korea troops deployment"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 3일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 합참 발표 12월 3일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 합참 북한 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 귀국 서해 구조물 주한미군 감축",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "김정은 방중 귀국",
+      "North Korea Kim Jong Un China Russia visit military",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 3일"
+      "북한 열병식 12월"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 3일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 3일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203500379",
     "https://www.segye.com/newsView/20261203500519",
-    "https://www.kcnawatch.org/"
+    "https://www.kcnawatch.org/",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은이 첫 국빈 방중을 마치고 12/2 톈진에서 열차로 귀국길에 올랐으며 군사협정·무기협력 언급은 없다. 접경·핵·병력·정부경고 등에서 새 징후는 확인되지 않았고, 접경 열점 후보도 없다.",
+  "overall_summary": "김정은이 첫 국빈 방중을 마치고 12/3 귀국길에 올랐으며 군사협정·무기협력 언급은 없다. 접경·핵·병력·정부경고 등에서 새 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,7 +60,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "새 지뢰·월선 보도를 원문으로 확인하지 못했고 직전 항목은 NK News 목록만 본 것이라 근거 부족 — 24시간 신규 발견 없음."
+      "summary": "24시간 내 새 지뢰·월선·귀순 보도를 원문으로 확인하지 못함(검색은 9월 이전 사건뿐)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -69,7 +71,7 @@
       "region": "중국 톈진·단둥",
       "lat": 39.13,
       "lon": 117.2,
-      "summary": "김정은이 첫 국빈 방중을 마치고 12/2 톈진에서 전용열차로 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
+      "summary": "김정은이 첫 국빈 방중을 마치고 12/3 톈진에서 열차로 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
       "meaning": "외교 일정이며 군사협력 발표가 없어 정례로 본다.",
       "sources": [
         {
@@ -99,7 +101,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T10:10:23+00:00",
+  "checked_at": "2026-12-03T11:10:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

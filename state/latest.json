@@ -1,48 +1,54 @@
 {
   "coverage": {
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 합참 12월 3일",
+      "North Korea DMZ mine"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea GPS jamming"
+    ],
+    "foreign_forces": [
+      "North Korea Kim Jong Un China visit Reuters December 3",
+      "김정은 방중",
+      "서해 구조물"
+    ],
+    "nuclear": [
+      "영변 NK Pro 신규 건설",
+      "North Korea Yongbyon"
+    ],
     "troop_movement": [
       "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
-    "nuclear": [
-      "영변 핵시설 활동",
-      "North Korea Yongbyon NK Pro"
-    ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment"
-    ],
-    "border_clash": [
-      "북한 합참 지뢰 발견 DMZ NLL 귀순"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한 12월",
-      "해킹 개인정보 유출 공격 12월 3일"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters missile Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 국방부 발표"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea wartime measures"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 발령 데프콘",
+      "North Korea emergency warning"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속",
       "North Korea attributed FBI"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203500519",
-    "https://www.segye.com/newsView/20261203500379",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875475",
     "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/"
   ],
-  "overall_summary": "김정은이 국빈 방중을 마치고 귀국길에 올랐고 군사협정 언급은 없으며, 영변 5MW 원자로 옆 신규 건설(NK Pro 단독)이 새로 보도됐다. 접경 군사 충돌·경고 징후는 확인되지 않았고 접경 열점 후보는 대조하지 못했다.",
+  "overall_summary": "김정은이 국빈 방중을 마치고 귀국길에 올랐고 군사협정 언급은 없으며, 영변 신규 건설(NK Pro 단독)이 계속 징후다. 접경 열점 후보는 0건이고 군사 충돌·경고 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,8 +59,8 @@
       "region": "영변 핵단지",
       "lat": 39.8,
       "lon": 125.75,
-      "summary": "NK Pro가 위성영상으로 영변 5MW 원자로 옆 신규 대형 건물 기초 공사(12/1 영상, 약 150m)를 12/3 보도했다.",
-      "meaning": "핵물질 생산 능력 확대 지시와 연관 가능성이 있으나 목적은 미확인이다.",
+      "summary": "NK Pro가 위성영상으로 영변 5MW 원자로 옆 신규 대형 건물 기초 공사(12/1 영상)를 12/3 보도했다.",
+      "meaning": "핵물질 생산 확대 가능성이 있으나 목적은 미확인이다.",
       "sources": [
         {
           "name": "NK Pro",
@@ -64,9 +70,8 @@
       ],
       "confidence": "낮음",
       "facts": [
-        "11/9~15 도로 공사 시작",
         "12/1 영상에서 약 150m 평행선 확인",
-        "북한 관영매체는 언급하지 않음"
+        "북한 관영매체 언급 없음"
       ],
       "speculation": [
         "핵물질 생산 확대 시설 가능성"
@@ -82,24 +87,29 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "중국 톈진·북중 접경",
+      "region": "중국 톈진",
       "lat": 39.1,
       "lon": 117.2,
-      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 열차로 귀국길에 오른 것으로 보도됐으며 군사협정·무기 협력 언급은 없다.",
+      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 열차로 귀국길에 오른 것으로 세계일보·SBS가 보도했으며 군사협정·무기 협력 언급은 없다.",
       "meaning": "북중 고위급 외교 일정으로 군사 협력 확대 근거는 확인되지 않았다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261203500519"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875475"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/2 오후 톈진역에서 특별열차 탑승 추정",
-        "경로 미공개"
+        "톈진 경제 시찰이 마지막 일정",
+        "열차 귀국길 추정"
       ],
       "speculation": []
     },
@@ -116,7 +126,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T07:09:51+00:00",
+  "checked_at": "2026-12-03T08:10:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": [

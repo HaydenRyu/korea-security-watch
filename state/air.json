@@ -1,10 +1,25 @@
 {
- "at": "2026-12-03T02:13:23+00:00",
- "south": 83,
- "area": 97,
- "baseline": 84.0,
- "ratio": 0.99,
- "samples": 6,
- "mil": [],
+ "at": "2026-12-03T03:27:51+00:00",
+ "south": 81,
+ "area": 109,
+ "baseline": 75.5,
+ "ratio": 1.07,
+ "samples": 4,
+ "mil": [
+  {
+   "type": "?",
+   "name": null,
+   "call": "PTZNA",
+   "lat": 36.92,
+   "lon": 126.4
+  },
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "CATS67",
+   "lat": 35.73,
+   "lon": 126.73
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

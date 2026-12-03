@@ -1,50 +1,48 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 합참 지뢰 DMZ 귀순 12월 3일",
-      "news_kr border 묶음 확인",
-      "NK News 표류 지뢰 기사 목록 확인"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중 (news_kr summit 묶음)",
-      "서해 구조물 주한미군 감축 (news_kr 묶음 확인)"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 (news_kr gps 묶음)",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 (news_kr 묶음 확인)"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "영변 핵시설 신규 건설 NK Pro"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 12월"
-    ],
-    "troop_movement": [
-      "NK News 최근 기사 열람"
+      "영변 핵시설 활동",
+      "North Korea Yongbyon NK Pro"
     ],
     "logistics": [
-      "NK News 최근 기사 열람"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "북한 합참 지뢰 발견 DMZ NLL 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한 12월",
+      "해킹 개인정보 유출 공격 12월 3일"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters missile Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 국방부 발표"
     ],
     "parade_massing": [
-      "NK News 최근 기사 열람"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "NK News 최근 기사 열람"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 발표 news_kr alert 묶음 확인"
+      "진돗개 발령 데프콘 상향"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203500519",
-    "https://www.nknews.org/",
+    "https://www.segye.com/newsView/20261203500379",
     "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/"
   ],
-  "overall_summary": "김정은이 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정·무기 언급은 없다. 영변 5MW 원자로 옆 신규 건설(NK Pro 단독)이 유지되고 그 외 새 비정례 징후는 없다.",
+  "overall_summary": "김정은이 국빈 방중을 마치고 귀국길에 올랐고 군사협정 언급은 없으며, 영변 5MW 원자로 옆 신규 건설(NK Pro 단독)이 새로 보도됐다. 접경 군사 충돌·경고 징후는 확인되지 않았고 접경 열점 후보는 대조하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -78,8 +76,7 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "24시간 경과 — 12/2 강화 말도 표류 기뢰 첫 보도, 이번 회차 새 발견 보도 없음."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -119,7 +116,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T06:10:38+00:00",
+  "checked_at": "2026-12-03T07:09:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": [

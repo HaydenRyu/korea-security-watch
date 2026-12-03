@@ -13,17 +13,14 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "북한 합참 DMZ 지뢰 발견 귀순 12월 3일"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "해킹 공격",
-      "랜섬웨어 공격"
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "김정은 방러",
       "North Korea Reuters Kim Jong Un China Russia visit",
       "서해 구조물",
       "주한미군 감축"
@@ -41,15 +38,11 @@
       "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원",
-      "확성기 방송 중단",
-      "North Korea talks offer"
+      "통신선 복원"
     ]
   },
   "opened": [
@@ -58,7 +51,7 @@
     "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
   ],
-  "overall_summary": "김정은 첫 국빈 방중이 12/3 마무리되며 군사협정·무기협력 발표는 없고(정례 외교) 직전과 같다. 접경 열점 후보·새 접경 사건·합참 특이 발표는 확인되지 않았다.",
+  "overall_summary": "김정은 방중 마무리 외 군사협정·무기협력 발표는 없고(정례 외교) 직전과 같다. 새 접경 사건·합참 특이 발표·귀속 발표는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,7 +64,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "새 접경 사건 보도 없음(강화 말도 지뢰는 배경)."
+      "summary": "새 접경 사건 보도 없음(9~10월 DMZ 북한 지뢰 사건은 배경)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -94,11 +87,6 @@
           "name": "서울신문",
           "tier": "B",
           "url": "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "높음",
@@ -124,7 +112,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T17:09:13+00:00",
+  "checked_at": "2026-12-03T17:11:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

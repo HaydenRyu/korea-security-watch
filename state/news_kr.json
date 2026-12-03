@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-03T17:58:01+00:00",
- "status": "partial",
- "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out",
- "last_ok_at": "2026-12-03T15:35:46+00:00",
+ "fetched_at": "2026-12-03T19:11:25+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-03T19:11:25+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 2,
-  "fetched": 1060,
-  "hits": 75,
-  "clusters": 60,
+  "feeds_failed": 0,
+  "fetched": 1160,
+  "hits": 80,
+  "clusters": 65,
   "by_group": {
    "influence": 1,
-   "summit": 49,
-   "fire": 3,
+   "fire": 5,
+   "summit": 52,
    "drone_balloon": 4,
    "border": 2,
    "gps": 1
@@ -30,13 +30,13 @@
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 6
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 6
   },
   "국민일보": {
    "feeds": 2,
@@ -64,15 +64,15 @@
    "max_independent": 1,
    "latest": "2026-12-03T14:47:07+00:00"
   },
+  "fire": {
+   "clusters": 5,
+   "max_independent": 1,
+   "latest": "2026-12-03T12:35:00+00:00"
+  },
   "summit": {
-   "clusters": 49,
+   "clusters": 52,
    "max_independent": 2,
    "latest": "2026-12-03T12:28:50+00:00"
-  },
-  "fire": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-03T11:58:31+00:00"
   },
   "drone_balloon": {
    "clusters": 4,
@@ -153,21 +153,23 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 6
+   "hits": 5
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 5
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 1
   },
   {
    "outlet": "국민일보",

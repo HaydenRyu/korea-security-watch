@@ -13,8 +13,7 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ NLL 귀순"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
@@ -25,7 +24,7 @@
     "foreign_forces": [
       "김정은 방중",
       "김정은 방러",
-      "Kim Jong Un China Russia visit",
+      "North Korea Reuters Kim Jong Un China Russia visit",
       "서해 구조물",
       "주한미군 감축"
     ],
@@ -38,8 +37,8 @@
       "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea Reuters missile"
+      "북한 합참 발표 12월 3일",
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
@@ -55,11 +54,11 @@
   },
   "opened": [
     "https://www.segye.com/newsView/20261203517397",
-    "https://www.segye.com/newsView/20261203520462",
-    "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
-    "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
+    "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
   ],
-  "overall_summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정·무기협력 발표는 없다(직전과 동일, 정례 외교). 강화 말도 해안 유실 추정 지뢰(12/2 오전 발견)는 24시간이 지나 배경이고, 포항 해병대 사격장 총기 사고는 국내 사고로 징후가 아니다. 접경 열점 후보 없음.",
+  "overall_summary": "김정은 첫 국빈 방중이 12/3 마무리되며 군사협정·무기협력 발표는 없고(정례 외교) 직전과 같다. 접경 열점 후보·새 접경 사건·합참 특이 발표는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,7 +71,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "강화 말도 해안 반보병지뢰 1점(12/2 08:30 KST, 군 유실 추정, 인명피해 없음)은 첫 보도 24시간 경과로 배경이다."
+      "summary": "새 접경 사건 보도 없음(강화 말도 지뢰는 배경)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -95,6 +94,11 @@
           "name": "서울신문",
           "tier": "B",
           "url": "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "높음",
@@ -120,7 +124,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T16:10:33+00:00",
+  "checked_at": "2026-12-03T17:09:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

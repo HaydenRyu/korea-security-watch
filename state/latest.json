@@ -1,57 +1,44 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 합참 발표 오늘"
     ],
     "border_clash": [
-      "북한 합참 DMZ 지뢰 발견 귀순 12월 3일"
+      "목함지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 합참 발표 오늘"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 3일",
-      "진돗개 발령 데프콘"
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "북한 합참 발표 오늘"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203517397",
-    "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190",
     "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
+    "https://www.segye.com/newsView/20261203520462"
   ],
-  "overall_summary": "김정은 방중 마무리 외 군사협정·무기협력 발표는 없고(정례 외교) 직전과 같다. 새 접경 사건·합참 특이 발표·귀속 발표는 확인되지 않았다.",
+  "overall_summary": "김정은 첫 국빈 방중(12/1~3)이 마무리됐고 군사협정·무기 협력 발표는 없으며 접경·핵·병력 신규 징후는 확인되지 않았다. 직전 회차와 같은 정례 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,20 +50,17 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "새 접경 사건 보도 없음(9~10월 DMZ 북한 지뢰 사건은 배경)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "베이징·톈진",
-      "lat": 39.13,
-      "lon": 117.2,
-      "summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐으며 군사협정·무기 협력 발표는 없다.",
-      "meaning": "북중 정상외교로 군사 행동 징후는 아니며 비핵화 언급이 빠진 외교적 의미가 크다.",
+      "summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정·무기 협력 발표는 없다.",
+      "meaning": "외교 일정이며 군사 협력 신규 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -84,20 +68,17 @@
           "url": "https://www.segye.com/newsView/20261203517397"
         },
         {
-          "name": "서울신문",
+          "name": "Al Jazeera",
           "tier": "B",
-          "url": "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1~2 베이징 정상회담, 12/3 톈진 시찰 후 귀국",
-        "양측 발표에 비핵화 언급 없음",
-        "군사협정·무기협력 보도 없음"
+        "12/1 베이징 도착, 시진핑과 정상회담",
+        "양측 발표에 군사협력·비핵화 언급 없음"
       ],
-      "speculation": [
-        "중국이 사실상 핵보유를 묵인했다는 분석(전문가)"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -112,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T17:11:23+00:00",
+  "checked_at": "2026-12-03T18:09:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

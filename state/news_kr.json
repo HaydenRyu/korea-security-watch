@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-03T20:23:45+00:00",
- "status": "partial",
- "status_detail": "동아일보/정치: RemoteDisconnected: Remote end closed connection without response; 동아일보/사회: RemoteDisconnected: Remote end closed connection without response",
- "last_ok_at": "2026-12-03T19:11:25+00:00",
+ "fetched_at": "2026-12-03T21:38:09+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-03T21:38:09+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 2,
-  "fetched": 1060,
-  "hits": 74,
-  "clusters": 59,
+  "feeds_failed": 0,
+  "fetched": 1160,
+  "hits": 76,
+  "clusters": 64,
   "by_group": {
-   "influence": 1,
-   "summit": 48,
-   "fire": 3,
+   "summit": 51,
+   "border": 3,
    "drone_balloon": 4,
-   "border": 2,
+   "influence": 1,
+   "fire": 4,
    "gps": 1
   }
  },
@@ -24,7 +24,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 76
+   "hits": 77
   },
   "SBS": {
    "feeds": 3,
@@ -34,9 +34,9 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 7
   },
   "국민일보": {
    "feeds": 2,
@@ -59,30 +59,30 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "summit": {
+   "clusters": 51,
+   "max_independent": 2,
+   "latest": "2026-12-03T21:36:36+00:00"
+  },
+  "border": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-03T21:00:00+00:00"
+  },
+  "drone_balloon": {
+   "clusters": 4,
+   "max_independent": 1,
+   "latest": "2026-12-03T20:35:25+00:00"
+  },
   "influence": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-03T14:47:07+00:00"
   },
-  "summit": {
-   "clusters": 48,
-   "max_independent": 2,
-   "latest": "2026-12-03T12:28:50+00:00"
-  },
   "fire": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-03T11:58:31+00:00"
-  },
-  "drone_balloon": {
    "clusters": 4,
-   "max_independent": 2,
-   "latest": "2026-12-03T10:29:37+00:00"
-  },
-  "border": {
-   "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-03T07:26:11+00:00"
+   "latest": "2026-12-03T12:35:00+00:00"
   },
   "gps": {
    "clusters": 1,
@@ -105,7 +105,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 7
+   "hits": 8
   },
   {
    "outlet": "연합뉴스",
@@ -137,7 +137,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -153,21 +153,23 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 5
+   "hits": 4
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "ok": true,
+   "count": 50,
+   "hits": 5
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "ok": true,
+   "count": 50,
+   "hits": 2
   },
   {
    "outlet": "국민일보",

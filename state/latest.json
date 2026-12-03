@@ -1,84 +1,64 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 3일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "영변 핵시설 활동",
-      "Yongbyon new construction project"
+      "북한 합참 발표 12월 3일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 합참 발표 12월 3일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korean mine washed ashore border island"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 귀국 서해 구조물 주한미군 감축",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 합참 발표 12월 3일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 합참 발표 12월 3일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "진돗개 데프콘 격상"
+      "북한 합참 발표 12월 3일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203500379",
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/southkorea/defense"
+    "https://www.segye.com/newsView/20261203500519",
+    "https://www.kcnawatch.org/"
   ],
-  "overall_summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐고 군사협정·무기 협력 언급은 없어 직전과 같이 정례 외교 일정이다. 접경 남측 열점 보도 대조 대상은 없었고, 이번 24시간 새 군사 징후는 확인되지 않았다.",
+  "overall_summary": "김정은이 첫 국빈 방중을 마치고 12/2 톈진에서 열차로 귀국길에 올랐으며 군사협정·무기협력 언급은 없다. 접경·핵·병력·정부경고 등에서 새 징후는 확인되지 않았고, 접경 열점 후보도 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "NK News(NK Pro)가 영변 신규 건설 사업을 보도했으나 제목만 확인했고 원문 미확인이라 배경으로만 둔다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "서북도서 접경",
-      "summary": "NK News 목록에 12/2 접경 섬에 북한 지뢰가 떠밀려 왔다는 기사가 있으나 원문은 열지 못했고 군 유실 추정 반복 패턴이다.",
-      "meaning": "여름 호우 유실 지뢰의 반복 발견으로 의도된 도발 근거는 없다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "NK News 12/2 기사 제목: 접경 섬에 북한 지뢰 표착"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "새 지뢰·월선 보도를 원문으로 확인하지 못했고 직전 항목은 NK News 목록만 본 것이라 근거 부족 — 24시간 신규 발견 없음."
     },
     "electronic_cyber": {
       "status": "none"
@@ -86,23 +66,25 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 톈진",
+      "region": "중국 톈진·단둥",
       "lat": 39.13,
       "lon": 117.2,
-      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 열차로 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
-      "meaning": "북중 정상 외교 일정이며 군사 협력 발표는 확인되지 않았다.",
+      "summary": "김정은이 첫 국빈 방중을 마치고 12/2 톈진에서 전용열차로 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
+      "meaning": "외교 일정이며 군사협력 발표가 없어 정례로 본다.",
       "sources": [
         {
-          "name": "세계일보(연합 전재)",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261203500379"
+          "url": "https://www.segye.com/newsView/20261203500519"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은 12/3 톈진 출발 귀국길"
+        "12/1 베이징 시진핑 회담, 12/2 톈진 거쳐 열차 귀국길"
       ],
-      "speculation": []
+      "speculation": [
+        "3일 오전 단둥 경유 신의주 도착 전망"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -117,7 +99,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T09:10:42+00:00",
+  "checked_at": "2026-12-03T10:10:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

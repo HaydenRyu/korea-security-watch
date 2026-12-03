@@ -1,26 +1,27 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 지뢰 발견 목함지뢰 해안 12월",
-      "DMZ NLL 귀순 (news_kr border 묶음 확인)"
+      "북한 합참 지뢰 DMZ 귀순 12월 3일",
+      "news_kr border 묶음 확인",
+      "NK News 표류 지뢰 기사 목록 확인"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit military",
+      "North Korea Reuters Kim Jong Un China Russia visit",
       "김정은 방중 (news_kr summit 묶음)",
-      "서해 구조물 주한미군 감축 (news_kr)"
+      "서해 구조물 주한미군 감축 (news_kr 묶음 확인)"
     ],
     "electronic_cyber": [
       "북한 GPS 교란 (news_kr gps 묶음)",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 (news_kr 묶음 확인)"
     ],
     "nuclear": [
-      "영변 핵시설 신규 건설 위성사진 12월 3일"
+      "영변 핵시설 신규 건설 NK Pro"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 12월"
     ],
     "troop_movement": [
       "NK News 최근 기사 열람"
@@ -39,11 +40,11 @@
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261203500379",
+    "https://www.segye.com/newsView/20261203500519",
     "https://www.nknews.org/",
     "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/"
   ],
-  "overall_summary": "김정은이 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정 언급은 없다. NK Pro가 영변 5MW 원자로 옆 신규 대형 건설을 위성영상으로 보도(단독, 12/3)했고 그 외 새 비정례 징후는 없다.",
+  "overall_summary": "김정은이 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정·무기 언급은 없다. 영변 5MW 원자로 옆 신규 건설(NK Pro 단독)이 유지되고 그 외 새 비정례 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,7 +55,7 @@
       "region": "영변 핵단지",
       "lat": 39.8,
       "lon": 125.75,
-      "summary": "NK Pro가 Planet Labs 영상(11/3~12/1)으로 영변 5MW 원자로 옆 신규 대형 건물 기초 공사를 12/3 보도했다.",
+      "summary": "NK Pro가 위성영상으로 영변 5MW 원자로 옆 신규 대형 건물 기초 공사(12/1 영상, 약 150m)를 12/3 보도했다.",
       "meaning": "핵물질 생산 능력 확대 지시와 연관 가능성이 있으나 목적은 미확인이다.",
       "sources": [
         {
@@ -65,8 +66,9 @@
       ],
       "confidence": "낮음",
       "facts": [
-        "12/1 영상에서 약 150m 평행선(기초·벽체 추정)",
-        "11월 초 신규 도로 공사 시작"
+        "11/9~15 도로 공사 시작",
+        "12/1 영상에서 약 150m 평행선 확인",
+        "북한 관영매체는 언급하지 않음"
       ],
       "speculation": [
         "핵물질 생산 확대 시설 가능성"
@@ -88,18 +90,19 @@
       "region": "중국 톈진·북중 접경",
       "lat": 39.1,
       "lon": 117.2,
-      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 귀국길에 오른 것으로 보도됐으며 군사협정·무기 협력 언급은 없다.",
+      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 열차로 귀국길에 오른 것으로 보도됐으며 군사협정·무기 협력 언급은 없다.",
       "meaning": "북중 고위급 외교 일정으로 군사 협력 확대 근거는 확인되지 않았다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261203500379"
+          "url": "https://www.segye.com/newsView/20261203500519"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "세계일보(연합 전재) 12/3 속보: 톈진서 귀국길 오른듯"
+        "12/2 오후 톈진역에서 특별열차 탑승 추정",
+        "경로 미공개"
       ],
       "speculation": []
     },
@@ -116,7 +119,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T05:10:01+00:00",
+  "checked_at": "2026-12-03T06:10:38+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": [

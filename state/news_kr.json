@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-03T19:11:25+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-03T20:23:45+00:00",
+ "status": "partial",
+ "status_detail": "동아일보/정치: RemoteDisconnected: Remote end closed connection without response; 동아일보/사회: RemoteDisconnected: Remote end closed connection without response",
  "last_ok_at": "2026-12-03T19:11:25+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1160,
-  "hits": 80,
-  "clusters": 65,
+  "feeds_failed": 2,
+  "fetched": 1060,
+  "hits": 74,
+  "clusters": 59,
   "by_group": {
    "influence": 1,
-   "fire": 5,
-   "summit": 52,
+   "summit": 48,
+   "fire": 3,
    "drone_balloon": 4,
    "border": 2,
    "gps": 1
@@ -24,7 +24,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 77
+   "hits": 76
   },
   "SBS": {
    "feeds": 3,
@@ -34,9 +34,9 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 0,
-   "count": 100,
-   "hits": 6
+   "failed": 2,
+   "count": 0,
+   "hits": 0
   },
   "국민일보": {
    "feeds": 2,
@@ -64,15 +64,15 @@
    "max_independent": 1,
    "latest": "2026-12-03T14:47:07+00:00"
   },
-  "fire": {
-   "clusters": 5,
-   "max_independent": 1,
-   "latest": "2026-12-03T12:35:00+00:00"
-  },
   "summit": {
-   "clusters": 52,
+   "clusters": 48,
    "max_independent": 2,
    "latest": "2026-12-03T12:28:50+00:00"
+  },
+  "fire": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-03T11:58:31+00:00"
   },
   "drone_balloon": {
    "clusters": 4,
@@ -105,7 +105,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 8
+   "hits": 7
   },
   {
    "outlet": "연합뉴스",
@@ -159,17 +159,15 @@
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 5
+   "ok": false,
+   "error": "RemoteDisconnected: Remote end closed connection without response"
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 1
+   "ok": false,
+   "error": "RemoteDisconnected: Remote end closed connection without response"
   },
   {
    "outlet": "국민일보",

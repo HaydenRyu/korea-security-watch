@@ -2,64 +2,77 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "합참 북한 DMZ NLL 귀순 서해 구조물 주한미군 감축"
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "영변 핵시설 위성영상",
+      "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
+      "북한 탄약 군수 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 지뢰 발견 목함지뢰 해안 12월",
-      "합참 북한 DMZ NLL 귀순 서해 구조물 주한미군 감축"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출",
+      "해킹 공격",
+      "랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중"
+      "김정은 방중",
+      "김정은 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 발령 데프콘",
+      "North Korea Reuters missile"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안",
+      "통신선 복원",
+      "확성기 방송 중단",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203517397",
-    "https://www.koreaherald.com/list.php?ct=020300000000",
-    "https://www.koreatimes.co.kr/southkorea/defense"
+    "https://www.segye.com/newsView/20261203520462",
+    "https://seoul.co.kr/news/society/2026/12/02/20261202500129",
+    "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
   ],
-  "overall_summary": "김정은의 12/1~3 첫 국빈 방중이 끝나 귀국길이며 군사협정·무기 협력 발표는 없다(정례 외교). 접경 열점·신규 군사 징후는 확인되지 않았고, 직전 회차 NK News 제목 기반 항목은 원문 미확인이다.",
+  "overall_summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 귀국길에 올랐으며 군사협정·무기협력 발표는 없다(직전과 동일, 정례 외교). 강화 말도 해안 유실 추정 지뢰(12/2 오전 발견)는 24시간이 지나 배경이고, 포항 해병대 사격장 총기 사고는 국내 사고로 징후가 아니다. 접경 열점 후보 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "직전 NK News 제목 단독 항목이며 이번 회차에도 원문·A~C 보도로 확인하지 못해 단독 근거 불충분 — 배경으로 둔다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none",
-      "summary": "직전 NK News 제목 단독 항목이며 군 발표·언론 원문이 확인되지 않았고 12월 신규 발견 보도 없음 — 배경으로 둔다."
+      "summary": "강화 말도 해안 반보병지뢰 1점(12/2 08:30 KST, 군 유실 추정, 인명피해 없음)은 첫 보도 24시간 경과로 배경이다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -67,9 +80,11 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 톈진",
+      "region": "베이징·톈진",
+      "lat": 39.13,
+      "lon": 117.2,
       "summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐으며 군사협정·무기 협력 발표는 없다.",
-      "meaning": "북중 고위급 외교로 군사 협력 신호는 확인되지 않는다.",
+      "meaning": "북중 정상외교로 군사 행동 징후는 아니며 비핵화 언급이 빠진 외교적 의미가 크다.",
       "sources": [
         {
           "name": "세계일보",
@@ -77,16 +92,20 @@
           "url": "https://www.segye.com/newsView/20261203517397"
         },
         {
-          "name": "Korea Herald",
+          "name": "서울신문",
           "tier": "B",
-          "url": "https://www.koreaherald.com/list.php?ct=020300000000"
+          "url": "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500190"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "청와대는 중국의 비핵화 침묵이 북한 핵 묵인이 아니라고 12/3 밝혔다"
+        "12/1~2 베이징 정상회담, 12/3 톈진 시찰 후 귀국",
+        "양측 발표에 비핵화 언급 없음",
+        "군사협정·무기협력 보도 없음"
       ],
-      "speculation": []
+      "speculation": [
+        "중국이 사실상 핵보유를 묵인했다는 분석(전문가)"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -101,7 +120,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T15:10:55+00:00",
+  "checked_at": "2026-12-03T16:10:33+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

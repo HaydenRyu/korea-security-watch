@@ -1,50 +1,51 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un China Russia visit December 3"
-    ],
-    "nuclear": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un China Russia visit December 3"
-    ],
-    "logistics": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un China Russia visit December 3"
-    ],
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순"
+      "브런슨 北 MDL 활동",
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "North Korean mine found washed ashore South Korean border island"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit December 3"
-    ],
-    "parade_massing": [
-      "North Korea Reuters Kim Jong Un China Russia visit December 3"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방러 서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "김정은 방러 서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
     ],
-    "calm": [
-      "국내 수집기(남북 대화·통신선·확성기) 묶음 확인"
+    "nuclear": [
+      "North Korea Yongbyon new construction project satellite December 2026"
+    ],
+    "troop_movement": [
+      "북한 전방 병력 이동 군수 탄약 수송",
+      "North Korea troop movement ammunition shipment parade preparation"
+    ],
+    "logistics": [
+      "북한 전방 병력 이동 군수 탄약 수송",
+      "North Korea troop movement ammunition shipment parade preparation"
+    ],
+    "parade_massing": [
+      "North Korea troop movement ammunition shipment parade preparation"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 진돗개 발령 데프콘",
+      "North Korea blackout wartime DEFCON warning"
+    ],
+    "gov_warning": [
+      "북한 준전시 등화관제 진돗개 발령 데프콘",
+      "North Korea blackout wartime DEFCON warning"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261203517397",
     "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500006",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
-    "https://biz.heraldcorp.com/article/10921557"
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "김정은 방중이 마무리됐고 군사 협력 신규 발표나 접경 사건은 확인되지 않아 직전과 같은 평시 수준이다. 접경 남측 열점 후보 0건, 국내 수집기 묶음에서 새 군사 징후 없음.",
+  "overall_summary": "김정은 방중이 마무리됐고 군사 협력 발표는 없다. 접경·핵·정부 경고에 새 징후 없고, 접경 열점 후보는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,20 +58,18 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "신규 접경 사건 보도 없음(수집기 묶음은 통일부 행사·정치 공방뿐, 열점 접경 후보 0건)."
+      "summary": "접경 신규 사건 없음 — 12/2 강화 인근 표류 지뢰(NK News)는 첫 보도 24시간 경과로 배경, 브런슨 MDL 발언은 정치 공방."
     },
     "electronic_cyber": {
       "status": "none",
-      "summary": "FBI의 바이낸스 탈취 북한 귀속(TraderTraitor)은 11/1 보도로 24시간 경과 — 배경."
+      "summary": "북한 귀속 신규 해킹·GPS 교란 보도 없음(바이낸스 자금 회수는 배경)."
     },
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
-      "region": "베이징·톈진",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 귀국길에 올랐고 군사협정·무기 협력 발표는 없으며, 김덕훈 제1부총리 대표단은 러시아로 향했다.",
-      "meaning": "외교 일정이며 군사 협력 신규 확인은 없다.",
+      "region": "중국",
+      "summary": "김정은이 12/1~3 첫 국빈 방중(시진핑 회담) 후 귀국길에 올랐고 군사협정·무기 협력 발표는 없다.",
+      "meaning": "외교 일정이며 군사 협력 발표가 없어 정례로 본다.",
       "sources": [
         {
           "name": "세계일보",
@@ -83,15 +82,15 @@
           "url": "https://www.seoul.co.kr/news/politics/north/2026/12/03/20261203500006"
         },
         {
-          "name": "SBS",
+          "name": "Al Jazeera",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008874641"
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "12/1 베이징 도착, 시진핑과 정상회담, 12/3 톈진 시찰 후 귀국길",
-        "양측 발표에 군사협력·비핵화 언급 없음"
+        "12/1 베이징 정상회담",
+        "군사협정 언급 없음"
       ],
       "speculation": []
     },
@@ -108,7 +107,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T20:10:33+00:00",
+  "checked_at": "2026-12-03T21:10:39+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

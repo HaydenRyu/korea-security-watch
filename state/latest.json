@@ -1,54 +1,47 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear test site"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "북한 합참 DMZ 지뢰 발견 귀순",
-      "말도 목함지뢰 북한 해안 발견 해병대"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 지뢰 발견 목함지뢰 해안 12월",
+      "합참 북한 DMZ NLL 귀순 12월 3일",
+      "North Korean mine found washed ashore South Korean border island",
+      "강화 해안 지뢰 발견 해병대 폭파 12월 2일"
     ],
     "foreign_forces": [
-      "김정은 방중 귀국 12월 3일",
-      "Kim Jong Un China Russia visit returns Pyongyang",
-      "서해 구조물 주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit military"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+    "electronic_cyber": [
+      "북한 해킹 개인정보 유출 사이버 공격 GPS 교란 항법 기지국"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
-    "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+    "calm": [],
+    "troop_movement": [
+      "북한 전방 병력 증강 예비군 동원 troop movement North Korea"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 North Korea nuclear site activity December"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 North Korea munitions shipment Russia"
+    ],
+    "parade_massing": [
+      "북한 열병식 집결 parade North Korea Pyongyang massing"
+    ],
+    "nk_internal": [
+      "북한 등화관제 준전시 nk internal wartime North Korea civil defense drill"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 한미일 긴급 경고 합참 North Korea warning Japan J-Alert"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261203500379",
     "https://www.nknews.org/",
     "https://www.koreaherald.com/",
-    "https://www.segye.com/newsList/0101030700000"
+    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/"
   ],
-  "overall_summary": "김정은 방중이 마무리돼 귀국길이며 접경·핵·병력 등 새 비정례 징후는 없다. 직전 회차와 판정이 같다.",
+  "overall_summary": "김정은이 첫 국빈 방중을 마치고 귀국길에 올랐고 군사협정·무기 협력 언급은 없다. 12/2 강화 말도 해안에 표류 기뢰가 발견됐으나 유실 추정·인명피해 없는 정례 사안이며, 그 밖의 새 비정례 징후는 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,8 +53,28 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "12/2 보도된 접경 섬 표류 지뢰는 직전 회차에서 배경으로 내린 건과 같아 신규 징후 아님(24시간 경과)."
+      "status": "single",
+      "routine": true,
+      "region": "인천 강화군 말도",
+      "lat": 37.62,
+      "lon": 126.2,
+      "summary": "12/2 오전 8시 30분경 강화 말도 해안에 북한산 추정 표류 기뢰가 밀려와 군이 처리에 나섰고 부상자는 없다.",
+      "meaning": "여름 호우 이후 이어진 유실 지뢰 표류의 반복으로 의도된 도발 근거는 없다.",
+      "sources": [
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "강화군 공무원이 밀물에 떠밀려 온 것으로 보인다고 NK News에 밝힘",
+        "군·군청이 주민에게 의심 물체 신고 문자 발송, 부상자 없음"
+      ],
+      "speculation": [
+        "북측 유실로 추정(군 공식 발표는 이번 원문에서 확인 못함)"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
@@ -69,27 +82,26 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 베이징·북중 접경",
-      "lat": 40.2,
-      "lon": 124.4,
-      "summary": "김정은이 첫 중국 국빈방문(12/1~)을 마치고 특별열차로 귀국길에 오른 것으로 보이며 군사협정·무기 협력 언급은 없다.",
+      "region": "중국 톈진·북중 접경",
+      "lat": 39.1,
+      "lon": 117.2,
+      "summary": "김정은이 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐으며 군사협정·무기 협력 언급은 없다.",
       "meaning": "북중 고위급 외교 일정으로 군사 협력 확대 근거는 확인되지 않았다.",
       "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261203500379"
+        },
         {
           "name": "Korea Herald",
           "tier": "B",
           "url": "https://www.koreaherald.com/"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "Korea Herald 12/3: 김정은 특별열차 귀국길(소식통)",
-        "NK News 12/2: 시진핑과 다과 회담, 톈진 방문"
+        "세계일보 12/3: 김정은 톈진서 귀국길(연합 전재)"
       ],
       "speculation": [
         "북한의 대중 경사 관측은 전문가 분석"
@@ -108,7 +120,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T02:10:44+00:00",
+  "checked_at": "2026-12-03T03:10:27+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

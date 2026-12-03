@@ -1,103 +1,89 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 지뢰 DMZ NLL 귀순",
-      "North Korea Reuters military missile December 3"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "NK News 영변 Yongbyon construction",
-      "North Korea Reuters military missile December 3"
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear site"
     ],
     "logistics": [
-      "북한 합참 지뢰 DMZ NLL 귀순",
-      "North Korea Reuters military missile December 3"
+      "북한 군수 탄약 수송",
+      "North Korea munitions logistics"
     ],
     "border_clash": [
-      "북한 합참 지뢰 DMZ NLL 귀순",
-      "지뢰 해안 발견 12월 북한 목함지뢰 군 폭파 접경 섬"
+      "북한 지뢰 발견 목함지뢰 DMZ 귀순",
+      "North Korea DMZ landmine"
     ],
     "electronic_cyber": [
-      "GPS 교란 서해 서북도서 목함지뢰 해안 발견",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
+      "GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방러 김정은 방중 귀국 합참 북한 동향",
-      "North Korea Reuters military missile December 3"
+      "김정은 방중",
+      "North Korea Kim Jong Un China Russia visit Reuters December 3 2026",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 합참 지뢰 DMZ NLL 귀순",
-      "North Korea Reuters military missile December 3"
+      "북한 열병식 집결 기념일",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 합참 지뢰 DMZ NLL 귀순",
-      "North Korea Reuters military missile December 3"
+      "북한 준전시 등화관제 노농적위군",
+      "North Korea wartime"
     ],
     "gov_warning": [
-      "김정은 방러 김정은 방중 귀국 합참 북한 동향",
-      "North Korea Reuters military missile December 3"
+      "진돗개 데프콘 경고 한미일",
+      "North Korea warning"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea Reuters military missile December 3"
-    ],
-    "calm": [
-      "김정은 방러 김정은 방중 귀국 합참 북한 동향"
+      "North Korea attributed FBI"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261203517397",
-    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
-    "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/",
-    "https://www.nknews.org/2026/12/why-kim-jong-un-ended-his-china-trip-by-touring-the-port-city-of-tianjin/",
-    "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/"
+    "https://www.segye.com/newsView/20261203520462",
+    "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.dailysecu.com/news/articleView.html?idxno=209942"
   ],
-  "overall_summary": "김정은 방중 종료·귀국과 북러 대표단 방러 등 외교 일정 외에 군사 징후는 없고, 12/2 강화 말도 표류 지뢰(24시간 경과)와 영변 신규 건설(NK Pro 단독, 목적 미상)은 배경으로 둔다. 접경 열점 후보 0건, 직전과 같은 평상 수준이다.",
+  "overall_summary": "김정은 방중 종료·귀국과 북한 대표단 방러 보도 외에 새 군사 징후는 없다. 해병대 사격장 총기 사고는 국내 사고로 징후가 아니며, 임박신호·긴장국면·완화 지표는 이번 회차에 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 5MW 원자로 옆 신규 건설(NK Pro 단독 위성 분석, 목적 미상·11월 중순 착공)은 기존 확장 흐름의 배경으로 유지한다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "12/2 08:30(KST) 강화 말도 표류 추정 지뢰는 첫 보도 24시간 경과·인명 피해 없음으로 배경 처리한다."
+      "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "국내 민간 해킹 유출 사고가 다수 보도됐으나 북한·중국 귀속 발표가 없어 징후로 올리지 않는다."
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "북·중·러",
+      "region": "중국 톈진·러시아",
       "summary": "김정은이 12/1~3 첫 국빈 방중을 마치고 톈진에서 귀국길에 올랐고, 김덕훈 내각 제1부총리 대표단이 12/2 방러했으나 군사협정·무기 협력 발표는 없다.",
-      "meaning": "북중·북러 고위급 외교 일정으로 군사협력 신규 확인은 없어 정례 외교 범주다.",
+      "meaning": "북중·북러 외교 일정이며 군사협력 신규 확인은 없다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/why-kim-jong-un-ended-his-china-trip-by-touring-the-port-city-of-tianjin/"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/"
+          "name": "NBC News",
+          "tier": "B",
+          "url": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은 톈진 시찰로 방중 마무리",
-        "김덕훈 대표단 방러, 목적 미공개(KCNA)"
+        "김정은 방중 종료, 대표단 방러"
       ],
-      "speculation": [
-        "대미 외교 지렛대 확보 해석"
-      ],
-      "lat": 39.13,
-      "lon": 117.2
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -112,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T12:11:44+00:00",
+  "checked_at": "2026-12-03T13:10:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

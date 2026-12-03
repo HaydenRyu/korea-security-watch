@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-12-03T11:40:23+00:00",
+  "judged_at": "2026-12-03T23:39:51+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -14,7 +14,7 @@
         }
       ],
       "summary": "러시아의 드론·미사일 공습이 키이우 쇼핑센터를 포함해 이어지고 있다고 BBC가 전했다.",
-      "judged_at": "2026-12-03T11:40:23+00:00"
+      "judged_at": "2026-12-03T23:39:51+00:00"
     },
     "mideast": {
       "state": 3,
@@ -25,18 +25,12 @@
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
-          "published_at": "2026-12-01T17:47:29+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo",
-          "published_at": "2026-12-02T13:50:57+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
+          "published_at": "2026-12-03T19:10:57+00:00"
         }
       ],
-      "summary": "유엔은 레바논 분쟁에서 이스라엘과 헤즈볼라 모두 전쟁범죄 가능성이 있다고 지적했고, EU 해군은 아라비아해에서 러시아 그림자선단 의심 선박에 승선했다.",
-      "judged_at": "2026-12-03T11:40:23+00:00"
+      "summary": "후티가 사우디 기지 2곳을 공격했다고 주장했고 시리아 당국은 해군 수장이 사우디 훈련 중 공격으로 숨졌다고 로이터에 밝혔다고 BBC가 전했다.",
+      "judged_at": "2026-12-03T23:39:51+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -45,46 +39,42 @@
         {
           "name": "Focus Taiwan",
           "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612010012",
-          "published_at": "2026-12-01T16:14:00+08:00"
+          "url": "https://focustaiwan.tw/politics/202612030018",
+          "published_at": "2026-12-03T08:56:00+00:00"
         }
       ],
-      "summary": "대만군은 PLA 대규모 훈련 징후가 없다고 밝혔고, 중국 해경은 대만 동부 해역에서 새 법집행 순찰을 시작했다.",
-      "judged_at": "2026-12-03T11:40:23+00:00"
+      "summary": "대만 대륙위원회가 지방선거 이틀 뒤 중국의 타이둥 농산물 수입 확대 조치의 정치적 의도를 문제 삼았다.",
+      "judged_at": "2026-12-03T23:39:51+00:00"
     },
     "scs_ecs": {
       "state": 1,
       "channels": [],
       "sources": [
         {
-          "name": "Philstar",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://www.philstar.com/nation/2026/12/03/2574227/philippines-india-hold-defense-talks",
-          "published_at": "2026-12-03T00:00:00+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612030291.aspx",
+          "published_at": "2026-12-03T12:00:47+00:00"
         }
       ],
-      "summary": "필리핀과 인도가 서필리핀해에서의 중국의 공세적·강압적 행동에 우려를 표했다.",
-      "judged_at": "2026-12-03T11:40:23+00:00"
+      "summary": "중국이 중·필리핀 남중국해 긴장 속에 스카버러 암초 생태 조사 보고서를 공개했고, 필리핀은 6월 중국의 새 구조물 설치를 주장한 바 있다.",
+      "judged_at": "2026-12-03T23:39:51+00:00"
     },
     "us_posture": {
-      "state": 0,
-      "channels": [],
+      "state": 1,
+      "channels": [
+        "c3_simul"
+      ],
       "sources": [
         {
-          "name": "Stars and Stripes",
-          "url": "https://www.stripes.com/theaters/asia_pacific/",
-          "published_at": "2026-12-03T00:00:00+00:00",
-          "kind": "feed"
-        },
-        {
-          "name": "DVIDS",
-          "url": "https://www.dvidshub.net/rss/news",
-          "published_at": "2026-12-03T10:19:43+00:00",
-          "kind": "feed"
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261203517578",
+          "published_at": "2026-12-03T21:02:00+00:00"
         }
       ],
-      "summary": "Stars and Stripes 아시아태평양 목록과 DVIDS 피드에 72시간 안 미 전략자산 전개 기사 없음",
-      "judged_at": "2026-12-03T11:40:23+00:00"
+      "summary": "브런슨 주한미군사령관이 중·러 개입에 대응하는 한·미 연합 TPI 셀을 새로 도입했다고 밝혔다.",
+      "judged_at": "2026-12-03T23:39:51+00:00"
     }
   }
 }

@@ -1,45 +1,41 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troops deployment"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "북한 핵시설 풍계리",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "북한 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 합참",
-      "목함지뢰 해안",
-      "NLL 귀순"
+      "북한 합참 DMZ 지뢰 발견 귀순",
+      "말도 목함지뢰 북한 해안 발견 해병대"
     ],
     "electronic_cyber": [
-      "GPS 교란",
+      "북한 GPS 교란",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물"
+      "김정은 방중 귀국 12월 3일",
+      "Kim Jong Un China Russia visit returns Pyongyang",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning Japan J-Alert"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
@@ -49,11 +45,10 @@
   },
   "opened": [
     "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
-    "https://kookbang.dema.mil.kr/newsWeb/20261201/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreaherald.com/"
+    "https://www.koreaherald.com/",
+    "https://www.segye.com/newsList/0101030700000"
   ],
-  "overall_summary": "김정은 방중이 마무리 단계이며 접경·핵·병력 등 새 비정례 징후는 없다. 말도 지뢰 등은 24시간이 지나 배경으로 내렸다.",
+  "overall_summary": "김정은 방중이 마무리돼 귀국길이며 접경·핵·병력 등 새 비정례 징후는 없다. 직전 회차와 판정이 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,18 +61,19 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "24시간 경과 — 강화 말도 해안 목함·반보병지뢰 첫 보도 12/2 08시 30분경(군 유실 추정, 인명 피해 없음), 새 발견·충돌 없음."
+      "summary": "12/2 보도된 접경 섬 표류 지뢰는 직전 회차에서 배경으로 내린 건과 같아 신규 징후 아님(24시간 경과)."
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 경과 — 인터넷우체국 해킹 유출은 첫 보도 후 새 보도가 없고 귀속 발표도 없다."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국 톈진",
-      "summary": "김정은이 첫 중국 국빈방문을 마치고 특별열차로 귀국길에 오른 것으로 보이며 군사협정·무기 협력 언급은 없다.",
-      "meaning": "외교 일정이며 군사 협력 발표가 없어 정례로 본다.",
+      "region": "중국 베이징·북중 접경",
+      "lat": 40.2,
+      "lon": 124.4,
+      "summary": "김정은이 첫 중국 국빈방문(12/1~)을 마치고 특별열차로 귀국길에 오른 것으로 보이며 군사협정·무기 협력 언급은 없다.",
+      "meaning": "북중 고위급 외교 일정으로 군사 협력 확대 근거는 확인되지 않았다.",
       "sources": [
         {
           "name": "Korea Herald",
@@ -92,9 +88,12 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/2 시진핑과 차담, 당교 시찰 보도"
+        "Korea Herald 12/3: 김정은 특별열차 귀국길(소식통)",
+        "NK News 12/2: 시진핑과 다과 회담, 톈진 방문"
       ],
-      "speculation": []
+      "speculation": [
+        "북한의 대중 경사 관측은 전문가 분석"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -109,7 +108,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-03T01:10:05+00:00",
+  "checked_at": "2026-12-03T02:10:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,60 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 전방 병력 이동",
-      "North Korea troop movement DMZ"
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 잠수함 풍계리",
-      "North Korea missile launch nuclear December 2026"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment Russia"
+      "북한 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순",
-      "North Korea NLL DMZ MDL"
+      "지뢰 발견",
+      "DMZ 월경 경고사격",
+      "브런슨 MDL 북한 활동 철저조사 묵인안해"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit military",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade preparation"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea wartime alert civil defense"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "South Korea Japan US warning North Korea"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "북한 해킹 귀속"
     ]
   },
   "opened": [
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://www.armscontrol.org/node/15580",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260105/n-korea-says-it-tested-hypersonic-missiles-with-leader-kim-jong-un-attending"
+    "https://www.segye.com/newsView/20261204504332",
+    "https://www.segye.com/newsView/20261204507199",
+    "https://nknews.org"
   ],
-  "overall_summary": "신규 징후 없음: 김정은 방중(12/1~4) 종료 후 군사협정·무기협력 발표가 없고 접경 사건·정부 경고도 없다. 국내 수집기 후보 묶음(윤석열 무인기 2심, 캄보디아 대북제재 선박 압류 등)은 북한 군사 징후가 아니거나 정부 귀속 발표가 없어 배경으로 둔다.",
+  "overall_summary": "김정은 방중 종료(12/4)와 러시아 경제대표단 방문이 있었으나 군사협정·무기협력 발표는 없고, 핵추진잠수함 건조 평가도 기존 보도 범위다. 접경 신규 사건·열점 대조 대상은 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -62,12 +53,12 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 평가했다(직전 회차 판정 유지, 신규 확인 없음).",
+      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 마무리 단계라고 12/4 평가했다(NK News 헤드라인 확인).",
       "sources": [
         {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20260105/n-korea-says-it-tested-hypersonic-missiles-with-leader-kim-jong-un-attending"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://nknews.org"
         }
       ],
       "confidence": "낮음"
@@ -84,12 +75,12 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/1~4 국빈 방중을 마쳤으나 군사협정·무기협력 발표는 없다(외교 일정).",
+      "summary": "김정은이 12/1~4 국빈 방중을 마쳤고 경제대표단이 러시아를 방문했으나 군사협력·무기 거래 발표는 없다.",
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "url": "https://www.segye.com/newsView/20261204507199"
         }
       ],
       "confidence": "중간"
@@ -107,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T19:09:48+00:00",
+  "checked_at": "2026-12-04T19:11:28+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

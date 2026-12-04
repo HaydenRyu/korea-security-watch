@@ -2,100 +2,96 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement DMZ"
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 선체 건조 마무리 국방정보본부",
-      "North Korea nuclear Yongbyon Punggye-ri"
+      "북한 핵추진잠수함 영변 풍계리",
+      "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 탄약 수송 군수",
+      "North Korea munitions shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ NLL 귀순 합참 북한군 12월 4일",
-      "브런슨 북한 MDL 활동 조사 주한미군"
+      "북한 MDL 침범 경고사격 합참 12월",
+      "지뢰 발견",
+      "DMZ"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 12월",
-      "해킹 개인정보 유출 공격 사이버 12월 4일"
+      "GPS 교란 서해",
+      "해킹 개인정보 유출 사이버 공격 12월 4일"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 간첩 혐의 국가보안법 구속 12월"
+      "김정은 방러 OR 김정은 방중 후속 군사협력",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 발령 데프콘",
+      "North Korea missile launch December 2026"
     ],
     "hybrid_ops": [
-      "서해 구조물 주한미군 감축 간첩 혐의 국가보안법 구속 12월",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204504332",
-    "https://www.segye.com/newsView/20261130519376",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.segye.com/newsView/20261204507199",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 국빈 방중(12/1~4)이 끝났으나 군사협력·무기 이전 발표는 없고, 접경·핵·정부 경고에 새 징후는 확인되지 않았다. 국내 우체국·한전 등 연쇄 개인정보 유출은 귀속 미확인이다. 접경 열점 후보 0건.",
+  "overall_summary": "김정은 방중이 12/4 마무리됐으나 군사협정·무기 발표는 없고 접경·핵·정부 경고에 새 징후는 없다. 핵추진잠수함 선체 건조 마무리 평가는 배경으로 이어진다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "직전 회차의 핵추진잠수함 평가 보도는 이번 회차에 원문을 확인하지 못했고 새 핵 활동 징후가 없어 배경으로 내린다."
+      "status": "single",
+      "routine": true,
+      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 마무리 단계라고 12/4 평가했다(NK News 헤드라인 확인, 배경 지속).",
+      "sources": [
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/"
+        }
+      ],
+      "confidence": "중간"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "새 MDL 침범·지뢰 보도 없음; 11월 말 합참 자료의 MDL 침범 누적은 배경."
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 우체국(73만명)·한전·거래소 등 공공·금융·통신 연쇄 해킹 유출이 보도됐으나 배후는 경찰 수사 중이다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261130519376"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "해외 IP로 접근, 경찰 수사 의뢰"
-      ],
-      "speculation": []
+      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/1~4 국빈 방중했으나 군사협력 발표는 없다.",
-      "meaning": "외교 일정으로 군사적 전환 신호는 아니다.",
+      "summary": "김정은이 12/1~4 국빈 방중을 마치고 귀국했고 경제대표단이 러시아로 갔으나 군사협정·무기 거래 발표는 없다.",
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "url": "https://www.segye.com/newsView/20261204507199"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "시진핑과 베이징 회담"
-      ],
-      "speculation": []
+        "방중 후 경제대표단 러시아 방문, 군사협력 세부 없음"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -110,7 +106,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T21:10:04+00:00",
+  "checked_at": "2026-12-04T21:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

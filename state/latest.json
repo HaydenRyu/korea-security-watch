@@ -1,84 +1,65 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 핵 미사일 도발 합참 12월 4일"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 건조 국방정보본부"
+      "북한 핵추진잠수함 건조",
+      "North Korea nuclear submarine Seoul says"
     ],
     "logistics": [
-      "캄보디아 북한 선박 3척 압류 제재"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL 북한"
+      "지뢰 발견 DMZ",
+      "목함지뢰 해안 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters December 4 2026",
-      "김정은 방중 귀국"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 집결 (news_kr 수집 결과 대조)"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 (news_kr 수집 결과 대조)"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘 (news_kr 대조)"
+      "진돗개 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261204000025",
-    "https://www.segye.com/newsView/20261204504332",
     "https://www.segye.com/newsView/20261204508499",
-    "https://www.segye.com/newsView/20261204504536",
-    "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
+    "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says",
+    "https://www.newspim.com/news/view/20261204000025"
   ],
-  "overall_summary": "직전 회차와 같은 판단이다: 핵추진잠수함 건조 막바지 평가와 김정은 방중·귀국은 정례·외교 일정이며 새 충돌·군사협정 보도는 없다. 접경 새 열점 후보 대조 결과 별도 보도 없음.",
+  "overall_summary": "국방정보본부의 핵잠 건조 마무리 단계 평가(12/4)와 김정은 방중 귀환 외에 새 군사 징후는 없다. 접경 열점 후보 0건, 지난 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
-    "logistics": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none",
-      "summary": "캄보디아 북한 화물선 3척 압류는 연합뉴스 제목만 확인(원문 열람 불가·타국 정부 조치)이라 징후로 올리지 않는다."
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "북한 GPS 교란 신규 발표 없음; 국내 해킹은 귀속 미확인이라 징후로 올리지 않는다."
-    },
-    "border_clash": {
-      "status": "none",
-      "summary": "새 지뢰·월선·귀순 보도 없음; 브런슨 MDL 발언·유해발굴 결산은 배경이다."
-    },
     "nuclear": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양·영변",
-      "lat": 39.8,
-      "lon": 125.75,
+      "region": "북한",
       "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했다(원자로 탑재·전력화 시점 미확인).",
-      "meaning": "장기 개발 중인 전략무기의 진척 평가이며 실험·배치·사용 준비의 직접 근거는 없다.",
+      "meaning": "전략 잠수함 전력화가 진전됐으나 즉각적 사용 준비 근거는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -93,34 +74,54 @@
       ],
       "confidence": "중간",
       "facts": [
-        "외형 건조 마무리 단계 추정, 군의 첫 공식 언급"
+        "국방정보본부 「건조 마무리 단계 추정」"
       ],
       "speculation": [
-        "원자로 시험 임박설은 전문가 견해"
+        "러시아 기술지원 여부 추적 중"
       ]
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
       "region": "북·중",
-      "summary": "김정은이 12/1~4 국빈 방중을 마치고 4일 귀국했으며 군사협정·무기협력 발표는 없다(외교 일정).",
-      "meaning": "정상 외교 일정으로 군사 행동 징후가 아니다.",
+      "summary": "김정은이 12/1~4 국빈 방중을 마치고 4일 새벽 열차로 귀환했으며 군사협정·무기협력 발표는 없다(외교 일정).",
+      "meaning": "북중 밀착 외교 일정이며 군사적 징후는 아니다.",
       "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204504536"
-        },
         {
           "name": "뉴스핌",
           "tier": "B",
           "url": "https://www.newspim.com/news/view/20261204000025"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "북한 매체가 귀환 보도"
+      ],
+      "speculation": []
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-04T10:09:55+00:00",
+  "checked_at": "2026-12-04T11:09:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

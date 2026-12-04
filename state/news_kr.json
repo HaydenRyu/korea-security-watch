@@ -1,21 +1,20 @@
 {
- "fetched_at": "2026-12-03T22:52:35+00:00",
+ "fetched_at": "2026-12-04T00:09:30+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-03T22:52:35+00:00",
+ "last_ok_at": "2026-12-04T00:09:30+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 75,
-  "clusters": 64,
+  "hits": 72,
+  "clusters": 61,
   "by_group": {
    "summit": 51,
    "border": 3,
-   "drone_balloon": 4,
-   "influence": 1,
-   "fire": 4,
+   "drone_balloon": 3,
+   "fire": 3,
    "gps": 1
   }
  },
@@ -24,13 +23,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 77
+   "hits": 74
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 2
+   "hits": 1
   },
   "동아일보": {
    "feeds": 2,
@@ -62,7 +61,7 @@
   "summit": {
    "clusters": 51,
    "max_independent": 2,
-   "latest": "2026-12-03T21:48:33+00:00"
+   "latest": "2026-12-03T23:31:18+00:00"
   },
   "border": {
    "clusters": 3,
@@ -70,17 +69,12 @@
    "latest": "2026-12-03T21:00:00+00:00"
   },
   "drone_balloon": {
-   "clusters": 4,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-03T20:35:25+00:00"
   },
-  "influence": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-03T14:47:07+00:00"
-  },
   "fire": {
-   "clusters": 4,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-03T12:35:00+00:00"
   },
@@ -105,7 +99,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 9
+   "hits": 8
   },
   {
    "outlet": "연합뉴스",
@@ -129,7 +123,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -153,7 +147,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "동아일보",

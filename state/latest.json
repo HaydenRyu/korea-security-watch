@@ -1,53 +1,53 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "목함지뢰 해안"
+      "북한 합참 지뢰 발견 DMZ 귀순 12월 4일"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
-      "김정은 방중 귀국",
-      "서해 구조물 주한미군 감축"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "GPS 교란 북한 서북도서 서해 구조물 주한미군 감축"
     ],
     "electronic_cyber": [
-      "GPS 교란 서북도서",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 12월",
+      "GPS 교란 북한 서북도서 서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "troop_movement": [
-      "North Korea military troop movement December 2026"
-    ],
-    "nuclear": [
-      "북한 핵추진잠수함 영변",
-      "North Korea nuclear submarine Yongbyon"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "국가보안법 구속 간첩 혐의 12월",
+      "캄보디아 북한 화물선 3척 압류 제재"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 군수 탄약 수송 12월",
+      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
+    ],
+    "logistics": [
+      "북한 병력 이동 군수 탄약 수송 12월"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
+    ],
+    "parade_massing": [
+      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 열병식 진돗개 데프콘"
+    ],
+    "gov_warning": [
+      "북한 준전시 등화관제 열병식 진돗개 데프콘"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204504536",
-    "https://www.segye.com/newsView/20261204505475",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=905592",
+    "https://www.segye.com/newsView/20261204511137",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://news.mtn.co.kr/article/2026120117390674784",
     "https://www.segye.com/newsView/20261204508499",
-    "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
+    "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says",
+    "https://www.segye.com/newsView/20261204504536",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=905592"
   ],
-  "overall_summary": "김정은이 방중을 마치고 귀국했고 군사협정 발표는 없으며, 핵추진잠수함 건조 막바지 평가는 직전 회차와 같다. 접경 새 충돌·열점 후보는 없다.",
+  "overall_summary": "직전 회차와 같은 판단이다: 핵추진잠수함 건조 막바지 평가와 김정은 방중·귀국은 정례·외교 일정이며 새 충돌·군사협정 보도는 없다. 접경 새 열점·지뢰·귀순 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,10 +57,11 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "북한군 MDL 침범 보도는 배경이며 이번 24시간 새 충돌·지뢰 발견 보도는 없다(합참의장 후보자 인사청문 발언만)."
+      "summary": "이번 24시간 새 충돌·지뢰 발견·귀순 보도는 없다(평양 무인기 2심 선고는 국내 재판 결과로 배경)."
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "한화생명 해킹(11/30 인지·12/1 보도, 288명 유출)은 24시간 경과·귀속 없음으로 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -80,7 +81,7 @@
       "region": "평양·영변",
       "lat": 39.8,
       "lon": 125.75,
-      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했고(원자로 탑재·전력화 시점 미확인), NK Pro(이번 회차 미열람)는 영변 5MW 원자로 옆 신규 대형 시설 공사를 12/3 보도했다.",
+      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했고(원자로 탑재·전력화 시점 미확인), NK Pro 보도로는 영변 5MW 원자로 옆 신규 대형 시설 공사를 12/3 보도했다.",
       "meaning": "장기 개발 중인 전략무기의 진척 평가이며 실험·배치·사용 준비 단계의 직접 근거는 없다.",
       "sources": [
         {
@@ -122,6 +123,11 @@
           "name": "뉴스웍스",
           "tier": "B",
           "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905592"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "중간",
@@ -132,7 +138,7 @@
       "speculation": []
     }
   },
-  "checked_at": "2026-12-04T07:10:03+00:00",
+  "checked_at": "2026-12-04T08:09:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

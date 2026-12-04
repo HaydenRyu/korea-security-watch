@@ -51,11 +51,10 @@
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
-    "https://www.segye.com/newsView/20261204504332",
-    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "김정은 방중 종료와 핵잠 외형 건조 마무리 평가 외에 새 군사 징후는 없다. 접경 열점·지뢰·사격 신규 보도는 확인되지 않았다.",
+  "overall_summary": "북한 핵잠 외형 건조 마무리 평가와 김정은 방중 종료 외에 새 군사 징후는 없다. 접경 열점·지뢰·사격 신규 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,13 +62,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 평가했다(코리아타임스 1곳 확인, 직전 corroborated 에서 이번 회차 열람 출처 1곳으로 single).",
+      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 평가했다(코리아타임스·NK News 보도).",
       "meaning": "핵잠 전력화 진전이나 원자로 탑재·시점은 미확인이다.",
       "sources": [
         {
           "name": "Korea Times",
           "tier": "B",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org"
         }
       ],
       "confidence": "중간",
@@ -92,8 +96,8 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/1~4 국빈 방중을 마쳤고 같은 시기 경제대표단을 러시아에 보냈으나 군사협정·무기협력 발표는 없다.",
-      "meaning": "외교·경제 일정으로 군사적 즉각 위협은 아니다.",
+      "summary": "김정은이 12/1~4 국빈 방중을 마쳤고 경제대표단이 러시아를 방문했으나 군사협정·무기협력 발표는 없다.",
+      "meaning": "외교 일정이며 군사 협력 신규 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -103,7 +107,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "방중 중 군사협력 발표 없음"
+        "12/4 귀국, 경제대표단 방러"
       ],
       "speculation": []
     },
@@ -120,7 +124,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T17:10:07+00:00",
+  "checked_at": "2026-12-04T18:09:40+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

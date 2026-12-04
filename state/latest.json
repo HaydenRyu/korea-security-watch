@@ -1,133 +1,65 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "북한 핵추진잠수함 최종 단계 국방정보본부 유용원",
-      "North Korea starts large new construction project at Yongbyon nuclear complex"
-    ],
-    "logistics": [
-      "북한 군수 물자 수송 러시아",
-      "North Korea ammunition shipment Russia"
-    ],
     "border_clash": [
-      "북한 GPS 교란 지뢰 발견 귀순 NLL",
-      "북한 합참 발표 12월 4일"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 지뢰 발견 귀순 NLL",
-      "해킹 개인정보 유출 사이버 공격 12월 4일"
+      "북한 MDL 활동 브런슨 경고사격",
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
     ],
     "foreign_forces": [
-      "김정은 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축",
-      "North Korea Reuters December 4 2026"
+      "김정은 방러 방중 귀국 정부 대표단",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade preparation"
-    ],
-    "nk_internal": [
-      "북한 등화관제 준전시 노농적위군",
-      "North Korea martial mobilization"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 12월 4일",
-      "North Korea Reuters December 4 2026"
+    "electronic_cyber": [
+      "GPS 교란 서해 서북도서",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hacking"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    ],
+    "troop_movement": [
+      "North Korea Reuters military December 4 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "nuclear": [
+      "북한 핵추진잠수함 영변 핵시설",
+      "North Korea nuclear submarine Yongbyon"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 긴급 경고"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204505475",
+    "https://www.newspim.com/news/view/20261203001431",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=905592",
+    "https://www.etoday.co.kr/news/view/2653966",
     "https://www.segye.com/newsView/20261204508499",
-    "https://www.nknews.org/",
-    "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/",
     "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
   ],
-  "overall_summary": "국방정보본부가 북 핵추진잠수함 외형 건조가 마무리 단계라고 처음 공식 평가했고 영변 5MW 원자로 옆 신규 공사도 보도됐으나, 시험·발사·배치 등 새 군사 행동은 없다. 김정은 귀국 후 접경·전시 징후는 없고 접경 열점 후보는 0건이다.",
+  "overall_summary": "국방정보본부의 핵추진잠수함 건조 막바지 평가와 김정은 방중 귀국이 이어지나 시험·배치·군사협정 등 새 군사 행동은 없다. 접경 열점 후보는 없고 MDL 침범은 11/27 보도된 배경 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양·영변",
-      "lat": 39.8,
-      "lon": 125.75,
-      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했고(원자로 탑재·전력화 시점 미확인), NK Pro는 영변 5MW 원자로 옆 신규 대형 시설 공사를 12/3 보도했다.",
-      "meaning": "장기 개발 중인 전략무기의 진척 평가이며 실험·배치·사용 준비 단계의 직접 근거는 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204508499"
-        },
-        {
-          "name": "Reuters(Business Recorder)",
-          "tier": "B",
-          "url": "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
-        },
-        {
-          "name": "NK News Pro",
-          "tier": "C",
-          "url": "https://www.nknews.org/pro/north-korea-starts-large-new-construction-project-at-yongbyon-nuclear-complex/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "국방정보본부 답변을 유용원 의원이 12/4 공개: 외형 건조 마무리 단계 추정",
-        "영변 5MW 원자로 뒤 새 도로(11/9~15)와 12/1 촬영 약 150m 기초선 확인(NK Pro)"
-      ],
-      "speculation": [
-        "신종우 사무총장은 내년 중반 작전 배치 가능성 추정",
-        "영변 공사 목적은 핵물질 생산 확대로 추정(미확인)"
-      ]
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none",
-      "summary": "신규 접경 사건 없음 — 합참의장 후보자 인사 관련 MDL 침범 대응 언급은 배경."
+      "summary": "북한군 MDL 침범 40여회(10~11월)는 11/27 보도된 배경이며 이번 24시간 새 발견·충돌 보도는 없다."
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "북한 GPS 교란 신규 보도 없음. 인터넷우체국·KIND 등 국내 해킹은 귀속 발표가 없어 배경."
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "region": "중국 베이징·톈진",
-      "lat": 39.9,
-      "lon": 116.4,
-      "summary": "김정은이 4일 방중(12/1~4)을 마치고 귀국했고 정부 대표단이 러시아로 향했으며 군사협정·무기협력 발표는 없다(외교 일정).",
-      "meaning": "북중 정치·경제 밀착을 과시한 외교 일정이며 군사 협력 합의 근거는 아직 없다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204505475"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "김정은 12/4 평양 도착",
-        "추가 파병 임박 징후는 식별되지 않음(국방정보본부)"
-      ],
-      "speculation": []
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -140,9 +72,61 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평양·영변",
+      "lat": 39.8,
+      "lon": 125.75,
+      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했고(원자로 탑재·전력화 시점 미확인), NK Pro(이번 회차 미열람)는 영변 5MW 원자로 옆 신규 대형 시설 공사를 12/3 보도했다.",
+      "meaning": "장기 개발 중인 전략무기의 진척 평가이며 실험·배치·사용 준비 단계의 직접 근거는 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204508499"
+        },
+        {
+          "name": "Reuters(Business Recorder)",
+          "tier": "B",
+          "url": "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "국방정보본부 답변을 유용원 의원이 12/4 공개: 외형 건조 마무리 단계 추정",
+        "영변 5MW 원자로 뒤 새 도로(11/9~15)와 12/1 촬영 약 150m 기초선 확인(NK Pro)"
+      ],
+      "speculation": [
+        "신종우 사무총장은 내년 중반 작전 배치 가능성 추정",
+        "영변 공사 목적은 핵물질 생산 확대로 추정(미확인)"
+      ]
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "중국 베이징·톈진",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은이 4일 새벽 방중(12/1~4)을 마치고 귀국했고 정부 대표단이 러시아로 향했으며 군사협정·무기협력 발표는 없다(외교 일정).",
+      "meaning": "북중 정치·경제 밀착을 과시한 외교 일정이며 군사 협력 합의 근거는 아직 없다.",
+      "sources": [
+        {
+          "name": "뉴스웍스",
+          "tier": "B",
+          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905592"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "김정은 12/4 평양 도착",
+        "추가 파병 임박 징후는 식별되지 않음(국방정보본부)"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-04T05:10:11+00:00",
+  "checked_at": "2026-12-04T06:10:25+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

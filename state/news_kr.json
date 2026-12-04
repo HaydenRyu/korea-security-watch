@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-04T22:07:27+00:00",
+ "fetched_at": "2026-12-04T23:20:44+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-04T22:07:27+00:00",
+ "last_ok_at": "2026-12-04T23:20:44+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 76,
-  "clusters": 52,
+  "hits": 73,
+  "clusters": 50,
   "by_group": {
    "drone_balloon": 3,
    "fire": 3,
-   "summit": 38,
    "gps": 2,
+   "summit": 36,
    "alert": 2,
    "hybrid": 1,
    "border": 3,
@@ -26,7 +26,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 76
+   "hits": 77
   },
   "SBS": {
    "feeds": 3,
@@ -38,7 +38,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 10
+   "hits": 9
   },
   "국민일보": {
    "feeds": 2,
@@ -50,7 +50,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 4
+   "hits": 3
   },
   "국방일보": {
    "feeds": 1,
@@ -64,22 +64,22 @@
   "drone_balloon": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-04T22:07:27+00:00"
+   "latest": "2026-12-04T23:20:44+00:00"
   },
   "fire": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-04T22:07:27+00:00"
-  },
-  "summit": {
-   "clusters": 38,
-   "max_independent": 2,
-   "latest": "2026-12-04T21:54:17+00:00"
+   "latest": "2026-12-04T23:20:44+00:00"
   },
   "gps": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-04T20:58:59+00:00"
+   "latest": "2026-12-04T23:11:31+00:00"
+  },
+  "summit": {
+   "clusters": 36,
+   "max_independent": 2,
+   "latest": "2026-12-04T21:54:17+00:00"
   },
   "alert": {
    "clusters": 2,
@@ -141,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 4
   },
   {
    "outlet": "SBS",
@@ -181,7 +181,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 4
+   "hits": 3
   },
   {
    "outlet": "국민일보",
@@ -213,7 +213,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
    "ok": true,
    "count": 20,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "국방일보",

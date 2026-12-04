@@ -1,52 +1,66 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 4일 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea nuclear submarine Yongbyon",
-      "북한 핵잠수함"
+      "북한 핵추진잠수함",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 합참 발표 12월 4일",
-      "North Korea Reuters"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 발표 12월 4일 지뢰 발견 DMZ 귀순"
+      "지뢰 발견",
+      "DMZ NLL 귀순 합참",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격",
-      "해킹 개인정보 유출"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea hacking cyber"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 김정은 방러"
+      "김정은 방중",
+      "김정은 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 4일"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "North Korea Reuters"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 4일"
+      "진돗개 데프콘",
+      "합참 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204504332",
-    "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
+    "https://www.segye.com/newsView/20261204511137",
+    "https://www.kmib.co.kr/article/20261204500407",
     "https://www.segye.com/newsView/20261204508499",
+    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
     "https://www.newspim.com/news/view/20261204000233"
   ],
-  "overall_summary": "신규 도발·전쟁 징후는 없고 핵잠 외형 건조 마무리 평가와 김정은 방중 귀환이 직전 회차와 같은 정례 수준으로 이어진다. 캄보디아의 북한 연계 선박 압류 보도는 원문을 열지 못해 징후로 올리지 않았다.",
+  "overall_summary": "신규 접경 충돌·도발 징후는 없고, 핵잠 외형 건조 마무리 평가와 김정은 방중 귀환이 기존 배경으로 이어진다. 접경 열점 후보 대조는 새 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -81,12 +95,10 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "신규 접경 사건 확인 안 됨 — 12/4 국방부 DMZ 유해발굴 결과 발표만 있었다."
+      "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "귀속 발표된 신규 사이버·GPS 사건 확인 안 됨."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
@@ -120,7 +132,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T14:10:03+00:00",
+  "checked_at": "2026-12-04T15:10:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

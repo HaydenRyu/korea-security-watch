@@ -1,45 +1,40 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troop movement"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "북한 핵추진잠수함",
-      "North Korea nuclear Yongbyon"
+      "북한 핵추진잠수함 국방정보본부 건조 마무리",
+      "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
+      "북한 군수 수송 탄약",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
       "지뢰 발견",
-      "DMZ NLL 귀순 합참",
-      "North Korea DMZ NLL"
+      "북한 MDL 활동 브런슨 조사 합참",
+      "DMZ North Korea"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "North Korea hacking cyber"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 12월 4일"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "김정은 방러",
-      "Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit North Korea Reuters",
       "서해 구조물",
       "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 데프콘",
-      "합참 경고"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
@@ -48,17 +43,18 @@
     ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204504332",
+    "https://www.segye.com/newsView/20261204507199",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://www.segye.com/newsView/20261204508499",
     "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
     "https://www.newspim.com/news/view/20261204000233"
   ],
-  "overall_summary": "신규 접경 충돌·도발 징후는 없고, 핵잠 외형 건조 마무리 평가와 김정은 방중 귀환이 기존 배경으로 이어진다. 접경 열점 후보 대조는 새 보도 없음.",
+  "overall_summary": "김정은 방중 종료(12/4 귀국)와 국방정보본부의 핵잠 외형 건조 마무리 평가 외에 새 군사 징후는 없다. 접경 열점·지뢰·사격 관련 신규 보도도 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -109,11 +105,17 @@
           "name": "뉴스핌",
           "tier": "B",
           "url": "https://www.newspim.com/news/view/20261204000233"
+        },
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204507199"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "시진핑과 정상회담, 경제·국경 인프라 협력 확대 합의"
+        "조선중앙통신 보도: 4일 새벽 귀국, 시진핑과 경제·국경 인프라 협력 확대 합의, 군사 합의 언급 없음",
+        "방러 대표단은 경제 분야 고위급"
       ],
       "speculation": []
     },
@@ -130,7 +132,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T16:09:54+00:00",
+  "checked_at": "2026-12-04T16:12:03+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

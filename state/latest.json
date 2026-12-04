@@ -1,29 +1,27 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 MDL 활동 브런슨 경고사격",
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 귀국 정부 대표단",
       "Kim Jong Un China Russia visit",
+      "김정은 방중 귀국",
       "서해 구조물 주한미군 감축"
     ],
     "electronic_cyber": [
-      "GPS 교란 서해 서북도서",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란 서북도서",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "troop_movement": [
-      "North Korea Reuters military December 4 2026"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "North Korea military troop movement December 2026"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 영변 핵시설",
+      "북한 핵추진잠수함 영변",
       "North Korea nuclear submarine Yongbyon"
     ],
     "logistics": [
@@ -33,20 +31,23 @@
       "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 긴급 경고"
+      "진돗개 발령 데프콘 상향"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261203001431",
+    "https://www.segye.com/newsView/20261204504536",
+    "https://www.segye.com/newsView/20261204505475",
     "https://www.newsworks.co.kr/news/articleView.html?idxno=905592",
-    "https://www.etoday.co.kr/news/view/2653966",
     "https://www.segye.com/newsView/20261204508499",
     "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says"
   ],
-  "overall_summary": "국방정보본부의 핵추진잠수함 건조 막바지 평가와 김정은 방중 귀국이 이어지나 시험·배치·군사협정 등 새 군사 행동은 없다. 접경 열점 후보는 없고 MDL 침범은 11/27 보도된 배경 수준이다.",
+  "overall_summary": "김정은이 방중을 마치고 귀국했고 군사협정 발표는 없으며, 핵추진잠수함 건조 막바지 평가는 직전 회차와 같다. 접경 새 충돌·열점 후보는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -56,7 +57,7 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "북한군 MDL 침범 40여회(10~11월)는 11/27 보도된 배경이며 이번 24시간 새 발견·충돌 보도는 없다."
+      "summary": "북한군 MDL 침범 보도는 배경이며 이번 24시간 새 충돌·지뢰 발견 보도는 없다(합참의장 후보자 인사청문 발언만)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -104,7 +105,7 @@
       ]
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "중국 베이징·톈진",
       "lat": 39.9,
@@ -112,6 +113,11 @@
       "summary": "김정은이 4일 새벽 방중(12/1~4)을 마치고 귀국했고 정부 대표단이 러시아로 향했으며 군사협정·무기협력 발표는 없다(외교 일정).",
       "meaning": "북중 정치·경제 밀착을 과시한 외교 일정이며 군사 협력 합의 근거는 아직 없다.",
       "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204504536"
+        },
         {
           "name": "뉴스웍스",
           "tier": "B",
@@ -126,7 +132,7 @@
       "speculation": []
     }
   },
-  "checked_at": "2026-12-04T06:10:25+00:00",
+  "checked_at": "2026-12-04T07:10:03+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

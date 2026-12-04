@@ -5,24 +5,22 @@
       "North Korea troop Reuters"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리",
       "North Korea nuclear site"
     ],
     "logistics": [
       "북한 군수 수송"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 강화",
-      "DMZ NLL 귀순"
+      "목함지뢰 발견 DMZ 귀순",
+      "강화 해안 지뢰 발견 12월 해병대 폭파"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중"
     ],
     "parade_massing": [
       "북한 열병식"
@@ -45,9 +43,11 @@
   "opened": [
     "https://www.segye.com/newsView/20261203517397",
     "https://www.segye.com/newsView/20261203520462",
-    "https://www.nknews.org/category/news/"
+    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
+    "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/",
+    "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
   ],
-  "overall_summary": "김정은이 국빈 방중을 마치고 4일 새벽 귀국했으며 군사협정·무기 협력 발표는 없다. 발사·접경 충돌 등 신규 군사 징후는 확인하지 못했다.",
+  "overall_summary": "김정은이 4일 방중을 마치고 귀국했으며 군사협정·무기 협력 발표는 없다. 발사·접경 충돌 등 신규 군사 징후는 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,7 +59,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/2 말도 표류 지뢰 발견은 24시간 경과·유실 추정 정례 사안으로 배경 처리."
     },
     "electronic_cyber": {
       "status": "none"
@@ -68,8 +69,8 @@
       "status": "corroborated",
       "routine": true,
       "region": "베이징·톈진",
-      "summary": "김정은이 첫 국빈 방중을 마치고 4일 새벽 귀국하며 합의문·군사협정·무기 협력 발표는 없다(외교 일정).",
-      "meaning": "북중 정상 외교로 군사 협력 발표는 없어 정례 외교 일정으로 본다.",
+      "summary": "김정은이 4일 방중을 마치고 4일 아침 열차로 귀국했고 군사협정·무기 협력 발표는 없다(외교 일정); 김덕훈 제1부총리는 12/2 러시아로 출발했으나 일정 미공개.",
+      "meaning": "정상 외교로 군사 협력 발표가 없어 정례 외교 일정이다.",
       "sources": [
         {
           "name": "세계일보",
@@ -79,15 +80,10 @@
         {
           "name": "NK News",
           "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "url": "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
         }
       ],
-      "confidence": "높음",
-      "facts": [
-        "청와대, 중국의 비핵화 침묵에 우려 표명",
-        "김정은 12/3 톈진 출발(노동신문 12/4)"
-      ],
-      "speculation": []
+      "confidence": "높음"
     },
     "parade_massing": {
       "status": "none"
@@ -102,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T00:10:20+00:00",
+  "checked_at": "2026-12-04T01:09:43+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

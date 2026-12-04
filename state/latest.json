@@ -1,78 +1,57 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순 12월 4일"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "GPS 교란 북한 서북도서 서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월",
-      "GPS 교란 북한 서북도서 서해 구조물 주한미군 감축"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 12월",
-      "캄보디아 북한 화물선 3척 압류 제재"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
-    ],
     "troop_movement": [
-      "북한 병력 이동 군수 탄약 수송 12월",
-      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
-    ],
-    "logistics": [
-      "북한 병력 이동 군수 탄약 수송 12월"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
+      "북한 핵추진잠수함 영변",
+      "North Korea nuclear submarine Yongbyon"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 북한 MDL 월선"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 북한 속보",
+      "Kim Jong Un China Russia visit North Korea",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea nuclear Yongbyon Punggye-ri troop movement parade December 2026"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 열병식 진돗개 데프콘"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 열병식 진돗개 데프콘"
+      "합참 진돗개 데프콘 경고"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204511137",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://news.mtn.co.kr/article/2026120117390674784",
+    "https://www.newspim.com/news/view/20261204000025",
+    "https://www.segye.com/newsView/20261204504332",
+    "https://biz.heraldcorp.com/article/10958682",
+    "https://www.fnnews.com/news/202611271705095787",
     "https://www.segye.com/newsView/20261204508499",
     "https://www.brecorder.com/news/40452069/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says",
-    "https://www.segye.com/newsView/20261204504536",
-    "https://www.newsworks.co.kr/news/articleView.html?idxno=905592"
+    "https://www.segye.com/newsView/20261204504536"
   ],
-  "overall_summary": "직전 회차와 같은 판단이다: 핵추진잠수함 건조 막바지 평가와 김정은 방중·귀국은 정례·외교 일정이며 새 충돌·군사협정 보도는 없다. 접경 새 열점·지뢰·귀순 보도 없음.",
+  "overall_summary": "직전 회차와 같은 판단이다: 핵추진잠수함 건조 막바지 평가와 김정은 방중(12/1~4)·귀국은 정례·외교 일정이며 새 충돌·군사협정 보도는 없다. 접경 새 열점·지뢰·귀순 보도 없음(MDL 월선 누적 보도는 배경), 국내 해킹(우체국 등)은 귀속 미확인이라 등급 근거 아님.",
   "items": {
     "troop_movement": {
-      "status": "none"
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none",
-      "summary": "이번 24시간 새 충돌·지뢰 발견·귀순 보도는 없다(평양 무인기 2심 선고는 국내 재판 결과로 배경)."
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "한화생명 해킹(11/30 인지·12/1 보도, 288명 유출)은 24시간 경과·귀속 없음으로 배경이다."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -97,13 +76,22 @@
       ],
       "confidence": "중간",
       "facts": [
-        "국방정보본부 답변을 유용원 의원이 12/4 공개: 외형 건조 마무리 단계 추정",
-        "영변 5MW 원자로 뒤 새 도로(11/9~15)와 12/1 촬영 약 150m 기초선 확인(NK Pro)"
+        "국방정보본부 답변을 유용원 의원이 12/4 공개: 외형 건조 마무리 단계 추정"
       ],
       "speculation": [
-        "신종우 사무총장은 내년 중반 작전 배치 가능성 추정",
         "영변 공사 목적은 핵물질 생산 확대로 추정(미확인)"
       ]
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "새 지뢰·월선·귀순 보도 없음; 8~11월 MDL 월선 누적 보도(파이낸셜뉴스 11/27)는 배경이다."
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "북한 GPS 교란 신규 발표 없음; 국내 해킹(인터넷우체국 73만 명 유출 등)은 귀속 미확인이며 이번 회차 원문 미확인이라 징후로 올리지 않는다."
     },
     "foreign_forces": {
       "status": "corroborated",
@@ -120,25 +108,36 @@
           "url": "https://www.segye.com/newsView/20261204504536"
         },
         {
-          "name": "뉴스웍스",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=905592"
+          "url": "https://www.newspim.com/news/view/20261204000025"
         },
         {
-          "name": "Al Jazeera",
+          "name": "헤럴드경제",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "url": "https://biz.heraldcorp.com/article/10958682"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은 12/4 평양 도착",
-        "추가 파병 임박 징후는 식별되지 않음(국방정보본부)"
+        "북한 매체: 김정은 12/4 새벽 전용열차로 귀국"
       ],
       "speculation": []
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-04T08:09:59+00:00",
+  "checked_at": "2026-12-04T09:09:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

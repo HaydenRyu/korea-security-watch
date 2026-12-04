@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-04T11:09:44+00:00",
+  "computed_at": "2026-12-04T12:10:16+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 30,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-04T05:39:25+00:00",
-    "latest_updated_at": "2026-12-04T11:09:44+00:00"
+    "linkage_judged_at": "2026-12-04T11:40:15+00:00",
+    "latest_updated_at": "2026-12-04T12:10:16+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 대륙위원회가 중국의 타이둥 농산물 수입 확대 조치의 정치적 의도를 문제 삼았다.",
+      "summary": "대만 국방부는 4일 중국 군용기 19대 중 15대가 중간선을 넘어 공선과 함께 '연합전비경순'을 했다고 밝혔다.",
       "sources": [
         {
-          "name": "Focus Taiwan",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612030018",
-          "published_at": "2026-12-03T08:56:10+00:00"
+          "url": "https://www.cna.com.tw/news/aipl/202612040245.aspx",
+          "published_at": "2026-12-04T18:21:42+08:00"
         }
       ],
-      "judged_at": "2026-12-04T05:39:25+00:00"
+      "judged_at": "2026-12-04T11:40:15+00:00"
     },
     {
       "key": "ukraine",
@@ -50,7 +50,7 @@
           "published_at": "2026-12-03T22:21:29+00:00"
         }
       ],
-      "judged_at": "2026-12-04T05:39:25+00:00"
+      "judged_at": "2026-12-04T11:40:15+00:00"
     },
     {
       "key": "scs_ecs",
@@ -58,16 +58,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국이 중·필리핀 남중국해 긴장 속에 스카버러 암초 생태 조사 보고서를 공개했다.",
+      "summary": "중·필리핀 남중국해 긴장 속에 중국이 스카버러 암초 생태 조사 보고서를 공개했다고 CNA가 전했다.",
       "sources": [
         {
           "name": "CNA",
           "tier": "B",
           "url": "https://www.cna.com.tw/news/acn/202612030291.aspx",
-          "published_at": "2026-12-03T12:00:47+00:00"
+          "published_at": "2026-12-03T20:00:47+08:00"
         }
       ],
-      "judged_at": "2026-12-04T05:39:25+00:00"
+      "judged_at": "2026-12-04T11:40:15+00:00"
     },
     {
       "key": "mideast",
@@ -86,7 +86,7 @@
           "published_at": "2026-12-03T19:10:57+00:00"
         }
       ],
-      "judged_at": "2026-12-04T05:39:25+00:00"
+      "judged_at": "2026-12-04T11:40:15+00:00"
     },
     {
       "key": "us_posture",
@@ -102,10 +102,10 @@
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261204504249",
-          "published_at": "2026-12-04T04:58:57+00:00"
+          "published_at": "2026-12-04T13:58:00+09:00"
         }
       ],
-      "judged_at": "2026-12-04T05:39:25+00:00"
+      "judged_at": "2026-12-04T11:40:15+00:00"
     }
   ],
   "channels": [
@@ -138,6 +138,6 @@
   "last_good": {
     "ews": 30,
     "band": "관찰",
-    "computed_at": "2026-12-04T11:09:44+00:00"
+    "computed_at": "2026-12-04T12:10:16+00:00"
   }
 }

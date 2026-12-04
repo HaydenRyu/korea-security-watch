@@ -1,30 +1,30 @@
 {
   "coverage": {
     "border_clash": [
-      "브런슨 북한 MDL 활동 조사"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
-      "North Korea Reuters December 4"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방중"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격",
+      "GPS 교란"
+    ],
+    "nuclear": [
+      "북한 핵추진잠수함 건조 마무리 국방정보본부"
     ],
     "troop_movement": [
       "북한 병력 이동 전방 증강"
     ],
-    "nuclear": [
-      "North Korea nuclear test Punggye-ri Yongbyon"
-    ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 군수 탄약 수송"
     ],
     "parade_massing": [
-      "북한 열병식 준비 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피 훈련"
+      "북한 전시태세 등화관제"
     ],
     "gov_warning": [
       "진돗개 발령 데프콘 상향"
@@ -34,14 +34,18 @@
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261204507199",
     "https://www.segye.com/newsView/20261204504332",
-    "https://www.segye.com/newsView/20261204513447",
-    "https://www.nknews.org/category/news/"
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
   ],
-  "overall_summary": "김정은 방중이 12/4 마무리됐고 접경·핵·정부 경고에 새 징후는 없다. 핵추진잠수함 건조 마무리 평가는 배경으로 이어진다.",
+  "overall_summary": "김정은 방중 종료 후 신규 군사 징후는 없고 접경·사이버 신규 사건도 확인되지 않았다. 직전 회차와 같은 낮은 경계 수준이다. 접경 열점 대조는 생략했다.",
   "items": {
     "troop_movement": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "none",
+      "summary": "원문 재확인 결과 이번 회차에 열어 본 출처에서 핵잠 건조 마무리 평가 보도를 확인하지 못했다(직전 회차 NK News 헤드라인만 근거였고 검색에서도 공식 평가 미확인)."
     },
     "logistics": {
       "status": "none"
@@ -51,6 +55,33 @@
     },
     "electronic_cyber": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "중국·러시아",
+      "summary": "김정은이 12/4 방중을 마쳤고 김덕훈 대표단이 2일 방러했으나 경제 협력 중심이며 군사협정·무기 이전 발표는 없다.",
+      "meaning": "북중·북러 고위급 외교 일정으로 군사협력 신규 확인은 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204507199"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "김정은 12/1~4 국빈 방중",
+        "북 대표단 12/2 방러, 군사 발표 없음"
+      ],
+      "speculation": [
+        "방러단에 파병 중간결산 성격 있다는 분석(추정)"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -63,48 +94,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 마무리 단계라고 12/4 평가했다(NK News 헤드라인 확인, 배경 지속).",
-      "meaning": "전략무기 개발 진전이나 즉각 사용 준비 징후는 아니다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "NK News 12/4자 헤드라인: 선체 건조 최종 단계"
-      ],
-      "speculation": [
-        "러시아 지원 가능성 추적 중"
-      ]
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "summary": "김정은이 12/4 4일간의 방중을 마치고 귀국했고 김덕훈이 모스크바로 출발했으나 군사협정·무기 이전 발표는 없다.",
-      "meaning": "외교 일정 성격이며 새 군사협력 확인은 없다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "김정은 귀국",
-        "김덕훈 12/3 모스크바행"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-04T22:09:14+00:00",
+  "checked_at": "2026-12-04T23:09:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,10 +1,25 @@
 {
- "at": "2026-12-04T01:19:54+00:00",
- "south": 61,
- "area": 84,
- "baseline": 85.0,
- "ratio": 0.72,
- "samples": 4,
- "mil": [],
+ "at": "2026-12-04T02:34:27+00:00",
+ "south": 100,
+ "area": 114,
+ "baseline": 84.5,
+ "ratio": 1.18,
+ "samples": 6,
+ "mil": [
+  {
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 37.57,
+   "lon": 127.46
+  },
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "CNV7506",
+   "lat": 32.52,
+   "lon": 131.23
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

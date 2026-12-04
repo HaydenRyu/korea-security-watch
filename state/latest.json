@@ -1,57 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops buildup border"
+      "news_kr 수집기 묶음 확인"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "news_kr 수집기 묶음 확인"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "news_kr 수집기 묶음 확인"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "북한 MDL 활동 브런슨 군사정전위 12월",
-      "North Korea DMZ NLL"
+      "북한 미사일 발사 합참 12월 4일",
+      "브런슨 북한 MDL 활동 개별사건 철저조사",
+      "NK News 최신(목함지뢰 강화 말도)"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격",
-      "North Korea GPS jamming hack"
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 김정은 방러",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "North Korea Kim Jong Un returns China Reuters",
+      "NK News 김정은 귀국",
+      "세계일보 김정은 방중 이후"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "news_kr 수집기 묶음 확인"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "news_kr 수집기 묶음 확인"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참",
-      "North Korea warning US Japan evacuation"
+      "북한 미사일 발사 합참 12월 4일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "캄보디아 북한 선박 3척 압류 대북제재",
-      "North Korea attributed FBI"
+      "간첩 혐의 국가보안법 구속",
+      "캄보디아 북한 화물 선박 3척 압류 제재 위반"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261203184100504",
-    "https://www.yna.co.kr/view/AKR20261204031700009",
-    "https://www.yna.co.kr/view/AKR20261204042251504",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.segye.com/newsView/20261203517397",
+    "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/",
+    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
+    "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
   ],
-  "overall_summary": "김정은 방중 종료 이후 군사협정·무기 협력 발표나 접경 충돌 등 신규 군사 징후는 확인되지 않았다. 캄보디아의 대북제재 위반 선박 압류 공개와 합참의장 후보자의 북중러 협력 우려 발언은 배경·정례 수준이다.",
+  "overall_summary": "김정은이 4일 새벽 방중을 마치고 귀국했으며 군사협정·무기 협력 발표는 없다. 발사·접경 충돌 등 신규 군사 징후는 확인하지 못했고 접경 열점 후보는 대조하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,33 +58,33 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "브런슨 유엔사령관이 북한군 MDL 일대 활동을 개별 조사하겠다고 밝혔으나 새 충돌·침범 사건은 아니며 배경으로만 둔다."
+      "summary": "12/2 강화 말도 표류 지뢰는 첫 보도 24시간 경과(배경), 신규 충돌 없음."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "중국 베이징·톈진",
-      "summary": "김정은의 첫 국빈 방중(12/1~3)은 외교 일정이며 군사협정·무기 협력 발표는 없고, 합참의장 후보자는 북중러 안보협력을 심각하게 주시한다고 밝혔다.",
-      "meaning": "북중 고위급 교류는 정치·경제 중심이며 군사협력 확대 여부는 추가 확인 대상이다.",
+      "region": "북중",
+      "summary": "김정은이 4일 새벽 4일간의 국빈 방중을 마치고 열차로 귀국했으며 군사협정·무기 협력 발표는 없다(외교 일정).",
+      "meaning": "북중 밀착이나 군사 협력 신규 발표는 없는 외교 일정이다.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
         },
         {
-          "name": "연합뉴스",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261204042251504"
+          "url": "https://www.segye.com/newsView/20261203517397"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "시진핑이 김정은을 국빈으로 맞아 정상회담을 가졌다",
-        "합참의장 후보자가 북중러 안보협력 강화를 심각하게 보고 있다고 밝혔다"
+        "KCNA: 4일 새벽 귀국",
+        "방중 중 합의문·군사 협정 보도 없음"
       ],
       "speculation": []
     },
@@ -105,28 +99,10 @@
     },
     "hybrid_ops": {
       "status": "none",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "캄보디아",
-      "summary": "귀속 미확정 — 캄보디아가 유엔 대북제재 위반 북한 화물 운반 선박 3척을 압류한 사실이 12/2 미 연방관보로 공개됐으나 선박·날짜·화물 정보는 비공개다.",
-      "meaning": "제재 집행 사례로 배경 성격이며 군사 징후와 직접 연결되지 않는다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261204031700009"
-        }
-      ],
-      "confidence": "중간",
-      "category": "제재 위반",
-      "facts": [
-        "미 연방관보를 통해 캄보디아의 선박 3척 압류가 공개됐다"
-      ],
-      "speculation": [],
-      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
+      "summary": "캄보디아 선박 3척 압류는 미 연방공보 문서(11/20 대통령 결정 첨부) 내용으로 신규 귀속 발표가 아니라 배경."
     }
   },
-  "checked_at": "2026-12-04T02:09:58+00:00",
+  "checked_at": "2026-12-04T02:10:26+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

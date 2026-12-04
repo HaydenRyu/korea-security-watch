@@ -1,61 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops deployment border"
+      "북한 병력 이동 전시 준비",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵실험 영변 동향",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 동향 38 North",
+      "North Korea nuclear Yongbyon Punggye-ri"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 물자 비축 수송",
+      "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 합참",
-      "목함지뢰 해안",
-      "NLL 귀순",
-      "North Korea DMZ MDL"
+      "목함지뢰 발견 해안 귀순 NLL 합참",
+      "브런슨 MDL 북한 활동 DMZ 12월"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출",
-      "North Korea hackers"
+      "북한 GPS 교란 합참 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격 12월 4일"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "Kim Jong Un China Russia visit December 2026",
+      "서해 구조물 주한미군 감축 12월"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade"
+      "북한 열병식 집결 12월",
+      "North Korea parade preparation"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 등화관제 준전시 노농적위군",
+      "North Korea martial mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령",
-      "North Korea Reuters missile launch December 2026"
+      "합참 진돗개 데프콘 발령",
+      "North Korea missile launch Japan Ministry of Defense December 4 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
+      "캄보디아 북한 선박 3척 압류 제재"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204504536",
-    "https://www.segye.com/newsView/20261204505475",
-    "https://news.mtn.co.kr/article/2026112417215528920",
-    "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/"
+    "https://www.newspim.com/news/view/20261203001431",
+    "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/"
   ],
-  "overall_summary": "김정은이 4일 새벽 국빈 방중을 마치고 귀국했으나 군사협정·무기협력 발표는 없고, 새로 확인된 군사 도발·전시 징후는 없다. 접경 열점 후보는 별도 보도 대조 대상이 없었다.",
+  "overall_summary": "김정은이 방중을 마치고 귀국했으나 군사협정·무기협력 발표는 없고 새 군사 도발·전시 징후도 없다. 접경 열점 후보는 보도 대조 대상이 없어 징후로 올리지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,30 +62,41 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "신규 접경 사건 없음 — 브런슨 유엔사령관의 MDL·9월 지뢰 폭발 관련 12/2 간담회 발언은 후속 입장 표명이라 배경."
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "북한 GPS 교란 신규 보도 없음. 국내 해킹 사고(골프존카운티 등)는 귀속·대규모 마비 근거 없어 배경."
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "북중",
-      "summary": "김정은이 4일 새벽 4일간의 국빈 방중을 마치고 열차로 귀국했으며 군사협정·무기 협력 발표는 없다(외교 일정).",
-      "meaning": "북중 밀착 과시이나 군사 합의 없는 정상 외교 일정이다.",
+      "region": "중국 베이징·톈진",
+      "lat": 39.9,
+      "lon": 116.4,
+      "summary": "김정은이 4일 새벽 첫 국빈 방중(12/1~3)을 마치고 귀국했고, 김덕훈 제1부수상 정부 대표단이 같은 시기 러시아로 출발했으며 군사협정·무기협력 발표는 없다(외교 일정).",
+      "meaning": "북중 정치·경제 밀착을 과시한 외교 일정이며 군사 협력 합의 근거는 아직 없다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261204504536"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/4 새벽 귀국, 특별열차(노동신문)",
-        "정치·경제 협력 강화 합의"
+        "김정은 12/1 시진핑과 정상회담, 12/4 귀국",
+        "정부 대표단 러시아 출발, 목적 미공개"
       ],
-      "speculation": []
+      "speculation": [
+        "러시아와의 균형 외교 시도 가능성"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -102,10 +108,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "캄보디아 대북제재 위반 선박 3척 압류는 미 연방관보 인용 보도로 지정 기관 귀속 발표 아님 — 배경."
     }
   },
-  "checked_at": "2026-12-04T03:09:53+00:00",
+  "checked_at": "2026-12-04T04:09:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

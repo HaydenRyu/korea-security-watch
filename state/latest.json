@@ -1,51 +1,61 @@
 {
   "coverage": {
     "troop_movement": [
-      "news_kr 수집기 묶음 확인"
+      "북한 병력 이동 전방 증강",
+      "North Korea troops deployment border"
     ],
     "nuclear": [
-      "news_kr 수집기 묶음 확인"
+      "북한 핵실험 영변 동향",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "news_kr 수집기 묶음 확인"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 미사일 발사 합참 12월 4일",
-      "브런슨 북한 MDL 활동 개별사건 철저조사",
-      "NK News 최신(목함지뢰 강화 말도)"
+      "북한 지뢰 발견 DMZ 합참",
+      "목함지뢰 해안",
+      "NLL 귀순",
+      "North Korea DMZ MDL"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출",
+      "North Korea hackers"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un returns China Reuters",
-      "NK News 김정은 귀국",
-      "세계일보 김정은 방중 이후"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "news_kr 수집기 묶음 확인"
+      "북한 열병식 준비",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "news_kr 수집기 묶음 확인"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참 12월 4일"
+      "진돗개 발령",
+      "North Korea Reuters missile launch December 2026"
     ],
     "hybrid_ops": [
-      "간첩 혐의 국가보안법 구속",
-      "캄보디아 북한 화물 선박 3척 압류 제재 위반"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261203517397",
-    "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/",
-    "https://www.nknews.org/2026/12/north-korean-mine-found-washed-ashore-on-south-korean-border-island/",
-    "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
+    "https://www.segye.com/newsView/20261204504536",
+    "https://www.segye.com/newsView/20261204505475",
+    "https://news.mtn.co.kr/article/2026112417215528920",
+    "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/"
   ],
-  "overall_summary": "김정은이 4일 새벽 방중을 마치고 귀국했으며 군사협정·무기 협력 발표는 없다. 발사·접경 충돌 등 신규 군사 징후는 확인하지 못했고 접경 열점 후보는 대조하지 않았다.",
+  "overall_summary": "김정은이 4일 새벽 국빈 방중을 마치고 귀국했으나 군사협정·무기협력 발표는 없고, 새로 확인된 군사 도발·전시 징후는 없다. 접경 열점 후보는 별도 보도 대조 대상이 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,34 +67,28 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "12/2 강화 말도 표류 지뢰는 첫 보도 24시간 경과(배경), 신규 충돌 없음."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
       "region": "북중",
       "summary": "김정은이 4일 새벽 4일간의 국빈 방중을 마치고 열차로 귀국했으며 군사협정·무기 협력 발표는 없다(외교 일정).",
-      "meaning": "북중 밀착이나 군사 협력 신규 발표는 없는 외교 일정이다.",
+      "meaning": "북중 밀착 과시이나 군사 합의 없는 정상 외교 일정이다.",
       "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/"
-        },
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261203517397"
+          "url": "https://www.segye.com/newsView/20261204504536"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "KCNA: 4일 새벽 귀국",
-        "방중 중 합의문·군사 협정 보도 없음"
+        "12/4 새벽 귀국, 특별열차(노동신문)",
+        "정치·경제 협력 강화 합의"
       ],
       "speculation": []
     },
@@ -98,11 +102,10 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "캄보디아 선박 3척 압류는 미 연방공보 문서(11/20 대통령 결정 첨부) 내용으로 신규 귀속 발표가 아니라 배경."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-04T02:10:26+00:00",
+  "checked_at": "2026-12-04T03:09:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

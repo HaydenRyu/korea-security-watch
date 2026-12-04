@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-04T02:34:52+00:00",
+ "fetched_at": "2026-12-04T03:55:27+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-04T02:34:52+00:00",
+ "last_ok_at": "2026-12-04T03:55:27+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
@@ -11,12 +11,12 @@
   "hits": 70,
   "clusters": 57,
   "by_group": {
-   "summit": 45,
+   "fire": 2,
+   "summit": 44,
    "border": 4,
    "alert": 2,
    "sanction": 1,
    "drone_balloon": 3,
-   "fire": 1,
    "gps": 1
   }
  },
@@ -25,7 +25,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 71
+   "hits": 75
   },
   "SBS": {
    "feeds": 3,
@@ -37,7 +37,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 5
+   "hits": 3
   },
   "국민일보": {
    "feeds": 2,
@@ -60,10 +60,15 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "fire": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-04T02:51:10+00:00"
+  },
   "summit": {
-   "clusters": 45,
+   "clusters": 44,
    "max_independent": 2,
-   "latest": "2026-12-04T02:28:44+00:00"
+   "latest": "2026-12-04T02:40:07+00:00"
   },
   "border": {
    "clusters": 4,
@@ -84,11 +89,6 @@
    "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-03T20:35:25+00:00"
-  },
-  "fire": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-03T11:58:31+00:00"
   },
   "gps": {
    "clusters": 1,
@@ -111,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 6
+   "hits": 7
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 5
   },
   {
    "outlet": "SBS",
@@ -167,7 +167,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "동아일보",
@@ -175,7 +175,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "국민일보",

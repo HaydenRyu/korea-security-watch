@@ -1,88 +1,83 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
+      "북한 전방 병력 이동",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 국방정보본부 건조 마무리",
+      "북한 핵 풍계리 영변",
       "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
+      "북한 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "북한 MDL 활동 브런슨 조사 합참",
-      "DMZ North Korea"
+      "지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 12월 4일"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea hacking Reuters"
     ],
     "foreign_forces": [
+      "김정은 방러 서해 구조물 주한미군 감축",
       "김정은 방중",
-      "Kim Jong Un China Russia visit North Korea Reuters",
-      "서해 구조물",
-      "주한미군 감축"
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea blackout drill"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 발령 데프콘",
+      "North Korea warning US Japan"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
       "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안",
+      "통신선 복원",
       "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204504332",
     "https://www.segye.com/newsView/20261204507199",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://www.segye.com/newsView/20261204508499",
-    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
-    "https://www.newspim.com/news/view/20261204000233"
+    "https://www.segye.com/newsView/20261204504332",
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "김정은 방중 종료(12/4 귀국)와 국방정보본부의 핵잠 외형 건조 마무리 평가 외에 새 군사 징후는 없다. 접경 열점·지뢰·사격 관련 신규 보도도 확인되지 않았다.",
+  "overall_summary": "김정은 방중 종료와 핵잠 외형 건조 마무리 평가 외에 새 군사 징후는 없다. 접경 열점·지뢰·사격 신규 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
-      "region": "남포",
-      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 처음 공식 평가했다(원자로 탑재·전력화 시점 미확인).",
-      "meaning": "핵잠 전력화 진전이나 즉각적 사용 준비 징후는 아니다.",
+      "summary": "국방정보본부가 북한 핵추진잠수함 외형 건조가 마무리 단계라고 12/4 평가했다(코리아타임스 1곳 확인, 직전 corroborated 에서 이번 회차 열람 출처 1곳으로 single).",
+      "meaning": "핵잠 전력화 진전이나 원자로 탑재·시점은 미확인이다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "Korea Times",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204508499"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "국방정보본부 12/4 국회 제출 자료: 외형 건조 마무리 단계 추정"
+        "국방정보본부 평가: 외형 건조 마무리 단계"
       ],
       "speculation": [
-        "러시아 기술 지원 가능성"
+        "러시아 지원 가능성"
       ]
     },
     "logistics": {
@@ -97,15 +92,9 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "베이징",
-      "summary": "김정은이 12/1~4 국빈 방중을 마치고 4일 새벽 귀환했으며 군사협정·무기협력 발표는 없다(외교·경제 일정).",
-      "meaning": "북중 밀착 외교 일정으로 군사 행동 징후는 아니다.",
+      "summary": "김정은이 12/1~4 국빈 방중을 마쳤고 같은 시기 경제대표단을 러시아에 보냈으나 군사협정·무기협력 발표는 없다.",
+      "meaning": "외교·경제 일정으로 군사적 즉각 위협은 아니다.",
       "sources": [
-        {
-          "name": "뉴스핌",
-          "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261204000233"
-        },
         {
           "name": "세계일보",
           "tier": "B",
@@ -114,8 +103,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "조선중앙통신 보도: 4일 새벽 귀국, 시진핑과 경제·국경 인프라 협력 확대 합의, 군사 합의 언급 없음",
-        "방러 대표단은 경제 분야 고위급"
+        "방중 중 군사협력 발표 없음"
       ],
       "speculation": []
     },
@@ -132,7 +120,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-04T16:12:03+00:00",
+  "checked_at": "2026-12-04T17:10:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

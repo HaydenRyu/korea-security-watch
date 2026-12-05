@@ -2,53 +2,60 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop movement border"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리",
-      "North Korea nuclear Yongbyon"
+      "북한 핵추진잠수함 영변",
+      "North Korea nuclear submarine Yongbyon"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
+      "북한 탄약 군수 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 합참",
-      "DMZ NLL 귀순"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ 귀순 NLL",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea hacking GPS jamming"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit",
       "서해 구조물",
       "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제 동원",
+      "North Korea wartime mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 데프콘 경고",
+      "DEFCON Korea warning"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속",
+      "간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "North Korea talks offer",
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
-    "https://www.nknews.org/category/news/",
-    "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784294"
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "김정은 방중 종료(12/4) 후 신규 군사협정·도발·접경 충돌 보도는 없고 직전 회차와 같은 정례 수준이다. 접경 열점 후보 신규 없음(관련 보도 없음).",
+  "overall_summary": "김정은 방중(12/1~3) 종료 후 군사협정·무기이전 발표는 없고 신규 미사일 발사·접경 사건도 확인되지 않았다. 직전 회차와 같은 수준의 배경 징후(핵잠수함 건조, 영변 공사)만 유지된다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -56,13 +63,12 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 평가했다고 NK News가 12/4 보도했고, NK Pro는 12/3 영변 신규 공사를 보도했다(원자로 상태 미언급).",
-      "meaning": "핵추진잠수함 개발 진전이나 즉각적 사용 준비 근거는 없다.",
+      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 평가했다고 NK News가 12/4 보도했고, NK Pro는 12/3 영변 신규 공사를 보도했다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "url": "https://www.nknews.org"
         }
       ],
       "confidence": "중간"
@@ -80,7 +86,6 @@
       "status": "single",
       "routine": true,
       "summary": "김정은이 12/4 방중을 마쳤고 군사 협정·무기 이전 발표는 없으며, 북한은 12/2 김덕훈 제1부총리 대표단을 러시아에 보냈다(경제 의제).",
-      "meaning": "외교 일정 중심이며 새 군사협력 확인은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -88,9 +93,9 @@
           "url": "https://www.segye.com/newsView/20261204507199"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "중간"
@@ -108,7 +113,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-05T11:10:00+00:00",
+  "checked_at": "2026-12-05T12:10:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

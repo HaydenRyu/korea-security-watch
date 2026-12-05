@@ -2,61 +2,63 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop movement DMZ"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 영변",
-      "North Korea Yongbyon construction"
+      "북한 핵 풍계리 영변",
+      "North Korea missile launch nuclear Reuters"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견",
-      "북한 MDL 침범 경고사격",
-      "DMZ NLL 귀순"
+      "목함지뢰 발견 해안",
+      "DMZ 북한군 MDL 경고사격",
+      "北 MDL 침범 경고사격 12월",
+      "브런슨 북한 MDL 활동 철저조사 묵인 안해"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 북한 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
+      "북한 김정은 방중 방러 귀국",
+      "North Korea Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제 동원"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 발령 데프콘",
+      "한미일 긴급 경고 대피"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204507199",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://www.segye.com/newsView/20261204504332",
-    "https://www.nknews.org/"
+    "https://nocutnews.co.kr/news/6616955",
+    "https://www.segye.com/newsView/20261204513447",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008876996",
+    "https://www.dailysecu.com/news/articleView.html?idxno=209971",
+    "https://www.fnnews.com/news/202612040636520350"
   ],
-  "overall_summary": "김정은 방중(12/1~4)은 군사협정 없이 마무리됐고 접경·핵·정부 경고에서 새 징후는 확인되지 않았다. 직전 회차와 동일하게 평온하다.",
+  "overall_summary": "김정은이 12/4 새벽 방중을 마쳤고 김덕훈 대표단 방러도 경제 협력 중심으로 군사 협정 발표는 없다. 접경 남측 열점·새 군사 충돌 보도는 없어 직전과 같은 평시 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 신규 건설·핵잠수함 선체 최종단계 제목(NK News 12/4)은 원문 미확인이라 징후로 올리지 않음."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -66,6 +68,26 @@
     },
     "electronic_cyber": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "평양·베이징",
+      "summary": "김정은이 12/4 새벽 국빈 방중을 마치고 귀국했으며 김덕훈 대표단 방러는 경제 협력 중심이고 군사 협정·무기 이전 발표는 없다.",
+      "meaning": "북중·북러 고위급 외교 일정이며 군사적 새 움직임은 확인되지 않는다.",
+      "sources": [
+        {
+          "name": "노컷뉴스",
+          "tier": "B",
+          "url": "https://nocutnews.co.kr/news/6616955"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "김정은 12/4 새벽 귀국",
+        "군사협정·무기 이전 발표 없음"
+      ],
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -78,36 +100,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "region": "중국·러시아",
-      "summary": "김정은이 12/4 방중을 마쳤고 김덕훈 대표단이 2일 방러했으나 경제 협력 중심이며 군사협정·무기 이전 발표는 없다.",
-      "meaning": "북중·북러 고위급 외교 일정으로 군사협력 신규 확인은 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204507199"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "김정은 12/1~4 국빈 방중",
-        "북 대표단 12/2 방러, 군사 발표 없음"
-      ],
-      "speculation": [
-        "방러단에 파병 중간결산 성격 있다는 분석(추정)"
-      ]
     }
   },
-  "checked_at": "2026-12-05T00:10:09+00:00",
+  "checked_at": "2026-12-05T01:09:30+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

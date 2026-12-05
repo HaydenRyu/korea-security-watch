@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T01:01:32+00:00",
+ "fetched_at": "2026-12-05T02:15:52+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T01:01:32+00:00",
+ "last_ok_at": "2026-12-05T02:15:52+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 69,
-  "clusters": 47,
+  "hits": 65,
+  "clusters": 45,
   "by_group": {
    "drone_balloon": 3,
    "fire": 3,
-   "summit": 35,
+   "summit": 33,
    "gps": 2,
    "alert": 2,
    "sanction": 1,
@@ -25,13 +25,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 75
+   "hits": 72
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 9
+   "hits": 8
   },
   "동아일보": {
    "feeds": 2,
@@ -63,15 +63,15 @@
   "drone_balloon": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T01:01:32+00:00"
+   "latest": "2026-12-05T02:15:52+00:00"
   },
   "fire": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T01:01:32+00:00"
+   "latest": "2026-12-05T02:15:52+00:00"
   },
   "summit": {
-   "clusters": 35,
+   "clusters": 33,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -119,7 +119,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -151,7 +151,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "SBS",

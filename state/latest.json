@@ -1,44 +1,47 @@
 {
   "coverage": {
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 핵추진잠수함 영변",
+      "NK News North Korea nuclear submarine Yongbyon"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
     "border_clash": [
-      "지뢰 발견 DMZ 합참",
-      "목함지뢰 해안"
+      "지뢰 발견",
+      "합참 DMZ NLL 귀순",
+      "North Korea DMZ mine"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
       "Kim Jong Un China Russia visit",
       "서해 구조물"
     ],
-    "nuclear": [
-      "북한 핵 영변",
-      "North Korea nuclear"
-    ],
-    "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troops"
-    ],
-    "logistics": [
-      "북한 군수 수송",
-      "North Korea ammunition"
-    ],
     "parade_massing": [
-      "북한 열병식 준비",
+      "북한 열병식 집결",
       "North Korea parade"
     ],
     "nk_internal": [
       "북한 준전시 등화관제",
-      "North Korea blackout"
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령",
-      "DEFCON North Korea"
+      "진돗개 발령 데프콘",
+      "US Japan warning North Korea"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
+      "간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
@@ -47,39 +50,24 @@
     ]
   },
   "opened": [
-    "https://www.nknews.org",
-    "https://www.segye.com",
-    "https://www.segye.com/newsView/20261205505041"
+    "https://www.segye.com/newsView/20261204507199",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://newsis.com/view/NISX20261005_0003814618"
   ],
-  "overall_summary": "김정은 방중 종료 후 새로운 군사 도발 징후는 확인되지 않았고 핵잠·북중 외교 보도가 배경이다. 직전 회차와 변화 없다.",
+  "overall_summary": "김정은 방중(12/1~4) 마무리 이후 군사 협정·무기 이전 발표는 없고, 12/2 김덕훈 대표단의 방러는 경제 의제다. 접경·핵·병력 등에서 새 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "국방정보본부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 평가했다고 NK News가 12/4 보도했다.",
-      "meaning": "전략무기 개발 진척 보도이며 새 배치·사용 징후는 아니다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "NK News 12/4 헤드라인: 핵잠 선체 건조 최종 단계(서울 평가)"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과·원문 재확인 불가 — 12/4 NK News 보도(핵추진잠수함 건조 최종 단계)는 배경으로만 둔다."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "지뢰·DMZ 검색에서 24시간 내 새 발견 보도 없음(9~10월 DMZ 폭발 건은 배경)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -87,20 +75,29 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/4 방중을 마쳤고 군사 협정·무기 이전 발표는 없다.",
-      "meaning": "북중 정상 외교 일정으로 군사 협력 발표는 확인되지 않았다.",
+      "region": "중국·러시아",
+      "summary": "김정은이 12/4 방중을 마쳤고 군사 협정·무기 이전 발표는 없으며, 12/2 김덕훈 제1부총리 대표단이 경제 의제로 방러했다.",
+      "meaning": "외교 일정 중심이며 군사 협력 신규 확인은 없다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204507199"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은 4일간 국빈 방중 후 귀국(NK News 12/4)"
+        "Xi-Kim 회담 결과문에 군사 합의 없음",
+        "방러 대표단 의제는 에너지·식량·노동자"
       ],
-      "speculation": []
+      "speculation": [
+        "방러에 파병 중간 결산 성격(전문가 추정)"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -115,7 +112,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-05T13:09:20+00:00",
+  "checked_at": "2026-12-05T13:10:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-05T21:42:36+00:00",
+ "fetched_at": "2026-12-05T22:29:02+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T21:42:36+00:00",
+ "last_ok_at": "2026-12-05T22:29:02+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
   "hits": 44,
-  "clusters": 30,
+  "clusters": 31,
   "by_group": {
+   "drone_balloon": 4,
    "fire": 3,
-   "drone_balloon": 3,
    "summit": 19,
    "alert": 2,
    "sanction": 1,
@@ -60,15 +60,15 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "drone_balloon": {
+   "clusters": 4,
+   "max_independent": 2,
+   "latest": "2026-12-05T22:12:01+00:00"
+  },
   "fire": {
    "clusters": 3,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-05T18:07:55+00:00"
-  },
-  "drone_balloon": {
-   "clusters": 3,
-   "max_independent": 2,
-   "latest": "2026-12-05T10:05:47+00:00"
   },
   "summit": {
    "clusters": 19,

@@ -5,50 +5,50 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리",
-      "North Korea nuclear Yongbyon"
+      "북한 핵잠수함 영변",
+      "North Korea nuclear submarine Yongbyon"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea munitions shipment"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 합참",
-      "DMZ NLL 귀순"
+      "지뢰 발견 목함지뢰 해안",
+      "북한 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "GPS 교란 북한 12월",
+      "해킹 개인정보 유출 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 데프콘 발령",
+      "한미일 긴급 경고"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
     "https://www.nknews.org/category/news/",
-    "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784294"
+    "https://news.mtn.co.kr/article/2026120117390674784"
   ],
-  "overall_summary": "김정은 방중 종료(12/4) 후 신규 군사협정·도발·접경 충돌 보도는 없고 직전 회차와 같은 정례 수준이다. 접경 열점 후보 신규 없음(관련 보도 없음).",
+  "overall_summary": "김정은 방중 종료(12/4) 후 신규 군사협정·도발·접경 충돌 보도는 없고 직전 회차와 같은 정례 수준이다. 접경 열점 후보 신규 없음(관련 보도 없음); 국내 해킹(한화생명 288명)은 귀속 미확인·12/1 보도라 배경.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +60,6 @@
       "meaning": "핵추진잠수함 개발 진전이나 즉각적 사용 준비 근거는 없다.",
       "sources": [
         {
-          "name": "NK News",
           "tier": "C",
           "url": "https://www.nknews.org/category/news/"
         }
@@ -83,12 +82,10 @@
       "meaning": "외교 일정 중심이며 새 군사협력 확인은 없다.",
       "sources": [
         {
-          "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261204507199"
         },
         {
-          "name": "NK News",
           "tier": "C",
           "url": "https://www.nknews.org/category/news/"
         }
@@ -108,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-05T11:10:00+00:00",
+  "checked_at": "2026-12-05T12:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

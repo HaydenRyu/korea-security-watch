@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-05T05:09:45+00:00",
+  "computed_at": "2026-12-05T06:10:00+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 28,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-04T23:39:48+00:00",
-    "latest_updated_at": "2026-12-05T05:09:45+00:00"
+    "linkage_judged_at": "2026-12-05T05:40:17+00:00",
+    "latest_updated_at": "2026-12-05T06:09:59+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-12-04T18:21:00+08:00"
         }
       ],
-      "judged_at": "2026-12-04T23:39:48+00:00"
+      "judged_at": "2026-12-05T05:40:17+00:00"
     },
     {
       "key": "ukraine",
@@ -50,7 +50,7 @@
           "published_at": "2026-12-03T22:21:29+00:00"
         }
       ],
-      "judged_at": "2026-12-04T23:39:48+00:00"
+      "judged_at": "2026-12-05T05:40:17+00:00"
     },
     {
       "key": "scs_ecs",
@@ -67,7 +67,7 @@
           "published_at": "2026-12-03T08:37:19+00:00"
         }
       ],
-      "judged_at": "2026-12-04T23:39:48+00:00"
+      "judged_at": "2026-12-05T05:40:17+00:00"
     },
     {
       "key": "mideast",
@@ -77,16 +77,16 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티가 사우디 기지 공격을 주장했고 시리아는 사우디 훈련 중 해군 수장이 숨졌다고 밝혔다고 BBC가 전했다.",
+      "summary": "미 F-16이 호르무즈 해협에서 추락해 조종사가 구조됐고 중부사령부는 같은 날 이란 혁명수비대의 기뢰 부설용 무인정을 타격했다고 밝혔다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o",
-          "published_at": "2026-12-03T19:10:57+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+          "published_at": "2026-12-05T03:57:42+00:00"
         }
       ],
-      "judged_at": "2026-12-04T23:39:48+00:00"
+      "judged_at": "2026-12-05T05:40:17+00:00"
     },
     {
       "key": "us_posture",
@@ -105,7 +105,7 @@
           "published_at": "2026-12-04T21:28:00+09:00"
         }
       ],
-      "judged_at": "2026-12-04T23:39:48+00:00"
+      "judged_at": "2026-12-05T05:40:17+00:00"
     }
   ],
   "channels": [
@@ -138,6 +138,6 @@
   "last_good": {
     "ews": 28,
     "band": "관찰",
-    "computed_at": "2026-12-05T05:09:45+00:00"
+    "computed_at": "2026-12-05T06:10:00+00:00"
   }
 }

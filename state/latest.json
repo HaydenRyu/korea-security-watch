@@ -1,51 +1,62 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "GPS 교란"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵추진잠수함 건조 마무리 국방정보본부"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 핵추진잠수함 영변",
+      "North Korea Yongbyon construction"
     ],
     "logistics": [
-      "북한 군수 탄약 수송"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "목함지뢰 해안 발견",
+      "북한 MDL 침범 경고사격",
+      "DMZ NLL 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 북한 사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 전시태세 등화관제"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 데프콘 발령"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://www.segye.com/newsView/20261204504332",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 방중 종료 후 신규 군사 징후는 없고 접경·사이버 신규 사건도 확인되지 않았다. 직전 회차와 같은 낮은 경계 수준이다. 접경 열점 대조는 생략했다.",
+  "overall_summary": "김정은 방중(12/1~4)은 군사협정 없이 마무리됐고 접경·핵·정부 경고에서 새 징후는 확인되지 않았다. 직전 회차와 동일하게 평온하다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
       "status": "none",
-      "summary": "원문 재확인 결과 이번 회차에 열어 본 출처에서 핵잠 건조 마무리 평가 보도를 확인하지 못했다(직전 회차 NK News 헤드라인만 근거였고 검색에서도 공식 평가 미확인)."
+      "summary": "영변 신규 건설·핵잠수함 선체 최종단계 제목(NK News 12/4)은 원문 미확인이라 징후로 올리지 않음."
     },
     "logistics": {
       "status": "none"
@@ -54,6 +65,18 @@
       "status": "none"
     },
     "electronic_cyber": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "foreign_forces": {
@@ -82,21 +105,9 @@
       "speculation": [
         "방러단에 파병 중간결산 성격 있다는 분석(추정)"
       ]
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-04T23:09:13+00:00",
+  "checked_at": "2026-12-05T00:10:09+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

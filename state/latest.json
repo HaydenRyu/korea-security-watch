@@ -1,75 +1,63 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 5 2026"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea Reuters December 5 2026",
-      "북한 합참 발표 오늘"
+      "북한 핵잠수함 핵시설",
+      "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 5 2026"
+      "북한 군수 탄약 수송"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 오늘"
+      "북한 지뢰 발견 DMZ 합참 12월 5일",
+      "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란",
+      "해킹 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters December 5 2026",
-      "북한 합참 발표 오늘"
+      "김정은 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 오늘"
+      "북한 열병식 기념일"
     ],
     "nk_internal": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 5 2026"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 5 2026"
+      "합참 진돗개 데프콘"
     ],
     "hybrid_ops": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea Reuters December 5 2026"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.nknews.org/category/news/",
-    "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784863"
+    "https://www.segye.com/newsView/20261204513447",
+    "https://www.segye.com/newsView/20261204507199",
+    "https://www.yna.co.kr/view/AKR20261203184100504",
+    "https://www.yna.co.kr/view/AKR20261205008151072",
+    "https://www.nknews.org/category/news/"
   ],
-  "overall_summary": "12/5 02시 기준 신규 징후 없음. 김정은 방중 귀국(12/4)은 외교 일정으로 직전 판정을 유지했다.",
+  "overall_summary": "12/5 04시 기준 신규 비정례 징후 없음. 김정은 방중 종료·김덕훈 방러는 외교 일정, 윤석열 무인기 2심, 캄보디아 대북제재 선박 압류, 핵잠수함 선체 최종단계 평가는 배경·정례다. 접경 열점 후보는 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/4 국빈 방중을 마치고 귀국했으며 김덕훈 대표단 방러는 경제 협력 중심이고 군사 협정·무기 이전 발표는 없다.",
-      "meaning": "북중·북러 고위급 외교 일정으로 군사 협력 신규 확인은 없다.",
+      "summary": "한국 정부가 북한 핵추진잠수함 선체 건조가 최종 단계이며 러시아 지원 가능성을 추적 중이라고 밝혔다고 NK News가 12/4 보도했다(원자로 상태는 미언급).",
+      "meaning": "전략무기 능력 진전 평가이나 신규 배치·사용 준비 근거는 없다.",
       "sources": [
         {
           "name": "NK News",
@@ -77,7 +65,48 @@
           "url": "https://www.nknews.org/category/news/"
         }
       ],
-      "confidence": "중간"
+      "confidence": "낮음",
+      "facts": [
+        "NK News 12/4 보도: 선체 건조 최종 단계"
+      ],
+      "speculation": [
+        "러시아 지원 가능성"
+      ]
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "브런슨 MDL 조사 발언(12/3)·윤석열 무인기 2심 선고는 배경이며 새 접경 사건 보도 없음."
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "북중·북러",
+      "summary": "김정은이 12/4 방중을 마치고 귀국했고 김덕훈 대표단이 방러 중이나 군사 협정·무기 이전 발표는 없다.",
+      "meaning": "북중·북러 고위급 외교 일정이며 군사협력 신규 확인은 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261204507199"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/category/news/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "김정은 4일 귀국",
+        "김덕훈 모스크바행(12/3)"
+      ],
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -89,17 +118,12 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "캄보디아 대북제재 선박 3척 압류는 12/3~4 보도로 배경·정례 처리(귀속 기관 발표 원문 미확인)."
     }
   },
-  "checked_at": "2026-12-05T02:10:24+00:00",
+  "checked_at": "2026-12-05T04:09:24+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-05T03:09:44+00:00",
-    "summary": "12/5 03시 기준 신규 징후 없음. 윤석열 무인기 작전 2심 선고, 브런슨 MDL 조사 발언, 캄보디아 대북제재 선박 압류는 배경·정례다. 접경 열점 후보는 0건."
-  }
+  "active": []
 }

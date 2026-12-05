@@ -2,27 +2,30 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방",
-      "North Korea troop movement"
+      "North Korea troops border Reuters"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "North Korea nuclear submarine"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순 12월 5일",
-      "North Korea DMZ NLL"
+      "지뢰 발견 DMZ 귀순",
+      "북한 미사일 발사 합참"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출",
+      "웅진씽크빅 해킹 북한"
     ],
     "foreign_forces": [
-      "김정은 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결",
@@ -30,28 +33,30 @@
     ],
     "nk_internal": [
       "북한 준전시 등화관제",
-      "North Korea wartime"
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "North Korea warning"
+      "진돗개 발령 데프콘",
+      "합참 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "북한 해킹 귀속"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "남북 대화 제안",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
-    "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/kim-jong-un-returns-to-north-korea-after-four-day-state-visit-to-china/",
-    "https://view.asiae.co.kr/article/2026120520064671026"
+    "https://www.nknews.org/category/news/",
+    "https://www.koreatimes.co.kr/southkorea/defense",
+    "https://view.asiae.co.kr/article/2026120520064671026",
+    "https://www.yna.co.kr/view/AKR20261204042200504"
   ],
-  "overall_summary": "김정은 방중 후속 보도와 방러 경제 대표단 외에 새 군사 징후는 없고 국내 해킹 사고는 귀속 미확인이다. 직전과 같은 수준이다.",
+  "overall_summary": "김정은 방중(12/1~3) 후속 보도와 방러 경제 대표단 외에 새 군사 징후는 없다. 국내 웅진씽크빅 해킹은 귀속 미확인이며 직전과 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,18 +68,6 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "electronic_cyber": {
@@ -92,16 +85,28 @@
       ],
       "confidence": "낮음",
       "facts": [
-        "12/3 새벽 발생, 212건 유출"
+        "12/3 새벽 발생, 212건 유출, 12/5 회사 공지"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "24시간 경과 — 방중 첫 보도 12/1, 귀국 12/4이며 군사 협정·무기 이전 발표는 없었다."
+      "summary": "김정은 방중·방러 경제대표단은 24시간 경과한 알려진 일정이며 새 군사협력 발표는 없다(세계일보 12/4)."
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-05T18:09:34+00:00",
+  "checked_at": "2026-12-05T19:10:05+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

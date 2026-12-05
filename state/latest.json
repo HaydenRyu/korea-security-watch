@@ -13,17 +13,17 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
       "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중",
+      "김정은 방러 OR 방중 후속",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물 주한미군 감축 12월"
     ],
     "parade_massing": [
       "북한 열병식 집결",
@@ -39,6 +39,7 @@
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
+      "북한 해킹 귀속 FBI",
       "North Korea attributed FBI"
     ],
     "calm": [
@@ -48,10 +49,11 @@
   },
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
-    "https://www.yna.co.kr/view/AKR20261204031700009"
+    "https://www.armscontrol.org/act/2026-12/news/north-korea-tests-cruise-missiles-cluster-munitions",
+    "https://www.yna.co.kr/view/AKR20261204031700009",
+    "https://view.asiae.co.kr/article/2026120520064671026"
   ],
-  "overall_summary": "김정은 방중(12/1~4)이 끝났고 군사 협정·무기 이전 발표는 없으며 12/2 방러 대표단도 경제 의제다. 접경·핵·병력 등 새 징후는 확인되지 않았고 직전과 같은 주의(1) 수준이다.",
+  "overall_summary": "김정은 방중(12/1~4) 후속과 방러 경제 대표단 외에 새 군사 징후는 없고 국내 해킹 사고는 귀속 미확인이다. 직전과 같은 주의(1) 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,31 +68,27 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "베이징·톈진",
-      "summary": "김정은이 12/4 국빈 방중을 마쳤고 군사 협정·무기 이전 발표는 없으며, 12/2 김덕훈 제1부총리 대표단이 경제 의제로 방러했다.",
-      "meaning": "북중·북러 외교 접촉이나 새 군사협력은 확인되지 않았다.",
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 웅진씽크빅 해킹으로 고객·교사·직원 정보 212건이 유출됐고 북한 연계 발표는 없다.",
+      "meaning": "국내 민간 해킹 사고로 북한 소행 근거는 아직 없다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "아시아경제",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204507199"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+          "url": "https://view.asiae.co.kr/article/2026120520064671026"
         }
       ],
-      "confidence": "중간",
+      "confidence": "낮음",
       "facts": [
-        "방중 합의문·군사 협정 발표 없음"
+        "12/3 새벽 발생, 212건 유출"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "24시간 경과 — 방중 첫 보도 12/1, 귀국 12/4이며 군사 협정·무기 이전 발표는 없었다."
     },
     "parade_massing": {
       "status": "none"
@@ -105,7 +103,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-05T14:09:28+00:00",
+  "checked_at": "2026-12-05T15:10:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

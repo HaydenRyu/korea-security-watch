@@ -1,64 +1,65 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 12월 5일"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 핵잠수함 12월",
-      "North Korea military mobilization nuclear test warning Dec 2026"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear submarine"
     ],
     "logistics": [
-      "북한 군수 탄약 비축"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견",
+      "DMZ 북한군 MDL",
+      "North Korea DMZ border"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격",
+      "North Korea GPS jamming hack"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준전시"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시"
+      "북한 준전시 등화관제 대피"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "합참 진돗개 데프콘",
+      "North Korea warning Reuters"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204507199",
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/southkorea/defense"
+    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
+    "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-and-the-future-of-north-korea-china-ties/",
+    "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/",
+    "https://www.yna.co.kr/view/AKR20261203184100504",
+    "https://www.yna.co.kr/view/AKR20261204031700009"
   ],
-  "overall_summary": "새 군사 징후 없이 김정은 방중 종료(12/4)와 한미 대응 논의 등 외교·정례 동향만 확인됐고 직전 판정과 같다. 접경 열점 대조·국내 언론 묶음에서도 24시간 내 신규 접경 사건은 없었다.",
+  "overall_summary": "12/4~5 새 군사 징후는 없으며 핵추진잠수함 건조 진전과 김정은 방중 종료 보도가 전부다. 지난 회차와 같은 정례 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "한국 정부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 밝혔다고 NK News가 12/4 보도했다(원자로 상태 미언급).",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "NK News 12/4 보도"
-      ],
-      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -68,26 +69,6 @@
     },
     "electronic_cyber": {
       "status": "none"
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "summary": "김정은이 12/4 방중을 마쳤고 김덕훈 경제대표단이 방러 중이나 군사 협정·무기 이전 발표는 없다.",
-      "sources": [
-        {
-          "name": "세계일보(연합)",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204507199"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "방중 12/1~4",
-        "경제대표단 12/2 방러"
-      ],
-      "speculation": [
-        "파병 중간점검 가능성(전문가 해석)"
-      ]
     },
     "parade_massing": {
       "status": "none"
@@ -100,9 +81,55 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "region": "평양",
+      "summary": "한국 정부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 밝혔다고 NK News가 12/4 보도했다(원자로 상태 미언급).",
+      "meaning": "핵추진 전력 건조 진전이나 즉각적 사용 준비 근거는 아니다.",
+      "sources": [
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "한국 군 정보당국이 공개 영상 기반으로 선체 건조 최종 단계 평가"
+      ],
+      "speculation": [
+        "러시아 지원 가능성 추적 중"
+      ]
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "북중·북러",
+      "summary": "김정은이 12/4 방중을 마쳤고 군사 협정·무기 이전 발표는 없으며, 한미는 중·러 개입 차단 협의체를 설치했다고 밝혔다.",
+      "meaning": "외교 일정 및 한미 대응 태세 보도로 새 군사협력 확인은 없다.",
+      "sources": [
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/kim-jong-uns-state-visit-to-china-and-the-future-of-north-korea-china-ties/"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/us-rok-set-up-cell-to-keep-china-and-russia-out-of-a-war-with-north-korea/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "김정은 4일 방중 마치고 귀국",
+        "브런슨 사령관이 한미 제3자 개입 대응 협의체 언급"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-05T06:10:59+00:00",
+  "checked_at": "2026-12-05T07:10:18+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

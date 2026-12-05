@@ -1,46 +1,44 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 5일",
-      "North Korea Reuters December 5 2026"
-    ],
-    "nuclear": [
-      "North Korea Reuters December 5 2026"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 5일"
-    ],
     "border_clash": [
-      "목함지뢰 발견 해안 귀순 DMZ"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 공격"
+      "북한 지뢰 발견 DMZ 귀순 12월 5일"
     ],
     "foreign_forces": [
-      "North Korea Reuters December 5 2026"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 합참 발표 12월 5일"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 12월 5일"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 12월 5일"
+    "electronic_cyber": [
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "hybrid_ops": [
-      "해킹 개인정보 유출 공격"
+      "국가보안법 구속 간첩 혐의"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 핵잠수함 12월",
+      "North Korea military mobilization nuclear test warning Dec 2026"
+    ],
+    "logistics": [
+      "북한 군수 탄약 비축"
+    ],
+    "parade_massing": [
+      "북한 열병식 준전시"
+    ],
+    "nk_internal": [
+      "북한 등화관제 준전시"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 발령"
     ]
   },
   "opened": [
-    "https://www.nknews.org/category/news/",
-    "https://www.segye.com/newsView/20261204513447",
-    "https://www.segye.com/newsView/20261204507199"
+    "https://www.segye.com/newsView/20261204507199",
+    "https://www.nknews.org/",
+    "https://www.koreatimes.co.kr/southkorea/defense"
   ],
-  "overall_summary": "12/5 15시 기준 신규 비정례 징후 없음. 김정은 방중 종료·김덕훈 방러는 외교 일정이고 윤석열 무인기 2심(징역 23년)·핵잠수함 선체 최종단계 평가는 배경·정례다.",
+  "overall_summary": "새 군사 징후 없이 김정은 방중 종료(12/4)와 한미 대응 논의 등 외교·정례 동향만 확인됐고 직전 판정과 같다. 접경 열점 대조·국내 언론 묶음에서도 24시간 내 신규 접경 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -48,29 +46,25 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "한국 정부가 북한 핵추진잠수함 선체 건조가 최종 단계이며 러시아 지원 가능성을 추적 중이라고 밝혔다고 NK News가 12/4 보도했다(원자로 상태는 미언급).",
-      "meaning": "전략무기 능력 진전 평가이나 신규 배치·사용 준비 근거는 없다.",
+      "summary": "한국 정부가 북한 핵추진잠수함 선체 건조가 최종 단계라고 밝혔다고 NK News가 12/4 보도했다(원자로 상태 미언급).",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "url": "https://www.nknews.org/"
         }
       ],
-      "confidence": "낮음",
+      "confidence": "중간",
       "facts": [
-        "NK News 12/4 보도: 선체 건조 최종 단계"
+        "NK News 12/4 보도"
       ],
-      "speculation": [
-        "러시아 지원 가능성"
-      ]
+      "speculation": []
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "브런슨 MDL 조사 발언(12/3)·윤석열 무인기 2심 선고는 배경이며 새 접경 사건 보도 없음."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -78,22 +72,22 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "북중·북러",
-      "summary": "김정은이 12/4 방중을 마치고 귀국했고 김덕훈 경제대표단이 방러 중이나 군사 협정·무기 이전 발표는 없다.",
-      "meaning": "북중·북러 고위급 외교 일정이며 군사협력 신규 확인은 없다.",
+      "summary": "김정은이 12/4 방중을 마쳤고 김덕훈 경제대표단이 방러 중이나 군사 협정·무기 이전 발표는 없다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "세계일보(연합)",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261204507199"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은 4일 귀국",
-        "김덕훈 모스크바행(12/3)"
+        "방중 12/1~4",
+        "경제대표단 12/2 방러"
       ],
-      "speculation": []
+      "speculation": [
+        "파병 중간점검 가능성(전문가 해석)"
+      ]
     },
     "parade_massing": {
       "status": "none"
@@ -105,11 +99,10 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "캄보디아 대북제재 선박 3척 압류는 12/3~4 보도로 배경·정례 처리(귀속 기관 발표 원문 미확인)."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-05T06:09:59+00:00",
+  "checked_at": "2026-12-05T06:10:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

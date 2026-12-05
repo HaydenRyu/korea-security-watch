@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-05T10:59:35+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-05T12:46:27+00:00",
+ "status": "partial",
+ "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out",
  "last_ok_at": "2026-12-05T10:59:35+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1159,
-  "hits": 47,
-  "clusters": 33,
+  "feeds_failed": 2,
+  "fetched": 1059,
+  "hits": 40,
+  "clusters": 30,
   "by_group": {
    "drone_balloon": 3,
    "fire": 2,
-   "summit": 22,
+   "summit": 20,
    "alert": 2,
    "sanction": 1,
-   "border": 2,
+   "border": 1,
    "gps": 1
   }
  },
@@ -25,19 +25,19 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 66
+   "hits": 65
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 3
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 0,
-   "count": 100,
-   "hits": 6
+   "failed": 2,
+   "count": 0,
+   "hits": 0
   },
   "국민일보": {
    "feeds": 2,
@@ -62,7 +62,7 @@
  "groups": {
   "drone_balloon": {
    "clusters": 3,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-05T10:05:47+00:00"
   },
   "fire": {
@@ -71,7 +71,7 @@
    "latest": "2026-12-05T09:35:52+00:00"
   },
   "summit": {
-   "clusters": 22,
+   "clusters": 20,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -86,9 +86,9 @@
    "latest": "2026-12-04T00:11:07+00:00"
   },
   "border": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-03T21:00:00+00:00"
+   "latest": "2026-12-03T07:26:11+00:00"
   },
   "gps": {
    "clusters": 1,
@@ -111,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 9
+   "hits": 8
   },
   {
    "outlet": "연합뉴스",
@@ -159,23 +159,21 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 5
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 1
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "국민일보",

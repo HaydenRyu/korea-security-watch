@@ -1,57 +1,76 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 DMZ",
+      "브런슨 MDL 북한 활동 조사",
+      "북한군 MDL 침범 군사분계선 경고사격",
+      "North Korea DMZ NLL"
     ],
     "foreign_forces": [
+      "김정은 방중",
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "GPS 교란"
-    ],
-    "nuclear": [
-      "북한 핵추진잠수함 건조 마무리 국방정보본부"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 전시태세 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "서해 구조물"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "Cambodia seizes three ships North Korea cargo UN sanctions",
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea GPS jamming hacking"
+    ],
+    "calm": [
+      "남북 대화 제안"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "풍계리 영변 핵시설 동향",
+      "North Korea nuclear site 38 North"
+    ],
+    "logistics": [
+      "북한 군수 물자 수송 탄약",
+      "North Korea munitions shipment"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 주민 대피",
+      "North Korea wartime posture"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘",
+      "DEFCON Korea raise"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261204507199",
     "https://www.segye.com/newsView/20261204504332",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://www.yna.co.kr/view/AKR20261203184100504",
+    "https://www.koreatimes.co.kr/foreignaffairs/20260722/s-korea-seizes-cargo-vessel-suspected-of-violating-un-sanctions-on-n-korea"
   ],
-  "overall_summary": "김정은 방중 종료 후 신규 군사 징후는 없고 접경·사이버 신규 사건도 확인되지 않았다. 직전 회차와 같은 낮은 경계 수준이다. 접경 열점 대조는 생략했다.",
+  "overall_summary": "김정은 방중 종료 후 신규 군사 징후는 없고 접경·사이버 신규 사건도 확인되지 않았다. 직전 회차와 같은 낮은 경계 수준이며 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
       "status": "none",
-      "summary": "원문 재확인 결과 이번 회차에 열어 본 출처에서 핵잠 건조 마무리 평가 보도를 확인하지 못했다(직전 회차 NK News 헤드라인만 근거였고 검색에서도 공식 평가 미확인)."
+      "summary": "이번 회차에도 핵 관련 신규 보도 확인 못함."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "브런슨 유엔사령관의 MDL 발언(연합 12/3)은 기존 반복 월선에 대한 원론 언급으로 새 충돌·지뢰 발견 확인 못함."
     },
     "electronic_cyber": {
       "status": "none"
@@ -59,29 +78,21 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "중국·러시아",
-      "summary": "김정은이 12/4 방중을 마쳤고 김덕훈 대표단이 2일 방러했으나 경제 협력 중심이며 군사협정·무기 이전 발표는 없다.",
-      "meaning": "북중·북러 고위급 외교 일정으로 군사협력 신규 확인은 없다.",
+      "region": "평양·베이징",
+      "summary": "김정은 방중(12/1~4) 마무리, 경제협력 중심이며 군사협정·무기 이전 발표는 없다.",
+      "meaning": "북중 정상외교 일정으로 군사 징후는 아님.",
+      "confidence": "중간",
       "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204507199"
-        },
         {
           "name": "Al Jazeera",
           "tier": "B",
           "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
         }
       ],
-      "confidence": "중간",
       "facts": [
-        "김정은 12/1~4 국빈 방중",
-        "북 대표단 12/2 방러, 군사 발표 없음"
+        "합의문·군사협정 발표 없음"
       ],
-      "speculation": [
-        "방러단에 파병 중간결산 성격 있다는 분석(추정)"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -93,10 +104,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "캄보디아 선박 압류(연합 12/4)는 검색으로 교차확인 못해 징후로 올리지 않음."
     }
   },
-  "checked_at": "2026-12-04T23:09:13+00:00",
+  "checked_at": "2026-12-05T00:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

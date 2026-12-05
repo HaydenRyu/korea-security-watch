@@ -13,18 +13,15 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 합참 MDL 12월",
-      "목함지뢰 해안",
-      "브런슨 MDL 북한 활동 철저조사 유엔사"
+      "북한 지뢰 발견 DMZ 합참 12월 5일",
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서해",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축",
-      "김정은 방중"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
@@ -33,12 +30,11 @@
       "북한 등화관제 준전시 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "한미일 정부 경고"
+      "진돗개 데프콘 상향"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers crypto"
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
@@ -47,13 +43,32 @@
   "opened": [
     "https://www.segye.com/newsView/20261204507199",
     "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
-    "https://www.nknews.org/2026/12/cambodia-seized-three-ships-for-carrying-north-korean-cargo-us-says/",
-    "https://www.yna.co.kr/view/AKR20261204031700009"
+    "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
   ],
-  "overall_summary": "김정은 방중(12/4 귀국) 이후 군사 협정·무기 이전 발표는 없고, 신규 도발·접경 충돌 보도도 없다. 접경 열점 후보 0건이며 직전 회차와 같은 정례 수준이다.",
+  "overall_summary": "김정은 방중(12/4 귀국) 이후 군사 협정·무기 이전 발표와 신규 도발·접경 충돌 보도는 없다. 직전 회차와 같은 정례 수준이다.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -71,18 +86,9 @@
       ],
       "confidence": "중간",
       "facts": [
-        "국방정보본부가 북한 공개 영상 기준 외관이 최종 단계로 평가"
+        "국방정보본부가 북한 공개 이미지 기준 선체 최종 단계로 평가"
       ],
       "speculation": []
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
     },
     "foreign_forces": {
       "status": "single",
@@ -102,22 +108,9 @@
         "세계일보 12/4 보도: 군사협정 언급 없음"
       ],
       "speculation": []
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none",
-      "summary": "캄보디아의 북한 화물 선박 3척 압류는 미 대통령 결정 부속 메모에 언급된 것으로 기관의 귀속 발표가 아니며 날짜 불명이라 배경으로만 둔다."
     }
   },
-  "checked_at": "2026-12-05T08:10:13+00:00",
+  "checked_at": "2026-12-05T09:09:43+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

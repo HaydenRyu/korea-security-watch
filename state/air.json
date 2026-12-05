@@ -1,10 +1,18 @@
 {
- "at": "2026-12-05T04:40:50+00:00",
- "south": 80,
- "area": 96,
- "baseline": 74.0,
- "ratio": 1.08,
- "samples": 4,
- "mil": [],
+ "at": "2026-12-05T05:52:53+00:00",
+ "south": 73,
+ "area": 99,
+ "baseline": 83,
+ "ratio": 0.88,
+ "samples": 3,
+ "mil": [
+  {
+   "type": "C130",
+   "name": "C-130 수송기",
+   "call": "CNV7304",
+   "lat": 35.99,
+   "lon": 128.38
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

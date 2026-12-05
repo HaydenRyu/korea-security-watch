@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T04:41:00+00:00",
+ "fetched_at": "2026-12-05T05:53:02+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T04:41:00+00:00",
+ "last_ok_at": "2026-12-05T05:53:02+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 62,
-  "clusters": 43,
+  "hits": 60,
+  "clusters": 42,
   "by_group": {
    "drone_balloon": 3,
    "fire": 3,
-   "summit": 31,
+   "summit": 30,
    "gps": 2,
    "alert": 2,
    "sanction": 1,
@@ -25,7 +25,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 72
+   "hits": 71
   },
   "SBS": {
    "feeds": 3,
@@ -49,7 +49,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 2
+   "hits": 1
   },
   "국방일보": {
    "feeds": 1,
@@ -62,16 +62,16 @@
  "groups": {
   "drone_balloon": {
    "clusters": 3,
-   "max_independent": 5,
-   "latest": "2026-12-05T04:41:00+00:00"
+   "max_independent": 4,
+   "latest": "2026-12-05T05:53:02+00:00"
   },
   "fire": {
    "clusters": 3,
-   "max_independent": 5,
-   "latest": "2026-12-05T04:41:00+00:00"
+   "max_independent": 4,
+   "latest": "2026-12-05T05:53:02+00:00"
   },
   "summit": {
-   "clusters": 31,
+   "clusters": 30,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -103,7 +103,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 60
+   "hits": 59
   },
   {
    "outlet": "연합뉴스",
@@ -207,7 +207,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
    "ok": true,
    "count": 20,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "국방일보",

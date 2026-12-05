@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T20:30:00+00:00",
+ "fetched_at": "2026-12-05T21:42:36+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T20:30:00+00:00",
+ "last_ok_at": "2026-12-05T21:42:36+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 45,
-  "clusters": 31,
+  "hits": 44,
+  "clusters": 30,
   "by_group": {
    "fire": 3,
    "drone_balloon": 3,
-   "summit": 20,
+   "summit": 19,
    "alert": 2,
    "sanction": 1,
    "border": 1,
@@ -25,7 +25,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 66
+   "hits": 64
   },
   "SBS": {
    "feeds": 3,
@@ -71,7 +71,7 @@
    "latest": "2026-12-05T10:05:47+00:00"
   },
   "summit": {
-   "clusters": 20,
+   "clusters": 19,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -103,7 +103,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 57
+   "hits": 56
   },
   {
    "outlet": "연합뉴스",
@@ -111,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 8
+   "hits": 7
   },
   {
    "outlet": "연합뉴스",

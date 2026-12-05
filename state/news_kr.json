@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T03:30:56+00:00",
+ "fetched_at": "2026-12-05T04:41:00+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T03:30:56+00:00",
+ "last_ok_at": "2026-12-05T04:41:00+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 63,
-  "clusters": 44,
+  "hits": 62,
+  "clusters": 43,
   "by_group": {
    "drone_balloon": 3,
    "fire": 3,
-   "summit": 32,
+   "summit": 31,
    "gps": 2,
    "alert": 2,
    "sanction": 1,
@@ -37,7 +37,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 7
+   "hits": 6
   },
   "국민일보": {
    "feeds": 2,
@@ -63,15 +63,15 @@
   "drone_balloon": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T03:30:56+00:00"
+   "latest": "2026-12-05T04:41:00+00:00"
   },
   "fire": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T03:30:56+00:00"
+   "latest": "2026-12-05T04:41:00+00:00"
   },
   "summit": {
-   "clusters": 32,
+   "clusters": 31,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -175,7 +175,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "국민일보",

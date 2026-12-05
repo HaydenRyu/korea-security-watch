@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T02:15:52+00:00",
+ "fetched_at": "2026-12-05T03:30:56+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T02:15:52+00:00",
+ "last_ok_at": "2026-12-05T03:30:56+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 65,
-  "clusters": 45,
+  "hits": 63,
+  "clusters": 44,
   "by_group": {
    "drone_balloon": 3,
    "fire": 3,
-   "summit": 33,
+   "summit": 32,
    "gps": 2,
    "alert": 2,
    "sanction": 1,
@@ -31,7 +31,7 @@
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 8
+   "hits": 7
   },
   "동아일보": {
    "feeds": 2,
@@ -63,15 +63,15 @@
   "drone_balloon": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T02:15:52+00:00"
+   "latest": "2026-12-05T03:30:56+00:00"
   },
   "fire": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-05T02:15:52+00:00"
+   "latest": "2026-12-05T03:30:56+00:00"
   },
   "summit": {
-   "clusters": 33,
+   "clusters": 32,
    "max_independent": 2,
    "latest": "2026-12-05T00:47:00+00:00"
   },
@@ -159,7 +159,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 6
+   "hits": 5
   },
   {
    "outlet": "동아일보",

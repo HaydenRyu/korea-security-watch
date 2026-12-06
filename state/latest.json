@@ -1,61 +1,64 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견",
-      "DMZ NLL 귀순 합참"
+    "troop_movement": [
+      "북한 합참 발표 오늘",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "North Korea Yongbyon construction"
+      "North Korea Reuters",
+      "38 North"
+    ],
+    "logistics": [
+      "North Korea Reuters",
+      "북한 합참 발표 오늘"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "North Korea border NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
       "해킹 개인정보 유출",
-      "사이버 공격"
+      "GPS 교란"
     ],
     "foreign_forces": [
       "김정은 방중",
       "Kim Jong Un China Russia visit",
       "서해 구조물"
     ],
+    "parade_massing": [
+      "북한 열병식",
+      "North Korea parade"
+    ],
+    "nk_internal": [
+      "북한 준전시",
+      "North Korea civil defense"
+    ],
+    "gov_warning": [
+      "합참 발표",
+      "State Department Korea travel"
+    ],
     "hybrid_ops": [
       "국가보안법 구속",
       "North Korea attributed FBI"
     ],
-    "troop_movement": [
-      "North Korea Reuters Dec 6"
-    ],
-    "logistics": [
-      "북한 군수 수송"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 합참"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원"
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.nknews.org",
-    "https://www.nknews.org/2026/12/",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879506",
-    "https://www.koreaherald.com/list/north-korea",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/",
+    "https://www.nknews.org/category/news/",
     "https://www.segye.com/newsView/20261205506257"
   ],
-  "overall_summary": "신규 징후 없이 국내 민간 해킹(귀속 미확인)만 이어지며, 영변 공사·김정은 방중 후속은 배경이다. 접경 열점 후보 0건.",
+  "overall_summary": "24시간 안의 새 군사 징후는 없고 김정은 방중 후속 보도와 국내 민간 해킹(귀속 미확인)만 있다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 신규 공사(12/3)·핵잠수함 선체 최종 단계(12/4)는 24시간 경과 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -85,7 +88,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~3) 후속 보도는 배경."
+      "summary": "김정은 방중(12/1~3) 후속 보도만 있고 새 파병·이전·협정은 확인되지 않았다."
     },
     "parade_massing": {
       "status": "none"
@@ -100,14 +103,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-06T01:10:37+00:00",
+  "checked_at": "2026-12-06T03:10:09+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-06T02:10:13+00:00",
-    "summary": "국내 언론 수집(29묶음)과 검색에서 24시간 안의 새 군사 징후는 없고, 김정은 방중(12/1~3) 후속 보도만 이어진다. 접경 열점 후보 0건."
-  }
+  "active": []
 }

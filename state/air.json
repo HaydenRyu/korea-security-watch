@@ -1,10 +1,25 @@
 {
- "at": "2026-12-06T12:24:56+00:00",
- "south": 73,
- "area": 95,
- "baseline": 77.5,
- "ratio": 0.94,
- "samples": 6,
- "mil": [],
+ "at": "2026-12-06T13:38:17+00:00",
+ "south": 52,
+ "area": 63,
+ "baseline": 52,
+ "ratio": 1.0,
+ "samples": 5,
+ "mil": [
+  {
+   "type": "GLF4",
+   "name": null,
+   "call": "HZKSGA",
+   "lat": 37.12,
+   "lon": 124.53
+  },
+  {
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 36.95,
+   "lon": 127.15
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

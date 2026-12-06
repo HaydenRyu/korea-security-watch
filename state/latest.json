@@ -1,49 +1,60 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
-    ],
-    "foreign_forces": [
-      "김정은 방러 OR 방중 후속 군사협력 12월",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 발표"
+    "troop_movement": [
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 미사일 발사 합참 12월 6일",
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery 38 North December"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
-    ],
-    "troop_movement": [
-      "북한 전방 병력 이동 증강 탄약 비축 군수 수송"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "북한 전방 병력 이동 증강 탄약 비축 군수 수송"
+      "북한 탄약 수송",
+      "North Korea ammunition shipment"
     ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 열병식 준비 진돗개 데프콘"
+    "border_clash": [
+      "지뢰 발견 DMZ 합참 12월",
+      "목함지뢰 해안",
+      "DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 노농적위군 열병식 준비 진돗개 데프콘"
+      "북한 열병식",
+      "North Korea parade"
+    ],
+    "nk_internal": [
+      "북한 등화관제 준전시",
+      "North Korea martial"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 노농적위군 열병식 준비 진돗개 데프콘"
+      "진돗개 발령 데프콘",
+      "국가보안법 구속",
+      "간첩 혐의"
+    ],
+    "hybrid_ops": [
+      "북한 해킹 귀속",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261206502113",
-    "https://www.segye.com/newsView/20261206509587",
     "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "평시 — 24시간 내 신규 군사 도발·경고 징후 없음. 노동신문 12/6 김정은 방중 평가 사설, 국정원장 후보 국보법 발언 등 정치 보도뿐이며 접경 열점 후보도 0건이다(국내 수집기 피드 2건 실패, 웹검색은 최신 기사 부족).",
+  "overall_summary": "평시 — 24시간 내 신규 군사 도발·경고 징후 없음. 노동신문 12/6 김정은 방중 평가 사설 등 정치 보도뿐이며 접경 열점 후보 0건(동아 피드 2건 시간초과).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,8 +72,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/1~3)은 24시간 경과 — 12/6 노동신문 사설은 후속 평가일 뿐 군사 협정·무기 이전 언급 없음."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -77,7 +87,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-06T16:10:23+00:00",
+  "checked_at": "2026-12-06T17:09:43+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-05T23:40:49+00:00",
+ "fetched_at": "2026-12-06T00:55:48+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-05T23:40:49+00:00",
+ "last_ok_at": "2026-12-06T00:55:48+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 44,
-  "clusters": 31,
+  "hits": 46,
+  "clusters": 32,
   "by_group": {
-   "summit": 20,
+   "fire": 4,
    "drone_balloon": 4,
-   "fire": 3,
+   "summit": 20,
    "alert": 2,
    "sanction": 1,
    "border": 1
@@ -24,13 +24,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 64
+   "hits": 63
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 3
+   "hits": 6
   },
   "동아일보": {
    "feeds": 2,
@@ -48,7 +48,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 1
+   "hits": 0
   },
   "국방일보": {
    "feeds": 1,
@@ -59,20 +59,20 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
-  "summit": {
-   "clusters": 20,
-   "max_independent": 2,
-   "latest": "2026-12-05T23:02:00+00:00"
+  "fire": {
+   "clusters": 4,
+   "max_independent": 1,
+   "latest": "2026-12-06T00:09:36+00:00"
   },
   "drone_balloon": {
    "clusters": 4,
    "max_independent": 2,
-   "latest": "2026-12-05T22:12:01+00:00"
+   "latest": "2026-12-06T00:05:49+00:00"
   },
-  "fire": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-05T18:07:55+00:00"
+  "summit": {
+   "clusters": 20,
+   "max_independent": 3,
+   "latest": "2026-12-06T00:02:17+00:00"
   },
   "alert": {
    "clusters": 2,
@@ -97,7 +97,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 56
+   "hits": 55
   },
   {
    "outlet": "연합뉴스",
@@ -153,7 +153,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 2
+   "hits": 5
   },
   {
    "outlet": "동아일보",
@@ -193,7 +193,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",

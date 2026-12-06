@@ -1,29 +1,31 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 지뢰 DMZ 귀순",
-      "North Korea Reuters"
+      "북한 병력 이동",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "38 North",
-      "North Korea nuclear Reuters"
+      "북한 핵 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
       "북한 군수 수송",
-      "North Korea Reuters"
+      "North Korea ammunition"
     ],
     "border_clash": [
-      "북한 합참 발표 지뢰 DMZ 귀순",
-      "North Korea border NLL"
+      "지뢰 발견 합참",
+      "DMZ 귀순",
+      "North Korea DMZ mine"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 공격 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 개인정보 유출",
+      "North Korea cyber attack"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "Kim Jong Un China Russia visit North Korea December 2026",
-      "서해 구조물"
+      "서해 구조물",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식",
@@ -34,8 +36,8 @@
       "North Korea civil defense"
     ],
     "gov_warning": [
-      "합참 발표",
-      "State Department Korea travel"
+      "진돗개 발령",
+      "North Korea warning Japan"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
@@ -48,17 +50,18 @@
   },
   "opened": [
     "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
-    "https://www.yna.co.kr/view/AKR20261206007300504",
-    "https://www.yna.co.kr/view/AKR20261205010500504",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.nknews.org",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.khan.co.kr/en/article/202612031821027"
   ],
-  "overall_summary": "24시간 안의 새 군사 도발·전쟁 징후는 확인되지 않았고 김정은 방중(12/1~3) 후속 보도만 이어졌다. 접경 열점 후보 0건, 직전 회차와 같은 평시 흐름이다.",
+  "overall_summary": "신규 징후 없음. 김정은 방중 후속·영변 공사 보도는 배경이며 접경 열점 후보 대조 결과 관련 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 신규 건설·핵추진잠수함 선체 공사는 NK News 보도 12/3~4로 24시간 경과, 배경"
     },
     "logistics": {
       "status": "none"
@@ -67,12 +70,11 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "직전 회차의 웅진씽크빅 해킹(귀속 미확인)은 이번 회차에 원문을 다시 열지 못했고, 24시간 안의 새 해킹·GPS 교란 보도는 확인되지 않았다."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~3) 후속 보도(노동신문 사설, 고려항공 평양-톈진 운항)만 있고 새 파병·이전·협정은 확인되지 않았다."
+      "summary": "김정은 방중(12/1~3)은 24시간 경과한 배경이며 신규 파병·협정 보도 없음"
     },
     "parade_massing": {
       "status": "none"
@@ -87,7 +89,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-06T05:09:28+00:00",
+  "checked_at": "2026-12-06T06:09:44+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

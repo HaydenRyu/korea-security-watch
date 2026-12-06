@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-06T05:09:28+00:00",
+  "computed_at": "2026-12-06T06:09:44+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 18,
+  "e": 17,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-05T23:39:46+00:00",
-    "latest_updated_at": "2026-12-06T05:09:28+00:00"
+    "linkage_judged_at": "2026-12-06T05:39:39+00:00",
+    "latest_updated_at": "2026-12-06T06:09:44+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "트럼프가 140억 달러 규모 대만 무기 판매에 결정을 내리겠다고 밝혔고 라이칭더는 국방예산 증액이 도발이 아니라고 했다.",
+      "summary": "라이칭더가 국방예산 증액은 중국에 대한 도발이 아니라 책임이라고 말했다고 Focus Taiwan이 전했다.",
       "sources": [
         {
           "name": "Focus Taiwan",
           "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612050004",
-          "published_at": "2026-12-05T12:07:10+08:00"
+          "url": "https://focustaiwan.tw/politics/202612050009",
+          "published_at": "2026-12-05T15:48:24+08:00"
         }
       ],
-      "judged_at": "2026-12-05T23:39:46+00:00"
+      "judged_at": "2026-12-06T05:39:39+00:00"
     },
     {
       "key": "ukraine",
@@ -41,7 +41,7 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "러시아가 키이우 쇼핑센터를 타격해 최소 5명이 숨졌고 전날 전역에서 25명이 숨졌다고 BBC가 전했다.",
+      "summary": "러시아의 드론·미사일 공세로 키이우에서 사상자가 났다고 BBC가 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -50,7 +50,7 @@
           "published_at": "2026-12-03T22:21:29+00:00"
         }
       ],
-      "judged_at": "2026-12-05T23:39:46+00:00"
+      "judged_at": "2026-12-06T05:39:39+00:00"
     },
     {
       "key": "scs_ecs",
@@ -67,7 +67,7 @@
           "published_at": "2026-12-03T08:37:19+00:00"
         }
       ],
-      "judged_at": "2026-12-05T23:39:46+00:00"
+      "judged_at": "2026-12-06T05:39:39+00:00"
     },
     {
       "key": "mideast",
@@ -77,26 +77,24 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "미 F-16이 호르무즈 해협에서 추락해 조종사가 구조됐고 미 당국자는 지대공미사일 피격으로 본다고 BBC가 전했다.",
+      "summary": "미 F-16이 호르무즈 해협에서 격추돼 조종사가 구조됐다고 BBC가 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-          "published_at": "2026-12-05T11:20:56+00:00"
+          "published_at": "2026-12-05T19:04:15+00:00"
         }
       ],
-      "judged_at": "2026-12-05T23:39:46+00:00"
+      "judged_at": "2026-12-06T05:39:39+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
-      "contribution": 1,
-      "channels": [
-        "c3_simul"
-      ],
-      "summary": "한미가 7~8일 핵협의그룹 7차 회의를 열어 핵억제 강화를 논의한다고 세계일보가 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "한미가 7~8일 핵협의그룹 7차 회의를 열어 확장억제를 논의한다고 세계일보가 전했다.",
       "sources": [
         {
           "name": "세계일보",
@@ -105,7 +103,7 @@
           "published_at": "2026-12-04T21:28:00+09:00"
         }
       ],
-      "judged_at": "2026-12-05T23:39:46+00:00"
+      "judged_at": "2026-12-06T05:39:39+00:00"
     }
   ],
   "channels": [
@@ -121,8 +119,8 @@
     },
     {
       "key": "c3_simul",
-      "observed": true,
-      "value": 1
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c4_sea_energy",
@@ -138,6 +136,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-06T05:09:28+00:00"
+    "computed_at": "2026-12-06T06:09:44+00:00"
   }
 }

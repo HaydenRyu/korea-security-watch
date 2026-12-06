@@ -1,66 +1,67 @@
 {
   "coverage": {
     "border_clash": [
-      "목함지뢰 해안 발견 12월",
-      "NLL 귀순 DMZ 북한군 12월",
-      "합참 발표 북한"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 서북도서",
-      "해킹 개인정보 유출 12월"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 중국 주한미군 감축"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "gov_warning": [
-      "합참 발표 북한",
-      "북한 준전시 등화관제 진돗개 데프콘"
+      "지뢰 발견",
+      "DMZ NLL 귀순 합참"
     ],
     "nuclear": [
-      "North Korea missile launch Japan Ministry of Defense December 2026",
-      "북한 핵 풍계리 영변 North Korea martial state"
+      "North Korea Yongbyon construction"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속",
+      "North Korea attributed FBI"
     ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement ammunition shipment parade"
+      "North Korea Reuters Dec 6"
     ],
     "logistics": [
-      "North Korea troop movement ammunition shipment parade"
-    ],
-    "parade_massing": [
-      "North Korea troop movement ammunition shipment parade"
+      "북한 군수 수송"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 진돗개 데프콘"
+      "북한 준전시 등화관제"
+    ],
+    "gov_warning": [
+      "진돗개 발령 합참"
+    ],
+    "parade_massing": [
+      "북한 열병식 집결"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
-    "https://www.nknews.org/2026/12/top-north-korean-official-heads-to-russia-as-kim-jong-un-visits-china/",
-    "https://www.segye.com/newsView/20261205506257",
-    "https://www.seoul.co.kr/news/society/2026/12/02/20261202500129",
-    "https://www.koreajoongangdaily.com/korea/kims-beijing-visit-was-a-balancing-actnbspbetween-china-and-russia-not-a-strategic-pivot/13003489"
+    "https://www.nknews.org",
+    "https://www.nknews.org/2026/12/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879506",
+    "https://www.koreaherald.com/list/north-korea",
+    "https://www.segye.com/newsView/20261205506257"
   ],
-  "overall_summary": "신규 징후 없이 국내 민간 해킹(귀속 미확인)만 이어지며, 김정은 방중 후속 보도는 배경이다. 접경 열점 후보 0건.",
+  "overall_summary": "신규 징후 없이 국내 민간 해킹(귀속 미확인)만 이어지며, 영변 공사·김정은 방중 후속은 배경이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 신규 공사(12/3)·핵잠수함 선체 최종 단계(12/4)는 24시간 경과 배경."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "강화 해안 유실 추정 지뢰(12/2 서울신문, 하반기 21점)는 24시간 경과 누적 보도라 배경이다."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
@@ -78,13 +79,13 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/3 새벽 외부 공격, 12/5 공지, KISA·개인정보위 신고"
+        "12/3 새벽 외부 공격, 12/5 공지"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~3)과 김덕훈 방러(12/2)는 24시간 경과, 12/6 노동신문 평가 보도는 재인용 배경이다."
+      "summary": "김정은 방중(12/1~3) 후속 보도는 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -99,14 +100,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-06T00:10:06+00:00",
+  "checked_at": "2026-12-06T01:10:37+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-06T01:09:45+00:00",
-    "summary": "24시간 안 신규 군사 징후는 확인되지 않았고 김정은 방중(12/1~4) 후속 보도만 배경으로 이어진다. 접경 열점 후보 0건."
-  }
+  "active": []
 }

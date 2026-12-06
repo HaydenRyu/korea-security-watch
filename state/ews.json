@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-06T11:09:57+00:00",
+  "computed_at": "2026-12-06T12:09:41+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
@@ -12,8 +12,8 @@
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-06T05:39:39+00:00",
-    "latest_updated_at": "2026-12-06T11:09:57+00:00"
+    "linkage_judged_at": "2026-12-06T11:40:23+00:00",
+    "latest_updated_at": "2026-12-06T12:09:41+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "라이칭더가 국방예산 증액은 중국에 대한 도발이 아니라 책임이라고 말했다고 Focus Taiwan이 전했다.",
+      "summary": "대만 국방부는 6일 오전 6시까지 24시간 중국 함정 7척·공무선 1척·군용기 1대가 대만 주변에서 활동했다고 발표했다.",
       "sources": [
         {
-          "name": "Focus Taiwan",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612050009",
-          "published_at": "2026-12-05T15:48:24+08:00"
+          "url": "https://www.cna.com.tw/news/aipl/202612060015.aspx",
+          "published_at": "2026-12-06T09:22:57+08:00"
         }
       ],
-      "judged_at": "2026-12-06T05:39:39+00:00"
+      "judged_at": "2026-12-06T11:40:23+00:00"
     },
     {
       "key": "ukraine",
@@ -41,7 +41,7 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "러시아의 드론·미사일 공세로 키이우에서 사상자가 났다고 BBC가 전했다.",
+      "summary": "러시아의 드론·미사일 공세로 키이우 쇼핑센터가 타격돼 최소 5명이 숨졌다고 BBC가 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -50,7 +50,7 @@
           "published_at": "2026-12-03T22:21:29+00:00"
         }
       ],
-      "judged_at": "2026-12-06T05:39:39+00:00"
+      "judged_at": "2026-12-06T11:40:23+00:00"
     },
     {
       "key": "scs_ecs",
@@ -77,16 +77,22 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "미 F-16이 호르무즈 해협에서 격추돼 조종사가 구조됐다고 BBC가 전했다.",
+      "summary": "미 F-16이 호르무즈 해협에서 추락해 원인을 조사 중이고, 이스라엘군은 가자 공습으로 하마스 군사 수장을 사살했다고 발표했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
           "published_at": "2026-12-05T19:04:15+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "published_at": "2026-12-06T09:08:08+00:00"
         }
       ],
-      "judged_at": "2026-12-06T05:39:39+00:00"
+      "judged_at": "2026-12-06T11:40:23+00:00"
     },
     {
       "key": "us_posture",
@@ -94,16 +100,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "한미가 7~8일 핵협의그룹 7차 회의를 열어 확장억제를 논의한다고 세계일보가 전했다.",
+      "summary": "미·필리핀 등 5개국이 수빅만에서 사마사마 2026 연합 해상훈련을 진행 중이다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "DVIDS",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261204511586",
-          "published_at": "2026-12-04T21:28:00+09:00"
+          "url": "https://www.dvidshub.net/news/580802/us-philippine-service-members-strengthen-partnerships-through-c",
+          "published_at": "2026-12-05T22:28:58-05:00"
         }
       ],
-      "judged_at": "2026-12-06T05:39:39+00:00"
+      "judged_at": "2026-12-06T11:40:23+00:00"
     }
   ],
   "channels": [
@@ -136,6 +142,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-06T11:09:57+00:00"
+    "computed_at": "2026-12-06T12:09:41+00:00"
   }
 }

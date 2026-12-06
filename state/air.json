@@ -1,17 +1,24 @@
 {
- "at": "2026-12-06T04:42:58+00:00",
- "south": 91,
- "area": 118,
- "baseline": 77.5,
- "ratio": 1.17,
- "samples": 4,
+ "at": "2026-12-06T06:58:24+00:00",
+ "south": 78,
+ "area": 105,
+ "baseline": 81,
+ "ratio": 0.96,
+ "samples": 5,
  "mil": [
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.31,
-   "lon": 126.12
+   "lat": 37.21,
+   "lon": 125.15
+  },
+  {
+   "type": "C560",
+   "name": null,
+   "call": "MAGIC22",
+   "lat": 35.77,
+   "lon": 126.77
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

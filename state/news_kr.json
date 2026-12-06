@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-06T04:43:10+00:00",
+ "fetched_at": "2026-12-06T06:58:34+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-06T04:43:10+00:00",
+ "last_ok_at": "2026-12-06T06:58:34+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1160,
+  "fetched": 1159,
   "hits": 37,
   "clusters": 25,
   "by_group": {
    "border": 2,
+   "summit": 13,
+   "fire": 5,
    "hybrid": 1,
-   "fire": 4,
-   "summit": 14,
    "drone_balloon": 2,
    "alert": 1,
    "sanction": 1
@@ -25,19 +25,19 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 61
+   "hits": 62
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
-   "count": 160,
-   "hits": 4
+   "count": 159,
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 9
+   "hits": 8
   },
   "국민일보": {
    "feeds": 2,
@@ -49,7 +49,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 0
+   "hits": 1
   },
   "국방일보": {
    "feeds": 1,
@@ -63,22 +63,22 @@
   "border": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-06T04:43:10+00:00"
+   "latest": "2026-12-06T06:58:34+00:00"
+  },
+  "summit": {
+   "clusters": 13,
+   "max_independent": 4,
+   "latest": "2026-12-06T05:48:28+00:00"
+  },
+  "fire": {
+   "clusters": 5,
+   "max_independent": 2,
+   "latest": "2026-12-06T05:28:15+00:00"
   },
   "hybrid": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-06T03:19:03+00:00"
-  },
-  "fire": {
-   "clusters": 4,
-   "max_independent": 1,
-   "latest": "2026-12-06T02:52:19+00:00"
-  },
-  "summit": {
-   "clusters": 14,
-   "max_independent": 3,
-   "latest": "2026-12-06T00:02:17+00:00"
   },
   "drone_balloon": {
    "clusters": 2,
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -158,8 +158,8 @@
    "section": "속보",
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
-   "count": 102,
-   "hits": 3
+   "count": 101,
+   "hits": 4
   },
   {
    "outlet": "동아일보",
@@ -167,7 +167,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 7
+   "hits": 6
   },
   {
    "outlet": "동아일보",
@@ -199,7 +199,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "세계일보",

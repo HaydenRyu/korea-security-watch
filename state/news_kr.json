@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-06T11:28:00+00:00",
+ "fetched_at": "2026-12-06T12:25:43+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-06T11:28:00+00:00",
+ "last_ok_at": "2026-12-06T12:25:43+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
@@ -26,7 +26,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 63
+   "hits": 64
   },
   "SBS": {
    "feeds": 3,
@@ -38,7 +38,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 7
+   "hits": 8
   },
   "국민일보": {
    "feeds": 2,
@@ -64,17 +64,17 @@
   "border": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-06T11:28:00+00:00"
+   "latest": "2026-12-06T12:25:43+00:00"
   },
   "hybrid": {
    "clusters": 2,
-   "max_independent": 2,
-   "latest": "2026-12-06T11:20:12+00:00"
+   "max_independent": 3,
+   "latest": "2026-12-06T11:59:00+00:00"
   },
   "spy": {
    "clusters": 1,
-   "max_independent": 2,
-   "latest": "2026-12-06T11:20:12+00:00"
+   "max_independent": 3,
+   "latest": "2026-12-06T11:59:00+00:00"
   },
   "summit": {
    "clusters": 10,
@@ -117,7 +117,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 6
+   "hits": 7
   },
   {
    "outlet": "연합뉴스",
@@ -181,7 +181,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "국민일보",

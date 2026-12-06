@@ -1,51 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘 도발",
-      "North Korea troops"
+      "북한 합참 발표 12월 6일",
+      "North Korea Reuters December 6 2026"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon"
+      "North Korea Reuters December 6 2026",
+      "북한 합참 발표 12월 6일"
     ],
     "logistics": [
-      "북한 군수 수송"
+      "북한 합참 발표 12월 6일",
+      "North Korea Reuters December 6 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "NLL 경고사격"
+      "지뢰 발견 DMZ 귀순 북한",
+      "North Korea Reuters December 6 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 서해",
-      "해킹 공격 사이버 공격 랜섬웨어"
+      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격",
+      "North Korea Reuters December 6 2026"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식"
+      "북한 합참 발표 12월 6일",
+      "North Korea Reuters December 6 2026"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 합참 발표 12월 6일",
+      "North Korea Reuters December 6 2026"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "북한 합참 발표 12월 6일",
+      "North Korea Reuters December 6 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.segye.com/newsView/20261206502113"
+    "https://www.segye.com/newsView/20261206502113",
+    "https://www.segye.com/newsView/20261206509587",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "신규 징후 없음. 김정은 방중 후속 보도 외에 24시간 내 군사 도발·경고 보도 확인되지 않음.",
+  "overall_summary": "24시간 내 신규 군사 도발·경고 징후 없음. 김정은 방중 후속 보도와 국정원장 후보 국보법 발언 등 정치 보도뿐이다(웹 검색 일부 한계, 수집기 3개 피드 실패).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,12 +62,11 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 내 새 사이버 사건 보도 확인되지 않음."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "배경 — 김정은 12/1~3 방중 후속(노동신문 12/6 평가)은 24시간 경과·반복 보도, 새 군사협력 확인 없음."
+      "summary": "김정은 방중(12/1~3)은 24시간 경과 — 12/6 노동신문 사설은 후속 평가일 뿐 군사 협정·무기 이전 언급 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -77,10 +78,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "캄보디아 북한 화물선 3척 압류는 12/4 보도로 24시간 경과(배경)."
     }
   },
-  "checked_at": "2026-12-06T14:09:44+00:00",
+  "checked_at": "2026-12-06T15:09:41+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

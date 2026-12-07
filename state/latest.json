@@ -1,13 +1,16 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 DMZ 북한 귀순"
+      "지뢰 발견 DMZ 귀순 합참 12월 7일"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방러 서해 구조물 주한미군 감축 Kim Jong Un China Russia visit"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit missile",
+      "서해 구조물 주한미군 감축"
     ],
     "gov_warning": [
       "북한 합참 발표 12월 7일"
@@ -28,22 +31,22 @@
       "북한 전시태세 등화관제 노농적위군 동원"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hack"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.nknews.org/category/news/",
+    "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "최근 24시간 내 새로 확인된 군사 징후는 없다. 김정은 방중(12/1~4) 후속 보도와 북 경제 간부의 방러 귀국은 24시간 지난 배경이며 접경 열점 후보도 없다.",
+  "overall_summary": "최근 24시간 내 새로 확인된 군사 징후는 없다. 김정은 방중(12/1~4) 후속 보도와 유해발굴 결과만 있고 접경 사건은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 신규 공사(12/3 NK Pro)는 24시간 경과 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -55,8 +58,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "방중·방러 후속 보도는 배경."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -71,7 +73,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-07T08:10:15+00:00",
+  "checked_at": "2026-12-07T08:10:53+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

@@ -1,42 +1,51 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 북한 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
-    ],
-    "foreign_forces": [
-      "김정은 방러 서해 구조물 주한미군 감축 Kim Jong Un China Russia visit"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 오늘"
+    "troop_movement": [
+      "북한 속보 합참 오늘",
+      "North Korea Reuters this week"
     ],
     "nuclear": [
-      "North Korea Reuters December 7 2026"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "North Korea nuclear missile launch Reuters this week"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "북한 속보 합참 오늘"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 합참 북한",
+      "DMZ 유해 수습"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 합참",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 12월",
+      "North Korea Kim Jong Un China Russia visit December 2026",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
+      "북한 속보 합참 오늘"
     ],
     "nk_internal": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
+      "북한 속보 합참 오늘"
+    ],
+    "gov_warning": [
+      "북한 속보 합참 오늘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261206509587",
-    "https://www.nknews.org/",
-    "https://www.yna.co.kr/view/AKR20261206007300504"
+    "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+    "https://rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/",
+    "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261206509587"
   ],
-  "overall_summary": "최근 24시간 내 새 군사 징후 보도는 확인되지 않았다(국내 수집 묶음은 12/2~4 김정은 방중 후속·국보법 논쟁뿐). 검색 범위가 제한적이었고 38 North는 차단되어 열지 못했다.",
+  "overall_summary": "24시간 안 새 징후 없음. 김정은 방중(12/1~3) 후속 보도와 DMZ 유해 수습 결과만 있고 군사 징후는 확인되지 않았다. 접경 열점 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,7 +63,8 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 방중(12/1~3, 시진핑 회담)은 첫 보도 24시간 경과 — 군사협력 합의 보도 없음, 배경으로만 기록."
     },
     "parade_massing": {
       "status": "none"
@@ -69,7 +79,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-07T02:09:54+00:00",
+  "checked_at": "2026-12-07T03:09:31+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

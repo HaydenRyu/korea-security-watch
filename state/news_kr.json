@@ -1,22 +1,23 @@
 {
- "fetched_at": "2026-12-07T02:16:27+00:00",
+ "fetched_at": "2026-12-07T03:27:42+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-07T02:16:27+00:00",
+ "last_ok_at": "2026-12-07T03:27:42+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1160,
-  "hits": 25,
-  "clusters": 17,
+  "fetched": 1159,
+  "hits": 24,
+  "clusters": 16,
   "by_group": {
-   "fire": 2,
+   "fire": 1,
    "hybrid": 3,
    "spy": 2,
-   "summit": 9,
    "drone_balloon": 2,
-   "border": 1,
+   "summit": 7,
+   "border": 2,
+   "sanction": 1,
    "alert": 1
   }
  },
@@ -25,12 +26,12 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 61
+   "hits": 66
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
-   "count": 160,
+   "count": 159,
    "hits": 1
   },
   "동아일보": {
@@ -61,34 +62,39 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "fire": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 4,
-   "latest": "2026-12-07T02:16:27+00:00"
+   "latest": "2026-12-07T03:27:42+00:00"
   },
   "hybrid": {
    "clusters": 3,
    "max_independent": 4,
-   "latest": "2026-12-07T02:16:27+00:00"
+   "latest": "2026-12-07T03:27:42+00:00"
   },
   "spy": {
    "clusters": 2,
    "max_independent": 4,
-   "latest": "2026-12-07T02:16:27+00:00"
-  },
-  "summit": {
-   "clusters": 9,
-   "max_independent": 2,
-   "latest": "2026-12-07T01:35:56+00:00"
+   "latest": "2026-12-07T03:27:42+00:00"
   },
   "drone_balloon": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-07T01:35:43+00:00"
+   "latest": "2026-12-07T03:26:54+00:00"
+  },
+  "summit": {
+   "clusters": 7,
+   "max_independent": 2,
+   "latest": "2026-12-07T02:46:57+00:00"
   },
   "border": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-07T02:41:30+00:00"
+  },
+  "sanction": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-06T15:00:00+00:00"
+   "latest": "2026-12-07T02:29:01+00:00"
   },
   "alert": {
    "clusters": 1,
@@ -111,7 +117,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 6
+   "hits": 7
   },
   {
    "outlet": "연합뉴스",
@@ -119,7 +125,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "연합뉴스",
@@ -127,7 +133,7 @@
    "url": "https://www.yna.co.kr/rss/local.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 3
   },
   {
    "outlet": "SBS",
@@ -158,7 +164,7 @@
    "section": "속보",
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
-   "count": 102,
+   "count": 101,
    "hits": 1
   },
   {

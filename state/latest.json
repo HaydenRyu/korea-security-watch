@@ -1,61 +1,54 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군 동원",
-      "North Korea troop buildup border"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery December 2026",
-      "북한 영변 핵시설"
+      "North Korea Reuters December 7 2026",
+      "북한 합참 발표 12월 7일"
     ],
     "logistics": [
-      "North Korea ammunition fuel logistics rail shipments Russia 2026",
-      "북한 군수 수송"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 12월 7일",
-      "목함지뢰 해안",
-      "NLL 귀순"
+      "목함지뢰 발견 DMZ 귀순 NLL",
+      "North Korea Reuters December 7 2026"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격 랜섬웨어 공격"
+      "North Korea Reuters December 7 2026",
+      "북한 합참 발표 12월 7일"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "김정은 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비 집결 12월",
-      "North Korea parade massing"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 내부 동향",
-      "North Korea blackout drill"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "gov_warning": [
-      "진돗개 데프콘 한미일 긴급 경고 북한",
-      "North Korea warning US Japan evacuation"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 합참 발표 12월 7일",
+      "North Korea Reuters December 7 2026"
     ],
     "calm": [
-      "남북 대화 제안"
+      "North Korea Reuters December 7 2026"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.segye.com/newsView/20261207515257",
     "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreajoongangdaily.com/korea/kim-likely-to-seek-xis-backing-for-washington-to-drop-denuclearization-demands/12999118"
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "최근 24시간 새로 확인된 군사 징후는 없다. 김정은 방중(12/1~4) 후속 보도와 유해발굴 결과만 있고 접경 사건은 없다.",
+  "overall_summary": "최근 24시간 새로 확인된 군사 징후는 없다. 북한 방러 정부대표단(경제·에너지) 귀국과 유해발굴 결과, 한미 대북 정보공유 제한 완화 보도만 있었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -73,7 +66,8 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "북한 방러 정부대표단 귀국은 경제·에너지 협력 중심으로 군사 협력 신규 확인 없음(배경)."
     },
     "parade_massing": {
       "status": "none"
@@ -88,7 +82,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-07T09:10:17+00:00",
+  "checked_at": "2026-12-07T10:09:50+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

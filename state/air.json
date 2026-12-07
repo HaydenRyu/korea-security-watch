@@ -1,24 +1,24 @@
 {
- "at": "2026-12-07T00:32:30+00:00",
- "south": 78,
- "area": 90,
- "baseline": 72.0,
- "ratio": 1.08,
- "samples": 6,
+ "at": "2026-12-07T01:45:50+00:00",
+ "south": 74,
+ "area": 95,
+ "baseline": 80.5,
+ "ratio": 0.92,
+ "samples": 4,
  "mil": [
-  {
-   "type": "H60",
-   "name": null,
-   "call": "CARD42",
-   "lat": 37.14,
-   "lon": 127.16
-  },
   {
    "type": "BE20",
    "name": null,
-   "call": "MAGIC66",
-   "lat": 32.52,
-   "lon": 130.93
+   "call": "CATS82",
+   "lat": 37.08,
+   "lon": 126.87
+  },
+  {
+   "type": "?",
+   "name": null,
+   "call": "RUDY73",
+   "lat": 33.84,
+   "lon": 132.22
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

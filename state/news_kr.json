@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-07T00:32:40+00:00",
+ "fetched_at": "2026-12-07T01:46:17+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-07T00:32:40+00:00",
+ "last_ok_at": "2026-12-07T01:46:17+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 27,
-  "clusters": 16,
+  "hits": 25,
+  "clusters": 17,
   "by_group": {
    "fire": 2,
-   "hybrid": 2,
-   "spy": 1,
-   "summit": 10,
+   "hybrid": 3,
+   "spy": 2,
+   "summit": 9,
+   "drone_balloon": 2,
    "border": 1,
-   "drone_balloon": 1,
    "alert": 1
   }
  },
@@ -37,13 +37,13 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 6
+   "hits": 7
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 9
+   "hits": 8
   },
   "세계일보": {
    "feeds": 2,
@@ -63,32 +63,32 @@
   "fire": {
    "clusters": 2,
    "max_independent": 4,
-   "latest": "2026-12-07T00:32:40+00:00"
+   "latest": "2026-12-07T01:46:17+00:00"
   },
   "hybrid": {
-   "clusters": 2,
+   "clusters": 3,
    "max_independent": 4,
-   "latest": "2026-12-07T00:32:40+00:00"
+   "latest": "2026-12-07T01:46:17+00:00"
   },
   "spy": {
-   "clusters": 1,
+   "clusters": 2,
    "max_independent": 4,
-   "latest": "2026-12-07T00:32:40+00:00"
+   "latest": "2026-12-07T01:46:17+00:00"
   },
   "summit": {
-   "clusters": 10,
+   "clusters": 9,
    "max_independent": 2,
-   "latest": "2026-12-07T00:01:08+00:00"
+   "latest": "2026-12-07T01:35:56+00:00"
+  },
+  "drone_balloon": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-07T01:35:43+00:00"
   },
   "border": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-06T15:00:00+00:00"
-  },
-  "drone_balloon": {
-   "clusters": 1,
-   "max_independent": 2,
-   "latest": "2026-12-05T10:05:47+00:00"
   },
   "alert": {
    "clusters": 1,
@@ -143,7 +143,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "SBS",
@@ -159,7 +159,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "동아일보",
@@ -175,7 +175,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "국민일보",
@@ -191,7 +191,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "세계일보",

@@ -1,45 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 동원"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 미사일 발사 합참 12월 7일",
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery December"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 러시아 컨테이너"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순 12월"
+      "목함지뢰 발견 해안 DMZ 귀순",
+      "North Korea DMZ NLL mine"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란 북한"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비 평양 미림 병력 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원 중국 접경 통제"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 한미일 경고 국무부 여행경보 한국"
+      "합참 진돗개 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI North Korea attributed"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
-    "calm": []
+    "calm": [
+      "남북 대화 제안 통신선 복원",
+      "확성기 방송 중단"
+    ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261207515257",
     "https://www.segye.com/newsView/20261207515236",
-    "https://www.nknews.org/",
-    "https://www.yna.co.kr/nk/index"
+    "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은 방중 때 러시아를 방문한 북한 정부대표단(김덕훈 단장)이 귀국했다는 보도 외에 군사적 징후는 확인되지 않았다. 직전 회차와 같은 평시 수준이며, 접경 열점 신규 후보와 사격·도발 보도는 없었다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았다. 북한 정부대표단의 방러 귀국(경제·에너지 중심)이 있었으나 군사 합의 언급은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,9 +70,9 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "러시아·평양",
-      "summary": "김덕훈 내각 제1부총리 단장의 북한 정부대표단이 러시아 방문 후 6일 귀국했다고 조선중앙통신이 7일 보도했고 세계일보가 전했다(경제 분야 고위급, 군사 합의 언급 없음).",
-      "meaning": "북러 고위급 경제 협력 동향으로 외교 일정 성격이며 군사 협정·무기 이전 발표는 없다.",
+      "region": "러시아",
+      "summary": "김덕훈 제1부총리 단장의 북한 정부대표단이 방러 후 6일 귀국했다고 조선중앙통신이 7일 보도했다(경제·에너지 중심, 군사 합의 언급 없음).",
+      "meaning": "북러 경제 협력 지속을 보여주나 군사 이전은 확인되지 않았다.",
       "sources": [
         {
           "name": "세계일보",
@@ -71,11 +82,11 @@
       ],
       "confidence": "중간",
       "facts": [
-        "대표단 6일 전용기 귀국",
-        "방문지·접견 대상·의제 비공개, 통일부 동향 주시"
+        "대표단 6일 귀국, 7일 조선중앙통신 보도",
+        "방문 일정·의제 비공개"
       ],
       "speculation": [
-        "에너지·경제 협력 논의 추정"
+        "에너지 협력 논의 추정"
       ]
     },
     "parade_massing": {
@@ -91,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-07T21:11:31+00:00",
+  "checked_at": "2026-12-07T22:09:31+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

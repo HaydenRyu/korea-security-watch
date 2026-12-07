@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-07T05:10:03+00:00",
+  "computed_at": "2026-12-07T06:10:20+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
@@ -12,8 +12,8 @@
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-06T23:40:25+00:00",
-    "latest_updated_at": "2026-12-07T05:10:03+00:00"
+    "linkage_judged_at": "2026-12-07T05:39:43+00:00",
+    "latest_updated_at": "2026-12-07T06:10:20+00:00"
   },
   "theaters": [
     {
@@ -22,22 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 국방부가 2027년 예비군 훈련 인원을 늘리겠다고 밝혔고, 대만 대륙위는 시진핑이 4기 임기에서 '선통후치' 전략을 쓸 것이라고 주장했다.",
+      "summary": "대만이 2027년 후비군 교육소집 인원을 늘리는 가운데 전문가는 미 인태사령관의 2027년 시한 때문만은 아니라고 말했다.",
       "sources": [
-        {
-          "name": "Focus Taiwan",
-          "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612060007",
-          "published_at": "2026-12-06T16:50:19+08:00"
-        },
         {
           "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612060112.aspx",
-          "published_at": "2026-12-06T15:27:31+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612060164.aspx",
+          "published_at": "2026-12-06T18:47:26+08:00"
         }
       ],
-      "judged_at": "2026-12-06T23:40:25+00:00"
+      "judged_at": "2026-12-07T05:39:43+00:00"
     },
     {
       "key": "ukraine",
@@ -47,7 +41,7 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "러시아 사로프 핵연구센터 폭발로 5명이 숨졌다고 BBC가 전했고, 러시아의 키이우 등 우크라이나 공습이 연일 이어지는 전쟁 상태다.",
+      "summary": "러시아 사로프 핵연구센터 폭발로 5명이 숨졌다고 BBC가 전했고, 러-우 전쟁은 계속되는 상태다.",
       "sources": [
         {
           "name": "BBC",
@@ -56,7 +50,7 @@
           "published_at": "2026-12-04T18:19:52+00:00"
         }
       ],
-      "judged_at": "2026-12-06T23:40:25+00:00"
+      "judged_at": "2026-12-07T05:39:43+00:00"
     },
     {
       "key": "scs_ecs",
@@ -83,13 +77,13 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "미 중부사령부가 12월 6일 오만만에서 대이란 봉쇄를 위반하려던 유조선을 정밀유도탄으로 무력화했고, 이스라엘은 가자 공습으로 하마스 군사 수장을 사살했다고 발표했다.",
+      "summary": "호르무즈 인근에서 미 F-16이 아군 오인 사격으로 격추됐다고 미군이 밝혔고, 이스라엘은 가자 공습으로 하마스 군사 수장을 사살했다고 발표했다.",
       "sources": [
         {
-          "name": "DVIDS",
+          "name": "BBC",
           "tier": "B",
-          "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
-          "published_at": "2026-12-06T14:50:21-05:00"
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+          "published_at": "2026-12-07T00:45:21+00:00"
         },
         {
           "name": "BBC",
@@ -98,7 +92,7 @@
           "published_at": "2026-12-06T12:17:02+00:00"
         }
       ],
-      "judged_at": "2026-12-06T23:40:25+00:00"
+      "judged_at": "2026-12-07T05:39:43+00:00"
     },
     {
       "key": "us_posture",
@@ -148,6 +142,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-07T05:10:03+00:00"
+    "computed_at": "2026-12-07T06:10:20+00:00"
   }
 }

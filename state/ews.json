@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-08T11:10:10+00:00",
+  "computed_at": "2026-12-08T12:09:28+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
@@ -12,8 +12,8 @@
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-08T05:39:41+00:00",
-    "latest_updated_at": "2026-12-08T11:10:10+00:00"
+    "linkage_judged_at": "2026-12-08T11:39:59+00:00",
+    "latest_updated_at": "2026-12-08T12:09:28+00:00"
   },
   "theaters": [
     {
@@ -22,22 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 국방부는 중국 군함 7척·공무선 3척·군용기 3대를 포착했다고 밝혔고, 대만 육군은 동부 타이둥에서 연례 실사격 훈련을 했다.",
+      "summary": "대만 육군이 동부 타이둥에서 연례 실사격 훈련을 했고, 대만 대륙위는 중국군에 군용기·함정의 대만 위협 중단을 촉구했다.",
       "sources": [
-        {
-          "name": "CNA",
-          "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202612080028.aspx",
-          "published_at": "2026-12-08T09:27:00+08:00"
-        },
         {
           "name": "Focus Taiwan",
           "tier": "B",
           "url": "https://focustaiwan.tw/politics/202612080006",
           "published_at": "2026-12-08T13:01:00+08:00"
+        },
+        {
+          "name": "CNA",
+          "tier": "B",
+          "url": "https://www.cna.com.tw/news/acn/202612080183.aspx",
+          "published_at": "2026-12-08T16:00:00+08:00"
         }
       ],
-      "judged_at": "2026-12-08T05:39:41+00:00"
+      "judged_at": "2026-12-08T11:39:59+00:00"
     },
     {
       "key": "ukraine",
@@ -56,7 +56,7 @@
           "published_at": "2026-12-07T11:38:45+00:00"
         }
       ],
-      "judged_at": "2026-12-08T05:39:41+00:00"
+      "judged_at": "2026-12-08T11:39:59+00:00"
     },
     {
       "key": "scs_ecs",
@@ -70,10 +70,10 @@
           "name": "CNA",
           "tier": "B",
           "url": "https://www.cna.com.tw/news/acn/202612070258.aspx",
-          "published_at": "2026-12-07T19:27:12+08:00"
+          "published_at": "2026-12-07T19:27:00+08:00"
         }
       ],
-      "judged_at": "2026-12-08T05:39:41+00:00"
+      "judged_at": "2026-12-08T11:39:59+00:00"
     },
     {
       "key": "mideast",
@@ -92,7 +92,7 @@
           "published_at": "2026-12-07T10:49:32+00:00"
         }
       ],
-      "judged_at": "2026-12-08T05:39:41+00:00"
+      "judged_at": "2026-12-08T11:39:59+00:00"
     },
     {
       "key": "us_posture",
@@ -105,11 +105,11 @@
         {
           "name": "DVIDS",
           "tier": "B",
-          "url": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-philip",
-          "published_at": "2026-12-07T23:45:00-05:00"
+          "url": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-p",
+          "published_at": "2026-12-07T23:45:00+00:00"
         }
       ],
-      "judged_at": "2026-12-08T05:39:41+00:00"
+      "judged_at": "2026-12-08T11:39:59+00:00"
     }
   ],
   "channels": [
@@ -142,6 +142,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-08T11:10:10+00:00"
+    "computed_at": "2026-12-08T12:09:28+00:00"
   }
 }

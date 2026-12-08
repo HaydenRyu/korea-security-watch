@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-07T23:09:57+00:00",
+  "computed_at": "2026-12-08T00:10:01+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-07T11:40:14+00:00",
-    "latest_updated_at": "2026-12-07T23:09:57+00:00"
+    "linkage_judged_at": "2026-12-07T23:39:43+00:00",
+    "latest_updated_at": "2026-12-08T00:10:01+00:00"
   },
   "theaters": [
     {
@@ -47,14 +47,8 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "러시아 사로프 핵연구센터 폭발로 5명이 숨졌다고 BBC가 전했고, 러-우 전쟁은 계속되는 상태다.",
+      "summary": "러시아 사로프 핵연구센터 폭발로 5명이 숨졌다고 BBC가 전했고 젤렌스키는 러시아의 하이브리드 공격 확대를 경고했으며 전쟁은 계속되고 있다.",
       "sources": [
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
-          "published_at": "2026-12-04T18:19:52+00:00"
-        },
         {
           "name": "BBC",
           "tier": "B",
@@ -62,7 +56,7 @@
           "published_at": "2026-12-07T11:38:45+00:00"
         }
       ],
-      "judged_at": "2026-12-07T11:40:14+00:00"
+      "judged_at": "2026-12-07T23:39:43+00:00"
     },
     {
       "key": "scs_ecs",
@@ -70,16 +64,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국이 동중국해 공중 초계를 일본에 대한 대응이라고 공개해 수위가 올랐다고 분석가들이 말했다고 스트라이프스가 전했다.",
+      "summary": "중국 해경이 센카쿠 해역에서 일본 어선을 퇴거시킨 뒤 7일 다시 순항했고 일본은 기관포를 실은 해경선 진입을 밝혔다.",
       "sources": [
         {
-          "name": "Stars and Stripes",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-03/china-air-patrols-japan-warning-23649468.html",
-          "published_at": "2026-12-03T08:37:19+00:00"
+          "url": "https://www.cna.com.tw/news/acn/202612070258.aspx",
+          "published_at": "2026-12-07T19:27:12+08:00"
         }
       ],
-      "judged_at": "2026-12-06T05:39:39+00:00"
+      "judged_at": "2026-12-07T23:39:43+00:00"
     },
     {
       "key": "mideast",
@@ -89,22 +83,16 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "호르무즈 인근 미 F-16이 아군 오인 사격으로 격추됐다고 미군이 밝혔고, 이스라엘은 가자 공습으로 하마스 군사 수장을 사살했다.",
+      "summary": "미 중부사령부는 호르무즈 인근 미 F-16 격추가 오인 표적 설정이었다고 밝혔고, 이란의 드론·미사일 위협이 상선과 미군을 향해 발사됐다고 덧붙였다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-          "published_at": "2026-12-07T00:45:21+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
-          "published_at": "2026-12-06T12:17:02+00:00"
+          "published_at": "2026-12-07T10:49:32+00:00"
         }
       ],
-      "judged_at": "2026-12-07T11:40:14+00:00"
+      "judged_at": "2026-12-07T23:39:43+00:00"
     },
     {
       "key": "us_posture",
@@ -154,6 +142,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-07T23:09:57+00:00"
+    "computed_at": "2026-12-08T00:10:01+00:00"
   }
 }

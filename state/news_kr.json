@@ -1,23 +1,22 @@
 {
- "fetched_at": "2026-12-08T12:08:20+00:00",
+ "fetched_at": "2026-12-08T13:21:45+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-08T12:08:20+00:00",
+ "last_ok_at": "2026-12-08T13:21:45+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1159,
-  "hits": 16,
-  "clusters": 16,
+  "hits": 15,
+  "clusters": 15,
   "by_group": {
    "usfk": 2,
-   "summit": 4,
-   "defect": 2,
-   "drone_balloon": 2,
    "hybrid": 2,
    "spy": 1,
-   "alert": 1,
+   "summit": 5,
+   "defect": 2,
+   "drone_balloon": 1,
    "mine": 1,
    "fire": 1,
    "border": 2
@@ -28,13 +27,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 46
+   "hits": 47
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 4
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
@@ -66,12 +65,22 @@
   "usfk": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-08T12:08:20+00:00"
+   "latest": "2026-12-08T13:21:45+00:00"
+  },
+  "hybrid": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-08T12:20:03+00:00"
+  },
+  "spy": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-08T12:20:03+00:00"
   },
   "summit": {
-   "clusters": 4,
+   "clusters": 5,
    "max_independent": 1,
-   "latest": "2026-12-08T10:35:08+00:00"
+   "latest": "2026-12-08T12:05:24+00:00"
   },
   "defect": {
    "clusters": 2,
@@ -79,24 +88,9 @@
    "latest": "2026-12-08T09:54:21+00:00"
   },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-08T09:10:33+00:00"
-  },
-  "hybrid": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-08T08:38:21+00:00"
-  },
-  "spy": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-08T08:38:21+00:00"
-  },
-  "alert": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-08T06:26:14+00:00"
   },
   "mine": {
    "clusters": 1,
@@ -153,7 +147,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "SBS",
@@ -177,7 +171,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 4
+   "hits": 2
   },
   {
    "outlet": "동아일보",

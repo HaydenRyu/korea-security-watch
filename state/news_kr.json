@@ -1,16 +1,17 @@
 {
- "fetched_at": "2026-12-08T04:58:03+00:00",
+ "fetched_at": "2026-12-08T06:38:19+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-08T04:58:03+00:00",
+ "last_ok_at": "2026-12-08T06:38:19+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1159,
-  "hits": 12,
-  "clusters": 12,
+  "hits": 14,
+  "clusters": 13,
   "by_group": {
+   "alert": 1,
    "drone_balloon": 4,
    "hybrid": 2,
    "defect": 1,
@@ -25,13 +26,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 53
+   "hits": 50
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 0
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
@@ -60,10 +61,15 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "alert": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-08T06:26:14+00:00"
+  },
   "drone_balloon": {
    "clusters": 4,
-   "max_independent": 1,
-   "latest": "2026-12-08T03:19:57+00:00"
+   "max_independent": 2,
+   "latest": "2026-12-08T06:23:30+00:00"
   },
   "hybrid": {
    "clusters": 2,
@@ -103,7 +109,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 46
+   "hits": 45
   },
   {
    "outlet": "연합뉴스",
@@ -111,7 +117,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 5
+   "hits": 4
   },
   {
    "outlet": "연합뉴스",
@@ -119,7 +125,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -159,7 +165,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 0
+   "hits": 2
   },
   {
    "outlet": "동아일보",

@@ -1,63 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 8일",
-      "North Korea Reuters December 2026"
+      "북한 합참 발표 12월 8일"
     ],
     "nuclear": [
-      "North Korea Reuters December 2026",
-      "북한 핵 합참"
+      "북한 핵 풍계리 영변 동향"
     ],
     "logistics": [
-      "북한 합참 발표 12월 8일",
-      "North Korea Reuters December 2026"
+      "북한 합참 발표 12월 8일"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "North Korea DMZ NLL Reuters"
+      "목함지뢰 해안 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 합참 발표 12월 8일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 합참 발표 12월 8일"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea warning Japan US"
+      "북한 합참 발표 12월 8일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261207515257",
     "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://theprint.in/world/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says/3117260/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "신규 징후 없음. 북 정부대표단 방러 귀국(경제·에너지 중심)만 정례 수준으로 직전과 동일하며, 접경 열점·국내 언론 수집에서도 군사 사건 보도는 없었다.",
+  "overall_summary": "직전 회차와 같이 북한 대표단 방러 귀국(경제·에너지 중심 추정) 외에 새 군사 징후는 확인되지 않았다. 접경 열점 후보 0건, 새 지뢰·충돌·고위 경고 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "국방정보본부 평가(로이터 12/4 보도)로 북 핵추진잠수함 외관 건조 최종 단계 — 12/4 이전 보도라 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -73,26 +63,21 @@
       "routine": true,
       "region": "러시아",
       "summary": "김덕훈 제1부총리 단장의 북한 정부대표단이 12/2~6 방러 후 귀국했다고 조선중앙통신이 12/7 보도했다(경제·에너지 중심 추정, 군사 합의 언급 없음).",
-      "meaning": "김정은 방중과 겹친 북러 경제·에너지 협의로, 신규 군사협력은 확인되지 않았다.",
+      "meaning": "북러 고위급 접촉이나 군사 합의는 확인되지 않은 경제 성격의 방문이다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261207515257"
-        },
-        {
-          "name": "코리아타임스",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "대표단 12/6 귀국, 전력공업상 동행",
-        "신규 군사 합의 언급 없음"
+        "대표단 12/6 귀국, 전력공업상·대외경제상 동행",
+        "방문지·의제 비공개"
       ],
       "speculation": [
-        "전력 현대화·에너지 협력 논의"
+        "에너지 협력 논의 추정"
       ]
     },
     "parade_massing": {
@@ -108,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-08T00:10:01+00:00",
+  "checked_at": "2026-12-08T00:10:30+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

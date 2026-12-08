@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-08T20:44:31+00:00",
+ "fetched_at": "2026-12-08T21:55:27+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-08T20:44:31+00:00",
+ "last_ok_at": "2026-12-08T21:55:27+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1160,
-  "hits": 16,
-  "clusters": 14,
+  "hits": 14,
+  "clusters": 12,
   "by_group": {
    "usfk": 2,
    "hybrid": 2,
    "spy": 1,
-   "summit": 4,
-   "defect": 2,
+   "summit": 3,
    "drone_balloon": 1,
+   "defect": 1,
    "mine": 1,
    "fire": 1,
    "border": 2
@@ -27,13 +27,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 600,
-   "hits": 45
+   "hits": 43
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 3
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
@@ -65,7 +65,7 @@
   "usfk": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-08T20:44:31+00:00"
+   "latest": "2026-12-08T21:55:27+00:00"
   },
   "hybrid": {
    "clusters": 2,
@@ -78,19 +78,19 @@
    "latest": "2026-12-08T13:51:09+00:00"
   },
   "summit": {
-   "clusters": 4,
+   "clusters": 3,
    "max_independent": 2,
    "latest": "2026-12-08T13:25:09+00:00"
-  },
-  "defect": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-08T09:54:21+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-08T09:10:33+00:00"
+  },
+  "defect": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-08T02:21:19+00:00"
   },
   "mine": {
    "clusters": 1,
@@ -115,7 +115,7 @@
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
    "count": 120,
-   "hits": 41
+   "hits": 40
   },
   {
    "outlet": "연합뉴스",
@@ -147,7 +147,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -171,7 +171,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "동아일보",

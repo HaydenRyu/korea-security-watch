@@ -1,10 +1,25 @@
 {
- "at": "2026-12-07T22:54:29+00:00",
- "south": 60,
- "area": 71,
- "baseline": 56,
- "ratio": 1.07,
- "samples": 7,
- "mil": [],
+ "at": "2026-12-08T00:08:15+00:00",
+ "south": 61,
+ "area": 82,
+ "baseline": 73.0,
+ "ratio": 0.84,
+ "samples": 6,
+ "mil": [
+  {
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 35.89,
+   "lon": 126.78
+  },
+  {
+   "type": "C130",
+   "name": "C-130 수송기",
+   "call": "PS401",
+   "lat": 35.19,
+   "lon": 128.94
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

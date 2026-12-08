@@ -1,10 +1,25 @@
 {
- "at": "2026-12-08T03:47:26+00:00",
- "south": 68,
- "area": 89,
- "baseline": 73.5,
- "ratio": 0.93,
+ "at": "2026-12-08T04:57:51+00:00",
+ "south": 70,
+ "area": 92,
+ "baseline": 81.0,
+ "ratio": 0.86,
  "samples": 6,
- "mil": [],
+ "mil": [
+  {
+   "type": "E737",
+   "name": null,
+   "call": "AG502",
+   "lat": 36.89,
+   "lon": 127.45
+  },
+  {
+   "type": "B190",
+   "name": null,
+   "call": "MOJO67",
+   "lat": 33.48,
+   "lon": 130.53
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

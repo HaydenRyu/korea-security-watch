@@ -1,74 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 도발 합참",
-      "North Korea Reuters"
+      "북한 미사일 발사 합참 12월 8일",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 영변",
-      "North Korea Yongbyon nuclear"
+      "북한 핵 풍계리 영변 동향"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea munitions shipment"
+      "북한 군수 수송 탄약"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea DMZ NLL"
+      "DMZ 지뢰 발견 귀순 NLL 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 공격 사이버 공격 랜섬웨어",
-      "North Korea GPS jamming hacking"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea civil defense"
+      "북한 준전시 등화관제 노농적위군 동원"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "US travel advisory Korea"
+      "진돗개 발령 한미일 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://www.nknews.org/",
-    "https://kookbang.dema.mil.kr/newsWeb/20261207/4/ATCE_CTGR_0010010000/view.do"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.hankyung.com/article/2026120865667",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "24시간 안의 새 군사 징후는 확인되지 않았다(NK News·코리아타임스·국방일보 열람, 접경 열점 0건). 직전 회차와 같은 평온 상태다.",
+  "overall_summary": "24시간 안의 새 군사 징후는 없다. 국내 NHN페이코 해킹은 귀속 미확인이며 접경·핵·정부 경고 항목은 평온하다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 신규 공사(12/3)·핵잠 선체 마무리 단계(12/4)는 24시간 밖 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/2~)은 24시간 밖 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -81,10 +66,35 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "김정은 12/1~2 방중·김덕훈 방러는 24시간 경과한 배경이다(첫 보도 12/1~2)."
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — NHN페이코가 외부 해킹으로 개인회원 약 570만명 정보 유출을 12/6 확인했고 정부 귀속 발표는 없다.",
+      "meaning": "국내 결제 사업자 대상 공격이나 북한·외국 연계는 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "B",
+          "url": "https://www.hankyung.com/article/2026120865667"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "취약점 악용·관리자 권한 탈취 후 악성코드 설치",
+        "결제정보·로그인 정보 미유출"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-08T22:09:53+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-08T23:10:24+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

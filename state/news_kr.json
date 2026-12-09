@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-09T19:58:00+00:00",
+ "fetched_at": "2026-12-09T21:10:02+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-09T19:58:00+00:00",
+ "last_ok_at": "2026-12-09T21:10:02+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1145,
-  "hits": 48,
+  "hits": 46,
   "clusters": 20,
   "by_group": {
    "alert": 3,
@@ -29,13 +29,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 585,
-   "hits": 44
+   "hits": 42
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 18
+   "hits": 17
   },
   "동아일보": {
    "feeds": 2,
@@ -91,7 +91,7 @@
   },
   "summit": {
    "clusters": 4,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-09T10:33:24+00:00"
   },
   "drone_balloon": {
@@ -159,7 +159,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -183,7 +183,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 12
+   "hits": 11
   },
   {
    "outlet": "동아일보",

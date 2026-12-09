@@ -1,20 +1,21 @@
 {
- "fetched_at": "2026-12-09T05:50:45+00:00",
- "status": "partial",
- "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: RemoteDisconnected: Remote end closed connection without response",
- "last_ok_at": "2026-12-09T04:35:37+00:00",
+ "fetched_at": "2026-12-09T07:03:40+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-09T07:03:40+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 2,
-  "fetched": 1053,
-  "hits": 13,
-  "clusters": 12,
+  "feeds_failed": 0,
+  "fetched": 1151,
+  "hits": 16,
+  "clusters": 15,
   "by_group": {
    "usfk": 2,
-   "drone_balloon": 2,
+   "drone_balloon": 4,
    "hybrid": 2,
    "spy": 2,
+   "sanction": 1,
    "fire": 2,
    "defect": 1,
    "summit": 1,
@@ -25,8 +26,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 594,
-   "hits": 41
+   "count": 592,
+   "hits": 36
   },
   "SBS": {
    "feeds": 3,
@@ -36,9 +37,9 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 2
   },
   "국민일보": {
    "feeds": 2,
@@ -50,7 +51,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 1
+   "hits": 2
   },
   "국방일보": {
    "feeds": 1,
@@ -64,12 +65,12 @@
   "usfk": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-09T05:50:45+00:00"
+   "latest": "2026-12-09T07:03:40+00:00"
   },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 4,
    "max_independent": 1,
-   "latest": "2026-12-09T04:47:04+00:00"
+   "latest": "2026-12-09T05:09:01+00:00"
   },
   "hybrid": {
    "clusters": 2,
@@ -80,6 +81,11 @@
    "clusters": 2,
    "max_independent": 2,
    "latest": "2026-12-09T04:39:59+00:00"
+  },
+  "sanction": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-09T04:23:51+00:00"
   },
   "fire": {
    "clusters": 2,
@@ -108,8 +114,8 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 114,
-   "hits": 37
+   "count": 112,
+   "hits": 33
   },
   {
    "outlet": "연합뉴스",
@@ -141,7 +147,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "SBS",
@@ -171,15 +177,17 @@
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 1
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "ok": true,
+   "count": 50,
+   "hits": 1
   },
   {
    "outlet": "국민일보",
@@ -203,7 +211,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "세계일보",

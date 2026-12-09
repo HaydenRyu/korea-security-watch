@@ -1,47 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 도발 지뢰 발견 DMZ 귀순",
-      "North Korea missile launch Reuters December 9 2026"
+      "북한 합참 속보",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "North Korea missile launch Reuters December 9 2026"
+      "북한 합참 속보",
+      "North Korea Reuters"
     ],
     "logistics": [
-      "North Korea missile launch Reuters December 9 2026"
+      "북한 합참 속보",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "북한 합참 도발 지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "해킹 개인정보 유출",
+      "NHN페이코 해킹 개인정보 유출 570만"
     ],
     "foreign_forces": [
-      "김정은 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+      "김정은 방중 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit December 2026"
     ],
     "parade_massing": [
-      "North Korea missile launch Reuters December 9 2026"
+      "북한 12월 9일 군 동향 미사일 도발 연합뉴스"
     ],
     "nk_internal": [
-      "북한 합참 도발 지뢰 발견 DMZ 귀순"
+      "북한 12월 9일 군 동향 미사일 도발 연합뉴스"
     ],
     "gov_warning": [
-      "North Korea missile launch Reuters December 9 2026"
+      "북한 합참 속보"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "해킹 개인정보 유출",
+      "국가보안법 간첩 혐의 (수집기 spy 묶음)"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261209503930",
-    "https://www.nknews.org/",
-    "https://www.hankyung.com/article/2026120865667",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://www.hankyung.com/article/2026120865667"
   ],
-  "overall_summary": "24시간 안의 새 군사 징후는 없다. NHN페이코 해킹은 귀속 미확인이며, 김정은 방중 후속·북러 대표단 귀국은 기존 보도의 반복이다.",
+  "overall_summary": "24시간 안의 새 군사 징후는 없다. NHN페이코 해킹은 귀속 미확인이며 김정은 방중 후속 보도는 기존 사건의 반복이다. 접경 열점 대조는 해당 후보 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,7 +76,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/5 서버 개인정보 탈취, 12/8 보도"
+        "12/8 13:52 KST 첫 보도, 12/5 서버 개인정보 탈취"
       ],
       "speculation": []
     },
@@ -91,7 +96,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T02:10:07+00:00",
+  "checked_at": "2026-12-09T03:10:11+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

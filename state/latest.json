@@ -1,46 +1,56 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "news_kr 수집 결과"
-    ],
-    "nuclear": [
-      "North Korea ballistic missile launch Pyongyang East Sea JCS Japan December 9"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
-    ],
-    "gov_warning": [
-      "北朝鮮 弾道ミサイル 発射 防衛省 12月9日"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 군수 열병식 전시태세 동향"
-    ],
-    "logistics": [
-      "북한 병력 이동 군수 열병식 전시태세 동향"
-    ],
-    "parade_massing": [
-      "북한 병력 이동 군수 열병식 전시태세 동향"
-    ],
-    "nk_internal": [
-      "북한 병력 이동 군수 열병식 전시태세 동향"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순 월선 경고사격",
+      "북한 탄도미사일 발사 합참 12월 9일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월"
+    ],
+    "foreign_forces": [
+      "김정은 방러 방중 후속",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축 서해 구조물"
+    ],
+    "nuclear": [
+      "북한 핵실험장 풍계리 영변 핵시설 동향",
+      "North Korea nuclear Yongbyon 38 North December"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troops deployment border military buildup NK News"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "parade_massing": [
+      "북한 준전시 등화관제 노농적위군 동원 열병식"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군 동원 열병식"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 미 국무부 한국 여행경보"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea hackers attributed FBI crypto theft"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "North Korea talks offer Trump Kim meeting"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209515971",
-    "https://www.segye.com/newsView/20261209515145",
-    "https://www.yna.co.kr/view/AKR20261209162200504",
-    "https://www.yna.co.kr/view/AKR20261209151200073",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.segye.com/newsView/20261209516778",
+    "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008885488",
+    "https://www.fnnews.com/news/202612091720489575",
+    "https://www.nippon.com/en/articles/-/58637"
   ],
-  "overall_summary": "12/9 16시경 북한이 평양 일대에서 단거리 탄도미사일 수발을 동해상으로 발사했고(39일 만) 일본도 탄도미사일 가능성 물체를 확인했다. 시험 발사 성격의 정례 활동으로 보며 다른 항목에 겹치는 징후는 확인되지 않았다.",
+  "overall_summary": "12/9 16시 30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만)가 한·일 발표로 확인됐으나 시험 발사 성격이며 다른 항목의 겹침은 없다. 접경 열점 후보·병력·핵시설 신규 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,36 +67,46 @@
       "region": "평양 일대→동해상",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "12/9 16시경 합참이 북한의 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 정부도 탄도미사일 가능성 물체 발사를 확인했다.",
-      "meaning": "시험 발사 성격이나 39일 만의 재개로 추가 발사·후속 조치를 지켜볼 필요가 있다.",
+      "summary": "12/9 16시 30분경 합참이 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 정부는 16시 30분·16시 49분경 2발을 확인해 EEZ 밖 낙하로 추정했다.",
+      "meaning": "시험 발사 성격(NCG 7차 회의 직후 무력시위 분석)이나 39일 만의 재개라 추가 발사 여부를 지켜볼 필요가 있다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261209515971"
+          "url": "https://www.segye.com/newsView/20261209516778"
         },
         {
-          "name": "연합뉴스",
+          "name": "서울신문",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261209162200504"
+          "url": "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273"
+        },
+        {
+          "name": "SBS(영문)",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
+        },
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "url": "https://www.fnnews.com/news/202612091720489575"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "합참 발표: 평양 일대에서 단거리 탄도미사일 수발 동해상 발사",
-        "일본 정부(교도 인용): 탄도미사일 가능성 물체 발사",
-        "직전 발사는 10/31, 39일 만"
+        "합참: 16시 30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수발 포착, 제원은 한미 분석 중",
+        "일본: 2발 16시30분·16시49분경, 첫 발은 EEZ 밖 낙하 추정, 공개 대피 경보는 보도 없음",
+        "직전 발사 10/31 이후 39일 만, 올해 20번째"
       ],
       "speculation": [
-        "비거리·고도 등 제원은 분석 중이라 미확인"
+        "8일 NCG 7차 회의에 대한 무력시위라는 분석"
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "국내 해킹(NHN페이코·현대카드·LG엔솔 등)은 귀속 미확인이고 이번 24시간 내 새 대형 사건 확인 없음."
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12/1~3 방중과 경제대표단 방러는 24시간 경과 배경."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -101,7 +121,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T08:33:43+00:00",
+  "checked_at": "2026-12-09T08:54:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

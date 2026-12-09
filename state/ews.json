@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-09T05:09:50+00:00",
+  "computed_at": "2026-12-09T06:09:54+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 17,
+  "e": 19,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-08T23:39:55+00:00",
-    "latest_updated_at": "2026-12-09T05:09:50+00:00"
+    "linkage_judged_at": "2026-12-09T05:40:00+00:00",
+    "latest_updated_at": "2026-12-09T06:09:54+00:00"
   },
   "theaters": [
     {
@@ -22,7 +22,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경선 4척이 8일 오후 금문 제한수역에 진입해 대만 해순서가 병행 감시하며 퇴거를 요구했다.",
+      "summary": "중국 해경선 4척이 8일 오후 금문 제한수역에 진입했고 대만 해순서가 병행 감시하며 퇴거를 요구했다.",
       "sources": [
         {
           "name": "CNA",
@@ -31,7 +31,7 @@
           "published_at": "2026-12-08T18:40:38+08:00"
         }
       ],
-      "judged_at": "2026-12-08T23:39:55+00:00"
+      "judged_at": "2026-12-09T05:40:00+00:00"
     },
     {
       "key": "ukraine",
@@ -41,7 +41,7 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "미 국방부는 셧다운 시 유럽 병력 철수와 우크라이나 지원 중단을 준비한다고 BBC가 전했고 전쟁은 계속되고 있다.",
+      "summary": "미 국방부가 셧다운 시 유럽 병력 철수와 우크라이나 지원 중단을 준비한다고 BBC가 전했고 전쟁은 계속되고 있다.",
       "sources": [
         {
           "name": "BBC",
@@ -50,7 +50,7 @@
           "published_at": "2026-12-08T12:18:11+00:00"
         }
       ],
-      "judged_at": "2026-12-08T23:39:55+00:00"
+      "judged_at": "2026-12-09T05:40:00+00:00"
     },
     {
       "key": "scs_ecs",
@@ -58,16 +58,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경이 7일 센카쿠 영해에서 순항했고 일본은 5일 기관포를 실은 중국 해경선의 진입을 밝혔다.",
+      "summary": "일본은 중국 해경선이 센카쿠 영해에 4일 연속 진입했고 기관포 탑재 선박이 포함됐다고 밝혔다.",
       "sources": [
         {
           "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612070258.aspx",
-          "published_at": "2026-12-07T19:27:00+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612090038.aspx",
+          "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-08T23:39:55+00:00"
+      "judged_at": "2026-12-09T05:40:00+00:00"
     },
     {
       "key": "mideast",
@@ -77,40 +77,42 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "미 중부사령부는 호르무즈 인근 미 F-16 격추가 다른 미군기의 잘못된 표적 설정이었다고 밝혔다.",
+      "summary": "이스라엘군은 가자시티 공습으로 하마스 군사 수장을 사살했다고 밝혔고 하마스 보건부는 6명이 숨졌다고 했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-          "published_at": "2026-12-07T10:49:32+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+          "published_at": "2026-12-06T12:17:02+00:00"
         }
       ],
-      "judged_at": "2026-12-08T11:39:59+00:00"
+      "judged_at": "2026-12-09T05:40:00+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
-      "contribution": 0,
-      "channels": [],
-      "summary": "미·필리핀 해군이 수빅만에서 사마사마 2026 연합 해상훈련을 이어가고 있다.",
+      "contribution": 3,
+      "channels": [
+        "c1_us_gap"
+      ],
+      "summary": "미 육군이 토마호크 운용 장거리 화력 대대를 유럽 계열에서 태평양 지향 사령부로 재배속했다고 군 당국이 밝혔다.",
       "sources": [
         {
-          "name": "DVIDS",
+          "name": "Stars and Stripes",
           "tier": "B",
-          "url": "https://www.dvidshub.net/news/580918/us-and-philippine-navy-bands-perform-subic-bay-p",
-          "published_at": "2026-12-07T23:45:00+00:00"
+          "url": "https://www.stripes.com/branches/army/2026-12-08/army-missile-battalion-europe-pacific-23699813.html",
+          "published_at": "2026-12-08T12:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-08T11:39:59+00:00"
+      "judged_at": "2026-12-09T05:40:00+00:00"
     }
   ],
   "channels": [
     {
       "key": "c1_us_gap",
-      "observed": false,
-      "value": 0
+      "observed": true,
+      "value": 3
     },
     {
       "key": "c2_nk_ru_cn",
@@ -136,6 +138,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-09T05:09:50+00:00"
+    "computed_at": "2026-12-09T06:09:54+00:00"
   }
 }

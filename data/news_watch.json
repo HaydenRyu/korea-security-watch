@@ -1,0 +1,27 @@
+{
+ "updated": "2026-12-09",
+ "note": "scripts/news_watch.py 의 문턱 정본(한국 IP 맥 launchd kr.jis.news-watch, 2분 주기). 판정은 하지 않는다 — 새 기사 묶음이 문턱을 넘으면 매시간 감시 루틴을 한 번 더 부를 뿐이다. hot_groups 는 data/news_keywords.json groups[].id. 묶음이 문턱을 넘는 조건 = (hot 그룹 묶음이고 독립 매체 수 ≥ min_independent_hot) 또는 (어느 그룹이든 독립 매체 수 ≥ min_independent_any). skip_minutes 는 매시 :07 정기 회차가 곧 같은 기사를 보거나 돌고 있는 구간(:00~:09 — 부르지 않고, 그 사이 새 기사는 정기 회차 몫으로 넘긴다). min_independent_by_group 는 그룹별 하한(발사·포격·경보는 첫 속보 1곳에서 바로 부른다 — 오탐은 cooldown·daily_cap 으로 막는다).",
+ "hot_groups": [
+  "fire",
+  "border",
+  "mine",
+  "weapon",
+  "defect",
+  "drone_balloon",
+  "alert",
+  "gps"
+ ],
+ "min_independent_hot": 2,
+ "min_independent_any": 3,
+ "fresh_h": 3,
+ "cooldown_min": 20,
+ "daily_cap": 8,
+ "skip_minutes": [
+  0,
+  10
+ ],
+ "min_independent_by_group": {
+  "fire": 1,
+  "alert": 1
+ }
+}

@@ -4,9 +4,9 @@
   "https://www.data.go.kr/data/15057792/openapi.do",
   "https://www.data.go.kr/data/15058193/openapi.do"
  ],
- "fetched_at": "2026-12-09T15:04:15.563020+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-09T16:16:47.979459+00:00",
+ "status": "error",
+ "status_detail": "getNavigationalWarningInfo(date=20261205,pageNo=1): TimeoutError: The read operation timed out",
  "last_ok_at": "2026-12-09T15:04:15.563020+00:00",
  "warnings": [
   {

@@ -1,52 +1,67 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 대규모 병력 이동 전방 증강 병력 동원",
-      "North Korea troops front line"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri 38 North",
-      "북한 핵 영변 풍계리"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아 파병 추가"
+      "북한 탄약 군수 수송",
+      "North Korea munitions logistics"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순 NLL",
-      "북한 탄도미사일 발사 합참 12월 9일",
-      "North Korea missile launch Reuters December 2026"
+      "지뢰 발견",
+      "목함지뢰 해안",
+      "DMZ 귀순 NLL",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "랜섬웨어 공격",
+      "North Korea GPS jamming"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방중",
-      "Kim Jong Un China Russia visit military"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 병력 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 내부 동향"
+      "북한 전시 태세 등화관제",
+      "North Korea martial"
     ],
     "gov_warning": [
-      "진돗개 데프콘 국방부 한미 경고 전략자산 전개 12월"
+      "합참 진돗개 데프콘",
+      "Japan J-Alert North Korea"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261209515145",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885436",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://www.segye.com/newsView/20261209516778",
-    "https://www.segye.com/newsView/20261209515971",
-    "https://www.fnnews.com/news/202612091720489575",
-    "https://www.ajunews.com/view/20261209072215171"
+    "https://www.fnnews.com/news/202612091720489575"
   ],
-  "overall_summary": "12/9 16시30분경 평양 일대에서 동해로 단거리 탄도미사일 수발이 발사됐으나(39일 만, 일본 EEZ 밖 낙하) 시험 발사 성격이며 다른 항목의 동반 징후는 없다. 직전 회차와 판정이 같고, 접경 열점·신규 병력·군수 징후는 확인되지 않았다.",
+  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만, 시험 발사 성격)가 유지되며 직전 회차와 판정이 같다. 감지된 usfk 묶음은 미 의회 NDAA 합의안·언론 검토 보도로 정부 공식 발표가 아니라 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -79,7 +94,7 @@
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사, 추가 발사 대비 감시 강화"
+        "합참: 12/9 16시30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사 포착, 39일 만"
       ],
       "speculation": [
         "G20 정상회의 전 대미 메시지라는 관측"
@@ -90,7 +105,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "젤렌스키의 북한군 5만명 추가 파병 주장은 우크라이나 측 주장의 반복이고 국정원은 추가 파병 동향 미포착이라 배경으로만 둔다."
+      "summary": "주한미군 감축·연합사 존치 관련 보도는 미 NDAA 합의안(의회)·언론 보도 단계로 한·미 정부 공식 발표가 아니라 배경이며, 김정은 방중(12/1~)은 24시간 경과."
     },
     "parade_massing": {
       "status": "none"
@@ -105,7 +120,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T19:11:29+00:00",
+  "checked_at": "2026-12-09T19:35:46+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

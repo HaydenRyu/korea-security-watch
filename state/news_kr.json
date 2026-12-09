@@ -1,21 +1,22 @@
 {
- "fetched_at": "2026-12-09T18:42:26+00:00",
+ "fetched_at": "2026-12-09T19:58:00+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-09T18:42:26+00:00",
+ "last_ok_at": "2026-12-09T19:58:00+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1145,
-  "hits": 43,
-  "clusters": 17,
+  "hits": 48,
+  "clusters": 20,
   "by_group": {
    "alert": 3,
-   "fire": 2,
-   "influence": 1,
-   "summit": 4,
+   "fire": 3,
    "usfk": 3,
+   "sanction": 1,
+   "influence": 2,
+   "summit": 4,
    "drone_balloon": 2,
    "hybrid": 2,
    "spy": 1,
@@ -28,7 +29,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 585,
-   "hits": 43
+   "hits": 44
   },
   "SBS": {
    "feeds": 3,
@@ -40,7 +41,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 8
+   "hits": 11
   },
   "국민일보": {
    "feeds": 2,
@@ -66,27 +67,32 @@
   "alert": {
    "clusters": 3,
    "max_independent": 6,
-   "latest": "2026-12-09T15:00:00+00:00"
+   "latest": "2026-12-09T19:30:00+00:00"
   },
   "fire": {
-   "clusters": 2,
+   "clusters": 3,
    "max_independent": 6,
-   "latest": "2026-12-09T15:00:00+00:00"
+   "latest": "2026-12-09T19:30:00+00:00"
   },
-  "influence": {
+  "usfk": {
+   "clusters": 3,
+   "max_independent": 2,
+   "latest": "2026-12-09T19:30:00+00:00"
+  },
+  "sanction": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-09T11:30:00+00:00"
+   "latest": "2026-12-09T19:30:00+00:00"
+  },
+  "influence": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-09T19:30:00+00:00"
   },
   "summit": {
    "clusters": 4,
    "max_independent": 2,
    "latest": "2026-12-09T10:33:24+00:00"
-  },
-  "usfk": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-09T10:04:10+00:00"
   },
   "drone_balloon": {
    "clusters": 2,
@@ -153,7 +159,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 4
   },
   {
    "outlet": "SBS",
@@ -185,7 +191,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 4
+   "hits": 7
   },
   {
    "outlet": "동아일보",

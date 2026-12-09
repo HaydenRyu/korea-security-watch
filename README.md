@@ -4,6 +4,7 @@
 
 ## 흐름
 1. Claude 클라우드 루틴(매시간)이 `prompts/monitor.md` 를 따라 검색하고 `run.json` 을 만든다(등급 항목 10개 + 임박 신호·긴장 국면·완화 지표).
+   - 매시간 사이에는 한국 IP 맥의 `scripts/news_watch.py`(launchd `kr.jis.news-watch`, 2분 주기)가 국내 언론 새 기사를 보고, 문턱(`data/news_watch.json`)을 넘으면 매시간 루틴을 API 트리거로 즉시 한 번 더 부른다. 판정은 늘 루틴이 한다.
 2. `scripts/diff_state.py` 가 등급을 계산하고 직전 회차와 비교한다. 결과는 `state/` 에 기록된다.
    - 배경 블록(세계 브리핑·배경 요인·연동 위기·전역·사건 기록)은 별도 루틴(하루 3회, `prompts/background.md` → `scripts/background.py`)이 쓴다. 아래 「루틴과 파일 소유」.
 3. 변화가 있으면 루틴이 `state/outbox.json` 을 push 한다. 이 push 를 받은 Actions `notify` 가 ntfy 로 보낸다.
@@ -54,6 +55,7 @@
    - 매시간: 주기 매시간 · 지시문 `prompts/monitor.md 를 읽고 그대로 수행하라`
    - 배경: 이름 `korea-security-watch-background` · cron `37 23,5,11 * * *`(UTC = KST 08:37·14:37·20:37) · 지시문 `한국어로 작업한다. 레포의 prompts/background.md 를 읽고 그대로 수행하라. 마지막에 background.py 출력 한 줄과 push 결과(커밋 sha)를 출력한다.`
    - 레포: 이 레포 · 네트워크: Full. 출처 사이트가 다양해 Trusted 로는 막힐 수 있다.
+7. 새 기사 즉시 판정: 매시간 루틴 페이지에서 API 트리거를 켜고, 보이는 URL·토큰을 한국 IP 맥 `~/.config/ksw/routine_fire`(권한 600)에 `{"url": "...", "token": "..."}` 로 넣는다. 감시 전용 클론(`~/korea-security-watch-newswatch`)에서 `bash scripts/install_news_watch.sh`. 파일이 없으면 dry 모드(부를 뻔한 회차만 기록). 기록·집계 = `~/Library/Application Support/ksw/news_watch.jsonl`, `python3 scripts/news_watch.py --status`. 루틴을 2호기 로컬(`ops/jis-mac`)로 옮기면 호출 대상도 같이 바꾼다.
 
 ## 테스트
 `python3 -m pytest tests` (pytest 없으면 `tests/test_diff_state.py` 의 함수 직접 실행)

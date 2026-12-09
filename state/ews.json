@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-08T23:10:24+00:00",
+  "computed_at": "2026-12-09T00:10:08+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -12,7 +12,7 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-08T11:39:59+00:00",
+    "linkage_judged_at": "2026-12-08T23:39:55+00:00",
     "latest_updated_at": "2026-12-08T23:10:24+00:00"
   },
   "theaters": [
@@ -22,22 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 육군이 동부 타이둥에서 연례 실사격 훈련을 했고, 대만 대륙위는 중국군에 군용기·함정의 대만 위협 중단을 촉구했다.",
+      "summary": "중국 해경선 4척이 8일 오후 금문 제한수역에 진입해 대만 해순서가 병행 감시하며 퇴거를 요구했다.",
       "sources": [
-        {
-          "name": "Focus Taiwan",
-          "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612080006",
-          "published_at": "2026-12-08T13:01:00+08:00"
-        },
         {
           "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612080183.aspx",
-          "published_at": "2026-12-08T16:00:00+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612080266.aspx",
+          "published_at": "2026-12-08T18:40:38+08:00"
         }
       ],
-      "judged_at": "2026-12-08T11:39:59+00:00"
+      "judged_at": "2026-12-08T23:39:55+00:00"
     },
     {
       "key": "ukraine",
@@ -47,16 +41,16 @@
       "channels": [
         "c2_nk_ru_cn"
       ],
-      "summary": "젤렌스키는 영국 방문 중 러시아가 하이브리드 공격을 늘릴 것이라고 경고했고 전쟁은 계속되고 있다.",
+      "summary": "미 국방부는 셧다운 시 유럽 병력 철수와 우크라이나 지원 중단을 준비한다고 BBC가 전했고 전쟁은 계속되고 있다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do",
-          "published_at": "2026-12-07T11:38:45+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+          "published_at": "2026-12-08T12:18:11+00:00"
         }
       ],
-      "judged_at": "2026-12-08T11:39:59+00:00"
+      "judged_at": "2026-12-08T23:39:55+00:00"
     },
     {
       "key": "scs_ecs",
@@ -64,7 +58,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경이 센카쿠 해역에서 일본 어선을 퇴거시킨 뒤 7일 다시 순항했고 일본은 기관포를 실은 해경선 진입을 밝혔다.",
+      "summary": "중국 해경이 7일 센카쿠 영해에서 순항했고 일본은 5일 기관포를 실은 중국 해경선의 진입을 밝혔다.",
       "sources": [
         {
           "name": "CNA",
@@ -73,7 +67,7 @@
           "published_at": "2026-12-07T19:27:00+08:00"
         }
       ],
-      "judged_at": "2026-12-08T11:39:59+00:00"
+      "judged_at": "2026-12-08T23:39:55+00:00"
     },
     {
       "key": "mideast",
@@ -142,6 +136,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-08T23:10:24+00:00"
+    "computed_at": "2026-12-09T00:10:08+00:00"
   }
 }

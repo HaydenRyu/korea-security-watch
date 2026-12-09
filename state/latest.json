@@ -1,59 +1,46 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "북한 발사체 동해 합참 탄도미사일 12월 9일",
-      "North Korea ballistic missile launch Japan EEZ December 2026"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
-    ],
-    "troop_movement": [
-      "북한 발사체 동해 합참 탄도미사일 12월 9일",
-      "North Korea ballistic missile launch Japan EEZ December 2026"
+      "지뢰 발견 DMZ 귀순 합참",
+      "news_kr 수집 결과"
     ],
     "nuclear": [
-      "North Korea ballistic missile launch Japan EEZ December 2026",
-      "북한 발사체 동해 합참 탄도미사일 12월 9일"
+      "North Korea ballistic missile launch Pyongyang East Sea JCS Japan December 9"
     ],
-    "logistics": [
-      "North Korea ballistic missile launch Japan EEZ December 2026",
-      "북한 발사체 동해 합참 탄도미사일 12월 9일"
-    ],
-    "parade_massing": [
-      "북한 발사체 동해 합참 탄도미사일 12월 9일",
-      "North Korea ballistic missile launch Japan EEZ December 2026"
-    ],
-    "nk_internal": [
-      "북한 발사체 동해 합참 탄도미사일 12월 9일",
-      "North Korea ballistic missile launch Japan EEZ December 2026"
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "북한 발사체 동해 합참 탄도미사일 12월 9일",
-      "North Korea ballistic missile launch Japan EEZ December 2026"
+      "北朝鮮 弾道ミサイル 発射 防衛省 12月9日"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 군수 열병식 전시태세 동향"
+    ],
+    "logistics": [
+      "북한 병력 이동 군수 열병식 전시태세 동향"
+    ],
+    "parade_massing": [
+      "북한 병력 이동 군수 열병식 전시태세 동향"
+    ],
+    "nk_internal": [
+      "북한 병력 이동 군수 열병식 전시태세 동향"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출 공격"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261209515971",
     "https://www.segye.com/newsView/20261209515145",
-    "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008885407",
-    "https://www.daejonilbo.com/news/articleView.html?idxno=2319687",
-    "https://biz.heraldcorp.com/article/10959283"
+    "https://www.yna.co.kr/view/AKR20261209162200504",
+    "https://www.yna.co.kr/view/AKR20261209151200073",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "12/9 오후 북한이 동해상으로 미상 발사체(일본은 탄도미사일 가능성, EEZ 밖 낙하 추정)를 발사했다. 시험 발사 성격의 정례 범주로 보며 다른 항목의 동반 징후는 없다.",
+  "overall_summary": "12/9 16시경 북한이 평양 일대에서 단거리 탄도미사일 수발을 동해상으로 발사했고(39일 만) 일본도 탄도미사일 가능성 물체를 확인했다. 시험 발사 성격의 정례 활동으로 보며 다른 항목에 겹치는 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,38 +54,31 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "동해",
-      "summary": "12/9 16:33경 합참이 북한의 동해상 미상 발사체 발사를 발표했고 일본 정부는 탄도미사일 가능성 물체가 EEZ 밖에 낙하한 듯하다고 밝혔다.",
-      "meaning": "탄도미사일이면 39일 만의 발사로, 시험 발사 성격이면 정례 범주이나 제원 분석 결과 확인이 필요하다.",
+      "region": "평양 일대→동해상",
+      "lat": 39.02,
+      "lon": 125.75,
+      "summary": "12/9 16시경 합참이 북한의 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 정부도 탄도미사일 가능성 물체 발사를 확인했다.",
+      "meaning": "시험 발사 성격이나 39일 만의 재개로 추가 발사·후속 조치를 지켜볼 필요가 있다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261209515145"
+          "url": "https://www.segye.com/newsView/20261209515971"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/"
-        },
-        {
-          "name": "SBS English",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885407"
-        },
-        {
-          "name": "대전일보",
-          "tier": "B",
-          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319687"
+          "url": "https://www.yna.co.kr/view/AKR20261209162200504"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "합참 12/9 16:33경 동해상 미상 발사체 탐지 발표",
-        "일본 정부 탄도미사일 가능성 발표, EEZ 밖 낙하 추정(교도·NHK)"
+        "합참 발표: 평양 일대에서 단거리 탄도미사일 수발 동해상 발사",
+        "일본 정부(교도 인용): 탄도미사일 가능성 물체 발사",
+        "직전 발사는 10/31, 39일 만"
       ],
       "speculation": [
-        "제원·종류 미확정"
+        "비거리·고도 등 제원은 분석 중이라 미확인"
       ]
     },
     "electronic_cyber": {
@@ -106,7 +86,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중은 12/1~4 일정으로 24시간 경과, 군사 협력 합의 보도 없음(배경)."
+      "summary": "김정은 12/1~3 방중과 경제대표단 방러는 24시간 경과 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -121,7 +101,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T08:09:38+00:00",
+  "checked_at": "2026-12-09T08:33:43+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

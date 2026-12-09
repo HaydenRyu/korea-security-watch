@@ -1,55 +1,59 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "nuclear": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "logistics": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
     "border_clash": [
-      "지뢰 발견 NLL 귀순"
+      "지뢰 발견 목함지뢰 해안",
+      "북한 발사체 동해 합참 탄도미사일 12월 9일",
+      "North Korea ballistic missile launch Japan EEZ December 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 12월",
-      "Kim Jong Un China Russia visit December 2026",
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 발사체 동해 합참 탄도미사일 12월 9일",
+      "North Korea ballistic missile launch Japan EEZ December 2026"
+    ],
+    "nuclear": [
+      "North Korea ballistic missile launch Japan EEZ December 2026",
+      "북한 발사체 동해 합참 탄도미사일 12월 9일"
+    ],
+    "logistics": [
+      "North Korea ballistic missile launch Japan EEZ December 2026",
+      "북한 발사체 동해 합참 탄도미사일 12월 9일"
+    ],
+    "parade_massing": [
+      "북한 발사체 동해 합참 탄도미사일 12월 9일",
+      "North Korea ballistic missile launch Japan EEZ December 2026"
+    ],
+    "nk_internal": [
+      "북한 발사체 동해 합참 탄도미사일 12월 9일",
+      "North Korea ballistic missile launch Japan EEZ December 2026"
+    ],
+    "gov_warning": [
+      "북한 발사체 동해 합참 탄도미사일 12월 9일",
+      "North Korea ballistic missile launch Japan EEZ December 2026"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209510120",
-    "https://www.segye.com/newsView/20261209503930",
-    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450481",
-    "https://www.nknews.org/category/news/"
+    "https://www.segye.com/newsView/20261209515145",
+    "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008885407",
+    "https://www.daejonilbo.com/news/articleView.html?idxno=2319687",
+    "https://biz.heraldcorp.com/article/10959283"
   ],
-  "overall_summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없다. 12/1~4 김정은 방중과 12/2~6 경제 대표단 방러는 새 군사협정 없는 배경이다.",
+  "overall_summary": "12/9 오후 북한이 동해상으로 미상 발사체(일본은 탄도미사일 가능성, EEZ 밖 낙하 추정)를 발사했다. 시험 발사 성격의 정례 범주로 보며 다른 항목의 동반 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,13 +65,48 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "corroborated",
+      "routine": true,
+      "region": "동해",
+      "summary": "12/9 16:33경 합참이 북한의 동해상 미상 발사체 발사를 발표했고 일본 정부는 탄도미사일 가능성 물체가 EEZ 밖에 낙하한 듯하다고 밝혔다.",
+      "meaning": "탄도미사일이면 39일 만의 발사로, 시험 발사 성격이면 정례 범주이나 제원 분석 결과 확인이 필요하다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261209515145"
+        },
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/north-korea-fires-projectile-toward-east-sea-south-korean-military/"
+        },
+        {
+          "name": "SBS English",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885407"
+        },
+        {
+          "name": "대전일보",
+          "tier": "B",
+          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2319687"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참 12/9 16:33경 동해상 미상 발사체 탐지 발표",
+        "일본 정부 탄도미사일 가능성 발표, EEZ 밖 낙하 추정(교도·NHK)"
+      ],
+      "speculation": [
+        "제원·종류 미확정"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 방중은 12/1~4 일정으로 24시간 경과, 군사 협력 합의 보도 없음(배경)."
     },
     "parade_massing": {
       "status": "none"
@@ -82,8 +121,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T07:10:15+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-09T08:09:38+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

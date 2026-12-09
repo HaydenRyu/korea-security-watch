@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-09T21:10:02+00:00",
+ "fetched_at": "2026-12-09T22:23:50+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-09T21:10:02+00:00",
+ "last_ok_at": "2026-12-09T22:23:50+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1145,
-  "hits": 46,
-  "clusters": 20,
+  "fetched": 1143,
+  "hits": 42,
+  "clusters": 21,
   "by_group": {
-   "alert": 3,
-   "fire": 3,
+   "alert": 2,
+   "fire": 4,
+   "spy": 2,
    "usfk": 3,
    "sanction": 1,
    "influence": 2,
    "summit": 4,
    "drone_balloon": 2,
    "hybrid": 2,
-   "spy": 1,
    "defect": 1,
    "border": 1
   }
@@ -28,14 +28,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 585,
-   "hits": 42
+   "count": 583,
+   "hits": 43
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 17
+   "hits": 11
   },
   "동아일보": {
    "feeds": 2,
@@ -65,18 +65,23 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "alert": {
-   "clusters": 3,
+   "clusters": 2,
    "max_independent": 6,
-   "latest": "2026-12-09T19:30:00+00:00"
+   "latest": "2026-12-09T21:56:09+00:00"
   },
   "fire": {
-   "clusters": 3,
+   "clusters": 4,
    "max_independent": 6,
-   "latest": "2026-12-09T19:30:00+00:00"
+   "latest": "2026-12-09T21:56:09+00:00"
+  },
+  "spy": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-09T21:00:00+00:00"
   },
   "usfk": {
    "clusters": 3,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-09T19:30:00+00:00"
   },
   "sanction": {
@@ -104,11 +109,6 @@
    "max_independent": 1,
    "latest": "2026-12-09T02:29:15+00:00"
   },
-  "spy": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-09T02:29:15+00:00"
-  },
   "defect": {
    "clusters": 1,
    "max_independent": 1,
@@ -126,7 +126,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 105,
+   "count": 103,
    "hits": 30
   },
   {
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 10
+   "hits": 11
   },
   {
    "outlet": "연합뉴스",
@@ -183,7 +183,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 11
+   "hits": 5
   },
   {
    "outlet": "동아일보",

@@ -1,47 +1,50 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 미사일 발사 합참 12월 10일",
-      "지뢰 발견 목함지뢰 DMZ 귀순 북한"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 주한미군 감축 서해 구조물",
-      "North Korea Reuters ballistic missile launch Japan"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "북한 합참 발표 12월 10일",
+      "North Korea troop"
     ],
     "nuclear": [
-      "북한 핵시설 영변 풍계리 동향 North Korea nuclear site 38 North"
+      "North Korea Reuters missile launch December 2026"
+    ],
+    "logistics": [
+      "북한 군수 수송"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "합참 북 동해상 발사"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
+      "북한 준전시"
     ],
     "gov_warning": [
-      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
-    ]
+      "합참 한미일 정보 공유"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": []
   },
   "opened": [
     "https://www.segye.com/newsView/20261209516778",
     "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
-    "https://www.fnnews.com/news/202612091720489575"
+    "https://www.fnnews.com/news/202612091720489575",
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast"
   ],
-  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만, 시험 발사 성격)가 유지되며 직전 회차와 판정이 같다. 신규 비정례 징후는 확인되지 않았다.",
+  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만, 시험 성격)가 유지되며 직전 회차와 판정이 같다. 신규 비정례 징후는 확인되지 않았고 접경 열점 후보 대조는 하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -103,7 +106,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T20:10:53+00:00",
+  "checked_at": "2026-12-09T21:10:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

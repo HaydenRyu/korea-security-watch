@@ -54,8 +54,10 @@ def load_json(p: Path, default):
         return default
 
 
-def need(c: dict, cfg: dict) -> int:
-    """이 묶음이 부르려면 필요한 독립 매체 수 — 그룹별 하한 중 가장 낮은 값."""
+def need(c: dict, cfg: dict, recent: set[str] | None = None) -> int:
+    """이 묶음이 부르려면 필요한 독립 매체 수 — 그룹별 하한 중 가장 낮은 값.
+    recent = 최근 followup_h 안에 부른 그룹. 묶음의 그룹이 전부 그 안이면(같은 사건의 후속 기사일 공산) 하한을
+    followup_min_independent 이상으로 올린다 — 후속 기사가 하루 상한을 먹지 않게."""
     by = cfg.get("min_independent_by_group", {})
     hot = set(cfg.get("hot_groups", []))
     n = cfg.get("min_independent_any", 3)
@@ -64,7 +66,15 @@ def need(c: dict, cfg: dict) -> int:
             n = min(n, by[g])
         elif g in hot:
             n = min(n, cfg.get("min_independent_hot", 2))
+    groups = set(c.get("groups", []))
+    if recent and groups and groups <= recent:
+        n = max(n, cfg.get("followup_min_independent", 2))
     return n
+
+
+def recent_groups(state: dict, cfg: dict, now: datetime) -> set[str]:
+    cut = now - timedelta(hours=cfg.get("followup_h", 6))
+    return {g for g, s in state.get("fired_groups", {}).items() if (t := _parse(s)) and t >= cut}
 
 
 def candidates(doc: dict, state: dict, cfg: dict, now: datetime) -> list[dict]:
@@ -72,6 +82,7 @@ def candidates(doc: dict, state: dict, cfg: dict, now: datetime) -> list[dict]:
     seen = set(state.get("seen_links", []))
     fired = state.get("fired_clusters", {})
     fresh = now - timedelta(hours=cfg.get("fresh_h", 3))
+    recent = recent_groups(state, cfg, now)
     out = []
     for c in doc.get("clusters", []):
         links = {a["link"] for a in c.get("articles", []) if a.get("link")}
@@ -80,7 +91,7 @@ def candidates(doc: dict, state: dict, cfg: dict, now: datetime) -> list[dict]:
         last = _parse(c.get("last", ""))
         if last is None or last < fresh:
             continue
-        if len(c.get("independent", [])) >= need(c, cfg):
+        if len(c.get("independent", [])) >= need(c, cfg, recent):
             out.append(c)
     return out
 
@@ -139,6 +150,8 @@ def step(doc: dict, state: dict, cfg: dict, conf: dict | None, now: datetime, op
                 state.setdefault("fires", []).append(_iso(now))
                 for c in cands:
                     state.setdefault("fired_clusters", {})[c["id"]] = _iso(now)
+                    for g in c.get("groups", []):
+                        state.setdefault("fired_groups", {})[g] = _iso(now)
     # 본 기사 = 지금 창에 있는 기사 전부(창 밖으로 밀려난 것은 잊는다). 단 보류된 묶음의 새 기사는 「본 것」으로 넘기면
     # 다음 회차에 후보가 못 되므로, 부르지 못한 후보 묶음의 링크는 남겨 두지 않는다.
     # hourly_soon 보류는 곧 도는 정기 회차가 같은 기사를 보므로 「본 것」으로 넘긴다.
@@ -150,6 +163,7 @@ def step(doc: dict, state: dict, cfg: dict, conf: dict | None, now: datetime, op
     cut = now - timedelta(hours=KEEP_H)
     state["fires"] = [s for s in state.get("fires", []) if (t := _parse(s)) and t >= cut]
     state["fired_clusters"] = {k: v for k, v in state.get("fired_clusters", {}).items() if (t := _parse(v)) and t >= cut}
+    state["fired_groups"] = {k: v for k, v in state.get("fired_groups", {}).items() if (t := _parse(v)) and t >= cut}
     return rec
 
 

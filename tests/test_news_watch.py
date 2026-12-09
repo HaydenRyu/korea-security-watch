@@ -121,3 +121,23 @@ def test_fire_request_shape_has_no_titles():
     c["title"] = "비밀 제목"
     m.step(doc(c), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, opener_ok(calls))
     assert "비밀 제목" not in calls[0]["text"] and "monitor.md" in calls[0]["text"]
+
+
+def test_followup_after_fire_needs_two_outlets():
+    st = {"seeded": True, "seen_links": []}
+    assert m.step(doc(cl("a", ["alert", "fire"], ["연합", "세계"])), st, CFG, None, NOW)["decision"] == "dry"
+    assert st["fired_groups"].keys() == {"alert", "fire"}
+    later = NOW.replace(minute=55)  # 간격 20분 지난 뒤
+    # 같은 그룹 후속 기사 1곳 → 부르지 않는다
+    d = doc(cl("a", ["alert", "fire"], ["연합", "세계"]), cl("b", ["fire"], ["SBS"], last="2026-12-09T05:50:00+00:00"))
+    assert m.step(d, st, CFG, None, later)["decision"] == "none"
+    # 2곳이 되면 부른다
+    d = doc(cl("b", ["fire"], ["SBS", "동아"], last="2026-12-09T05:50:00+00:00", links=["b", "b2"]))
+    assert m.step(d, st, CFG, None, later.replace(minute=57))["decision"] == "dry"
+
+
+def test_followup_window_expires_and_other_groups_unaffected():
+    st = {"seeded": True, "seen_links": [], "fired_groups": {"fire": "2026-12-08T22:00:00+00:00"}}  # 7.5시간 전
+    assert m.step(doc(cl("x", ["fire"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"
+    st = {"seeded": True, "seen_links": [], "fired_groups": {"fire": "2026-12-09T05:00:00+00:00"}}
+    assert m.step(doc(cl("y", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"  # 다른 그룹 = 새 사건

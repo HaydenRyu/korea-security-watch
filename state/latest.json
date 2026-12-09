@@ -1,43 +1,50 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 탄도미사일 발사 합참 12월 9일"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 12월",
-      "North Korea missile launch Reuters"
+      "북한 탄도미사일 합참 800km 정밀분석",
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순 12월",
+      "North Korea ballistic missile launch Reuters December 9"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월 9일"
+      "GPS 교란 북한 / 해킹 개인정보 유출 사이버 공격 랜섬웨어 (한 검색에 묶음)"
     ],
-    "nuclear": [
-      "북한 핵시설 풍계리 영변 동향"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "parade_massing": [
-      "북한 준전시 등화관제 노농적위군 열병식"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 열병식"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향 국무부 한국 여행경보"
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 / 간첩 혐의 (한 검색에 묶음)"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 (한 검색에 묶음)"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 러시아"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 동원"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261209515971",
     "https://www.segye.com/newsView/20261209516778",
     "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
+    "https://www.fnnews.com/news/202612091756107740",
+    "https://www.newspim.com/news/view/20261209001198",
+    "https://www.koreaherald.com/article/10964590"
   ],
-  "overall_summary": "12/9 16시 30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만)를 합참·일본 방위성이 확인했으나 시험 발사 성격이며 다른 항목 겹침은 없다. 직전 회차(17:54 KST) 이후 추가 발사·신규 징후는 확인되지 않았다.",
+  "overall_summary": "12/9 16시 30분경 평양 일대 SRBM 수발 발사(39일 만)에 대해 합참이 이후 「800㎞ 이상 비행, 제원 한미 정밀분석 중」이라고 추가 발표했으나 시험 발사 성격이며 다른 항목 겹침은 없다. 접경 열점·최후통첩·사상자 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,8 +61,8 @@
       "region": "평양 일대→동해상",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "12/9 16시 30분경 합참이 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 방위성은 16시 30분·16시 49분경 2발을 확인해 EEZ 밖 낙하로 추정했다.",
-      "meaning": "시험 발사 성격이나 39일 만의 재개라 추가 발사 여부를 지켜볼 필요가 있다.",
+      "summary": "12/9 16시 30분경 합참이 평양 일대 SRBM 수발 동해상 발사를 발표했고, 이후 800㎞ 이상 비행·제원 한미 정밀분석 중이라고 밝혔으며 일본은 EEZ 밖 낙하로 추정했다.",
+      "meaning": "시험 발사 성격이나 800㎞ 이상 비행으로 사거리가 길어 제원 분석과 추가 발사 여부를 지켜볼 필요가 있다.",
       "sources": [
         {
           "name": "세계일보",
@@ -68,19 +75,24 @@
           "url": "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273"
         },
         {
-          "name": "SBS(일본 방위성 발표 인용)",
+          "name": "파이낸셜뉴스",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
+          "url": "https://www.fnnews.com/news/202612091756107740"
+        },
+        {
+          "name": "뉴스핌",
+          "tier": "B",
+          "url": "https://www.newspim.com/news/view/20261209001198"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 16:30경 평양 일대 단거리 탄도미사일 수 발 포착",
-        "일본 방위성: 16:30·16:49경 연속 발사, EEZ 밖 낙하 추정",
-        "한·미·일 정보 공유, 군은 추가 발사 대비 감시 강화"
+        "합참: 16:30경 평양 일대 SRBM 수 발 포착, 800km 이상 비행, 제원 한미 정밀분석 중",
+        "일본: 16:30·16:49경 발사, 첫 물체 EEZ 밖 낙하 추정",
+        "한·미·일 정보 공유, 군 추가 발사 대비 감시 강화"
       ],
       "speculation": [
-        "무력시위 성격 분석"
+        "제7차 NCG 직후·트럼프-시진핑 회담 앞둔 무력시위 성격이라는 분석"
       ]
     },
     "electronic_cyber": {
@@ -102,7 +114,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T09:10:01+00:00",
+  "checked_at": "2026-12-09T09:17:29+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

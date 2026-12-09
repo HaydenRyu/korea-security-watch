@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-09T22:23:50+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-09T23:16:49+00:00",
+ "status": "partial",
+ "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-09T22:23:50+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1143,
-  "hits": 42,
-  "clusters": 21,
+  "feeds_failed": 1,
+  "fetched": 1085,
+  "hits": 41,
+  "clusters": 24,
   "by_group": {
+   "fire": 8,
    "alert": 2,
-   "fire": 4,
    "spy": 2,
    "usfk": 3,
    "sanction": 1,
@@ -28,14 +28,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 583,
+   "count": 585,
    "hits": 43
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 11
+   "hits": 10
   },
   "동아일보": {
    "feeds": 2,
@@ -57,21 +57,21 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 0,
-   "count": 60,
-   "hits": 3
+   "failed": 1,
+   "count": 0,
+   "hits": 0
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "fire": {
+   "clusters": 8,
+   "max_independent": 4,
+   "latest": "2026-12-09T22:45:00+00:00"
+  },
   "alert": {
    "clusters": 2,
-   "max_independent": 6,
-   "latest": "2026-12-09T21:56:09+00:00"
-  },
-  "fire": {
-   "clusters": 4,
-   "max_independent": 6,
+   "max_independent": 4,
    "latest": "2026-12-09T21:56:09+00:00"
   },
   "spy": {
@@ -126,7 +126,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 103,
+   "count": 105,
    "hits": 30
   },
   {
@@ -175,7 +175,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -183,7 +183,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 5
+   "hits": 3
   },
   {
    "outlet": "동아일보",
@@ -237,9 +237,8 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": true,
-   "count": 60,
-   "hits": 3
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   }
  ]
 }

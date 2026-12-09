@@ -1,46 +1,57 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 탄도미사일 발사 합참 12월 9일",
-      "North Korea ballistic missile launch Reuters"
-    ],
-    "foreign_forces": [
-      "김정은 방중 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵시설 영변 풍계리 North Korea nuclear Yongbyon"
+      "영변 풍계리 핵 활동",
+      "North Korea nuclear Yongbyon Punggye-ri 38 North December 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 North Korea munitions shipment Russia"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 합참",
+      "North Korea ballistic missile launch Reuters December 9",
+      "北朝鮮 弾道ミサイル 発射 防衛省"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 서북도서",
+      "해킹 개인정보 유출 사고 12월 9일"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 후속 북중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 발표"
     ],
     "parade_massing": [
-      "북한 열병식 집결 parade Pyongyang satellite imagery"
+      "북한 열병식 준비",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 전시태세 준전시 North Korea wartime posture"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 한미일 경고 North Korea warning US Japan"
+      "진돗개 데프콘 발령",
+      "미 국무부 한국 여행경보"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209515971",
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261209516778",
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/12/ATCE_CTGR_0010010000/view.do"
+    "https://www.koreaherald.com/article/10964590",
+    "https://www.jiji.com/jc/article?k=2026120900977&g=pol"
   ],
-  "overall_summary": "12/9 평양 일대 SRBM 수발 발사(39일 만)는 정례 시험 발사로 보며 다른 항목에 겹치는 징후는 확인되지 않았다. 검색 도구 한계로 일부 항목은 얕게 확인했다.",
+  "overall_summary": "12/9 16시 30분경 평양 일대에서 동해상으로 SRBM 수발 발사(10/31 이후 39일 만, 일본 방위성 2발·EEZ 밖 낙하 추정)가 있었으나 시험 발사 성격의 정례 활동이며 타 항목 겹침은 없다. 김정은 방중 직후이고 접경 열점은 보도 대조 결과 징후 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,27 +68,34 @@
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/9 16시 30분경 합참이 평양 일대에서 동해상으로 SRBM 수발 발사를 포착했다고 발표했다(10/31 이후 39일 만, 제원 분석 중).",
+      "summary": "12/9 16시 30분경 합참이 평양 일대에서 동해상으로 SRBM 수발 발사를 포착했고 일본 방위성은 최소 2발(530km·870km 이상, EEZ 밖 낙하 추정)이라고 발표했다.",
       "meaning": "시험 발사 성격이며 남측·미군 시설 표적이나 타 항목 겹침은 확인되지 않는다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261209515971"
+          "url": "https://www.segye.com/newsView/20261209516778"
         },
         {
-          "name": "국방일보",
+          "name": "코리아헤럴드",
           "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
+          "url": "https://www.koreaherald.com/article/10964590"
+        },
+        {
+          "name": "시사통신",
+          "tier": "B",
+          "url": "https://www.jiji.com/jc/article?k=2026120900977&g=pol"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참 발표: 평양 일대 → 동해상 SRBM 수발",
-        "한미일 정보 공유·감시 강화",
-        "추가 발사 보도 없음"
+        "합참: 평양 일대→동해 SRBM 수발",
+        "일본 방위성: 1발 530km·2발 870km 이상, 변칙 궤도 가능",
+        "한미일 정보 공유, 대통령실 긴급 안보회의"
       ],
-      "speculation": []
+      "speculation": [
+        "한미 NCG·트럼프-시진핑 회담 앞둔 시점 연계 가능성"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
@@ -98,7 +116,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T14:10:15+00:00",
+  "checked_at": "2026-12-09T15:10:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

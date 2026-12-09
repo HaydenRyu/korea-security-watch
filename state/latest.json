@@ -1,67 +1,47 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea munitions logistics"
-    ],
     "border_clash": [
-      "지뢰 발견",
-      "목함지뢰 해안",
-      "DMZ 귀순 NLL",
-      "North Korea DMZ border"
-    ],
-    "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "랜섬웨어 공격",
-      "North Korea GPS jamming"
+      "북한 미사일 발사 합참 12월 10일",
+      "지뢰 발견 목함지뢰 DMZ 귀순 북한"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러 주한미군 감축 서해 구조물",
+      "North Korea Reuters ballistic missile launch Japan"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
-    ],
-    "nk_internal": [
-      "북한 전시 태세 등화관제",
-      "North Korea martial"
-    ],
-    "gov_warning": [
-      "합참 진돗개 데프콘",
-      "Japan J-Alert North Korea"
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer",
-      "확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "nuclear": [
+      "북한 핵시설 영변 풍계리 동향 North Korea nuclear site 38 North"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
+    ],
+    "nk_internal": [
+      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
+    ],
+    "gov_warning": [
+      "북한 열병식 준비 노농적위군 준전시 진돗개 데프콘 North Korea mobilization alert"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209515145",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885436",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://www.segye.com/newsView/20261209516778",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
     "https://www.fnnews.com/news/202612091720489575"
   ],
-  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만, 시험 발사 성격)가 유지되며 직전 회차와 판정이 같다. 감지된 usfk 묶음은 미 의회 NDAA 합의안·언론 검토 보도로 정부 공식 발표가 아니라 배경이다.",
+  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만, 시험 발사 성격)가 유지되며 직전 회차와 판정이 같다. 신규 비정례 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -78,13 +58,18 @@
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사를 포착했고 일본 방위성은 최소 2발이 일본 EEZ 밖에 낙하했다고 발표했다(39일 만).",
-      "meaning": "시험 발사 성격이나 추가 발사 대비 한미일 감시가 강화됐다.",
+      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사를 포착했다(39일 만).",
+      "meaning": "시험 발사 성격이나 추가 발사 대비 한미일 감시·경계가 강화됐다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261209516778"
+        },
+        {
+          "name": "국방일보",
+          "tier": "B",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
         },
         {
           "name": "파이낸셜뉴스",
@@ -94,18 +79,16 @@
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 12/9 16시30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사 포착, 39일 만"
+        "합참: 12/9 16시30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수발 발사 포착, 39일 만",
+        "한·미·일 정보 공유·대비태세 유지, 추가 발사 대비 감시 강화"
       ],
-      "speculation": [
-        "G20 정상회의 전 대미 메시지라는 관측"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "주한미군 감축·연합사 존치 관련 보도는 미 NDAA 합의안(의회)·언론 보도 단계로 한·미 정부 공식 발표가 아니라 배경이며, 김정은 방중(12/1~)은 24시간 경과."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -120,7 +103,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T19:35:46+00:00",
+  "checked_at": "2026-12-09T20:10:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

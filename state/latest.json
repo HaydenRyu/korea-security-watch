@@ -1,56 +1,43 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ NLL 귀순 월선 경고사격",
       "북한 탄도미사일 발사 합참 12월 9일"
     ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월"
-    ],
     "foreign_forces": [
-      "김정은 방러 방중 후속",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축 서해 구조물"
+      "김정은 방중 방러 12월",
+      "North Korea missile launch Reuters"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 12월 9일"
     ],
     "nuclear": [
-      "북한 핵실험장 풍계리 영변 핵시설 동향",
-      "North Korea nuclear Yongbyon 38 North December"
+      "북한 핵시설 풍계리 영변 동향"
     ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송",
-      "North Korea troops deployment border military buildup NK News"
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
     ],
     "logistics": [
       "북한 병력 이동 전방 증강 군수 탄약 수송"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 노농적위군 동원 열병식"
+      "북한 준전시 등화관제 노농적위군 열병식"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원 열병식"
+      "북한 준전시 등화관제 노농적위군 열병식"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 미 국무부 한국 여행경보"
+      "진돗개 발령 데프콘 상향 국무부 한국 여행경보"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea hackers attributed FBI crypto theft"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer Trump Kim meeting"
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261209516778",
     "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008885488",
-    "https://www.fnnews.com/news/202612091720489575",
-    "https://www.nippon.com/en/articles/-/58637"
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
   ],
-  "overall_summary": "12/9 16시 30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만)가 한·일 발표로 확인됐으나 시험 발사 성격이며 다른 항목의 겹침은 없다. 접경 열점 후보·병력·핵시설 신규 징후는 확인되지 않았다.",
+  "overall_summary": "12/9 16시 30분경 평양 일대 단거리 탄도미사일 수발 발사(39일 만)를 합참·일본 방위성이 확인했으나 시험 발사 성격이며 다른 항목 겹침은 없다. 직전 회차(17:54 KST) 이후 추가 발사·신규 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,8 +54,8 @@
       "region": "평양 일대→동해상",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "12/9 16시 30분경 합참이 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 정부는 16시 30분·16시 49분경 2발을 확인해 EEZ 밖 낙하로 추정했다.",
-      "meaning": "시험 발사 성격(NCG 7차 회의 직후 무력시위 분석)이나 39일 만의 재개라 추가 발사 여부를 지켜볼 필요가 있다.",
+      "summary": "12/9 16시 30분경 합참이 평양 일대 단거리 탄도미사일 수발 동해상 발사를 발표했고 일본 방위성은 16시 30분·16시 49분경 2발을 확인해 EEZ 밖 낙하로 추정했다.",
+      "meaning": "시험 발사 성격이나 39일 만의 재개라 추가 발사 여부를 지켜볼 필요가 있다.",
       "sources": [
         {
           "name": "세계일보",
@@ -81,29 +68,23 @@
           "url": "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273"
         },
         {
-          "name": "SBS(영문)",
+          "name": "SBS(일본 방위성 발표 인용)",
           "tier": "B",
           "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
-        },
-        {
-          "name": "파이낸셜뉴스",
-          "tier": "B",
-          "url": "https://www.fnnews.com/news/202612091720489575"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 16시 30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수발 포착, 제원은 한미 분석 중",
-        "일본: 2발 16시30분·16시49분경, 첫 발은 EEZ 밖 낙하 추정, 공개 대피 경보는 보도 없음",
-        "직전 발사 10/31 이후 39일 만, 올해 20번째"
+        "합참: 16:30경 평양 일대 단거리 탄도미사일 수 발 포착",
+        "일본 방위성: 16:30·16:49경 연속 발사, EEZ 밖 낙하 추정",
+        "한·미·일 정보 공유, 군은 추가 발사 대비 감시 강화"
       ],
       "speculation": [
-        "8일 NCG 7차 회의에 대한 무력시위라는 분석"
+        "무력시위 성격 분석"
       ]
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "국내 해킹(NHN페이코·현대카드·LG엔솔 등)은 귀속 미확인이고 이번 24시간 내 새 대형 사건 확인 없음."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -121,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T08:54:48+00:00",
+  "checked_at": "2026-12-09T09:10:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

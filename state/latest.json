@@ -1,49 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 12월 9일 속보 합참 북 도발",
-      "North Korea Reuters"
+      "북한 합참 12월 9일 도발 미사일",
+      "North Korea Reuters December 9 2026"
     ],
     "nuclear": [
-      "North Korea Reuters",
-      "북한 미사일 발사 합참"
+      "북한 합참 12월 9일 도발 미사일",
+      "North Korea Reuters December 9 2026"
     ],
     "logistics": [
-      "North Korea Reuters",
-      "북한 12월 9일 속보 합참 북 도발"
+      "북한 합참 12월 9일 도발 미사일",
+      "North Korea Reuters December 9 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한",
-      "북한 12월 9일 속보 합참 북 도발"
+      "지뢰 발견 DMZ NLL 귀순 북한"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출",
-      "GPS 교란"
+      "해킹 공격 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방러 Kim Jong Un China Russia visit",
-      "주한미군 감축"
+      "김정은 방중 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea Reuters"
+      "North Korea Reuters December 9 2026"
     ],
     "nk_internal": [
-      "북한 12월 9일 속보 합참 북 도발"
+      "북한 합참 12월 9일 도발 미사일"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참"
+      "북한 합참 12월 9일 도발 미사일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hacking"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer December 2026"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261209503930",
+    "https://www.nhk.or.jp/rss/news/cat6.xml",
     "https://www.hankyung.com/article/2026120865667"
   ],
   "overall_summary": "24시간 안의 새 군사 징후는 없다. 국내 NHN페이코 해킹은 귀속 미확인이며 접경·핵·정부 경고 항목은 평온하다.",
@@ -52,8 +49,7 @@
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 신축 공사(12/3)·핵잠수함 최종 단계 평가(12/4)는 24시간 경과한 배경이다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -97,14 +93,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-09T00:10:45+00:00",
+  "checked_at": "2026-12-09T01:09:54+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-09T00:10:08+00:00",
-    "summary": "24시간 안의 새 군사 징후는 없다. NK News·코리아타임스 최신 목록에 접경·핵·정부 경고 사건이 없고 국내 수집기 후보도 배경 보도뿐이다."
-  }
+  "active": []
 }

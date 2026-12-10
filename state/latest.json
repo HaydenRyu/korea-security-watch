@@ -5,64 +5,59 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "핵시설 영변 풍계리",
-      "North Korea nuclear Yongbyon Punggye-ri"
+      "풍계리 영변 핵시설 동향",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 물자 수송 탄약",
-      "North Korea ammunition logistics"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "DMZ 귀순",
-      "북한 탄도미사일 발사 합참",
-      "North Korea missile second day"
+      "지뢰 발견 DMZ 귀순 북한 12월",
+      "North Korea missile launch Reuters December 10 2026",
+      "북한 탄도미사일 발사 합참 12월 10일"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격",
-      "North Korea attributed FBI hackers"
+      "해킹 개인정보 유출 공격 12월 10일",
+      "North Korea GPS jamming cyber"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 Kim Jong Un China visit",
+      "서해 구조물 주한미군 감축 12월 10일",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
+      "북한 열병식 집결",
       "North Korea parade"
     ],
     "nk_internal": [
-      "등화관제 북한 준전시",
-      "North Korea wartime mobilization"
+      "북한 준전시 등화관제 노농적위군",
+      "North Korea martial civil defense"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "한미일 긴급 경고"
+      "진돗개 데프콘 상향",
+      "North Korea warning evacuation"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의 12월 북한 해킹 귀속 FBI",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210514886",
-    "https://www.segye.com/newsView/20261210506840",
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/",
-    "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/",
-    "https://www.nknews.org/2026/12/us-south-korea-eye-bigger-seoul-role-in-nuclear-deterrence-of-north-korea/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210157"
+    "https://www.etoday.co.kr/news/view/2659548",
+    "http://www.tongilnews.com/news/articleView.html?idxno=218526",
+    "https://view.asiae.co.kr/article/2026121018184987355",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+    "https://www.fnnews.com/news/202612100130344075",
+    "https://www.koreajoongangdaily.com/korea/north-korea-launches-missiles-for-second-day/13017680"
   ],
-  "overall_summary": "12/9·10 이틀 연속 SRBM 발사(12/10 평양 일대 약 900km 비행, 동해상)가 이어졌으나 해상 표적 정례 시험 발사이고 다른 항목 겹침은 없다. 접경 열점 신규 후보는 확인하지 않았고, 국내 롯데온·코웨이·LG엔솔 사이버 사고는 귀속 미확인이다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발을 발사했으나(표적 해상, 시험 성격) 병력·군수·정부 경고 등 다른 항목에 겹침은 없다. 직전 회차와 판정이 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -76,31 +71,40 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양·동해상",
+      "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고 NK News·세계일보(연합)가 확인했다(전날에 이은 이틀 연속, 비행 약 900km, 표적 해상).",
-      "meaning": "해상 표적 시험 발사라 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고 이투데이·통일뉴스·JoongAng Daily가 확인했다(전날에 이은 이틀 연속, 900km 이상 비행, 표적 해상).",
+      "meaning": "시험 발사로 남측·미군 시설 표적이나 다른 항목 겹침이 없어 정례(routine)로 본다.",
       "sources": [
         {
-          "name": "세계일보(연합·합참 발표)",
+          "name": "이투데이",
+          "tier": "B",
+          "url": "https://www.etoday.co.kr/news/view/2659548"
+        },
+        {
+          "name": "통일뉴스",
+          "tier": "B",
+          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
+        },
+        {
+          "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261210514886"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/"
+          "name": "JoongAng Daily",
+          "tier": "B",
+          "url": "https://www.koreajoongangdaily.com/korea/north-korea-launches-missiles-for-second-day/13017680"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참이 10일 오후 동해상 미상 발사체 발사 발표(세계일보)",
-        "NK News: 평양 일대 약 오후 4시 SRBM 수 발, 약 900km 비행, 일본 방위성도 경보",
-        "북한 매체는 10일 오전까지 전날 발사를 보도하지 않음(세계일보)"
+        "합참: 12/10 16시경 평양 일대 SRBM 수 발, 800~900km 이상 비행",
+        "국가안보실 긴급안보상황점검회의 개최"
       ],
       "speculation": [
-        "제원은 정밀분석 중"
+        "G20 정상회의(14~15일)·한미 NCG 회의에 대한 무력시위라는 분석"
       ]
     },
     "electronic_cyber": {
@@ -109,23 +113,22 @@
       "attribution": "unknown",
       "region": "국내",
       "summary": "귀속 미확인 — 롯데온 회원 714만 명 개인정보 유출(12/5 외부 공격자 불법 로그인, 12/10 공지)을 데일리시큐가 보도했고 북한·중국 연계 언급은 없다.",
-      "meaning": "국내 대형 유통 플랫폼 해킹이나 정부·금융·통신·전력망 마비가 아니고 귀속이 없어 등급에 쓰지 않는다.",
+      "meaning": "귀속이 없어 등급에 쓰지 않는다.",
       "sources": [
         {
           "name": "데일리시큐",
-          "tier": "C",
+          "tier": "B",
           "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "롯데온이 10일 개인정보 유출 사과문 공지, 12/5 불법 로그인 확인, 경찰 수사 의뢰"
+        "롯데온 12/10 유출 안내문"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "24시간 안 새로 확인된 파병·이전·협정 없음(김정은 12/1 방중·미 국방수권법 감축 제한은 배경)."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -140,7 +143,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T10:13:15+00:00",
+  "checked_at": "2026-12-10T11:11:22+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

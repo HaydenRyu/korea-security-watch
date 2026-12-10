@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-09T23:10:53+00:00",
+  "computed_at": "2026-12-10T00:11:09+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 28,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-09T11:39:57+00:00",
-    "latest_updated_at": "2026-12-09T23:10:53+00:00"
+    "linkage_judged_at": "2026-12-09T23:39:58+00:00",
+    "latest_updated_at": "2026-12-10T00:11:08+00:00"
   },
   "theaters": [
     {
@@ -22,7 +22,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경선 4척이 8일 오후 금문 제한수역에 진입했다가 오후 4시 50분 전부 빠져나갔다.",
+      "summary": "중국 해경선 4척이 8일 금문 제한수역에 진입했다가 해순서 감시 속에 빠져나갔다.",
       "sources": [
         {
           "name": "CNA",
@@ -31,7 +31,7 @@
           "published_at": "2026-12-08T18:40:38+08:00"
         }
       ],
-      "judged_at": "2026-12-09T11:39:57+00:00"
+      "judged_at": "2026-12-09T23:39:58+00:00"
     },
     {
       "key": "ukraine",
@@ -46,17 +46,17 @@
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-          "published_at": "2026-12-08T12:18:11+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
+          "published_at": "2026-12-09T05:54:58+00:00"
         },
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-          "published_at": "2026-12-09T05:54:58+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
+          "published_at": "2026-12-08T12:18:11+00:00"
         }
       ],
-      "judged_at": "2026-12-09T11:39:57+00:00"
+      "judged_at": "2026-12-09T23:39:58+00:00"
     },
     {
       "key": "scs_ecs",
@@ -64,7 +64,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "일본 해상보안본부는 기관포 탑재 중국 해경선 2척이 8일 센카쿠 영해에 진입했고 연속 4일째 중국 공무선이 들어왔다고 밝혔다.",
+      "summary": "일본 해상보안본부는 중국 해경선이 연속 4일째 센카쿠 영해에 들어왔다고 밝혔다.",
       "sources": [
         {
           "name": "CNA",
@@ -73,7 +73,7 @@
           "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-09T11:39:57+00:00"
+      "judged_at": "2026-12-09T23:39:58+00:00"
     },
     {
       "key": "mideast",
@@ -83,22 +83,16 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티 발사체가 리야드 킹덤타워를 타격해 최소 13명이 다쳤고 호르무즈 인근에서는 이란의 드론·미사일 위협 속 미 F-16이 추락했다.",
+      "summary": "후티 발사체가 리야드 킹덤타워를 타격해 최소 13명이 다쳤다고 사우디 당국이 밝혔다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
           "published_at": "2026-12-09T10:33:42+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-          "published_at": "2026-12-07T10:49:32+00:00"
         }
       ],
-      "judged_at": "2026-12-09T11:39:57+00:00"
+      "judged_at": "2026-12-09T23:39:58+00:00"
     },
     {
       "key": "us_posture",
@@ -108,22 +102,22 @@
       "channels": [
         "c1_us_gap"
       ],
-      "summary": "인도태평양사령관이 중국의 군사력 확대와 2027년 대만 대비 시한을 경고했고 같은 날 북한은 동해상으로 미상 발사체를 발사했다.",
+      "summary": "인도태평양사령관이 중국의 대만 관련 자신감 증대를 경고했고 같은 날 북한이 동해상으로 미사일을 발사했다고 Stars and Stripes가 전했다.",
       "sources": [
-        {
-          "name": "Stars and Stripes",
-          "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/north-korea-missile-launch-23709021.html",
-          "published_at": "2026-12-09T00:00:00+00:00"
-        },
         {
           "name": "Stars and Stripes",
           "tier": "B",
           "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/paparo-china-taiwan-space-interceptor-23709047.html",
           "published_at": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/north-korea-missile-launch-23709021.html",
+          "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-09T11:39:57+00:00"
+      "judged_at": "2026-12-09T23:39:58+00:00"
     }
   ],
   "channels": [
@@ -156,6 +150,6 @@
   "last_good": {
     "ews": 28,
     "band": "관찰",
-    "computed_at": "2026-12-09T23:10:53+00:00"
+    "computed_at": "2026-12-10T00:11:09+00:00"
   }
 }

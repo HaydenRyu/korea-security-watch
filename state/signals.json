@@ -1,24 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T23:10:53+00:00",
+  "updated_at": "2026-12-10T00:11:08+00:00",
   "active": [
-    {
-      "id": "site_activity-20261125-8a0292c5",
-      "kind": "site_activity",
-      "summary": "NK News Pro가 11/15~19경 서해발사장 수평 엔진시험대에서 엔진 시험 정황을 위성영상으로 추정했다.",
-      "window": {
-        "start": "2026-11-15",
-        "end": "2026-11-19"
-      },
-      "level": "analysis",
-      "first_seen": "2026-11-25T18:12:06+00:00",
-      "expires": "2026-12-09",
-      "source": {
-        "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/",
-        "title": "North Korea appears to have tested ICBM engine as Trump sought Kim meeting",
-        "publisher": "NK News"
-      }
-    },
     {
       "id": "scheduled_event-20261129-32786b9f",
       "kind": "scheduled_event",
@@ -150,6 +133,24 @@
         "publisher": "세계일보"
       },
       "expired_at": "2026-12-05T00:10:09+00:00"
+    },
+    {
+      "id": "site_activity-20261125-8a0292c5",
+      "kind": "site_activity",
+      "summary": "NK News Pro가 11/15~19경 서해발사장 수평 엔진시험대에서 엔진 시험 정황을 위성영상으로 추정했다.",
+      "window": {
+        "start": "2026-11-15",
+        "end": "2026-11-19"
+      },
+      "level": "analysis",
+      "first_seen": "2026-11-25T18:12:06+00:00",
+      "expires": "2026-12-09",
+      "source": {
+        "url": "https://www.nknews.org/pro/north-korea-appears-to-have-tested-icbm-engine-as-trump-sought-kim-meeting/",
+        "title": "North Korea appears to have tested ICBM engine as Trump sought Kim meeting",
+        "publisher": "NK News"
+      },
+      "expired_at": "2026-12-10T00:11:08+00:00"
     }
   ]
 }

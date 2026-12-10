@@ -1,115 +1,111 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강(전회차 계속)",
-      "North Korea troop movement"
+    "border_clash": [
+      "합참 미상 발사체 동해상 12월 10일",
+      "지뢰 발견",
+      "DMZ 귀순"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
-    "border_clash": [
-      "북한 미사일 발사 합참 12월 10일",
-      "목함지뢰 발견 DMZ 귀순 북한 GPS 교란 해킹 공격"
-    ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월",
-      "LG에너지솔루션 사이버 공격 생산 중단"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "North Korea Reuters missile launch Japan Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중",
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
+      "진돗개 발령 데프콘",
+      "한미 합참의장 통화"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hackers"
+      "국가보안법 구속",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261210514886",
     "https://www.segye.com/newsView/20261210506840",
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
-    "https://nippon.com/en/articles/-/58648",
-    "https://hankyung.com/article/202612099844i"
+    "https://www.segye.com/newsView/20261209518703",
+    "https://www.yna.co.kr/view/AKR20261210159600504",
+    "https://www.yna.co.kr/view/AKR20261210161800504",
+    "https://www.yna.co.kr/view/AKR20261210162500073",
+    "https://www.yna.co.kr/view/AKR20261210047500504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283"
   ],
-  "overall_summary": "12/9 16:30경 평양 일대 단거리 탄도미사일 발사(일본 2발 이상, EEZ 밖 낙하)는 시험 발사 범위로 다른 항목과 겹침이 없다. 12/10 오전까지 북한 매체 보도 없고 한·미·일이 정보를 공유 중이며, LG에너지솔루션 12/6~7 사이버 공격은 귀속 미확인·24시간 경과로 배경이다. 접경 열점 후보는 대조하지 않았다.",
+  "overall_summary": "12/9 16:30경 평양 일대 SRBM 발사에 이어 12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 일본 방위성은 탄도미사일 가능성 물체가 이미 낙하한 것으로 추정했다(이틀 연속, 시험 발사 범위·다른 항목과 겹침 없음). 한미 합참의장이 12/10 통화로 연합방위태세를 점검했으며 접경 열점 후보는 대조하지 않았다.",
   "items": {
-    "troop_movement": {
-      "status": "none"
-    },
-    "nuclear": {
-      "status": "none"
-    },
-    "logistics": {
-      "status": "none"
-    },
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양 일대→동해",
+      "region": "평양·동해상",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했고 일본 방위성도 EEZ 밖 낙하를 확인했다.",
-      "meaning": "시험 발사 성격으로 남측·미군 시설 표적이 아니며 다른 항목과 겹침이 없다.",
+      "summary": "12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 일본 방위성도 탄도미사일 가능성 물체가 발사돼 이미 낙하한 것으로 추정된다고 밝혔다(전날 12/9 SRBM 수 발에 이은 이틀 연속).",
+      "meaning": "시험 발사 성격이며 표적이 남측·미군 시설로 확인되지 않아 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "세계일보(합참 발표)",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261210506840"
+          "url": "https://www.segye.com/newsView/20261210514886"
         },
         {
-          "name": "국방일보",
-          "tier": "A",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
+          "name": "연합뉴스(일본 방위성 발표)",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261210162500073"
         },
         {
-          "name": "Nippon.com(지지통신)",
+          "name": "SBS(일본 방위성 발표)",
           "tier": "B",
-          "url": "https://nippon.com/en/articles/-/58648"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 평양 일대 오후 4시30분경 발사, 800km 이상 비행",
-        "일본 방위성: 2발 이상, EEZ 밖 낙하 추정"
-      ],
-      "speculation": [
-        "한미 NCG 반발 또는 연말 전원회의 앞 점검 가능성(언론 관측)"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "국내",
-      "summary": "귀속 미확인 — SOOP이 12/6 외부 해커의 SQL 인젝션 공격으로 이용자 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
-      "meaning": "소규모 유출로 북한 연관 근거가 없다.",
-      "sources": [
-        {
-          "name": "한국경제",
-          "tier": "B",
-          "url": "https://hankyung.com/article/202612099844i"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "실명·비밀번호 등은 유출되지 않았고 토큰은 무효화"
+        "합참이 10일 오후 동해상 미상 발사체 발사를 발표",
+        "일본 방위성이 탄도미사일 가능성 물체 발사·이미 낙하 추정 발표",
+        "북한 매체는 10일 오전 10시까지 전날 발사를 보도하지 않음"
       ],
-      "speculation": []
+      "speculation": [
+        "제원은 분석 중이라 탄도미사일 여부는 미확정"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "24시간 경과 — SOOP 정보 유출(귀속 미확인)은 12/9 보도로 배경이다."
+    },
+    "nuclear": {
+      "status": "none"
+    },
+    "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -127,7 +123,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T07:12:22+00:00",
+  "checked_at": "2026-12-10T08:11:29+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

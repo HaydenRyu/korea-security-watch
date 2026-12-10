@@ -1,114 +1,94 @@
 {
   "coverage": {
-    "border_clash": [
-      "합참 미상 발사체 동해상 12월 10일",
-      "지뢰 발견",
-      "DMZ 귀순"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
+      "북한 병력 이동",
       "North Korea troop movement"
     ],
+    "nuclear": [
+      "북한 핵시설 풍계리",
+      "North Korea nuclear Yongbyon"
+    ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 탄약 수송"
+    ],
+    "border_clash": [
+      "지뢰 발견",
+      "DMZ NLL 귀순",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "김정은 방중",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물",
+      "Kim Jong Un China Russia visit",
       "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식"
     ],
     "nk_internal": [
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "한미 합참의장 통화"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
-      "North Korea attributed FBI"
+      "간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210514886",
     "https://www.segye.com/newsView/20261210506840",
-    "https://www.segye.com/newsView/20261209518703",
-    "https://www.yna.co.kr/view/AKR20261210159600504",
-    "https://www.yna.co.kr/view/AKR20261210161800504",
-    "https://www.yna.co.kr/view/AKR20261210162500073",
-    "https://www.yna.co.kr/view/AKR20261210047500504",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283"
+    "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+    "https://www.stripes.com/theaters/asia_pacific/2026-12-01/china-north-korea-kim-jong-un-23629906.html"
   ],
-  "overall_summary": "12/9 16:30경 평양 일대 SRBM 발사에 이어 12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 일본 방위성은 탄도미사일 가능성 물체가 이미 낙하한 것으로 추정했다(이틀 연속, 시험 발사 범위·다른 항목과 겹침 없음). 한미 합참의장이 12/10 통화로 연합방위태세를 점검했으며 접경 열점 후보는 대조하지 않았다.",
+  "overall_summary": "12/9·10 이틀 연속 SRBM 발사가 이어졌으나 해상 표적의 정례 시험 발사이며 다른 항목의 겹침은 없다. 12월 하순 전원회의 일정이 임박 신호로 남아 있다.",
   "items": {
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양·동해상",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 일본 방위성도 탄도미사일 가능성 물체가 발사돼 이미 낙하한 것으로 추정된다고 밝혔다(전날 12/9 SRBM 수 발에 이은 이틀 연속).",
-      "meaning": "시험 발사 성격이며 표적이 남측·미군 시설로 확인되지 않아 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
-      "sources": [
-        {
-          "name": "세계일보(합참 발표)",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261210514886"
-        },
-        {
-          "name": "연합뉴스(일본 방위성 발표)",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261210162500073"
-        },
-        {
-          "name": "SBS(일본 방위성 발표)",
-          "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887318"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "합참이 10일 오후 동해상 미상 발사체 발사를 발표",
-        "일본 방위성이 탄도미사일 가능성 물체 발사·이미 낙하 추정 발표",
-        "북한 매체는 10일 오전 10시까지 전날 발사를 보도하지 않음"
-      ],
-      "speculation": [
-        "제원은 분석 중이라 탄도미사일 여부는 미확정"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 경과 — SOOP 정보 유출(귀속 미확인)은 12/9 보도로 배경이다."
-    },
-    "nuclear": {
+    "troop_movement": {
       "status": "none"
     },
-    "troop_movement": {
+    "nuclear": {
       "status": "none"
     },
     "logistics": {
       "status": "none"
     },
-    "foreign_forces": {
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "region": "평양·동해상",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 연합 보도로는 평양 일대 SRBM 수발(전날에 이은 이틀 연속)이며 표적은 해상이다.",
+      "meaning": "시험 발사 성격이며 남측·미군 시설 표적이 아니라 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
+      "sources": [
+        {
+          "name": "세계일보(합참 발표)",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261210514886"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참이 10일 오후 동해상 미상 발사체 발사 발표(세계일보)",
+        "북한 매체는 10일 오전까지 전날 발사를 보도하지 않음"
+      ],
+      "speculation": [
+        "제원은 정밀분석 중"
+      ]
+    },
+    "electronic_cyber": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "김정은 12/1 방중 정상회담은 24시간이 지났고 군사 협정 발표는 없다(배경)."
     },
     "parade_massing": {
       "status": "none"
@@ -117,13 +97,14 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "안보실 긴급점검회의는 발사 대응이며 대피령·진돗개·데프콘 상향 보도는 없다."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T08:11:29+00:00",
+  "checked_at": "2026-12-10T09:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

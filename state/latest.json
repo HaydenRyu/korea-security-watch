@@ -1,62 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 탄약 수송",
-      "North Korea troops deployment Russia ammunition shipments NK News"
+      "북한 미사일 발사 합참 12월 10일",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "풍계리 영변 핵시설 38 North",
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery December 2026"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site 38 North"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 탄약 수송",
-      "North Korea troops deployment Russia ammunition shipments NK News"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "북한 탄도미사일 합참 12월 11일",
-      "North Korea missile launch Reuters December 10 2026",
-      "지뢰 발견 DMZ 귀순",
-      "진돗개 데프콘 한미 경고 합참 NLL 해안포"
+      "지뢰 발견 목함지뢰 DMZ 귀순 12월",
+      "북한 미사일 발사 합참 12월 10일"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격 랜섬웨어 공격 북한 해킹 귀속"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "주한미군 감축 서해 구조물 12월 10일"
     ],
     "parade_massing": [
-      "북한 병력 이동 전방 증강 탄약 수송"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 한미 경고 합참 NLL 해안포",
-      "북한 탄도미사일 합참 12월 11일"
+      "진돗개 데프콘 합참 발표",
+      "North Korea government warning evacuation"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers cryptocurrency"
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer Trump Kim meeting"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.fnnews.com/news/202612101807364881",
-    "https://www.koreajoongangdaily.com/korea/north-korea-launches-missiles-for-second-day/13017680",
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-10/north-korea-ballistic-missile-launch-23718203.html",
+    "https://www.etoday.co.kr/news/view/2659548",
+    "https://view.asiae.co.kr/article/2026121017422233232",
     "https://www.dailysecu.com/news/articleView.html?idxno=210158",
-    "https://www.sisajournal.com/news/articleView.html?idxno=397141"
+    "https://www.sisajournal.com/news/articleView.html?idxno=397141",
+    "https://www.sidae.com/article/2026121008335236104"
   ],
-  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발(이틀 연속, 900km 이상)은 정례 시험 발사 성격으로 남측·미군 시설 표적이나 다른 항목 겹침이 없다. 접경 열점·지뢰·GPS 등 새 징후는 없고 코웨이 해킹(12/8~9)은 귀속 미확인이다.",
+  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발(이틀 연속, 900km 이상)은 정례 시험 발사 성격으로 남측·미군 시설 표적이나 다른 항목 겹침이 없다. 접경 열점 보도·지뢰·GPS 등 새 징후는 없고 코웨이 해킹(12/8~9)은 귀속 미확인이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -73,7 +70,7 @@
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발(합참 900km 이상, 일본 방위성 약 560·590km 추정, EEZ 밖 낙하)이 발사돼 세계일보·국방일보·파이낸셜뉴스가 확인했다(이틀 연속).",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발(합참 900km 이상, 일본 방위성 약 560·590km 추정, EEZ 밖 낙하)이 발사돼 세계일보·이투데이·아시아경제가 확인했다(이틀 연속).",
       "meaning": "시험 발사 성격으로 남측·미군 시설 표적이 아니며 다른 항목 겹침이 없다.",
       "sources": [
         {
@@ -82,14 +79,14 @@
           "url": "https://www.segye.com/newsView/20261210519486"
         },
         {
-          "name": "국방일보",
+          "name": "이투데이",
           "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
+          "url": "https://www.etoday.co.kr/news/view/2659548"
         },
         {
-          "name": "파이낸셜뉴스",
+          "name": "아시아경제",
           "tier": "B",
-          "url": "https://www.fnnews.com/news/202612101807364881"
+          "url": "https://view.asiae.co.kr/article/2026121017422233232"
         }
       ],
       "confidence": "높음",
@@ -128,7 +125,8 @@
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "미 의회 NDAA 합의안의 주한미군 감축 감독 조항은 입법 동향이라 배경이며, 한·미 정부의 공식 감축 발표는 없다."
     },
     "parade_massing": {
       "status": "none"
@@ -143,7 +141,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T16:11:22+00:00",
+  "checked_at": "2026-12-10T17:12:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

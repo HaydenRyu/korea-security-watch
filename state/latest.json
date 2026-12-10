@@ -9,45 +9,51 @@
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 탄도미사일 발사 합참"
+      "지뢰 발견 DMZ",
+      "北 탄도미사일 합참 NLL 귀순",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
-      "GPS 교란 서해 구조물 주한미군 감축",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 김정은 방러",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea civil defense"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향"
+      "진돗개 데프콘 합참 경고",
+      "North Korea warning Japan US"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.segye.com/newsView/20261210514886",
     "https://www.etoday.co.kr/news/view/2659548",
     "http://www.tongilnews.com/news/articleView.html?idxno=218526",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "북한이 12/9에 이어 12/10 16시경 평양 일대에서 SRBM 수 발(900km 이상)을 발사했으나 시험 성격이고 다른 항목에 겹침이 없어 직전 회차와 판정이 같다. 신규 징후 없이 재확인에 그쳤다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했으나 시험 성격으로 다른 항목 겹침은 없다. 직전 회차와 판정이 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,30 +64,14 @@
     "logistics": {
       "status": "none"
     },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12/1 방중과 대표단 방러는 24시간이 지난 배경이고 새로 확인된 파병·이전·협정은 없다."
-    },
     "border_clash": {
       "status": "corroborated",
       "routine": true,
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 16시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고(900km 이상 비행) 세계일보·이투데이·통일뉴스가 확인했다.",
-      "meaning": "이틀 연속 시험 성격 발사로 남측·미군 시설 표적이나 다른 항목 겹침은 없다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발(900km 이상)을 합참이 발표했고 세계일보·이투데이·통일뉴스가 확인했다(이틀 연속).",
+      "meaning": "시험 발사 성격이며 남측·미군 시설 표적이나 다른 항목 겹침이 없어 정례로 본다.",
       "sources": [
         {
           "name": "세계일보",
@@ -101,18 +91,35 @@
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 12/10 16시경 평양 일대 SRBM 수 발, 900km 이상 비행"
+        "합참: 12/10 16시경 평양 일대에서 동해상으로 SRBM 수 발, 900km 이상",
+        "10/31 이후 39일 만, 12/9에 이어 이틀 연속"
       ],
       "speculation": [
-        "화성-11마 계열 가능성(분석)"
+        "한미 NCG 회의 반발이라는 매체 해석"
       ]
     },
     "electronic_cyber": {
       "status": "none",
-      "summary": "24시간 경과 — 롯데온 유출 보도는 12/5 사건이고 이번 회차 신규 국내 사고나 GPS 교란 보도를 확인하지 못했다."
+      "summary": "24시간 경과 — 롯데온 유출 첫 보도 12/5, 귀속 미확인이며 새 보도 없음."
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "김정은 12/1 방중·북 경제대표단 방러는 24시간 경과 배경이며 새 군사협력 발표 없음."
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-10T13:11:17+00:00",
+  "checked_at": "2026-12-10T13:12:08+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

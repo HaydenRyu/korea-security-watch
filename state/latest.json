@@ -1,56 +1,54 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
-      "North Korea nuclear Reuters"
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 미사일 지뢰 발견 DMZ 귀순 12월 11일"
+      "북한 지뢰 발견 목함지뢰 해안 DMZ 귀순 12월",
+      "북한 탄도미사일 발사 합참 12월 10일"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격 12월 10일"
     ],
     "foreign_forces": [
-      "김정은 방러",
-      "서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit North Korea missile"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 등화관제 준전시 노농적위군"
     ],
     "gov_warning": [
-      "북한 진돗개 데프콘 발령",
-      "North Korea warning Japan J-Alert"
+      "합참 진돗개 데프콘 발령",
+      "US State Department Korea travel advisory"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.sisajournal.com/news/articleView.html?idxno=397141",
-    "https://www.ddaily.co.kr/page/view/2026121016435935836"
+    "https://www.etoday.co.kr/news/view/2659548",
+    "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210158"
   ],
-  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발(이틀 연속)이 이어졌으나 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일, 접경 열점 대조는 생략했다.",
+  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발(이틀 연속)이 이어졌으나 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일, 신규 사건 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,31 +62,34 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양 일대→동해",
+      "region": "평양·동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사됐고(합참 900km 이상 비행, 일본 방위성 EEZ 밖 낙하 추정) 전날에 이어 이틀 연속이며 김여정은 한미 NCG 비핵화 목표에 반발하는 담화를 냈다.",
-      "meaning": "시험 발사 성격의 정례 도발이나 이틀 연속·G20 직전 시점이라 추가 발사 여부를 주시해야 한다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사돼 이틀 연속이며 시험 발사 성격이다.",
+      "meaning": "시험 발사로 정례 범주이며 병력·군수 징후 겹침은 없다.",
       "sources": [
-        {
-          "name": "국방일보",
-          "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
-        },
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261210519486"
+        },
+        {
+          "name": "이투데이",
+          "tier": "B",
+          "url": "https://www.etoday.co.kr/news/view/2659548"
+        },
+        {
+          "name": "NBC News/AP",
+          "tier": "B",
+          "url": "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 10일 오후 4시경 평양 일대 SRBM 수 발, 900km 이상 비행",
-        "일본 방위성: 최소 2발, 일본 EEZ 밖 낙하 추정",
-        "국가안보실 긴급 안보상황 점검회의"
+        "합참 12/10 16시경 평양 일대 SRBM 수 발 포착"
       ],
       "speculation": [
-        "KN-23 극초음속 활공체형(화성-11마) 가능성"
+        "G20 앞둔 무력시위 분석"
       ]
     },
     "electronic_cyber": {
@@ -96,24 +97,18 @@
       "routine": true,
       "attribution": "unknown",
       "region": "국내",
-      "summary": "귀속 미확인 — 롯데온 회원 714만 명, 코웨이 고객 약 7만 8천 명 등 국내 기업 해킹 개인정보 유출이 12/10 잇따라 보도됐다.",
-      "meaning": "북한·중국 소행 귀속 발표가 없어 등급에는 반영하지 않는다.",
+      "summary": "귀속 미확인 — 롯데온 회원 714만 명, 코웨이 고객 약 7만 8천 명 등 국내 기업 해킹 개인정보 유출이 보도됐다.",
+      "meaning": "북한 소행 발표는 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "시사저널",
-          "tier": "B",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=397141"
-        },
-        {
-          "name": "디지털데일리",
+          "name": "데일리시큐",
           "tier": "C",
-          "url": "https://www.ddaily.co.kr/page/view/2026121016435935836"
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "코웨이 7만8천명 유출",
-        "롯데온 714만명 유출"
+        "롯데온·코웨이 유출 발표"
       ],
       "speculation": []
     },
@@ -133,7 +128,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T22:10:22+00:00",
+  "checked_at": "2026-12-10T23:11:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,72 +1,65 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops frontline buildup"
+      "북한 병력 이동",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "풍계리 영변 핵시설 동향",
-      "North Korea Punggye-ri Yongbyon satellite imagery 38 North December 2026"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Reuters"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment logistics"
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 발견 해안 DMZ 귀순 12월",
-      "North Korea DMZ NLL border"
+      "북한 미사일 발사 합참 12월 11일",
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참 12월 2026",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월 10일"
+      "GPS 교란",
+      "해킹 개인정보 유출 12월 10일"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "서해 구조물 주한미군 감축 김정은 방러 GPS 교란",
+      "North Korea missile Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결",
       "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 선포",
-      "North Korea internal wartime measures"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참",
-      "US Japan South Korea emergency warning North Korea"
+      "북한 진돗개 데프콘 발령",
+      "North Korea warning Japan J-Alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer",
-      "확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.segye.com/newsView/20261210514886",
-    "https://www.nippon.com/en/articles/-/58722",
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-10/north-korea-ballistic-missile-launch-23718203.html",
-    "https://www.fnnews.com/news/202612102046473277",
-    "https://m.news.nate.com/view/20261209n22628",
-    "https://www.nknews.org/",
-    "https://m.sedaily.com/article/20125188"
+    "https://www.dailian.co.kr/news/view/1725943/",
+    "https://www.koreatimes.com/article/11634836",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544",
+    "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
+    "https://www.sisajournal.com/news/articleView.html?idxno=397141",
+    "https://www.ddaily.co.kr/page/view/2026121016435935836"
   ],
-  "overall_summary": "12/9에 이어 12/10 16시경에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속이나 한미 NCG 공동성명에 대한 반발 성격의 시험 발사이며 병력·군수·정부 경고 등 다른 항목의 겹침은 없다. 접경 열점 후보는 0건이고 북한 관영의 발사 보도는 아직 없다.",
+  "overall_summary": "12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속 정례 시험 성격의 도발이 이어졌으나 병력·군수·정부 경고 등 다른 항목의 겹침은 없다. 접경 열점 후보 대조 및 항행경보 확인은 이번 회차에서 생략했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 농축시설 증설은 11월 WSJ 보도로 24시간 경과한 배경이다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -77,8 +70,8 @@
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사됐고(합참 900km 이상 비행, 일본 방위성 EEZ 밖 낙하 추정) 전날에 이어 이틀 연속이며 김여정은 NCG 비핵화 목표에 반발하는 담화를 냈다.",
-      "meaning": "NCG 직후 시험 발사로 정례적 무력시위 성격이나 이틀 연속 발사는 긴장 지속을 시사한다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사됐고(합참 900km 이상 비행, 일본 방위성 EEZ 밖 낙하 추정) 전날에 이어 이틀 연속이며 김여정은 한미 NCG 비핵화 목표에 반발하는 담화를 냈다.",
+      "meaning": "시험 발사 성격의 정례 도발이나 이틀 연속·G20 직전 시점이라 추가 발사 여부를 주시해야 한다.",
       "sources": [
         {
           "name": "세계일보",
@@ -86,48 +79,54 @@
           "url": "https://www.segye.com/newsView/20261210519486"
         },
         {
-          "name": "nippon.com",
+          "name": "데일리안",
           "tier": "B",
-          "url": "https://www.nippon.com/en/articles/-/58722"
+          "url": "https://www.dailian.co.kr/news/view/1725943/"
         },
         {
-          "name": "Stars and Stripes",
+          "name": "SBS",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-10/north-korea-ballistic-missile-launch-23718203.html"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 12/10 16시경 평양 일대에서 동해로 SRBM 수 발, 900km 이상 비행",
-        "일본 방위성: 탄도미사일 최소 2발 EEZ 밖 낙하 추정",
-        "김여정 담화: 핵보유국 지위 절대불가침"
+        "합참: 10일 오후 4시경 평양 일대 SRBM 수 발, 900km 이상 비행",
+        "일본 방위성: 최소 2발, 일본 EEZ 밖 낙하 추정",
+        "국가안보실 긴급 안보상황 점검회의"
       ],
       "speculation": [
-        "NCG 제7차 회의 공동성명에 대한 반발 시위"
+        "KN-23 극초음속 활공체형(화성-11마) 가능성"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 코웨이 판매인용 모바일 주문 시스템이 12/8~9 인증 취약점 악용으로 해킹돼 고객 약 7만 8천 명 정보가 유출됐고 SOOP 등 국내 해킹도 잇따랐다.",
-      "meaning": "북한 소행 발표 전이라 등급에는 반영하지 않는다.",
+      "region": "국내",
+      "summary": "귀속 미확인 — 롯데온 회원 714만 명, 코웨이 고객 약 7만 8천 명 등 국내 기업 해킹 개인정보 유출이 12/10 잇따라 보도됐다.",
+      "meaning": "북한·중국 소행 귀속 발표가 없어 등급에는 반영하지 않는다.",
       "sources": [
         {
-          "name": "서울경제",
+          "name": "시사저널",
           "tier": "B",
-          "url": "https://m.sedaily.com/article/20125188"
+          "url": "https://www.sisajournal.com/news/articleView.html?idxno=397141"
+        },
+        {
+          "name": "디지털데일리",
+          "tier": "C",
+          "url": "https://www.ddaily.co.kr/page/view/2026121016435935836"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "코웨이 안내문자: 약 7만 8천 명 유출, 900명은 카드 유효기간 등 포함"
+        "코웨이 7만8천명 유출",
+        "롯데온 714만명 유출"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중은 12/1이라 24시간 경과한 배경이고 새 북러·북중 군사협력 보도는 없다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -142,7 +141,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T20:11:46+00:00",
+  "checked_at": "2026-12-10T21:11:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

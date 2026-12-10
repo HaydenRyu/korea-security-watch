@@ -14,15 +14,15 @@
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 합참",
-      "North Korea Reuters missile launch December 11 2026"
+      "North Korea ballistic missile launch Reuters December 10"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 12월",
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 12월 10일"
     ],
     "foreign_forces": [
       "김정은 방중 방러 북러 군사협력",
-      "서해 구조물 주한미군 감축 12월"
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
@@ -34,18 +34,19 @@
       "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210519486",
     "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do"
+    "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
   ],
-  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했으나 시험 성격이며 다른 항목 겹침은 없어 직전 회차와 판정이 같다. 접경 열점 후보 0건, 신규 정부 경고·귀속 발표는 확인되지 않았다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했으나 시험 성격이며 다른 항목 겹침은 없어 직전 회차와 판정이 같다. 신규 정부 경고·귀속 발표·접경 열점 후보는 확인되지 않았다(국내 해킹 유출 다수는 귀속 미확인).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -74,6 +75,11 @@
           "name": "국방일보",
           "tier": "B",
           "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
+        },
+        {
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles"
         }
       ],
       "confidence": "높음",
@@ -102,7 +108,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T15:10:59+00:00",
+  "checked_at": "2026-12-10T15:37:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

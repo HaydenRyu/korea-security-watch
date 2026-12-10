@@ -1,49 +1,68 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵시설 풍계리",
-      "North Korea nuclear Yongbyon"
+      "핵시설 영변 풍계리",
+      "North Korea nuclear Yongbyon Punggye-ri"
     ],
     "logistics": [
-      "북한 군수 탄약 수송"
+      "북한 군수 물자 수송 탄약",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 합참",
-      "North Korea missile launch Reuters December 10 2026"
+      "지뢰 발견",
+      "DMZ 귀순",
+      "북한 탄도미사일 발사 합참",
+      "North Korea missile second day"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 12월",
-      "해킹 개인정보 유출 사이버 공격 12월 10일"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격",
+      "North Korea attributed FBI hackers"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 OR 서해 구조물 OR 주한미군 감축"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식"
+      "북한 열병식 병력 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "등화관제 북한 준전시",
+      "North Korea wartime mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "합참 진돗개 데프콘",
+      "한미일 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "북한 해킹 귀속"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210514886",
     "https://www.segye.com/newsView/20261210506840",
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/",
+    "https://www.nknews.org/2026/12/seouls-new-cyber-strategy-drops-explicit-mention-of-north-korea-threat/",
+    "https://www.nknews.org/2026/12/us-south-korea-eye-bigger-seoul-role-in-nuclear-deterrence-of-north-korea/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210157"
   ],
-  "overall_summary": "12/9·10 이틀 연속 동해상 탄도미사일 발사가 이어졌으나 해상 표적의 시험 발사 성격이며 다른 항목의 겹침은 없다. 12월 하순 전원회의 일정이 임박 신호로 남아 있다.",
+  "overall_summary": "12/9·10 이틀 연속 SRBM 발사(12/10 평양 일대 약 900km 비행, 동해상)가 이어졌으나 해상 표적 정례 시험 발사이고 다른 항목 겹침은 없다. 접경 열점 신규 후보는 확인하지 않았고, 국내 롯데온·코웨이·LG엔솔 사이버 사고는 귀속 미확인이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,41 +74,58 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "평양·동해상",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/9 오후 평양 일대에서 동해상으로 SRBM 수발이 발사된 데 이어 12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 표적은 해상이다.",
-      "meaning": "시험 발사 성격이며 남측·미군 시설 표적이 아니라 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고 NK News·세계일보(연합)가 확인했다(전날에 이은 이틀 연속, 비행 약 900km, 표적 해상).",
+      "meaning": "해상 표적 시험 발사라 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
       "sources": [
         {
-          "name": "세계일보(합참 발표)",
+          "name": "세계일보(연합·합참 발표)",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261210514886"
         },
         {
-          "name": "국방일보",
-          "tier": "A",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "합참이 9일 오후 4시30분경 평양 일대에서 동해상으로 발사된 SRBM 수 발을 포착했다고 발표(국방일보)",
         "합참이 10일 오후 동해상 미상 발사체 발사 발표(세계일보)",
-        "북한 매체는 10일 오전 10시까지 전날 발사를 보도하지 않음(세계일보)"
+        "NK News: 평양 일대 약 오후 4시 SRBM 수 발, 약 900km 비행, 일본 방위성도 경보",
+        "북한 매체는 10일 오전까지 전날 발사를 보도하지 않음(세계일보)"
       ],
       "speculation": [
         "제원은 정밀분석 중"
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "국내",
+      "summary": "귀속 미확인 — 롯데온 회원 714만 명 개인정보 유출(12/5 외부 공격자 불법 로그인, 12/10 공지)을 데일리시큐가 보도했고 북한·중국 연계 언급은 없다.",
+      "meaning": "국내 대형 유통 플랫폼 해킹이나 정부·금융·통신·전력망 마비가 아니고 귀속이 없어 등급에 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "tier": "C",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "롯데온이 10일 개인정보 유출 사과문 공지, 12/5 불법 로그인 확인, 경찰 수사 의뢰"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 12/1 방중 정상회담은 24시간이 지났고 군사 협정 발표는 없다(배경)."
+      "summary": "24시간 안 새로 확인된 파병·이전·협정 없음(김정은 12/1 방중·미 국방수권법 감축 제한은 배경)."
     },
     "parade_massing": {
       "status": "none"
@@ -98,14 +134,13 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none",
-      "summary": "안보실 긴급점검회의는 발사 대응이며 대피령·진돗개·데프콘 상향 보도는 없다."
+      "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T10:11:12+00:00",
+  "checked_at": "2026-12-10T10:13:15+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

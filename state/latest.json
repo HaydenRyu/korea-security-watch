@@ -13,16 +13,16 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 미사일 발사 합참 12월 11일",
-      "지뢰 발견 DMZ 귀순 북한"
+      "북한 미사일 지뢰 발견 DMZ 귀순 12월 11일"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 12월 10일"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방러 GPS 교란",
-      "North Korea missile Reuters Kim Jong Un China Russia visit"
+      "김정은 방러",
+      "서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결",
@@ -37,23 +37,20 @@
       "North Korea warning Japan J-Alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.dailian.co.kr/news/view/1725943/",
-    "https://www.koreatimes.com/article/11634836",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544",
-    "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
     "https://www.sisajournal.com/news/articleView.html?idxno=397141",
     "https://www.ddaily.co.kr/page/view/2026121016435935836"
   ],
-  "overall_summary": "12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속 정례 시험 성격의 도발이 이어졌으나 병력·군수·정부 경고 등 다른 항목의 겹침은 없다. 접경 열점 후보 대조 및 항행경보 확인은 이번 회차에서 생략했다.",
+  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발(이틀 연속)이 이어졌으나 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일, 접경 열점 대조는 생략했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -74,19 +71,14 @@
       "meaning": "시험 발사 성격의 정례 도발이나 이틀 연속·G20 직전 시점이라 추가 발사 여부를 주시해야 한다.",
       "sources": [
         {
+          "name": "국방일보",
+          "tier": "B",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
+        },
+        {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261210519486"
-        },
-        {
-          "name": "데일리안",
-          "tier": "B",
-          "url": "https://www.dailian.co.kr/news/view/1725943/"
-        },
-        {
-          "name": "SBS",
-          "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544"
         }
       ],
       "confidence": "높음",
@@ -141,7 +133,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T21:11:37+00:00",
+  "checked_at": "2026-12-10T22:10:22+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

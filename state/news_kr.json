@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-10T20:05:58+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-10T21:19:17+00:00",
+ "status": "partial",
+ "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-10T20:05:58+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1130,
-  "hits": 42,
+  "feeds_failed": 1,
+  "fetched": 1071,
+  "hits": 36,
   "clusters": 17,
   "by_group": {
-   "hybrid": 2,
    "spy": 3,
-   "summit": 5,
-   "fire": 4,
-   "alert": 3,
+   "hybrid": 2,
+   "summit": 4,
+   "fire": 7,
+   "alert": 1,
    "usfk": 2,
    "defect": 1
   }
@@ -24,14 +24,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 570,
-   "hits": 43
+   "count": 571,
+   "hits": 40
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 7
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
@@ -53,37 +53,37 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 0,
-   "count": 60,
-   "hits": 5
+   "failed": 1,
+   "count": 0,
+   "hits": 0
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "spy": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-10T20:51:43+00:00"
+  },
   "hybrid": {
    "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-10T19:57:12+00:00"
   },
-  "spy": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-10T19:57:12+00:00"
-  },
   "summit": {
-   "clusters": 5,
+   "clusters": 4,
    "max_independent": 2,
    "latest": "2026-12-10T19:42:23+00:00"
   },
   "fire": {
-   "clusters": 4,
-   "max_independent": 6,
+   "clusters": 7,
+   "max_independent": 5,
    "latest": "2026-12-10T15:31:20+00:00"
   },
   "alert": {
-   "clusters": 3,
-   "max_independent": 6,
-   "latest": "2026-12-10T15:00:00+00:00"
+   "clusters": 1,
+   "max_independent": 5,
+   "latest": "2026-12-10T12:01:47+00:00"
   },
   "usfk": {
    "clusters": 2,
@@ -102,8 +102,8 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 90,
-   "hits": 26
+   "count": 91,
+   "hits": 25
   },
   {
    "outlet": "연합뉴스",
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 8
+   "hits": 6
   },
   {
    "outlet": "SBS",
@@ -143,7 +143,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -159,7 +159,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 4
+   "hits": 3
   },
   {
    "outlet": "동아일보",
@@ -213,9 +213,8 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": true,
-   "count": 60,
-   "hits": 5
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   }
  ]
 }

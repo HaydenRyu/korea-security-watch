@@ -1,48 +1,63 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL 북한",
-      "북한 탄도미사일 발사 합참 12월 10일",
-      "합참 원산 일대 단거리 탄도미사일 10일 오전 발사 250km"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear troop movement 38 North"
-    ],
-    "troop_movement": [
-      "북한 전시태세 열병식 병력 이동 군수",
-      "North Korea nuclear troop movement 38 North"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 전시태세 열병식 병력 이동 군수"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "North Korea ballistic missile launch Reuters December 2026",
+      "북한 탄도미사일 발사 일본 방위성 12월 9일"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 합참 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격 12월 10일"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 전시태세 열병식 병력 이동 군수"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 전시태세 열병식 병력 이동 군수"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 한미 긴급 경고 북한"
+      "합참 긴급 경고 진돗개 데프콘"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261209518703",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467",
-    "https://www.thepublic.kr/news/articleView.html?idxno=330744",
-    "https://www.bloter.net/news/articleView.html?idxno=680766"
+    "https://www.segye.com/newsView/20261210506840",
+    "https://nippon.com/en/articles/-/58648",
+    "https://view.asiae.co.kr/article/2026120921202724640",
+    "https://hankyung.com/article/202612099844i"
   ],
-  "overall_summary": "12/9 16:30경 평양 일대 SRBM 수 발 발사(39일 만, 800km 이상)가 이어지는 유일한 징후이며 시험 발사로 정례 범위이고, 북한 관영매체는 10일 오전까지 보도하지 않았다. 12/10 새벽 원산 발사 보도는 검색 결과에 9월 기사가 섞인 것으로 보여 확인되지 않아 반영하지 않았고, 접경 열점·다른 항목에 겹치는 징후는 없다.",
+  "overall_summary": "12/9 16시30분경 북한의 단거리 탄도미사일 수 발 발사(39일 만, EEZ 밖 낙하)는 정례 시험 발사 범위로 보며 다른 항목과의 겹침은 없다. 접경 열점 후보는 0건이고 사이버는 귀속 미확인 민간 사고뿐이다.",
   "items": {
+    "troop_movement": {
+      "status": "none"
+    },
+    "nuclear": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
     "border_clash": {
       "status": "corroborated",
       "routine": true,
@@ -58,32 +73,38 @@
           "url": "https://www.segye.com/newsView/20261209518703"
         },
         {
-          "name": "SBS",
+          "name": "지지통신(nippon.com)",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467"
+          "url": "https://nippon.com/en/articles/-/58648"
+        },
+        {
+          "name": "아시아경제",
+          "tier": "B",
+          "url": "https://view.asiae.co.kr/article/2026120921202724640"
         }
       ],
       "confidence": "높음",
       "facts": [
         "합참 발표, 800km 이상 비행",
-        "일본 방위성 EEZ 밖 낙하 추정",
-        "국가안보실 긴급점검회의"
+        "일본 방위성 최소 2발 EEZ 밖 낙하 추정",
+        "북한 관영매체 12/10 오전 10시까지 미보도"
       ],
       "speculation": [
-        "북한 관영매체 침묵의 의도는 불명"
+        "관영매체 침묵의 의도는 불명"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
+      "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — SOOP이 12/6 외부 해커의 취약점 공격으로 이용자 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
+      "summary": "귀속 미확인 — SOOP이 12/6 외부 해커의 SQL 인젝션 취약점 공격으로 이용자 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
       "meaning": "북한 등 귀속이 없는 민간 사고로 등급에 쓰지 않는다.",
       "sources": [
         {
-          "name": "더퍼블릭",
+          "name": "한국경제",
           "tier": "B",
-          "url": "https://www.thepublic.kr/news/articleView.html?idxno=330744"
+          "url": "https://hankyung.com/article/202612099844i"
         }
       ],
       "confidence": "중간",
@@ -91,15 +112,6 @@
         "민감 정보 유출 없음, 2차 피해 없음"
       ],
       "speculation": []
-    },
-    "troop_movement": {
-      "status": "none"
-    },
-    "nuclear": {
-      "status": "none"
-    },
-    "logistics": {
-      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -117,7 +129,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T03:11:28+00:00",
+  "checked_at": "2026-12-10T04:11:21+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -12,18 +12,15 @@
       "북한 군수 탄약 수송"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "DMZ NLL 귀순",
-      "North Korea DMZ"
+      "북한 지뢰 발견 DMZ 귀순 합참",
+      "North Korea missile launch Reuters December 10 2026"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "GPS 교란 북한 12월",
+      "해킹 개인정보 유출 사이버 공격 12월 10일"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축"
+      "김정은 방중 방러 OR 서해 구조물 OR 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식"
@@ -35,20 +32,18 @@
       "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210514886",
     "https://www.segye.com/newsView/20261210506840",
-    "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-01/china-north-korea-kim-jong-un-23629906.html"
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "12/9·10 이틀 연속 SRBM 발사가 이어졌으나 해상 표적의 정례 시험 발사이며 다른 항목의 겹침은 없다. 12월 하순 전원회의 일정이 임박 신호로 남아 있다.",
+  "overall_summary": "12/9·10 이틀 연속 동해상 탄도미사일 발사가 이어졌으나 해상 표적의 시험 발사 성격이며 다른 항목의 겹침은 없다. 12월 하순 전원회의 일정이 임박 신호로 남아 있다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,19 +60,25 @@
       "region": "평양·동해상",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 연합 보도로는 평양 일대 SRBM 수발(전날에 이은 이틀 연속)이며 표적은 해상이다.",
+      "summary": "12/9 오후 평양 일대에서 동해상으로 SRBM 수발이 발사된 데 이어 12/10 오후 합참이 동해상 미상 발사체 발사를 발표했고 표적은 해상이다.",
       "meaning": "시험 발사 성격이며 남측·미군 시설 표적이 아니라 정례 범주이나 연속 발사로 추가 발사 대비가 필요하다.",
       "sources": [
         {
           "name": "세계일보(합참 발표)",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261210514886"
+        },
+        {
+          "name": "국방일보",
+          "tier": "A",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
         }
       ],
       "confidence": "중간",
       "facts": [
+        "합참이 9일 오후 4시30분경 평양 일대에서 동해상으로 발사된 SRBM 수 발을 포착했다고 발표(국방일보)",
         "합참이 10일 오후 동해상 미상 발사체 발사 발표(세계일보)",
-        "북한 매체는 10일 오전까지 전날 발사를 보도하지 않음"
+        "북한 매체는 10일 오전 10시까지 전날 발사를 보도하지 않음(세계일보)"
       ],
       "speculation": [
         "제원은 정밀분석 중"
@@ -104,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T09:11:12+00:00",
+  "checked_at": "2026-12-10T10:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

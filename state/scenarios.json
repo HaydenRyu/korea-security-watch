@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T09:11:12+00:00",
+  "updated_at": "2026-12-10T10:11:12+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -36,11 +36,11 @@
         {
           "id": "no_launch_30",
           "label": "30일간 발사 없음",
-          "state": "on",
-          "note": ""
+          "state": "off",
+          "note": "마지막 발사 12/09"
         }
       ],
-      "on": 1,
+      "on": 0,
       "known": 5
     },
     {
@@ -53,7 +53,7 @@
           "id": "tempo_up",
           "label": "최근 30일 발사가 평소 이상",
           "state": "off",
-          "note": "평소의 0.0배"
+          "note": "평소의 0.7배"
         },
         {
           "id": "signal",
@@ -185,7 +185,7 @@
     }
   ],
   "calm": {},
-  "calm_judged_at": "2026-12-10T09:11:12+00:00",
+  "calm_judged_at": "2026-12-10T10:11:12+00:00",
   "history": [
     {
       "date": "2026-10-22",
@@ -632,7 +632,7 @@
       "date": "2026-12-10",
       "tilt": "hold",
       "on": {
-        "calm": 1,
+        "calm": 0,
         "hold": 3,
         "esc": 0
       }

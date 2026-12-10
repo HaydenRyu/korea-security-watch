@@ -1,55 +1,44 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "북한 핵 영변 풍계리",
-      "North Korea nuclear Yongbyon Punggye-ri"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition logistics"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "North Korea DMZ NLL"
+      "지뢰 발견 DMZ 귀순 12월",
+      "북한 탄도미사일 발사 합참 12월 10일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 공격 12월 10일"
+      "해킹 개인정보 유출 공격 사이버 랜섬웨어 12월 2026"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월",
-      "Kim Jong Un China Russia visit December 2026",
-      "서해 구조물 중국 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 상향",
-      "北朝鮮 ミサイル 発射 防衛省 12月"
+      "North Korea Reuters missile Kim Jong Un China Russia visit"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI hack December 2026"
+      "강금실 국정원장 후보 산업스파이법"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    "nuclear": [
+      "news_kr 수집"
+    ],
+    "troop_movement": [
+      "news_kr 수집"
+    ],
+    "logistics": [
+      "news_kr 수집"
+    ],
+    "parade_massing": [
+      "news_kr 수집"
+    ],
+    "nk_internal": [
+      "news_kr 수집"
+    ],
+    "gov_warning": [
+      "합참 지휘부 우방국 공조"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209518703",
-    "https://nippon.com/en/articles/-/58648",
-    "https://www.nknews.org",
-    "https://m.news.nate.com/view/20261209n22628"
+    "https://www.segye.com/newsView/20261209516778",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261209515826",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/12/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "12/9 평양 일대 SRBM 수 발 발사(39일 만)는 시험 성격의 정례 활동이며 병력·군수·정부 경고 등 겹치는 징후는 없다. 접경 남측 열점 대조·신규 지뢰·귀순 보도 없음, 12월 하순 전원회의 예정 외 변화 없음.",
+  "overall_summary": "12/9 16시30분경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사돼 39일 만의 시험 발사로 정례 판정이며 직전 회차와 같다. 그 밖의 접경 충돌·병력·핵·정부 경고 징후는 없고 접경 열점 후보도 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,48 +48,6 @@
     },
     "logistics": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양 일대→동해",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했다(39일 만, 일본 EEZ 밖 낙하).",
-      "meaning": "시험 발사로 위협 시위 성격이며 실전 배치·남측 표적 정황은 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261209518703"
-        },
-        {
-          "name": "지지통신(nippon.com)",
-          "tier": "B",
-          "url": "https://nippon.com/en/articles/-/58648"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 12/9 16:30경 평양 일대",
-        "일본 방위성: 530km·870km 이상, EEZ 밖 낙하"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "summary": "귀속 미확인 — SOOP이 SQL 인젝션 해킹으로 이용자 정보 유출을 12/9 공지했으며 북한 등 귀속 보도는 없다.",
-      "meaning": "국내 민간 사고로 군사적 의미는 확인되지 않는다.",
-      "sources": [
-        {
-          "name": "네이트뉴스",
-          "tier": "B",
-          "url": "https://m.news.nate.com/view/20261209n22628"
-        }
-      ],
-      "confidence": "낮음"
     },
     "foreign_forces": {
       "status": "none"
@@ -116,9 +63,38 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평양 일대→동해",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했다(39일 만).",
+      "meaning": "시험 발사로 위협 시위 성격이며 남측 표적 정황은 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261209516778"
+        },
+        {
+          "name": "국방일보",
+          "tier": "B",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참: 12/9 16:30경 평양 일대, 단거리 탄도미사일 수 발"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "원문 재확인 실패(출처 503)로 SOOP 해킹 건은 이번 회차 근거 없음; 귀속 보도는 없었음."
     }
   },
-  "checked_at": "2026-12-10T00:11:08+00:00",
+  "checked_at": "2026-12-10T00:12:28+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

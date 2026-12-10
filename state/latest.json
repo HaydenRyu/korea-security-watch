@@ -1,55 +1,46 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 탄약 군수",
-      "North Korea troop logistics December 2026"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Punggye-ri Yongbyon 38 North"
-    ],
-    "logistics": [
-      "북한 병력 이동 탄약 군수",
-      "North Korea troop logistics December 2026"
-    ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 12월",
-      "DMZ NLL 귀순 월선 경고사격",
-      "북한 탄도미사일 발사 합참 12월 10일",
-      "원산 일대 발사 250km 10일 새벽 합참"
+      "지뢰 발견 DMZ 귀순",
+      "북한 미사일 합참 12월 10일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
+      "해킹 개인정보 유출 공격"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 후속 북중 군사협력",
-      "Kim Jong Un China Russia visit North Korea missile launch Reuters",
-      "서해 구조물 주한미군 감축 12월"
+      "Kim Jong Un China Russia visit"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결 12월"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 진돗개 데프콘 12월"
+    "nuclear": [
+      "North Korea missile launch Reuters"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 진돗개 데프콘 12월"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "북한 미사일 합참 12월 10일"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 동원"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 North Korea ammunition shipment"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 집결 parade"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 대피 훈련 North Korea mobilization"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261209516778",
     "https://www.segye.com/newsView/20261209518703",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467",
-    "https://www.wral.com/news/ap/65dd6-north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
+    "https://www.pressian.com/pages/articles/2026120917453901805",
+    "https://hankyung.com/article/202612099844i"
   ],
-  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 발사(39일 만, 800km 이상 비행)가 직전과 같이 시험 발사(routine)로 유지되며, 한미 합참의장 통화·안보실 점검회의는 정례 대응 수준이다. 병력·군수·핵시설·내부 전시태세 등 다른 항목에서 새 징후는 확인되지 않았고 접경 열점 대조 대상도 없었다.",
+  "overall_summary": "12/9 16시30분경 평양 일대 단거리 탄도미사일 발사(39일 만)는 시험 발사로 직전 판정을 유지하며 북한 관영매체는 10일 아침까지 보도하지 않았다. 병력·군수·핵시설·내부 전시태세 등 다른 항목에 새 징후는 확인되지 않았고, 국내 SOOP 해킹은 귀속 미확인이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,11 +54,11 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양 일대→동해상",
-      "lat": 39.02,
+      "region": "평양 일대→동해",
+      "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했다(39일 만, 800km 이상 비행, 일본 EEZ 밖 낙하 추정).",
-      "meaning": "김정은 방중 직후 재개된 시험·무력시위 성격이며 남측·미군 시설 표적이나 다른 항목 겹침은 확인되지 않는다.",
+      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했다(39일 만, 800km 이상 비행).",
+      "meaning": "시험 발사로 남측·미군 표적이나 다른 항목 겹침이 없어 정례 범주다.",
       "sources": [
         {
           "name": "세계일보",
@@ -75,32 +66,43 @@
           "url": "https://www.segye.com/newsView/20261209518703"
         },
         {
-          "name": "SBS",
+          "name": "프레시안",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467"
-        },
-        {
-          "name": "AP(WRAL 전재)",
-          "tier": "B",
-          "url": "https://www.wral.com/news/ap/65dd6-north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
+          "url": "https://www.pressian.com/pages/articles/2026120917453901805"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참이 9일 16시30분경 평양 일대 발사 포착을 발표",
-        "안보실이 긴급안보상황점검회의를 열고 즉각 중단 촉구",
-        "북한 관영매체는 10일까지 보도 없음(네이트·검색 결과)"
+        "합참, 한미일 정보 공유",
+        "북한 관영매체 10일 오전까지 미보도"
       ],
       "speculation": [
-        "G20(12/14~15) 앞둔 시위용 또는 중·러 지원 무기 시험이라는 분석"
+        "한미 핵협의그룹 직후 시위성 도발이라는 평가"
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — SOOP이 SQL 인젝션 해킹으로 회원 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
+      "meaning": "북한·중국 소행으로 밝혀지지 않아 등급에는 반영하지 않는다.",
+      "sources": [
+        {
+          "name": "한국경제",
+          "tier": "B",
+          "url": "https://hankyung.com/article/202612099844i"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "KISA 신고, 2차 피해 미접수"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중·미 NDAA 주한미군 하한 조항 보도는 반복·배경이며 24시간 내 새로 확인된 파병·이전·훈련·협정은 없다."
+      "summary": "김정은 12/1~2 방중과 북 제1부수상 방러는 24시간 경과한 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -109,14 +111,13 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none",
-      "summary": "한미 합참의장 통화(12/10 연합 제목)·안보실 점검회의는 정례 대응이며 대피·진돗개·데프콘 격상 보도는 없다."
+      "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T00:24:30+00:00",
+  "checked_at": "2026-12-10T01:10:45+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

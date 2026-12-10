@@ -1,63 +1,97 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement border buildup"
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 NLL 북한",
+      "북한 탄도미사일 발사 합참 12월 10일",
+      "합참 원산 일대 단거리 탄도미사일 10일 오전 발사 250km"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear test site Yongbyon 38 North"
+      "North Korea nuclear troop movement 38 North"
+    ],
+    "troop_movement": [
+      "북한 전시태세 열병식 병력 이동 군수",
+      "North Korea nuclear troop movement 38 North"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipments Russia"
-    ],
-    "border_clash": [
-      "북한 탄도미사일 발사 합참 12월 10일",
-      "North Korea ballistic missile launch Japan Reuters December 10 2026",
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 12월"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
-      "SOOP 해킹 SQL 인젝션 회원 668명 정보 유출"
-    ],
-    "foreign_forces": [
-      "김정은 방중 12월 국빈 방문",
-      "North Korea Kim Jong Un China state visit Xi December 2026",
-      "서해 구조물 주한미군 감축 김정은 방러 Kim Jong Un China Russia visit"
+      "북한 전시태세 열병식 병력 이동 군수"
     ],
     "parade_massing": [
-      "북한 열병식 준비 집결",
-      "North Korea parade preparations"
+      "북한 전시태세 열병식 병력 이동 군수"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피",
-      "North Korea wartime posture civil defense"
+      "북한 전시태세 열병식 병력 이동 군수"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "Japan J-Alert North Korea missile"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI North Korea attributed",
-      "북한 해킹 귀속"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "진돗개 발령 한미 긴급 경고 북한"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261210506840",
     "https://www.segye.com/newsView/20261209518703",
-    "https://www.nippon.com/en/articles/-/58648",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008885488",
-    "https://www.fnnews.com/news/202612091431582906",
-    "https://biz.sbs.co.kr/article/20000351724"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467",
+    "https://www.thepublic.kr/news/articleView.html?idxno=330744",
+    "https://www.bloter.net/news/articleView.html?idxno=680766"
   ],
-  "overall_summary": "12/9 16:30경 북한이 평양 일대에서 동해로 SRBM 수 발(최대 800km 이상)을 발사했다(39일 만) — 시험 발사로 정례 범위이며 다른 항목에 겹치는 징후는 없다. 김정은 방중(12/1~3)은 24시간 밖의 배경이고, 접경 열점 후보는 없으며 국내 해킹은 귀속 미확인 1건뿐이다.",
+  "overall_summary": "12/9 16:30경 평양 일대 SRBM 수 발 발사(39일 만, 800km 이상)가 이어지는 유일한 징후이며 시험 발사로 정례 범위이고, 북한 관영매체는 10일 오전까지 보도하지 않았다. 12/10 새벽 원산 발사 보도는 검색 결과에 9월 기사가 섞인 것으로 보여 확인되지 않아 반영하지 않았고, 접경 열점·다른 항목에 겹치는 징후는 없다.",
   "items": {
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평양·동해",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했고 일본 방위성도 EEZ 밖 낙하를 확인했다(39일 만).",
+      "meaning": "시험 발사로 정례 범위이며 남측·미군 시설 표적이나 다른 항목과의 겹침은 확인되지 않는다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261209518703"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885467"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참 발표, 800km 이상 비행",
+        "일본 방위성 EEZ 밖 낙하 추정",
+        "국가안보실 긴급점검회의"
+      ],
+      "speculation": [
+        "북한 관영매체 침묵의 의도는 불명"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "region": "서울",
+      "summary": "귀속 미확인 — SOOP이 12/6 외부 해커의 취약점 공격으로 이용자 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
+      "meaning": "북한 등 귀속이 없는 민간 사고로 등급에 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "더퍼블릭",
+          "tier": "B",
+          "url": "https://www.thepublic.kr/news/articleView.html?idxno=330744"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "민감 정보 유출 없음, 2차 피해 없음"
+      ],
+      "speculation": []
+    },
     "troop_movement": {
       "status": "none"
     },
@@ -67,64 +101,8 @@
     "logistics": {
       "status": "none"
     },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양~동해상",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/9 16시30분경 합참이 평양 일대에서 동해상으로 단거리 탄도미사일 수 발 발사를 포착했고 일본 방위성도 2발 발사를 확인했다(39일 만).",
-      "meaning": "시험 발사 성격이며 남측·미군 시설 표적이나 다른 항목의 겹침은 확인되지 않는다.",
-      "sources": [
-        {
-          "name": "세계일보(합참 발표)",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261209518703"
-        },
-        {
-          "name": "SBS 영문(일본 방위성)",
-          "tier": "B",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008885488"
-        },
-        {
-          "name": "Nippon.com(지지통신)",
-          "tier": "B",
-          "url": "https://www.nippon.com/en/articles/-/58648"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 12/9 16:30경 평양 일대에서 동해상으로 SRBM 수 발 발사 포착",
-        "일본 방위성: 16:30·16:49 두 발, EEZ 밖 낙하 추정",
-        "북한 관영매체 12/10 오전 10시 현재 보도 없음"
-      ],
-      "speculation": [
-        "한미 NCG 회의 직후·G20 앞둔 시위용이라는 해석"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "국내",
-      "summary": "귀속 미확인 — SOOP이 SQL 인젝션 해킹으로 회원 668명 정보·인증 토큰이 유출됐다고 12/9 밝혔다.",
-      "meaning": "민간 플랫폼 침해 사고로 북한·중국 소행 귀속은 없다.",
-      "sources": [
-        {
-          "name": "파이낸셜뉴스",
-          "tier": "B",
-          "url": "https://www.fnnews.com/news/202612091431582906"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "12/6 공격, 12/7 KISA 신고, 토큰 무효화 조치"
-      ],
-      "speculation": []
-    },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 국빈 방중(12/1~3)은 24시간 경과한 배경 사안이며 이번 회차에 새로 확인된 파병·협정·이전 보도는 없다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -139,7 +117,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T02:11:27+00:00",
+  "checked_at": "2026-12-10T03:11:28+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

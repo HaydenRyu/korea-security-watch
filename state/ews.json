@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-10T05:11:51+00:00",
+  "computed_at": "2026-12-10T06:10:52+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 28,
   "band": "관찰",
   "d": 6,
-  "e": 19,
+  "e": 8,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-09T23:39:58+00:00",
-    "latest_updated_at": "2026-12-10T05:11:50+00:00"
+    "linkage_judged_at": "2026-12-10T05:40:11+00:00",
+    "latest_updated_at": "2026-12-10T06:10:52+00:00"
   },
   "theaters": [
     {
@@ -22,7 +22,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경선 4척이 8일 금문 제한수역에 진입했다가 해순서 감시 속에 빠져나갔다.",
+      "summary": "중국 해경선 4척이 8일 금문 제한수역을 침범했다가 해순서 감시 속에 빠져나갔다.",
       "sources": [
         {
           "name": "CNA",
@@ -31,17 +31,15 @@
           "published_at": "2026-12-08T18:40:38+08:00"
         }
       ],
-      "judged_at": "2026-12-09T23:39:58+00:00"
+      "judged_at": "2026-12-10T05:40:11+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 8,
-      "channels": [
-        "c2_nk_ru_cn"
-      ],
-      "summary": "러시아-우크라이나 전쟁이 계속되는 가운데 BBC는 11월 2일 러시아군 폭격으로 코미슈바하 지하 학교에서 최소 72명이 숨졌다고 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "러시아-우크라이나 전쟁이 계속되는 가운데 BBC는 러시아군 폭격으로 코미슈바하에서 수십 명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -52,11 +50,11 @@
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-          "published_at": "2026-12-08T12:18:11+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
+          "published_at": "2026-12-09T19:25:51+00:00"
         }
       ],
-      "judged_at": "2026-12-09T23:39:58+00:00"
+      "judged_at": "2026-12-10T05:40:11+00:00"
     },
     {
       "key": "scs_ecs",
@@ -64,7 +62,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "일본 해상보안본부는 중국 해경선이 연속 4일째 센카쿠 영해에 들어왔다고 밝혔다.",
+      "summary": "일본 교도통신은 중국 해경선이 연속 4일째 센카쿠 영해에 들어왔다고 보도했다.",
       "sources": [
         {
           "name": "CNA",
@@ -73,7 +71,7 @@
           "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-09T23:39:58+00:00"
+      "judged_at": "2026-12-10T05:40:11+00:00"
     },
     {
       "key": "mideast",
@@ -90,46 +88,44 @@
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
           "published_at": "2026-12-09T10:33:42+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+          "published_at": "2026-12-07T13:10:26+00:00"
         }
       ],
-      "judged_at": "2026-12-09T23:39:58+00:00"
+      "judged_at": "2026-12-10T05:40:11+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
-      "contribution": 3,
-      "channels": [
-        "c1_us_gap"
-      ],
-      "summary": "인도태평양사령관이 중국의 대만 관련 자신감 증대를 경고했고 같은 날 북한이 동해상으로 미사일을 발사했다고 Stars and Stripes가 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "파파로 사령관은 중국의 군사력 확대를 경고하고 우주 요격 무기 시험을 확인했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
           "tier": "B",
           "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/paparo-china-taiwan-space-interceptor-23709047.html",
           "published_at": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "name": "Stars and Stripes",
-          "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/north-korea-missile-launch-23709021.html",
-          "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-09T23:39:58+00:00"
+      "judged_at": "2026-12-10T05:40:11+00:00"
     }
   ],
   "channels": [
     {
       "key": "c1_us_gap",
-      "observed": true,
-      "value": 3
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": true,
-      "value": 8
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c3_simul",
@@ -150,6 +146,6 @@
   "last_good": {
     "ews": 28,
     "band": "관찰",
-    "computed_at": "2026-12-10T05:11:51+00:00"
+    "computed_at": "2026-12-10T06:10:52+00:00"
   }
 }

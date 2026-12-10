@@ -1,47 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon 38 North"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순 합참",
+      "North Korea Reuters missile launch December 11 2026"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란 12월",
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러 북러 군사협력",
+      "서해 구조물 주한미군 감축 12월"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 합참 경고"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.etoday.co.kr/news/view/2659548",
-    "http://www.tongilnews.com/news/articleView.html?idxno=218526"
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했고 김여정 담화가 이어졌으나 시험 성격이며 다른 항목 겹침은 없어 직전 회차와 판정이 같다. 접경 열점·신규 정부 경고·귀속 발표는 확인되지 않았다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했으나 시험 성격이며 다른 항목 겹침은 없어 직전 회차와 판정이 같다. 접경 열점 후보 0건, 신규 정부 경고·귀속 발표는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,8 +62,8 @@
       "region": "평양 일대→동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발(합참 900km 이상, 일본 방위성 약 560·590km 추정, EEZ 밖 낙하)이 발사됐고 세계일보·이투데이·통일뉴스가 확인했다(이틀 연속).",
-      "meaning": "시험 발사 성격이며 남측·미군 시설 표적이나 다른 항목 겹침이 없어 정례로 본다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발(합참 900km 이상, 일본 방위성 약 560·590km 추정, EEZ 밖 낙하)이 발사돼 세계일보·국방일보가 확인했다(이틀 연속).",
+      "meaning": "시험 발사 성격으로 남측·미군 시설 표적이 아니며 다른 항목 겹침이 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -67,24 +71,17 @@
           "url": "https://www.segye.com/newsView/20261210519486"
         },
         {
-          "name": "이투데이",
+          "name": "국방일보",
           "tier": "B",
-          "url": "https://www.etoday.co.kr/news/view/2659548"
-        },
-        {
-          "name": "통일뉴스",
-          "tier": "B",
-          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 12/10 16시경 평양 일대에서 동해상으로 SRBM 수 발, 900km 이상",
-        "10/31 이후 39일 만, 12/9에 이어 이틀 연속"
+        "합참: 오후 4시경 SRBM 수 발 포착",
+        "일본 방위성: 2발 이상, 변칙 궤도 가능성"
       ],
-      "speculation": [
-        "한미 NCG 회의 반발이라는 매체 해석"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -105,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T14:11:10+00:00",
+  "checked_at": "2026-12-10T15:10:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,63 +1,43 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "풍계리 영변 핵시설 동향",
-      "North Korea nuclear Yongbyon"
+      "풍계리 영변 핵시설 동향"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 탄약 수송"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한 12월",
-      "North Korea missile launch Reuters December 10 2026",
-      "북한 탄도미사일 발사 합참 12월 10일"
+      "북한 합참 발표 12월 10일 미사일 후속"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 공격 12월 10일",
-      "North Korea GPS jamming cyber"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 Kim Jong Un China visit",
-      "서해 구조물 주한미군 감축 12월 10일",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군",
-      "North Korea martial civil defense"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "North Korea warning evacuation"
+      "진돗개 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 12월 북한 해킹 귀속 FBI",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 North Korea talks offer"
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210514886",
     "https://www.etoday.co.kr/news/view/2659548",
     "http://www.tongilnews.com/news/articleView.html?idxno=218526",
-    "https://view.asiae.co.kr/article/2026121018184987355",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210157",
-    "https://www.fnnews.com/news/202612100130344075",
-    "https://www.koreajoongangdaily.com/korea/north-korea-launches-missiles-for-second-day/13017680"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210157"
   ],
-  "overall_summary": "북한이 12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발을 발사했으나(표적 해상, 시험 성격) 병력·군수·정부 경고 등 다른 항목에 겹침은 없다. 직전 회차와 판정이 같다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM 수 발을 발사했으나(시험 성격) 다른 항목에 겹침은 없고 직전 회차와 판정이 같다. 이번 회차는 신규 징후 없이 재확인에 그쳤다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,68 +46,6 @@
       "status": "none"
     },
     "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양 일대→동해",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고 이투데이·통일뉴스·JoongAng Daily가 확인했다(전날에 이은 이틀 연속, 900km 이상 비행, 표적 해상).",
-      "meaning": "시험 발사로 남측·미군 시설 표적이나 다른 항목 겹침이 없어 정례(routine)로 본다.",
-      "sources": [
-        {
-          "name": "이투데이",
-          "tier": "B",
-          "url": "https://www.etoday.co.kr/news/view/2659548"
-        },
-        {
-          "name": "통일뉴스",
-          "tier": "B",
-          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261210514886"
-        },
-        {
-          "name": "JoongAng Daily",
-          "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-korea-launches-missiles-for-second-day/13017680"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 12/10 16시경 평양 일대 SRBM 수 발, 800~900km 이상 비행",
-        "국가안보실 긴급안보상황점검회의 개최"
-      ],
-      "speculation": [
-        "G20 정상회의(14~15일)·한미 NCG 회의에 대한 무력시위라는 분석"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "국내",
-      "summary": "귀속 미확인 — 롯데온 회원 714만 명 개인정보 유출(12/5 외부 공격자 불법 로그인, 12/10 공지)을 데일리시큐가 보도했고 북한·중국 연계 언급은 없다.",
-      "meaning": "귀속이 없어 등급에 쓰지 않는다.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "B",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "롯데온 12/10 유출 안내문"
-      ],
-      "speculation": []
-    },
-    "foreign_forces": {
       "status": "none"
     },
     "parade_massing": {
@@ -139,11 +57,68 @@
     "gov_warning": {
       "status": "none"
     },
+    "foreign_forces": {
+      "status": "none"
+    },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평양 일대→동해",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 단거리 탄도미사일 수 발이 발사됐다고 합참이 발표했고 세계일보·이투데이·통일뉴스가 확인했다(이틀 연속, 800~900km 이상 비행).",
+      "meaning": "시험 발사로 남측·미군 시설 표적이나 다른 항목 겹침이 없어 정례(routine)로 본다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261210514886"
+        },
+        {
+          "name": "이투데이",
+          "tier": "B",
+          "url": "https://www.etoday.co.kr/news/view/2659548"
+        },
+        {
+          "name": "통일뉴스",
+          "tier": "B",
+          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218526"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참 발표: 12/10 16시경 평양 일대에서 동해상으로 SRBM 수 발",
+        "전날에 이은 이틀 연속, 10/31 이후 39일 만"
+      ],
+      "speculation": [
+        "한미 NCG 회의에 대한 불만 표출이라는 매체 추정"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "국내",
+      "summary": "귀속 미확인 — 롯데온 회원 714만 명 개인정보 유출(12/5 외부 공격자 불법 로그인)을 데일리시큐가 보도했고 북한·중국 연계 언급은 없다.",
+      "meaning": "귀속이 없어 등급에는 반영하지 않는다.",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "tier": "B",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210157"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "경찰 수사 의뢰, 개인정보위·KISA 신고"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-10T11:11:22+00:00",
+  "checked_at": "2026-12-10T12:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

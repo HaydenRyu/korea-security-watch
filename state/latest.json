@@ -1,59 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troop movement"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement ammunition shipment"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Reuters"
+      "북한 핵 풍계리 영변 진돗개 데프콘",
+      "North Korea Reuters missile Kim Yo Jong statement NCG"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea troop movement ammunition shipment",
+      "북한 병력 이동 전방 증강"
     ],
     "border_clash": [
-      "북한 미사일 발사 합참 12월 11일",
-      "지뢰 발견 DMZ 귀순 북한"
+      "북한 미사일 발사 합참 12월 10일",
+      "지뢰 발견 DMZ 귀순 NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 12월 10일"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방러 GPS 교란",
-      "North Korea missile Reuters Kim Jong Un China Russia visit"
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 열병식 병력 집결 등화관제 준전시",
+      "North Korea Reuters missile Kim Yo Jong statement NCG"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 열병식 병력 집결 등화관제 준전시",
+      "North Korea Reuters missile Kim Yo Jong statement NCG"
     ],
     "gov_warning": [
-      "북한 진돗개 데프콘 발령",
-      "North Korea warning Japan J-Alert"
+      "북한 핵 풍계리 영변 진돗개 데프콘",
+      "North Korea Reuters missile Kim Yo Jong statement NCG"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "North Korea talks offer",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261210519486",
-    "https://www.dailian.co.kr/news/view/1725943/",
-    "https://www.koreatimes.com/article/11634836",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544",
-    "https://www.nbcnews.com/world/asia/north-korea-resumes-missile-tests-days-leader-kim-jong-un-visit-china-rcna613647",
-    "https://www.sisajournal.com/news/articleView.html?idxno=397141",
-    "https://www.ddaily.co.kr/page/view/2026121016435935836"
+    "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html",
+    "https://view.asiae.co.kr/article/2026121017422233232",
+    "https://www.hankyung.com/article/202612099844i"
   ],
-  "overall_summary": "12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속 정례 시험 성격의 도발이 이어졌으나 병력·군수·정부 경고 등 다른 항목의 겹침은 없다. 접경 열점 후보 대조 및 항행경보 확인은 이번 회차에서 생략했다.",
+  "overall_summary": "북한이 12/9에 이어 12/10에도 SRBM을 발사했으나 시험 발사 성격이라 정례로 본다. 접경 열점 후보는 0건이며 새 병력·정부 경고 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,7 +68,7 @@
       "lat": 39.03,
       "lon": 125.75,
       "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사됐고(합참 900km 이상 비행, 일본 방위성 EEZ 밖 낙하 추정) 전날에 이어 이틀 연속이며 김여정은 한미 NCG 비핵화 목표에 반발하는 담화를 냈다.",
-      "meaning": "시험 발사 성격의 정례 도발이나 이틀 연속·G20 직전 시점이라 추가 발사 여부를 주시해야 한다.",
+      "meaning": "시험 발사·위협 발언 성격으로 정례(routine) 처리하며 남측 표적 실사격 정황은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -79,49 +76,41 @@
           "url": "https://www.segye.com/newsView/20261210519486"
         },
         {
-          "name": "데일리안",
+          "name": "VOA 한국어",
           "tier": "B",
-          "url": "https://www.dailian.co.kr/news/view/1725943/"
+          "url": "https://www.voakorea.com/a/us-rok-japan-north-korea-second-missile-launch-20261210/8233267.html"
         },
         {
-          "name": "SBS",
+          "name": "아시아경제",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887544"
+          "url": "https://view.asiae.co.kr/article/2026121017422233232"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 10일 오후 4시경 평양 일대 SRBM 수 발, 900km 이상 비행",
-        "일본 방위성: 최소 2발, 일본 EEZ 밖 낙하 추정",
-        "국가안보실 긴급 안보상황 점검회의"
+        "합참 12/10 16시경 평양 일대 SRBM 수 발 포착, 900km 이상",
+        "일본 방위성 최소 2발, EEZ 밖 낙하 추정"
       ],
       "speculation": [
-        "KN-23 극초음속 활공체형(화성-11마) 가능성"
+        "KN-23 개량형 또는 화성-11마 가능성"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "unknown",
       "region": "국내",
-      "summary": "귀속 미확인 — 롯데온 회원 714만 명, 코웨이 고객 약 7만 8천 명 등 국내 기업 해킹 개인정보 유출이 12/10 잇따라 보도됐다.",
-      "meaning": "북한·중국 소행 귀속 발표가 없어 등급에는 반영하지 않는다.",
+      "summary": "귀속 미확인 — SOOP 이용자 668명 개인정보가 SQL 인젝션으로 유출됐고 12/9 공개됐으며 국내 기업 해킹 유출이 잇따르고 있다.",
+      "meaning": "북한 소행으로 밝혀지지 않은 민간 사고라 등급에는 반영하지 않는다.",
       "sources": [
         {
-          "name": "시사저널",
+          "name": "한국경제",
           "tier": "B",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=397141"
-        },
-        {
-          "name": "디지털데일리",
-          "tier": "C",
-          "url": "https://www.ddaily.co.kr/page/view/2026121016435935836"
+          "url": "https://www.hankyung.com/article/202612099844i"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "코웨이 7만8천명 유출",
-        "롯데온 714만명 유출"
+        "SOOP이 12/9 침해 공지, KISA 신고"
       ],
       "speculation": []
     },
@@ -141,7 +130,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-10T21:11:37+00:00",
+  "checked_at": "2026-12-10T22:12:14+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

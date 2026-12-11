@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-11T05:12:12+00:00",
+  "computed_at": "2026-12-11T05:56:41+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 28,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-10T23:40:00+00:00",
-    "latest_updated_at": "2026-12-11T05:12:11+00:00"
+    "linkage_judged_at": "2026-12-11T05:40:08+00:00",
+    "latest_updated_at": "2026-12-11T05:56:41+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국 해경선 4척이 8일 금문 제한수역을 침범했다가 해순서 감시 속에 빠져나갔다.",
+      "summary": "대만 국방부는 11일 아침 기준 24시간 중국 군용기 2대와 함정 6척·공무선 2척이 대만 주변에서 활동했다고 밝혔다.",
       "sources": [
         {
           "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612080266.aspx",
-          "published_at": "2026-12-08T18:40:38+08:00"
+          "url": "https://www.cna.com.tw/news/aipl/202612110038.aspx",
+          "published_at": "2026-12-11T09:22:14+08:00"
         }
       ],
-      "judged_at": "2026-12-10T23:40:00+00:00"
+      "judged_at": "2026-12-11T05:40:08+00:00"
     },
     {
       "key": "ukraine",
@@ -39,7 +39,7 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "우크라이나 드론 공격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔고, 푸틴은 돈바스 점령이 불가피하다고 말했다.",
+      "summary": "우크라이나 드론 공격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔고, 푸틴은 동부 점령이 불가피하다고 말했다.",
       "sources": [
         {
           "name": "BBC",
@@ -54,7 +54,7 @@
           "published_at": "2026-12-10T13:44:50+00:00"
         }
       ],
-      "judged_at": "2026-12-10T23:40:00+00:00"
+      "judged_at": "2026-12-11T05:40:08+00:00"
     },
     {
       "key": "scs_ecs",
@@ -81,7 +81,7 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티 발사체가 리야드 킹덤타워를 타격해 최소 13명이 다쳤다고 사우디 당국이 밝혔다.",
+      "summary": "후티 발사체가 리야드 고층건물을 타격해 최소 13명이 다쳤다고 사우디 당국이 밝혔다.",
       "sources": [
         {
           "name": "BBC",
@@ -90,7 +90,7 @@
           "published_at": "2026-12-09T10:33:42+00:00"
         }
       ],
-      "judged_at": "2026-12-10T23:40:00+00:00"
+      "judged_at": "2026-12-11T05:40:08+00:00"
     },
     {
       "key": "us_posture",
@@ -140,6 +140,6 @@
   "last_good": {
     "ews": 28,
     "band": "관찰",
-    "computed_at": "2026-12-11T05:12:12+00:00"
+    "computed_at": "2026-12-11T05:56:41+00:00"
   }
 }

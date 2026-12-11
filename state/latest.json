@@ -1,63 +1,48 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon 38 North"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 NLL",
-      "합참 미상 발사체 동해상 북",
-      "북한 미사일 발사 합참 12월 11일"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "North Korea missile launch Reuters December 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월"
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit Reuters",
-      "서해 구조물",
-      "주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
-    ],
-    "nk_internal": [
-      "북한 등화관제 준전시",
-      "North Korea wartime mobilization"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘",
-      "State Department Korea travel advisory"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "김정은 방중 방러 후속 북중 군사협력"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer",
-      "확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 동원"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 강선 동향 North Korea nuclear Yongbyon"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 North Korea munitions logistics"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 동향 parade North Korea"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군 North Korea nationwide alert"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 경고 대피 North Korea warning evacuation"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261210001246",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283",
-    "https://www.segye.com/newsView/20261211503087",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210158",
-    "https://news.nate.com/view/20261202n19016"
+    "https://www.yna.co.kr/view/AKR20261211108100005",
+    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
+    "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798",
+    "https://thedefensepost.com/2026/12/09/north-korea-ballistic-missile-sea/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210158"
   ],
-  "overall_summary": "북한이 12/9·12/10 이틀 연속 평양 일대에서 동해상으로 SRBM을 발사했으나 시험 발사 성격이라 정례로 본다. 접경 남측 열점 후보에 대한 보도 대조에서 추가 징후는 없고 직전 회차와 판단이 같다.",
+  "overall_summary": "앞당긴 회차(감지 border/mine 1건)는 DMZ 지뢰 부상 장병 기부 기사로 새 지뢰 발견·사건이 아니라 배경이다. 북한 SRBM 연속 발사는 시험 발사 성격의 정례(routine)로 직전과 같고, 이번 회차는 검색 범위가 좁아 나머지 항목은 이상 없음으로 둔다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,31 +56,31 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평양·동해",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사돼 이틀 연속이며 시험 발사 성격이다.",
-      "meaning": "한미 핵협의그룹 직후의 시험 발사로 남측·미군 시설을 겨냥한 실전 배치 정황은 없다.",
+      "region": "동해",
+      "summary": "북한이 12/9 이후 동해상으로 단거리 탄도미사일을 잇달아 발사했고 합참이 확인했으며 시험 발사 성격이다.",
+      "meaning": "시험 발사로 남측 시설 표적이 아니어서 정례로 본다.",
       "sources": [
         {
-          "name": "뉴스핌",
+          "name": "중앙데일리",
           "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261210001246"
+          "url": "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798"
         },
         {
-          "name": "SBS",
+          "name": "AJC",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283"
+          "url": "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
+        },
+        {
+          "name": "Defense Post",
+          "tier": "C",
+          "url": "https://thedefensepost.com/2026/12/09/north-korea-ballistic-missile-sea/"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "합참이 12/10 오후 4시께 평양 일대에서 동해상으로 SRBM 수 발을 포착했다고 밝혔다",
-        "12/9에도 800㎞ 이상 비행한 SRBM이 발사됐다"
+        "합참이 12/9 SRBM 발사를 확인했다"
       ],
-      "speculation": [
-        "G20 직전 시험 발사로 보는 시각이 있다"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "single",
@@ -135,7 +120,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T05:12:11+00:00",
+  "checked_at": "2026-12-11T05:56:41+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

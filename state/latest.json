@@ -1,47 +1,47 @@
 {
   "coverage": {
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "서해 구조물 주한미군 감축 풍계리 영변 핵 동향"
+    ],
+    "logistics": [
+      "North Korea ammunition logistics troops Russia"
+    ],
     "border_clash": [
-      "북한 미사일 합참 12월 11일",
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "북한 지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변 동향 North Korea nuclear Yongbyon December"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 남북 대화 제안"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 North Korea troop movement"
-    ],
-    "logistics": [
-      "북한 탄약 군수 수송 North Korea munitions"
+      "서해 구조물 주한미군 감축 풍계리 영변 핵 동향"
     ],
     "parade_massing": [
-      "북한 열병식 준비 parade North Korea"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 North Korea alert"
+      "북한 전시태세 등화관제 준전시"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 발령 한반도"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798",
-    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210158"
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "직전 회차(12분 전)와 변화 없음: 북한 SRBM 연속 발사는 시험 성격의 정례이며 신규 도발·병력·핵 징후는 확인되지 않았다. 접경 열점 신규 후보 대조는 보도 없음으로 본다.",
+  "overall_summary": "북한 SRBM 연속 발사(12/9~10)는 시험 성격의 정례로 신규 도발·병력·핵 징후는 확인되지 않았다. 접경 열점 신규 후보는 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -52,9 +52,32 @@
     "logistics": {
       "status": "none"
     },
-    "foreign_forces": {
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "region": "동해",
+      "summary": "합참이 12/9~10 평양 일대에서 동해상으로 발사된 북한 단거리 탄도미사일을 포착했다고 발표했다(시험 발사 성격).",
+      "meaning": "시험 발사로 정례 범주이며 남측 표적 정황은 없다.",
+      "sources": [
+        {
+          "name": "국방일보",
+          "tier": "B",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참 12/9 16:30경 SRBM 수 발 포착",
+        "한미일 정보 공유"
+      ],
+      "speculation": []
+    },
+    "electronic_cyber": {
       "status": "none",
-      "summary": "김정은 방중(12/1~)은 24시간 경과한 배경이며 새 파병·협정·이전 보도 없음."
+      "summary": "이번 회차 원문 미확인 — 직전 코웨이 해킹(귀속 미확인) 건은 원문을 다시 열지 못해 배경으로만 둔다."
+    },
+    "foreign_forces": {
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -67,55 +90,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "동해",
-      "summary": "북한이 12/9 이후 동해상으로 단거리 탄도미사일을 잇달아 발사했고 합참이 확인했으며 시험 발사 성격이다(후속 발사·신규 도발 확인 없음).",
-      "meaning": "시험 발사로 남측 시설 표적이 아니어서 정례로 본다.",
-      "sources": [
-        {
-          "name": "중앙데일리",
-          "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798"
-        },
-        {
-          "name": "AJC",
-          "tier": "B",
-          "url": "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "합참이 12/9 SRBM 발사를 확인했다"
-      ],
-      "speculation": []
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "lat": 37.57,
-      "lon": 126.98,
-      "summary": "귀속 미확인 — 코웨이가 판매인 모바일 주문 시스템 인증 취약점을 악용한 해킹으로 고객 약 7만 8천 명 정보가 유출됐다고 12/10 밝혔다.",
-      "meaning": "북한 등 소행 발표가 없어 등급에 반영하지 않는다.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "C",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210158"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "코웨이가 12/10 유출 사실과 사과문을 발표했다"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-11T06:10:49+00:00",
+  "checked_at": "2026-12-11T07:10:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

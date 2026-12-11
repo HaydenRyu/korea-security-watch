@@ -1,56 +1,51 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup border"
-    ],
-    "nuclear": [
-      "북한 풍계리 영변 핵시설 38 North 위성사진",
-      "North Korea nuclear site 38 North"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "북한 탄도미사일 발사 합참",
-      "지뢰 발견 DMZ 귀순 북한 12월",
-      "North Korea DMZ NLL"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순 12월",
+      "북한 합참 12월 11일 발사 OR 도발 OR 접경",
+      "North Korea GPS jamming DMZ NLL defector"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란 12월 2026",
+      "North Korea GPS jamming DMZ NLL defector"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 12월"
-    ],
-    "parade_massing": [
-      "북한 열병식 준비"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘",
-      "South Korea Japan government warning North Korea"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 North Korea nuclear Yongbyon"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 North Korea ammunition shipment"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결 North Korea military parade"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 대피 North Korea martial state blackout"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향 긴급 경고 DEFCON Korea alert"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261210519486",
+    "https://www.nocutnews.co.kr/news/6620188",
     "https://www.specialtimes.co.kr/news/articleView.html?idxno=496974",
-    "https://www.etoday.co.kr/news/view/2654180",
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
+    "https://www.segye.com/newsView/20261211503087",
+    "https://www.fetv.co.kr/news/articleView.html?idxno=315155",
+    "https://m.news.nate.com/view/20261211n00224"
   ],
-  "overall_summary": "12/9·12/10 이틀 연속 평양 일대 SRBM 발사(합참 900km 이상 비행, 일본 EEZ 밖 낙하)가 이어졌으나 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일, 신규 징후 없음(접경 열점 신규 대조 대상 없음).",
+  "overall_summary": "12/9·12/10 이틀 연속 평양 일대 SRBM 발사(합참 900km 이상 비행)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일하고 접경 열점 신규 대조 대상은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,9 +66,9 @@
       "meaning": "시험 발사로 남측·미군 시설 표적이나 타 항목 겹침은 없다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "노컷뉴스",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261210519486"
+          "url": "https://www.nocutnews.co.kr/news/6620188"
         },
         {
           "name": "스페셜타임스",
@@ -90,10 +85,28 @@
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "국내",
+      "summary": "귀속 미확인 — 코웨이가 12/9 판매인용 모바일 주문서비스 외부 비정상 접근으로 개인정보 유출을 12/10 발표했다.",
+      "meaning": "기업 개인정보 유출이며 북한·중국 소행 발표는 없어 등급에 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "FETV",
+          "tier": "B",
+          "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315155"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "KISA·개인정보위 신고 완료"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 12월 초 방중은 24시간 이전 사건이라 배경이며 새 파병·협정 보도는 없다."
     },
     "parade_massing": {
       "status": "none"
@@ -108,7 +121,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T01:11:26+00:00",
+  "checked_at": "2026-12-11T02:11:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

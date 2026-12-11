@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-11T11:12:23+00:00",
+  "computed_at": "2026-12-11T12:12:23+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-11T05:40:08+00:00",
-    "latest_updated_at": "2026-12-11T11:12:23+00:00"
+    "linkage_judged_at": "2026-12-11T11:39:57+00:00",
+    "latest_updated_at": "2026-12-11T12:12:23+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-12-11T09:22:14+08:00"
         }
       ],
-      "judged_at": "2026-12-11T05:40:08+00:00"
+      "judged_at": "2026-12-11T11:39:57+00:00"
     },
     {
       "key": "ukraine",
@@ -39,22 +39,22 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "우크라이나 드론 공격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔고, 푸틴은 동부 점령이 불가피하다고 말했다.",
+      "summary": "러시아 탄도미사일이 키이우를 타격해 2명이 숨졌고 키이우 도심 폭발로 4명이 숨졌으며, 우크라이나 타격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔다.",
       "sources": [
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+          "published_at": "2026-12-11T11:32:36+00:00"
+        },
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
           "published_at": "2026-12-10T19:23:11+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
-          "published_at": "2026-12-10T13:44:50+00:00"
         }
       ],
-      "judged_at": "2026-12-11T05:40:08+00:00"
+      "judged_at": "2026-12-11T11:39:57+00:00"
     },
     {
       "key": "scs_ecs",
@@ -71,7 +71,7 @@
           "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-10T23:40:00+00:00"
+      "judged_at": "2026-12-11T11:39:57+00:00"
     },
     {
       "key": "mideast",
@@ -90,7 +90,7 @@
           "published_at": "2026-12-09T10:33:42+00:00"
         }
       ],
-      "judged_at": "2026-12-11T05:40:08+00:00"
+      "judged_at": "2026-12-11T11:39:57+00:00"
     },
     {
       "key": "us_posture",
@@ -98,16 +98,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "파파로 사령관은 중국의 군사력 확대를 경고하고 우주 요격 무기 시험을 확인했다.",
+      "summary": "파파로 사령관은 중국이 2027년 대만 침공 준비 시한을 향해 군사력을 확대하고 있다고 경고했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
           "tier": "B",
           "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-09/paparo-china-taiwan-space-interceptor-23709047.html",
-          "published_at": "2026-12-09T00:00:00+00:00"
+          "published_at": "2026-12-09T08:41:08+00:00"
         }
       ],
-      "judged_at": "2026-12-10T23:40:00+00:00"
+      "judged_at": "2026-12-11T11:39:57+00:00"
     }
   ],
   "channels": [
@@ -140,6 +140,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-11T11:12:23+00:00"
+    "computed_at": "2026-12-11T12:12:23+00:00"
   }
 }

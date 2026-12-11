@@ -1,54 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 준전시 등화관제 노농적위군 12월",
-      "North Korea troop buildup"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear Yongbyon 38 North"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순",
-      "북한 미사일 합참 12월 11일"
+      "북한 지뢰 발견 목함지뢰 귀순 DMZ",
+      "North Korea DMZ NLL border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 12월",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격",
+      "랜섬웨어 공격 해킹 숭실대 NHN 클라우드 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방러 방중 서해 구조물 주한미군 감축"
+      "김정은 방중 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 병력 이동 준전시 등화관제 노농적위군 12월"
+      "북한 노농적위군 동계훈련",
+      "North Korea civil defense drill"
     ],
     "gov_warning": [
-      "북한 미사일 합참 12월 11일"
+      "진돗개 데프콘 상향 합참",
+      "North Korea JCS emergency"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI North Korea attributed"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
     "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
-    "https://www.news1.kr/nk/military/6383171",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283",
-    "https://www.dailynk.com/20261211-2/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210126"
+    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
+    "https://aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea",
+    "https://www.segye.com/newsView/20261209501966",
+    "https://www.dailynk.com/20261211-2/"
   ],
-  "overall_summary": "12/9~10 북 SRBM 연이틀 발사(합참 발표 12/10 16시경)와 김여정 담화는 첫 보도 24시간이 지나 배경으로 두며, 12/11 새 발사·접경 충돌·정부 경고 보도는 없다. 데일리NK 단독 보도(노농적위군 동계훈련에 선제공격 상정 추가)만 정례 성격의 single 이며, 접경 열점 신규 후보 확인은 없었다.",
+  "overall_summary": "12/9 SRBM 발사(합참 발표)와 12/10 추가 발사는 첫 보도 24시간이 지나 배경이며 12/11 새 발사·접경 충돌·정부 경고 보도는 없다. 국내 NHN클라우드 침해 여파는 귀속 미확인 상태이고 데일리NK 단독 노농적위군 훈련 전언만 정례 single 이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,44 +61,36 @@
     "logistics": {
       "status": "none"
     },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — NHN클라우드 광주 데이터센터 침해(11/29 최초 침입)가 판교로 확산돼 NHN페이코 회원 약 570만명 개인정보가 유출됐으나 공격 주체는 밝혀지지 않았다.",
+      "meaning": "국내 일반 침해사고로 북한 소행 근거 없음.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261209501966"
+        }
+      ],
+      "confidence": "중간"
+    },
     "foreign_forces": {
       "status": "none"
     },
     "parade_massing": {
       "status": "none"
     },
-    "hybrid_ops": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none",
-      "summary": "12/9~10 북 SRBM 발사는 첫 보도 24시간 경과 — 합참 발표 12/10 16시경이며 12/11 새 접경 사건 없음."
-    },
-    "gov_warning": {
-      "status": "none",
-      "summary": "12/10 한미 합참의장 통화는 연합방위태세 재확인 수준이며 긴급 경고·대피 권고 없음."
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — NHN 클라우드 해킹 여파 숭실대 개인정보 유출·점포라인 랜섬웨어 추정 피해(12/10~11 보도)가 있으나 공격 주체는 밝혀지지 않았다.",
-      "meaning": "국내 일반 침해사고로 북한 소행 근거 없음.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "C",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126"
-        }
-      ],
-      "confidence": "낮음"
-    },
     "nk_internal": {
       "status": "single",
       "routine": true,
       "region": "함경남도",
-      "summary": "데일리NK 단독: 12/1부터 노농적위군 등 민간무력 동계훈련이 시작됐고 올해 선제공격 상정 훈련이 추가됐다는 익명 소식통 전언.",
-      "meaning": "연례 동기훈련 범주이며 독립 확인 없는 단일 소식통이다.",
+      "summary": "데일리NK 단독: 올해 민간무력 동계훈련에 선제공격 상정 훈련이 추가되고 노농적위군 전시 협동이 주문됐다는 소식통 전언.",
+      "meaning": "연례 동계훈련 범주이며 독립 확인 없는 단일 소식통이다.",
       "sources": [
         {
           "name": "Daily NK",
@@ -104,16 +98,16 @@
           "url": "https://www.dailynk.com/20261211-2/"
         }
       ],
-      "confidence": "낮음",
-      "facts": [
-        "12/1부터 동계훈련 시작(소식통)"
-      ],
-      "speculation": [
-        "선제공격 상정은 전민항전 기조 반영 가능성"
-      ]
+      "confidence": "낮음"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-11T11:12:23+00:00",
+  "checked_at": "2026-12-11T12:12:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

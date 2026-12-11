@@ -43,17 +43,17 @@ def test_config_groups_exist_in_keywords():
 
 def test_first_run_seeds_without_firing():
     st, calls = {}, []
-    rec = m.step(doc(cl("a", ["fire"], ["연합"])), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, opener_ok(calls))
+    rec = m.step(doc(cl("a", ["alert"], ["연합"])), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, opener_ok(calls))
     assert rec["decision"] == "seed" and calls == [] and st["seen_links"] == ["a"]
 
 
-def test_fire_on_single_outlet_launch_but_not_weak_group():
+def test_fire_on_single_outlet_alert_but_not_weak_group():
     st = {"seeded": True, "seen_links": []}
     calls = []
-    rec = m.step(doc(cl("a", ["fire"], ["연합"]), cl("b", ["summit"], ["연합", "SBS"])), st, CFG,
+    rec = m.step(doc(cl("a", ["alert"], ["연합"]), cl("b", ["summit"], ["연합", "SBS"])), st, CFG,
                  {"url": "https://u.example/fire", "token": "t"}, NOW, opener_ok(calls))
     assert rec["decision"] == "fired" and len(calls) == 1
-    assert [h["groups"] for h in rec["hits"]] == [["fire"]]
+    assert [h["groups"] for h in rec["hits"]] == [["alert"]]
     assert "a" in st["fired_clusters"] and "b" not in st["fired_clusters"]
 
 
@@ -65,9 +65,9 @@ def test_hot_group_needs_two_independent():
 
 def test_seen_and_stale_clusters_do_not_fire():
     st = {"seeded": True, "seen_links": ["a"]}
-    assert m.step(doc(cl("a", ["fire"], ["연합"])), st, CFG, None, NOW)["decision"] == "none"
+    assert m.step(doc(cl("a", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "none"
     st = {"seeded": True, "seen_links": []}
-    old = cl("a", ["fire"], ["연합"], last="2026-12-09T01:00:00+00:00")
+    old = cl("a", ["alert"], ["연합"], last="2026-12-09T01:00:00+00:00")
     assert m.step(doc(old), st, CFG, None, NOW)["decision"] == "none"
 
 
@@ -84,15 +84,15 @@ def test_cluster_growth_with_new_article_fires_once():
 def test_hourly_window_hands_over_to_regular_run():
     st = {"seeded": True, "seen_links": []}
     at = NOW.replace(minute=3)
-    rec = m.step(doc(cl("a", ["fire"], ["연합"])), st, CFG, None, at)
+    rec = m.step(doc(cl("a", ["alert"], ["연합"])), st, CFG, None, at)
     assert rec["decision"] == "hold:hourly_soon" and st["seen_links"] == ["a"]  # 정기 회차 몫 — 다시 부르지 않는다
 
 
 def test_cooldown_holds_then_fires_when_released():
     st = {"seeded": True, "seen_links": [], "fires": ["2026-12-09T05:20:00+00:00"]}
-    rec = m.step(doc(cl("b", ["fire"], ["연합"])), st, CFG, None, NOW)
+    rec = m.step(doc(cl("b", ["alert"], ["연합"])), st, CFG, None, NOW)
     assert rec["decision"] == "hold:cooldown" and st["seen_links"] == []  # 보류분은 본 것으로 넘기지 않는다
-    rec = m.step(doc(cl("b", ["fire"], ["연합"])), st, CFG, None, NOW.replace(minute=45))
+    rec = m.step(doc(cl("b", ["alert"], ["연합"])), st, CFG, None, NOW.replace(minute=45))
     assert rec["decision"] == "dry"
 
 
@@ -100,9 +100,9 @@ def test_daily_cap_kst():
     fires = [f"2026-12-09T0{h}:15:00+00:00" for h in range(0, 5)] + ["2026-12-08T16:00:00+00:00",
                                                                      "2026-12-08T17:00:00+00:00", "2026-12-08T18:00:00+00:00"]
     st = {"seeded": True, "seen_links": [], "fires": fires}  # KST 12/9 기준 8회(12/8 16:00Z = 12/9 01:00 KST)
-    assert m.step(doc(cl("b", ["fire"], ["연합"])), st, CFG, None, NOW)["decision"] == "hold:daily_cap"
+    assert m.step(doc(cl("b", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "hold:daily_cap"
     st["fires"] = fires[:5] + ["2026-12-08T14:00:00+00:00"]  # 12/8 23:00 KST 는 전날
-    assert m.step(doc(cl("c", ["fire"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"
+    assert m.step(doc(cl("c", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"
 
 
 def test_fire_failure_keeps_candidate_for_retry():
@@ -110,14 +110,14 @@ def test_fire_failure_keeps_candidate_for_retry():
 
     def boom(req, timeout):
         raise OSError("down")
-    rec = m.step(doc(cl("a", ["fire"], ["연합"])), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, boom)
+    rec = m.step(doc(cl("a", ["alert"], ["연합"])), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, boom)
     assert rec["decision"] == "fire_failed" and st.get("fires", []) == [] and st["seen_links"] == []
 
 
 def test_fire_request_shape_has_no_titles():
     calls = []
     st = {"seeded": True, "seen_links": []}
-    c = cl("https://x/1", ["fire"], ["연합"])
+    c = cl("https://x/1", ["alert"], ["연합"])
     c["title"] = "비밀 제목"
     m.step(doc(c), st, CFG, {"url": "https://u.example/fire", "token": "t"}, NOW, opener_ok(calls))
     assert "비밀 제목" not in calls[0]["text"] and "monitor.md" in calls[0]["text"]
@@ -137,7 +137,14 @@ def test_followup_after_fire_needs_two_outlets():
 
 
 def test_followup_window_expires_and_other_groups_unaffected():
-    st = {"seeded": True, "seen_links": [], "fired_groups": {"fire": "2026-12-08T22:00:00+00:00"}}  # 7.5시간 전
-    assert m.step(doc(cl("x", ["fire"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"
+    st = {"seeded": True, "seen_links": [], "fired_groups": {"alert": "2026-12-08T22:00:00+00:00"}}  # 7.5시간 전
+    assert m.step(doc(cl("x", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"
     st = {"seeded": True, "seen_links": [], "fired_groups": {"fire": "2026-12-09T05:00:00+00:00"}}
     assert m.step(doc(cl("y", ["alert"], ["연합"])), st, CFG, None, NOW)["decision"] == "dry"  # 다른 그룹 = 새 사건
+
+
+def test_launch_needs_two_outlets_not_one():
+    # 12/10~11 실측: 발사(fire) 매체 1곳 호출 4회가 판정을 한 번도 바꾸지 못했다 → hot 하한 2곳
+    st = {"seeded": True, "seen_links": []}
+    assert m.step(doc(cl("a", ["fire"], ["연합"])), dict(st), CFG, None, NOW)["decision"] == "none"
+    assert m.step(doc(cl("a", ["fire"], ["연합", "세계"])), dict(st), CFG, None, NOW)["decision"] == "dry"

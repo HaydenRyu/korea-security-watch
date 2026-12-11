@@ -1595,10 +1595,16 @@
   }
  },
  "tempo": {
-  "last30": 1,
+  "last30": 2,
   "avg30": 1.4,
-  "ratio": 0.7,
+  "ratio": 1.4,
   "recent": [
+   {
+    "date": "2026-12-10",
+    "event": "Short-range Ballistic Missile Launch",
+    "event_ko": "단거리 탄도미사일 발사",
+    "src": "https://www.nbcnews.com/world/asia/north-korea-fires-short-range-ballistic-missiles-second-straight-day-rcna613859"
+   },
    {
     "date": "2026-12-09",
     "event": "Short-range Ballistic Missile Launch",
@@ -1729,20 +1735,20 @@
    },
    "2026": {
     "nuclear": 0,
-    "missile": 29,
+    "missile": 30,
     "other": 14,
-    "launch": 29
+    "launch": 30
    }
   },
   "basis": "CSIS 미사일·핵 도발 날짜, 평소 = 2016~2025 평균"
  },
  "data": {
-  "updated_at": "2026-12-10T09:29:47+00:00",
-  "csis_rows": 527,
-  "csis_last": "2026-12-09",
+  "updated_at": "2026-12-11T07:35:28+00:00",
+  "csis_rows": 528,
+  "csis_last": "2026-12-10",
   "cns_days": 153,
   "cns_last": "2024-11-05",
-  "launch_days": 277
+  "launch_days": 278
  },
  "_verify": "훈련 연도별 check = 원문 인용·판정(2016~ 2026-10-18 검증 · 2006~2015 2026-10-18 조사 추가). confirmed 36 · start_only 4(note 참고). USFK.mil 은 403 이라 보도·Wayback 으로 대체. GlobalSecurity 정리 페이지는 1차 원문 아님(note 표기)",
  "cns": {
@@ -1997,7 +2003,7 @@
     "pct": 79
    }
   },
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "since": 1,
   "basis": "발사한 날 228일(2006~2025) 각각의 다음 발사까지 간격"
  },

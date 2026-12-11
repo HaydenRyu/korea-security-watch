@@ -1,75 +1,111 @@
 {
- "fetched_at": "2026-12-11T08:16:12+00:00",
- "status": "partial",
- "status_detail": "연합뉴스/북한: TimeoutError: The read operation timed out; 연합뉴스/정치: ConnectionResetError: [Errno 104] Connection reset by peer; 연합뉴스/사회: URLError: <urlopen error timed out>; 연합뉴스/지방: URLError: <urlopen error timed out>; SBS/정치: 시간 예산 90s 초과로 건너뜀; SBS/사회: 시간 예산 90s 초과로 건너뜀; SBS/속보: 시간 예산 90s 초과로 건너뜀; 동아일보/정치: 시간 예산 90s 초과로 건너뜀; 동아일보/사회: 시간 예산 90s 초과로 건너뜀; 국민일보/정치: 시간 예산 90s 초과로 건너뜀; 국민일보/사회: 시간 예산 90s 초과로 건너뜀; 세계일보/정치: 시간 예산 90s 초과로 건너뜀; 세계일보/사회: 시간 예산 90s 초과로 건너뜀; 국방일보/국방: 시간 예산 90s 초과로 건너뜀",
- "last_ok_at": "2026-12-11T07:03:45+00:00",
+ "fetched_at": "2026-12-11T09:24:29+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-11T09:24:29+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 14,
-  "fetched": 120,
-  "hits": 3,
-  "clusters": 3,
+  "feeds_failed": 0,
+  "fetched": 1122,
+  "hits": 30,
+  "clusters": 22,
   "by_group": {
-   "summit": 2,
-   "alert": 1,
-   "border": 1
+   "drone_balloon": 1,
+   "summit": 5,
+   "alert": 3,
+   "border": 3,
+   "mine": 2,
+   "hybrid": 3,
+   "spy": 2,
+   "fire": 5,
+   "usfk": 2
   }
  },
  "outlets": {
   "연합뉴스": {
    "feeds": 5,
-   "failed": 4,
-   "count": 120,
-   "hits": 3
+   "failed": 0,
+   "count": 563,
+   "hits": 25
   },
   "SBS": {
    "feeds": 3,
-   "failed": 3,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 159,
+   "hits": 1
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 5
   },
   "국민일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 200,
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
+   "failed": 0,
+   "count": 40,
    "hits": 0
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 1,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 60,
+   "hits": 5
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "drone_balloon": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-11T08:30:28+00:00"
+  },
   "summit": {
-   "clusters": 2,
+   "clusters": 5,
    "max_independent": 1,
    "latest": "2026-12-11T08:10:34+00:00"
   },
   "alert": {
-   "clusters": 1,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-11T08:08:56+00:00"
   },
   "border": {
-   "clusters": 1,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-11T08:08:56+00:00"
+  },
+  "mine": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-11T06:56:00+00:00"
+  },
+  "hybrid": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-11T02:25:00+00:00"
+  },
+  "spy": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-11T02:25:00+00:00"
+  },
+  "fire": {
+   "clusters": 5,
+   "max_independent": 3,
+   "latest": "2026-12-10T23:06:41+00:00"
+  },
+  "usfk": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-09T10:04:10+00:00"
   }
  },
  "feeds": [
@@ -77,29 +113,33 @@
    "outlet": "연합뉴스",
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 83,
+   "hits": 19
   },
   {
    "outlet": "연합뉴스",
    "section": "정치",
    "url": "https://www.yna.co.kr/rss/politics.xml",
-   "ok": false,
-   "error": "ConnectionResetError: [Errno 104] Connection reset by peer"
+   "ok": true,
+   "count": 120,
+   "hits": 3
   },
   {
    "outlet": "연합뉴스",
    "section": "사회",
    "url": "https://www.yna.co.kr/rss/society.xml",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 120,
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
    "section": "지방",
    "url": "https://www.yna.co.kr/rss/local.xml",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 120,
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -113,71 +153,81 @@
    "outlet": "SBS",
    "section": "정치",
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 29,
+   "hits": 0
   },
   {
    "outlet": "SBS",
    "section": "사회",
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 29,
+   "hits": 0
   },
   {
    "outlet": "SBS",
    "section": "속보",
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 101,
+   "hits": 1
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 50,
+   "hits": 3
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 50,
+   "hits": 2
   },
   {
    "outlet": "국민일보",
    "section": "정치",
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 100,
+   "hits": 6
   },
   {
    "outlet": "국민일보",
    "section": "사회",
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 100,
+   "hits": 1
   },
   {
    "outlet": "세계일보",
    "section": "정치",
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 20,
+   "hits": 0
   },
   {
    "outlet": "세계일보",
    "section": "사회",
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 20,
+   "hits": 0
   },
   {
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": false,
-   "error": "시간 예산 90s 초과로 건너뜀"
+   "ok": true,
+   "count": 60,
+   "hits": 5
   }
  ]
 }

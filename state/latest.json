@@ -1,53 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 11일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "김여정 핵보유국 지위",
-      "North Korea nuclear NCG"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "북한 군수 수송",
-      "North Korea Russia arms transfer"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "북한 지뢰 발견 DMZ 귀순 12월",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
+      "North Korea Reuters Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 동계훈련 민간무력"
+      "북한 등화관제 준전시 노농적위군"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "North Korea JCS statement"
+      "진돗개 데프콘 상향 경고"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.nknews.org",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261210/16/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.dailynk.com/english/"
   ],
-  "overall_summary": "12/9·12/10 북 SRBM 연이틀 발사(합참)는 24시간이 지난 정례 시험 배경이며, 이후 북 관영 침묵과 김여정·외무성의 NCG 비난 발언 외에 신규 군사 징후는 확인되지 않았다. 접경 열점·신규 보도 후보는 없고 일부 피드(동아·국방일보) 수집 실패와 영문 검색 한계로 범위는 제한적이다.",
+  "overall_summary": "12/9·12/10 북 SRBM 연이틀 발사(합참)는 24시간이 지난 배경이고 이후 신규 군사 징후는 확인되지 않았다. 접경 열점 대조·영문 항목별 검색은 도구 한계로 얕다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,14 +64,24 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 방중(12/1~3)은 24시간 경과 배경이며 신규 파병·협정 없음."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "데일리NK 단독 소식통 전언(12/11)이라 이번 회차 원문 재확인 못 했고 단독 상한 규정상 배경으로만 둔다."
+      "status": "single",
+      "routine": true,
+      "summary": "데일리NK 단독: 민간무력 동계훈련(12/1~)에 선제공격 상정 훈련 추가 전언(12/11).",
+      "sources": [
+        {
+          "name": "Daily NK",
+          "tier": "C",
+          "url": "https://www.dailynk.com/english/"
+        }
+      ],
+      "confidence": "낮음"
     },
     "gov_warning": {
       "status": "none"
@@ -81,8 +90,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T22:10:58+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-11T22:12:21+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

@@ -1,51 +1,56 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 12월",
-      "북한 합참 12월 11일 발사 OR 도발 OR 접경",
-      "North Korea GPS jamming DMZ NLL defector"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란 12월 2026",
-      "North Korea GPS jamming DMZ NLL defector"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
-    ],
-    "calm": [
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 North Korea troop movement"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 North Korea nuclear Yongbyon"
+      "North Korea nuclear Yongbyon 38 North December 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 North Korea ammunition shipment"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment Russia"
+    ],
+    "border_clash": [
+      "북한 지뢰 발견 DMZ 귀순 합참"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 서북도서",
+      "해킹 개인정보 유출 12월 11일"
+    ],
+    "foreign_forces": [
+      "김정은 방중 12월 베이징",
+      "Kim Jong Un China Russia visit Reuters",
+      "남북 대화 제안 통신선 복원 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 North Korea military parade"
+      "북한 열병식 병력 집결",
+      "North Korea military parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피 North Korea martial state blackout"
+      "북한 준전시 등화관제 대피",
+      "North Korea blackout drill"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 긴급 경고 DEFCON Korea alert"
+      "진돗개 데프콘 상향 긴급 경고",
+      "DEFCON Korea alert"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 서해 구조물 주한미군 감축"
     ]
   },
   "opened": [
-    "https://www.nocutnews.co.kr/news/6620188",
-    "https://www.specialtimes.co.kr/news/articleView.html?idxno=496974",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261211503087",
-    "https://www.fetv.co.kr/news/articleView.html?idxno=315155",
-    "https://m.news.nate.com/view/20261211n00224"
+    "https://www.dt.co.kr/article/12100154",
+    "https://imnews.imbc.com/replay/2026/nwtoday/article/6872622_37012.html",
+    "https://www.nocutnews.co.kr/news/6620188",
+    "https://www.dailynk.com/20261208-3/"
   ],
-  "overall_summary": "12/9·12/10 이틀 연속 평양 일대 SRBM 발사(합참 900km 이상 비행)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 직전 회차와 판정 동일하고 접경 열점 신규 대조 대상은 없다.",
+  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발 발사(이틀 연속)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 국내 해킹 2건(예탁결제원·롯데온)은 귀속 미확인이고 접경 열점 신규 대조 대상은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,42 +76,48 @@
           "url": "https://www.nocutnews.co.kr/news/6620188"
         },
         {
-          "name": "스페셜타임스",
+          "name": "국방일보",
           "tier": "B",
-          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496974"
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 10일 오후 4시경 SRBM 수 발, 900km 이상 비행"
+        "합참: 10일 오후 4시경 동해상 단거리 탄도미사일 수 발 포착, 군 감시·경계 강화"
       ],
       "speculation": [
-        "G20 직전 무력 시위 성격 관측"
+        "G20 직전 무력 시위"
       ]
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "국내",
-      "summary": "귀속 미확인 — 코웨이가 12/9 판매인용 모바일 주문서비스 외부 비정상 접근으로 개인정보 유출을 12/10 발표했다.",
-      "meaning": "기업 개인정보 유출이며 북한·중국 소행 발표는 없어 등급에 쓰지 않는다.",
+      "region": "서울",
+      "summary": "귀속 미확인 — 한국예탁결제원이 12/8 증권대행 홈페이지 해킹으로 주주 63명 개인정보 유출을 12/11 발표했다.",
+      "meaning": "금융 인프라 대상이나 정산 업무 영향이 없고 배후가 공표되지 않았다.",
       "sources": [
         {
-          "name": "FETV",
+          "name": "디지털타임스",
           "tier": "B",
-          "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315155"
+          "url": "https://www.dt.co.kr/article/12100154"
+        },
+        {
+          "name": "MBC",
+          "tier": "B",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872622_37012.html"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KISA·개인정보위 신고 완료"
+        "예탁원: 12/8 외부 해킹 징후, 홈페이지 중단",
+        "롯데온 12/5 네트워크 공격, 회원 714만 명 유출 — 경찰 수사 의뢰"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 12월 초 방중은 24시간 이전 사건이라 배경이며 새 파병·협정 보도는 없다."
+      "summary": "김정은 방중(12/1~4)은 24시간 경과, 군사협정 서명 보도 없음 — 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -121,7 +132,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T02:11:53+00:00",
+  "checked_at": "2026-12-11T03:11:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

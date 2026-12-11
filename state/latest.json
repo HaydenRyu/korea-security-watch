@@ -1,47 +1,55 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 미사일 합참 12월 11일",
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 North Korea nuclear Yongbyon December"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 남북 대화 제안"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 North Korea troop movement"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 North Korea munitions"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 목함지뢰 해안 12월",
+      "합참 북한 발사 12월 11일",
+      "North Korea missile launch Reuters"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월 11일"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 북한 12월",
+      "Kim Jong Un China Russia visit North Korea December 2026",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "parade_massing": [
-      "북한 열병식 준비 parade North Korea"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 North Korea alert"
+      "북한 준전시 등화관제"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향 경고"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798",
-    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
+    "https://www.etoday.co.kr/news/view/2659548",
+    "https://www.newspim.com/news/view/20261210001246",
+    "https://www.nknews.org/",
     "https://www.dailysecu.com/news/articleView.html?idxno=210158"
   ],
-  "overall_summary": "직전 회차(12분 전)와 변화 없음: 북한 SRBM 연속 발사는 시험 성격의 정례이며 신규 도발·병력·핵 징후는 확인되지 않았다. 접경 열점 신규 후보 대조는 보도 없음으로 본다.",
+  "overall_summary": "북한이 12/9~10 이틀 연속 SRBM을 시험 발사했으나 시험 성격의 정례이며 병력·핵·정부 경고 등 신규 징후는 없다. 국내 해킹(코웨이)은 귀속 미확인이고 접경 열점 신규 후보는 보도 없음으로 본다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -52,43 +60,34 @@
     "logistics": {
       "status": "none"
     },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/1~)은 24시간 경과한 배경이며 새 파병·협정·이전 보도 없음."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
-    },
     "border_clash": {
       "status": "corroborated",
       "routine": true,
       "region": "동해",
-      "summary": "북한이 12/9 이후 동해상으로 단거리 탄도미사일을 잇달아 발사했고 합참이 확인했으며 시험 발사 성격이다(후속 발사·신규 도발 확인 없음).",
-      "meaning": "시험 발사로 남측 시설 표적이 아니어서 정례로 본다.",
+      "lat": 39.0,
+      "lon": 125.75,
+      "summary": "북한이 12/9~12/10 이틀 연속 평양 일대에서 동해상으로 단거리 탄도미사일 수발을 발사했고 합참이 확인했다(시험 발사, 후속 발사·신규 도발 없음).",
+      "meaning": "남측 시설 표적이 아닌 시험 발사로 정례로 본다.",
       "sources": [
         {
-          "name": "중앙데일리",
+          "name": "국방일보",
           "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-korea-fires-unidentified-projectile-toward-east-sea-jcs/13014798"
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do"
         },
         {
-          "name": "AJC",
+          "name": "이투데이",
           "tier": "B",
-          "url": "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
+          "url": "https://www.etoday.co.kr/news/view/2659548"
+        },
+        {
+          "name": "뉴스핌",
+          "tier": "B",
+          "url": "https://www.newspim.com/news/view/20261210001246"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "합참이 12/9 SRBM 발사를 확인했다"
+        "합참이 12/10 16시경 평양 일대에서 동해상으로 발사된 단거리 탄도미사일 수발을 포착했다고 발표했다"
       ],
       "speculation": []
     },
@@ -113,9 +112,24 @@
         "코웨이가 12/10 유출 사실과 사과문을 발표했다"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-11T06:10:49+00:00",
+  "checked_at": "2026-12-11T07:12:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

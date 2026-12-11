@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-11T10:38:02+00:00",
+ "fetched_at": "2026-12-11T11:53:27+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-11T10:38:02+00:00",
+ "last_ok_at": "2026-12-11T11:53:27+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1119,
-  "hits": 31,
-  "clusters": 22,
+  "fetched": 1118,
+  "hits": 33,
+  "clusters": 23,
   "by_group": {
    "mine": 2,
+   "summit": 6,
    "drone_balloon": 1,
-   "summit": 5,
    "alert": 3,
-   "border": 3,
+   "border": 2,
    "hybrid": 3,
    "spy": 2,
    "fire": 5,
@@ -26,20 +26,20 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 560,
-   "hits": 23
+   "count": 559,
+   "hits": 22
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 1
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 4
+   "hits": 5
   },
   "국민일보": {
    "feeds": 2,
@@ -65,17 +65,17 @@
   "mine": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-11T10:38:02+00:00"
+   "latest": "2026-12-11T11:53:27+00:00"
+  },
+  "summit": {
+   "clusters": 6,
+   "max_independent": 2,
+   "latest": "2026-12-11T11:37:36+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-11T08:30:28+00:00"
-  },
-  "summit": {
-   "clusters": 5,
-   "max_independent": 1,
-   "latest": "2026-12-11T08:10:34+00:00"
   },
   "alert": {
    "clusters": 3,
@@ -83,7 +83,7 @@
    "latest": "2026-12-11T08:08:56+00:00"
   },
   "border": {
-   "clusters": 3,
+   "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-11T08:08:56+00:00"
   },
@@ -114,7 +114,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 80,
+   "count": 79,
    "hits": 17
   },
   {
@@ -123,7 +123,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "연합뉴스",
@@ -171,7 +171,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "동아일보",
@@ -179,7 +179,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 3
+   "hits": 4
   },
   {
    "outlet": "동아일보",

@@ -1,38 +1,38 @@
 {
- "at": "2026-12-11T04:35:27+00:00",
- "south": 85,
- "area": 110,
- "baseline": 79.5,
- "ratio": 1.07,
- "samples": 6,
+ "at": "2026-12-11T05:48:13+00:00",
+ "south": 81,
+ "area": 102,
+ "baseline": 78,
+ "ratio": 1.04,
+ "samples": 5,
  "mil": [
   {
-   "type": "BE20",
+   "type": "B190",
    "name": null,
-   "call": "CATS42",
-   "lat": 35.06,
-   "lon": 126.89
+   "call": "CATS68",
+   "lat": 37.07,
+   "lon": 126.81
+  },
+  {
+   "type": "E737",
+   "name": null,
+   "call": "ARG0104",
+   "lat": 37.2,
+   "lon": 127.36
   },
   {
    "type": "BE20",
    "name": null,
    "call": "CATS93",
-   "lat": 37.06,
-   "lon": 127.06
+   "lat": 37.16,
+   "lon": 127.61
   },
   {
-   "type": "B190",
+   "type": "C68A",
    "name": null,
-   "call": "MOJO66",
-   "lat": 36.29,
-   "lon": 128.02
-  },
-  {
-   "type": "B190",
-   "name": null,
-   "call": "CATS68",
-   "lat": 33.72,
-   "lon": 130.54
+   "call": "PLUTO32",
+   "lat": 33.81,
+   "lon": 132.44
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

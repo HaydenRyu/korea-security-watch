@@ -1,7 +1,7 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
+      "북한 병력 이동 준전시 등화관제 노농적위군 12월",
       "North Korea troop buildup"
     ],
     "nuclear": [
@@ -14,41 +14,41 @@
     ],
     "border_clash": [
       "목함지뢰 해안 발견 DMZ 귀순",
-      "북한 미사일 발사 합참 12월 11일",
-      "진영승 합참의장 볼음도 현장점검"
+      "북한 미사일 합참 12월 11일"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 서해 구조물 주한미군 감축",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월"
+      "북한 GPS 교란 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "북한 GPS 교란 서해 구조물 주한미군 감축"
+      "김정은 방러 방중 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 병력 이동 준전시 등화관제 노농적위군 12월"
     ],
     "gov_warning": [
-      "진영승 합참의장 볼음도 현장점검"
+      "북한 미사일 합참 12월 11일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.newstomato.com/ReadNews.aspx?no=1323907",
-    "https://www.fnnews.com/news/202612111721590138",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887419",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
+    "https://www.news1.kr/nk/military/6383171",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283",
+    "https://www.dailynk.com/20261211-2/",
     "https://www.dailysecu.com/news/articleView.html?idxno=210126"
   ],
-  "overall_summary": "12/9~10 북 SRBM 연이틀 발사와 김여정 담화는 첫 보도 24시간이 지나 배경으로 두며, 새 접경 충돌·병력 이동·정부 경고 보도는 없다. 국내 클라우드·랜섬웨어 사고는 귀속 미확인 일반 사고이고, 접경 열점 신규 후보는 확인하지 못했다.",
+  "overall_summary": "12/9~10 북 SRBM 연이틀 발사(합참 발표 12/10 16시경)와 김여정 담화는 첫 보도 24시간이 지나 배경으로 두며, 12/11 새 발사·접경 충돌·정부 경고 보도는 없다. 데일리NK 단독 보도(노농적위군 동계훈련에 선제공격 상정 추가)만 정례 성격의 single 이며, 접경 열점 신규 후보 확인은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,61 +59,62 @@
     "logistics": {
       "status": "none"
     },
-    "border_clash": {
-      "status": "none",
-      "summary": "12/9~10 북 SRBM 연이틀 발사는 첫 보도 24시간 경과로 배경 처리; 새 접경 충돌·지뢰·월선 보도 없음(합참의장 볼음도 점검은 정례 대비태세 점검)."
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "summary": "귀속 미확인 — NHN 클라우드 해킹 여파로 숭실대 3만여 명 개인정보가 유출됐고(12/10 공지) 점포라인 랜섬웨어 추정 피해도 있었으나 공격 주체는 밝혀지지 않았다.",
-      "meaning": "국내 민간 사고로 북한 연계 근거가 없어 등급에 반영하지 않는다.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "B",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210161"
-        },
-        {
-          "name": "데일리시큐",
-          "tier": "B",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "숭실대 31,718명 정보 유출, 12/5 발생·12/10 공지",
-        "점포라인 12/4 DB 암호화, 12/8 공지"
-      ],
-      "speculation": []
-    },
     "foreign_forces": {
       "status": "none"
     },
     "parade_massing": {
       "status": "none"
     },
-    "nk_internal": {
+    "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "12/9~10 북 SRBM 발사는 첫 보도 24시간 경과 — 합참 발표 12/10 16시경이며 12/11 새 접경 사건 없음."
     },
     "gov_warning": {
       "status": "none",
-      "summary": "합참의장 볼음도 현장점검(12/11)은 정례 경계태세 점검이며 진돗개·데프콘 상향·대피 권고 보도 없음."
+      "summary": "12/10 한미 합참의장 통화는 연합방위태세 재확인 수준이며 긴급 경고·대피 권고 없음."
     },
-    "hybrid_ops": {
-      "status": "none"
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — NHN 클라우드 해킹 여파 숭실대 개인정보 유출·점포라인 랜섬웨어 추정 피해(12/10~11 보도)가 있으나 공격 주체는 밝혀지지 않았다.",
+      "meaning": "국내 일반 침해사고로 북한 소행 근거 없음.",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "tier": "C",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210126"
+        }
+      ],
+      "confidence": "낮음"
+    },
+    "nk_internal": {
+      "status": "single",
+      "routine": true,
+      "region": "함경남도",
+      "summary": "데일리NK 단독: 12/1부터 노농적위군 등 민간무력 동계훈련이 시작됐고 올해 선제공격 상정 훈련이 추가됐다는 익명 소식통 전언.",
+      "meaning": "연례 동기훈련 범주이며 독립 확인 없는 단일 소식통이다.",
+      "sources": [
+        {
+          "name": "Daily NK",
+          "tier": "C",
+          "url": "https://www.dailynk.com/20261211-2/"
+        }
+      ],
+      "confidence": "낮음",
+      "facts": [
+        "12/1부터 동계훈련 시작(소식통)"
+      ],
+      "speculation": [
+        "선제공격 상정은 전민항전 기조 반영 가능성"
+      ]
     }
   },
-  "checked_at": "2026-12-11T10:11:20+00:00",
+  "checked_at": "2026-12-11T11:12:23+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-11T11:10:35+00:00",
-    "summary": "12/9~10 북 SRBM 연이틀 발사와 김여정 담화는 첫 보도 24시간이 지나 배경으로 두며, 새 접경 충돌·병력 이동·정부 경고 보도는 없다. 한미 합참의장 통화(12/10)는 정례 공조이며 접경 열점 신규 후보 대조 대상은 없었다."
-  }
+  "active": []
 }

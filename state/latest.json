@@ -1,66 +1,54 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "North Korea nuclear Yongbyon 38 North December 2026"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment Russia"
-    ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "北 동해상 탄도미사일 발사"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 서북도서",
-      "해킹 개인정보 유출 12월 11일"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 12월 베이징",
-      "Kim Jong Un China Russia visit Reuters",
-      "남북 대화 제안 통신선 복원 서해 구조물 주한미군 감축"
+      "김정은 방중 G20",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축 서해 구조물"
+    ],
+    "nuclear": [
+      "North Korea nuclear Reuters"
+    ],
+    "troop_movement": [
+      "North Korea troop Reuters"
+    ],
+    "logistics": [
+      "북한 군수 물자"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea military parade"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피",
-      "North Korea blackout drill"
+      "북한 전시 태세"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 긴급 경고",
-      "DEFCON Korea alert"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 서해 구조물 주한미군 감축"
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261211503087",
+    "https://www.nknews.org",
     "https://www.dt.co.kr/article/12100154",
-    "https://imnews.imbc.com/replay/2026/nwtoday/article/6872622_37012.html",
-    "https://www.nocutnews.co.kr/news/6620188",
-    "https://www.dailynk.com/20261208-3/"
+    "https://www.nocutnews.co.kr/news/6620188"
   ],
-  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발 발사(이틀 연속)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 국내 해킹 2건(예탁결제원·롯데온)은 귀속 미확인이고 접경 열점 신규 대조 대상은 없다.",
+  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발 발사(이틀 연속)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 국내 해킹은 귀속 미확인이고 접경 열점 신규 대조 대상은 없다.",
   "items": {
-    "troop_movement": {
-      "status": "none"
-    },
-    "nuclear": {
-      "status": "none"
-    },
-    "logistics": {
-      "status": "none"
-    },
     "border_clash": {
       "status": "corroborated",
       "routine": true,
@@ -101,23 +89,26 @@
           "name": "디지털타임스",
           "tier": "B",
           "url": "https://www.dt.co.kr/article/12100154"
-        },
-        {
-          "name": "MBC",
-          "tier": "B",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6872622_37012.html"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "예탁원: 12/8 외부 해킹 징후, 홈페이지 중단",
-        "롯데온 12/5 네트워크 공격, 회원 714만 명 유출 — 경찰 수사 의뢰"
+        "예탁원: 12/8 외부 해킹 징후, 홈페이지 중단"
       ],
       "speculation": []
     },
+    "troop_movement": {
+      "status": "none"
+    },
+    "nuclear": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~4)은 24시간 경과, 군사협정 서명 보도 없음 — 배경."
+      "summary": "김정은 12/2~4 방중은 24시간 경과한 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -132,7 +123,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T03:11:01+00:00",
+  "checked_at": "2026-12-11T04:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

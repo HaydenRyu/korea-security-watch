@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-10T23:11:01+00:00",
+  "computed_at": "2026-12-11T00:10:30+00:00",
   "weights_version": 1,
   "status": "ok",
-  "ews": 28,
+  "ews": 27,
   "band": "관찰",
-  "d": 6,
+  "d": 4,
   "e": 8,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-10T11:40:14+00:00",
-    "latest_updated_at": "2026-12-10T23:11:01+00:00"
+    "linkage_judged_at": "2026-12-10T23:40:00+00:00",
+    "latest_updated_at": "2026-12-11T00:10:30+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-12-08T18:40:38+08:00"
         }
       ],
-      "judged_at": "2026-12-10T11:40:14+00:00"
+      "judged_at": "2026-12-10T23:40:00+00:00"
     },
     {
       "key": "ukraine",
@@ -39,22 +39,22 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "러-우 전쟁이 계속되는 가운데 BBC는 11월 2일 러시아군 폭격으로 코미슈바하 지하 학교에서 최소 72명이 숨졌다고 전했다.",
+      "summary": "우크라이나 드론 공격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔고, 푸틴은 돈바스 점령이 불가피하다고 말했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o",
-          "published_at": "2026-12-09T05:54:58+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+          "published_at": "2026-12-10T19:23:11+00:00"
         },
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o",
-          "published_at": "2026-12-09T19:25:51+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
+          "published_at": "2026-12-10T13:44:50+00:00"
         }
       ],
-      "judged_at": "2026-12-10T11:40:14+00:00"
+      "judged_at": "2026-12-10T23:40:00+00:00"
     },
     {
       "key": "scs_ecs",
@@ -62,7 +62,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "일본 교도통신은 중국 해경선이 연속 4일째 센카쿠 영해에 들어왔다고 보도했다.",
+      "summary": "일본 보도로 중국 해경선이 연속 4일째 센카쿠 영해에 들어왔다고 CNA가 전했다.",
       "sources": [
         {
           "name": "CNA",
@@ -71,7 +71,7 @@
           "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-10T11:40:14+00:00"
+      "judged_at": "2026-12-10T23:40:00+00:00"
     },
     {
       "key": "mideast",
@@ -81,22 +81,16 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "후티 발사체가 리야드 킹덤타워를 타격해 최소 13명이 다쳤고, 센트컴은 호르무즈 인근에서 이란의 드론·미사일 위협이 있었다고 밝혔다.",
+      "summary": "후티 발사체가 리야드 킹덤타워를 타격해 최소 13명이 다쳤다고 사우디 당국이 밝혔다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
           "published_at": "2026-12-09T10:33:42+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
-          "published_at": "2026-12-07T13:10:26+00:00"
         }
       ],
-      "judged_at": "2026-12-10T11:40:14+00:00"
+      "judged_at": "2026-12-10T23:40:00+00:00"
     },
     {
       "key": "us_posture",
@@ -113,7 +107,7 @@
           "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-10T11:40:14+00:00"
+      "judged_at": "2026-12-10T23:40:00+00:00"
     }
   ],
   "channels": [
@@ -144,8 +138,8 @@
     }
   ],
   "last_good": {
-    "ews": 28,
+    "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-10T23:11:01+00:00"
+    "computed_at": "2026-12-11T00:10:30+00:00"
   }
 }

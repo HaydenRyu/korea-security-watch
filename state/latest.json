@@ -1,102 +1,53 @@
 {
   "coverage": {
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "北 동해상 탄도미사일 발사"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "북한 탄도미사일 발사 합참 12월 11일",
+      "지뢰 발견 DMZ 귀순",
+      "North Korea fires second day ballistic missiles Japan EEZ G20 December 10"
     ],
     "foreign_forces": [
-      "김정은 방중 G20",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축 서해 구조물"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "North Korea Reuters missile December 2026"
     ],
-    "nuclear": [
-      "North Korea nuclear Reuters"
-    ],
-    "troop_movement": [
-      "North Korea troop Reuters"
-    ],
-    "logistics": [
-      "북한 군수 물자"
-    ],
-    "parade_massing": [
-      "북한 열병식"
-    ],
-    "nk_internal": [
-      "북한 전시 태세"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘"
+    "electronic_cyber": [
+      "북한 GPS 교란 / 해킹 개인정보 유출 사이버 공격"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 / North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "nuclear": [
+      "북한 핵실험장 풍계리 영변 동향",
+      "North Korea Punggye-ri Yongbyon 38 North"
+    ],
+    "troop_movement": [
+      "북한 병력 증강 군수"
+    ],
+    "logistics": [
+      "북한 병력 증강 군수"
+    ],
+    "parade_massing": [
+      "북한 준전시 등화관제 열병식"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 열병식"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
-    "https://kookbang.dema.mil.kr/newsWeb/20261211/1/ATCE_CTGR_0010010000/view.do",
+    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
+    "https://www.stripes.com/theaters/asia_pacific/2026-12-09/north-korea-missile-launch-23709021.html",
     "https://www.segye.com/newsView/20261211503087",
-    "https://www.nknews.org",
-    "https://www.dt.co.kr/article/12100154",
-    "https://www.nocutnews.co.kr/news/6620188"
+    "https://www.yna.co.kr/view/AKR20261210161852504",
+    "https://www.nocutnews.co.kr/news/6620188",
+    "https://www.dt.co.kr/article/12100154"
   ],
-  "overall_summary": "12/10 오후 평양 일대 SRBM 수 발 발사(이틀 연속)는 시험 발사 성격이며 병력·군수·정부 경고 겹침은 없다. 국내 해킹은 귀속 미확인이고 접경 열점 신규 대조 대상은 없다.",
+  "overall_summary": "12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속이나 시험 발사 성격이며 지난 달 패턴과 비슷하다. 접경 열점 후보는 없고 다른 항목에 새 징후는 확인되지 않았다.",
   "items": {
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평양 일대→동해",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사돼 이틀 연속이며 시험 발사 성격이다.",
-      "meaning": "시험 발사로 남측·미군 시설 표적이나 타 항목 겹침은 없다.",
-      "sources": [
-        {
-          "name": "노컷뉴스",
-          "tier": "B",
-          "url": "https://www.nocutnews.co.kr/news/6620188"
-        },
-        {
-          "name": "국방일보",
-          "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 10일 오후 4시경 동해상 단거리 탄도미사일 수 발 포착, 군 감시·경계 강화"
-      ],
-      "speculation": [
-        "G20 직전 무력 시위"
-      ]
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "summary": "귀속 미확인 — 한국예탁결제원이 12/8 증권대행 홈페이지 해킹으로 주주 63명 개인정보 유출을 12/11 발표했다.",
-      "meaning": "금융 인프라 대상이나 정산 업무 영향이 없고 배후가 공표되지 않았다.",
-      "sources": [
-        {
-          "name": "디지털타임스",
-          "tier": "B",
-          "url": "https://www.dt.co.kr/article/12100154"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "예탁원: 12/8 외부 해킹 징후, 홈페이지 중단"
-      ],
-      "speculation": []
-    },
     "troop_movement": {
       "status": "none"
     },
@@ -106,9 +57,57 @@
     "logistics": {
       "status": "none"
     },
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "region": "평양 일대→동해",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "합참이 12/10 오후 4시께 평양 일대에서 동해상으로 발사된 SRBM 수 발(900km 이상 비행)을 포착했다고 밝혀 12/9에 이어 이틀 연속 시험 발사다.",
+      "meaning": "G20·한미 NCG를 앞둔 시위성 시험 발사로 남측 표적·피해 보도는 없다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261210161852504"
+        },
+        {
+          "name": "노컷뉴스",
+          "tier": "B",
+          "url": "https://www.nocutnews.co.kr/news/6620188"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참: 10일 16시경 평양 일대, SRBM 수 발, 900km+ 비행",
+        "12/9 오후에도 평양 일대에서 SRBM 수 발"
+      ],
+      "speculation": [
+        "극초음속 화성-11마 가능성(연합 분석)"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — 한국예탁결제원이 12/8 증권대행 홈페이지 해킹으로 주주 63명 개인정보 유출을 12/11 발표했다.",
+      "meaning": "금융 인프라 대상이나 금융거래정보는 유출되지 않았고 배후가 공표되지 않았다.",
+      "sources": [
+        {
+          "name": "디지털타임스",
+          "tier": "B",
+          "url": "https://www.dt.co.kr/article/12100154"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "예탁원: 12/8 외부 해킹 징후, 홈페이지 접속 중단"
+      ],
+      "speculation": []
+    },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12/2~4 방중은 24시간 경과한 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -123,7 +122,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T04:10:47+00:00",
+  "checked_at": "2026-12-11T05:11:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

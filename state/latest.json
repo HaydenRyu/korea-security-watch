@@ -1,52 +1,63 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 탄도미사일 발사 합참 12월 11일",
-      "지뢰 발견 DMZ 귀순",
-      "North Korea fires second day ballistic missiles Japan EEZ G20 December 10"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Reuters missile December 2026"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 / 해킹 개인정보 유출 사이버 공격"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 / North Korea attributed FBI hackers"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵실험장 풍계리 영변 동향",
-      "North Korea Punggye-ri Yongbyon 38 North"
-    ],
-    "troop_movement": [
-      "북한 병력 증강 군수"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon 38 North"
     ],
     "logistics": [
-      "북한 병력 증강 군수"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순 NLL",
+      "합참 미상 발사체 동해상 북",
+      "북한 미사일 발사 합참 12월 11일"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "North Korea Kim Jong Un China Russia visit Reuters",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 열병식"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 열병식"
+      "북한 등화관제 준전시",
+      "North Korea wartime mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 발령 데프콘",
+      "State Department Korea travel advisory"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.ajc.com/news/2026/12/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/",
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-09/north-korea-missile-launch-23709021.html",
+    "https://www.newspim.com/news/view/20261210001246",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283",
     "https://www.segye.com/newsView/20261211503087",
-    "https://www.yna.co.kr/view/AKR20261210161852504",
-    "https://www.nocutnews.co.kr/news/6620188",
-    "https://www.dt.co.kr/article/12100154"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210158",
+    "https://news.nate.com/view/20261202n19016"
   ],
-  "overall_summary": "12/9에 이어 12/10에도 평양 일대에서 SRBM 수 발이 발사돼 이틀 연속이나 시험 발사 성격이며 지난 달 패턴과 비슷하다. 접경 열점 후보는 없고 다른 항목에 새 징후는 확인되지 않았다.",
+  "overall_summary": "북한이 12/9·12/10 이틀 연속 평양 일대에서 동해상으로 SRBM을 발사했으나 시험 발사 성격이라 정례로 본다. 접경 남측 열점 후보에 대한 보도 대조에서 추가 징후는 없고 직전 회차와 판단이 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,32 +69,32 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "평양 일대→동해",
+      "region": "평양·동해",
       "lat": 39.03,
       "lon": 125.75,
-      "summary": "합참이 12/10 오후 4시께 평양 일대에서 동해상으로 발사된 SRBM 수 발(900km 이상 비행)을 포착했다고 밝혀 12/9에 이어 이틀 연속 시험 발사다.",
-      "meaning": "G20·한미 NCG를 앞둔 시위성 시험 발사로 남측 표적·피해 보도는 없다.",
+      "summary": "12/10 오후 4시경 평양 일대에서 동해상으로 SRBM 수 발이 발사돼 이틀 연속이며 시험 발사 성격이다.",
+      "meaning": "한미 핵협의그룹 직후의 시험 발사로 남측·미군 시설을 겨냥한 실전 배치 정황은 없다.",
       "sources": [
         {
-          "name": "연합뉴스",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261210161852504"
+          "url": "https://www.newspim.com/news/view/20261210001246"
         },
         {
-          "name": "노컷뉴스",
+          "name": "SBS",
           "tier": "B",
-          "url": "https://www.nocutnews.co.kr/news/6620188"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887283"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "합참: 10일 16시경 평양 일대, SRBM 수 발, 900km+ 비행",
-        "12/9 오후에도 평양 일대에서 SRBM 수 발"
+        "합참이 12/10 오후 4시께 평양 일대에서 동해상으로 SRBM 수 발을 포착했다고 밝혔다",
+        "12/9에도 800㎞ 이상 비행한 SRBM이 발사됐다"
       ],
       "speculation": [
-        "극초음속 화성-11마 가능성(연합 분석)"
+        "G20 직전 시험 발사로 보는 시각이 있다"
       ]
     },
     "electronic_cyber": {
@@ -91,18 +102,20 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — 한국예탁결제원이 12/8 증권대행 홈페이지 해킹으로 주주 63명 개인정보 유출을 12/11 발표했다.",
-      "meaning": "금융 인프라 대상이나 금융거래정보는 유출되지 않았고 배후가 공표되지 않았다.",
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary": "귀속 미확인 — 코웨이가 판매인 모바일 주문 시스템 인증 취약점을 악용한 해킹으로 고객 약 7만 8천 명 정보가 유출됐다고 12/10 밝혔다.",
+      "meaning": "북한 등 소행 발표가 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "디지털타임스",
-          "tier": "B",
-          "url": "https://www.dt.co.kr/article/12100154"
+          "name": "데일리시큐",
+          "tier": "C",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210158"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "예탁원: 12/8 외부 해킹 징후, 홈페이지 접속 중단"
+        "코웨이가 12/10 유출 사실과 사과문을 발표했다"
       ],
       "speculation": []
     },
@@ -122,7 +135,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-11T05:11:48+00:00",
+  "checked_at": "2026-12-11T05:12:11+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

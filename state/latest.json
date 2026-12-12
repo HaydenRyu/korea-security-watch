@@ -1,85 +1,98 @@
 {
   "coverage": {
+    "troop_movement": [
+      "북한 미사일 발사 합참",
+      "North Korea nuclear Yongbyon troops deployment"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear Yongbyon troops deployment"
+    ],
+    "logistics": [
+      "북한 미사일 발사 합참",
+      "North Korea Reuters"
+    ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 귀순 DMZ"
+      "지뢰 발견 해안 DMZ 귀순",
+      "North Korea Reuters"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea attributed FBI hackers"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축",
-      "North Korea Reuters Kim Jong Un"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "nuclear": [
-      "북한 핵시설 영변 풍계리 핵실험 North Korea nuclear Yongbyon"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 전시태세 준전시 열병식 North Korea parade mobilization"
+      "북한 미사일 발사 합참",
+      "North Korea Reuters"
     ],
     "nk_internal": [
-      "북한 전시태세 준전시 열병식 North Korea parade mobilization"
+      "북한 미사일 발사 합참",
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 긴급 경고 North Korea alert warning",
-      "북한 합참 발표 12월 12일"
+      "북한 미사일 발사 합참",
+      "North Korea Reuters"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.boannews.com/news/articleView.html?idxno=147887",
+    "https://www.etoday.co.kr/news/view/2659548",
+    "https://www.nknews.org",
+    "https://m.sedaily.com/article/20100012",
     "https://seoul.co.kr/news/international/2026/12/11/20261211500167",
-    "https://www.etoday.co.kr/news/view/2659548"
+    "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273",
+    "https://www.bloter.net/news/articleView.html?idxno=680766"
   ],
-  "overall_summary": "최근 24시간 신규 징후 없음 — 12/9~10 탄도미사일 발사(합참 발표)는 24시간 경과한 배경이며 접경 열점 후보 0건, 국내 언론 수집(news_kr)에서도 신규 군사 사건 없음. 직전 회차와 동일하게 평시 범위.",
+  "overall_summary": "최근 24시간 신규 징후 없음 — 12/9~10 SRBM 발사(합참)와 12/10~11 김여정 핵보유 담화는 24시간 경과한 배경이다. 접경 열점 후보·국내 수집 묶음에서도 신규 군사 사건이 없어 직전 회차와 같은 평시 범위다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
-    "gov_warning": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
+    "nuclear": {
+      "status": "none",
+      "summary": "영변 농축 확장(IAEA·WSJ)·김정은 전술핵 확대 지시는 11월 하순 기존 배경 — 24시간 안 신규 보도 없음"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "강화 해안 지뢰 누적 보도는 새 발견이 없는 배경"
     },
     "electronic_cyber": {
       "status": "none",
-      "summary": "SOOP·현대카드 해킹은 12/9 첫 보도, 귀속 미확인 — 24시간 경과"
-    },
-    "nuclear": {
-      "status": "none",
-      "summary": "IAEA 그로시의 영변 농축 확장·7차 핵실험 준비 발언은 기존 배경 — 24시간 안 신규 보도 없음"
-    },
-    "hybrid_ops": {
-      "status": "none"
+      "summary": "SOOP·현대카드 해킹은 12/6~9 첫 보도, 귀속 미확인 — 24시간 경과"
     },
     "foreign_forces": {
       "status": "none",
       "summary": "주한미군 감축은 의회 NDAA 제한 조항·트럼프 발언뿐 공식 발표 아님, 12/1 김정은 방중은 24시간 경과 배경"
     },
+    "parade_massing": {
+      "status": "none"
+    },
     "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-12T18:11:16+00:00",
+  "checked_at": "2026-12-12T19:11:08+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

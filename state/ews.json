@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-12T11:10:46+00:00",
+  "computed_at": "2026-12-12T12:10:48+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 8,
+  "e": 0,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-12T05:39:42+00:00",
-    "latest_updated_at": "2026-12-12T11:10:46+00:00"
+    "linkage_judged_at": "2026-12-12T11:39:51+00:00",
+    "latest_updated_at": "2026-12-12T12:10:48+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-12-11T09:22:00+08:00"
         }
       ],
-      "judged_at": "2026-12-12T05:39:42+00:00"
+      "judged_at": "2026-12-12T11:39:51+00:00"
     },
     {
       "key": "ukraine",
@@ -51,10 +51,10 @@
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-          "published_at": "2026-12-11T22:08:16+00:00"
+          "published_at": "2026-12-12T06:02:14+00:00"
         }
       ],
-      "judged_at": "2026-12-12T05:39:42+00:00"
+      "judged_at": "2026-12-12T11:39:51+00:00"
     },
     {
       "key": "scs_ecs",
@@ -77,20 +77,18 @@
       "key": "mideast",
       "observed": true,
       "state": 3,
-      "contribution": 8,
-      "channels": [
-        "c4_sea_energy"
-      ],
-      "summary": "후티 발사체가 리야드 고층건물을 타격해 최소 13명이 다쳤다고 사우디 당국이 밝혔다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "가자에서 이스라엘 공습이 이어져 어머니가 숨진 채 태아가 구조됐고, 새 이스라엘 총리 아이젠코트 취임에도 최근 공격이 낙관론을 깼다고 BBC가 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo",
-          "published_at": "2026-12-09T10:33:42+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+          "published_at": "2026-12-12T11:25:39+00:00"
         }
       ],
-      "judged_at": "2026-12-12T05:39:42+00:00"
+      "judged_at": "2026-12-12T11:39:51+00:00"
     },
     {
       "key": "us_posture",
@@ -128,8 +126,8 @@
     },
     {
       "key": "c4_sea_energy",
-      "observed": true,
-      "value": 8
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c5_diplomacy",
@@ -140,6 +138,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-12T11:10:46+00:00"
+    "computed_at": "2026-12-12T12:10:48+00:00"
   }
 }

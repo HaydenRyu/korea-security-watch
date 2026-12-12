@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-12T07:20:19+00:00",
+ "fetched_at": "2026-12-12T08:33:20+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-12T07:20:19+00:00",
+ "last_ok_at": "2026-12-12T08:33:20+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1117,
-  "hits": 27,
-  "clusters": 17,
+  "fetched": 1115,
+  "hits": 29,
+  "clusters": 19,
   "by_group": {
    "mine": 2,
-   "summit": 3,
+   "summit": 5,
    "drone_balloon": 1,
    "alert": 3,
    "border": 2,
@@ -26,20 +26,20 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 557,
-   "hits": 17
+   "count": 555,
+   "hits": 19
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 1
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 6
+   "hits": 5
   },
   "국민일보": {
    "feeds": 2,
@@ -65,12 +65,12 @@
   "mine": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-12T07:20:19+00:00"
+   "latest": "2026-12-12T08:33:20+00:00"
   },
   "summit": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-11T19:02:25+00:00"
+   "clusters": 5,
+   "max_independent": 2,
+   "latest": "2026-12-12T08:21:04+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -114,7 +114,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 77,
+   "count": 75,
    "hits": 15
   },
   {
@@ -147,7 +147,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -171,7 +171,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "동아일보",
@@ -187,7 +187,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "국민일보",

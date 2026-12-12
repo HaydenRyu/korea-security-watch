@@ -1,10 +1,18 @@
 {
- "at": "2026-12-11T22:40:32+00:00",
- "south": 48,
- "area": 57,
- "baseline": 56,
- "ratio": 0.86,
- "samples": 5,
- "mil": [],
+ "at": "2026-12-11T23:53:51+00:00",
+ "south": 68,
+ "area": 87,
+ "baseline": 65,
+ "ratio": 1.05,
+ "samples": 7,
+ "mil": [
+  {
+   "type": "A319",
+   "name": null,
+   "call": "CEF05F",
+   "lat": 37.41,
+   "lon": 126.81
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

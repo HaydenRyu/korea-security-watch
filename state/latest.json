@@ -1,73 +1,65 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 외무성 핵사용교리 NCG",
+      "북한 핵 풍계리 영변",
       "North Korea nuclear Reuters"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea logistics munitions"
+      "북한 탄약 군수 수송",
+      "North Korea munitions shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 12월",
-      "North Korea DMZ NLL"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 김정은 방러"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 발령 데프콘",
+      "합참 발표 북한"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.seoul.co.kr/news/politics/2026/12/09/20261209500273",
-    "https://www.sisaworld.kr/news/articleView.html?idxno=27074",
-    "https://www.voakorea.com/a/us-ndaa-korea-troops-opcon/8232897.html"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261211/n-korea-denounces-s-korea-us-ncg-meeting-calls-denuclearization-its-enemy",
+    "https://www.yna.co.kr/view/AKR20261211150100504"
   ],
-  "overall_summary": "12/9·12/10 북 SRBM 연이틀 발사와 12/10~11 외무성·김여정의 NCG 반발 담화는 24시간 안팎의 배경·발언이며 신규 군사 행동 징후는 확인되지 않았다. 접경 열점 후보는 없다.",
+  "overall_summary": "12/9·12/10 SRBM 발사와 NCG 반발 담화는 24시간을 넘긴 배경이며 이번 회차 신규 군사 징후는 없다. 접경 열점 후보도 없고 국내 수집 묶음은 합참의장 볼음도 점검·정상 외교 등 배경뿐이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "북한 외무성이 NCG 반발 발표(12/10 조선중앙통신, 12/11 조선신보)에서 적대행위 시 핵사용교리가 작동할 수 있다고 위협했다(발언만).",
-      "meaning": "핵 위협 발언이며 실전 배치·이동 근거는 없다.",
-      "sources": [
-        {
-          "name": "시사월드",
-          "tier": "B",
-          "url": "https://www.sisaworld.kr/news/articleView.html?idxno=27074"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "외무성이 NCG를 핵전쟁기구로 규정",
-        "핵사용교리 발동 가능성 언급"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과 — NCG 반발 담화 첫 보도 12/10~11 KST, 발언만이며 신규 핵 징후 없음"
     },
     "logistics": {
       "status": "none"
@@ -79,15 +71,13 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "주한미군 감축 제한 NDAA 합의안(12/8)은 입법 단계 배경이며 신규 발표 징후가 아니다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "데일리NK 단독(12/11) 건은 이번 회차에 원문을 열지 못해 근거로 쓰지 않았다."
+      "status": "none"
     },
     "gov_warning": {
       "status": "none"
@@ -96,14 +86,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-12T00:11:15+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-12T01:10:51+00:00",
-    "summary": "12/9·12/10 SRBM 연이틀 발사와 NCG 반발 담화는 24시간을 넘긴 배경이며 이번 회차 신규 군사 징후는 없다. 국내 수집 묶음은 볼음도 합참의장 점검·정상 외교 등 배경뿐이고 접경 열점 후보도 없다."
-  }
+  "checked_at": "2026-12-12T02:10:40+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

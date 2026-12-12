@@ -1,24 +1,24 @@
 {
- "at": "2026-12-12T08:33:05+00:00",
- "south": 83,
- "area": 96,
- "baseline": 81,
- "ratio": 1.02,
- "samples": 5,
+ "at": "2026-12-12T09:47:22+00:00",
+ "south": 59,
+ "area": 76,
+ "baseline": 67.0,
+ "ratio": 0.88,
+ "samples": 6,
  "mil": [
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.3,
-   "lon": 126.01
+   "lat": 37.24,
+   "lon": 125.48
   },
   {
-   "type": "BE20",
-   "name": null,
-   "call": "MAGIC17",
-   "lat": 32.91,
-   "lon": 130.13
+   "type": "C130",
+   "name": "C-130 수송기",
+   "call": "RMAF211",
+   "lat": 37.14,
+   "lon": 127.01
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

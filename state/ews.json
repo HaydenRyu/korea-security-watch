@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-11T23:11:00+00:00",
+  "computed_at": "2026-12-12T00:11:15+00:00",
   "weights_version": 1,
   "status": "ok",
-  "ews": 28,
+  "ews": 27,
   "band": "관찰",
-  "d": 6,
+  "d": 4,
   "e": 8,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-11T11:39:57+00:00",
-    "latest_updated_at": "2026-12-11T23:11:00+00:00"
+    "linkage_judged_at": "2026-12-11T23:40:00+00:00",
+    "latest_updated_at": "2026-12-12T00:11:15+00:00"
   },
   "theaters": [
     {
@@ -28,10 +28,10 @@
           "name": "CNA",
           "tier": "B",
           "url": "https://www.cna.com.tw/news/aipl/202612110038.aspx",
-          "published_at": "2026-12-11T09:22:14+08:00"
+          "published_at": "2026-12-11T09:22:00+08:00"
         }
       ],
-      "judged_at": "2026-12-11T11:39:57+00:00"
+      "judged_at": "2026-12-11T23:40:00+00:00"
     },
     {
       "key": "ukraine",
@@ -39,22 +39,22 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "러시아 탄도미사일이 키이우를 타격해 2명이 숨졌고 키이우 도심 폭발로 4명이 숨졌으며, 우크라이나 타격으로 러시아 타간로그에서 14명이 숨졌다고 지사가 밝혔다.",
+      "summary": "러시아 공격으로 우크라이나 전역에서 29명이 숨졌고 트럼프가 연말연시 휴전을 제안했으나 합의 확정은 아니다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-          "published_at": "2026-12-11T11:32:36+00:00"
+          "published_at": "2026-12-11T22:21:56+00:00"
         },
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
-          "published_at": "2026-12-10T19:23:11+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
+          "published_at": "2026-12-11T22:08:16+00:00"
         }
       ],
-      "judged_at": "2026-12-11T11:39:57+00:00"
+      "judged_at": "2026-12-11T23:40:00+00:00"
     },
     {
       "key": "scs_ecs",
@@ -71,7 +71,7 @@
           "published_at": "2026-12-09T10:08:58+08:00"
         }
       ],
-      "judged_at": "2026-12-11T11:39:57+00:00"
+      "judged_at": "2026-12-11T23:40:00+00:00"
     },
     {
       "key": "mideast",
@@ -90,7 +90,7 @@
           "published_at": "2026-12-09T10:33:42+00:00"
         }
       ],
-      "judged_at": "2026-12-11T11:39:57+00:00"
+      "judged_at": "2026-12-11T23:40:00+00:00"
     },
     {
       "key": "us_posture",
@@ -107,7 +107,7 @@
           "published_at": "2026-12-09T08:41:08+00:00"
         }
       ],
-      "judged_at": "2026-12-11T11:39:57+00:00"
+      "judged_at": "2026-12-11T23:40:00+00:00"
     }
   ],
   "channels": [
@@ -138,8 +138,8 @@
     }
   ],
   "last_good": {
-    "ews": 28,
+    "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-11T23:11:00+00:00"
+    "computed_at": "2026-12-12T00:11:15+00:00"
   }
 }

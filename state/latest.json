@@ -1,36 +1,36 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 속보 합참 12월 12일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 12월 12일",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 속보 합참 12월 12일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 12월 12일",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 속보 합참 12월 12일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 12월 12일",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "北朝鮮 ミサイル 防衛省 12月"
+      "지뢰 발견 DMZ 귀순",
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 북한 · 해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 김정은 방러"
     ],
     "parade_massing": [
-      "북한 속보 합참 12월 12일"
+      "북한 합참 12월 12일"
     ],
     "nk_internal": [
-      "북한 속보 합참 12월 12일"
+      "북한 합참 12월 12일"
     ],
     "gov_warning": [
-      "북한 속보 합참 12월 12일",
-      "北朝鮮 ミサイル 防衛省 12月"
+      "북한 합참 12월 12일"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
@@ -40,13 +40,11 @@
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261211150100504",
-    "https://www.yna.co.kr/view/AKR20261211020100504",
-    "https://www.yna.co.kr/view/AKR20261212040100083",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
+    "https://www.nknews.org/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
   ],
-  "overall_summary": "12/9~10 SRBM 발사와 김정은 방중은 24시간을 넘긴 배경이며, 12/12 08시 기준 신규 군사 징후는 확인되지 않았다. 직전 회차와 같은 평온 상태다.",
+  "overall_summary": "12/12 09시 기준 신규 군사 징후는 확인되지 않았다. 12/9~10 SRBM 발사와 12/1~3 김정은 방중은 24시간 경과 배경이고, 김정은의 12/11 강남군 공장 준공식 참석(방중 후 첫 공개 활동)은 평시 활동이다. 접경 열점 신규 후보 대조는 해당 파일 기준 별도 징후 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,16 +55,8 @@
     "logistics": {
       "status": "none"
     },
-    "border_clash": {
-      "status": "none",
-      "summary": "12/9~10 SRBM 발사는 24시간 경과 배경이며 신규 접경 사건은 확인되지 않음(합참의장 볼음도 점검은 정례 활동)."
-    },
     "electronic_cyber": {
       "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "12/1 김정은 국빈 방중과 북 대표단 방러는 24시간 경과 배경이며 신규 협력 발표는 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -79,9 +69,17 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "12/9~10 SRBM 발사는 24시간 경과 배경이며 신규 접경 사건은 확인되지 않음."
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "12/1~3 김정은 국빈 방중과 북 대표단 방러는 24시간 경과 배경이며 신규 협력 발표는 없음."
     }
   },
-  "checked_at": "2026-12-12T08:11:14+00:00",
+  "checked_at": "2026-12-12T09:10:53+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

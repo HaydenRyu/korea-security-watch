@@ -1,48 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 12일",
-      "North Korea Reuters December 12 2026"
+      "북한 합참 when:2d",
+      "North Korea Reuters Japan Ministry of Defense missile"
     ],
     "nuclear": [
-      "북한 합참 12월 12일",
-      "North Korea Reuters December 12 2026"
+      "IAEA 북한 핵 when:1d",
+      "North Korea Reuters Japan Ministry of Defense missile"
     ],
     "logistics": [
-      "북한 합참 12월 12일",
-      "North Korea Reuters December 12 2026"
+      "북한 when:1d",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 해안 when:3d",
+      "DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출",
+      "North Korea attributed FBI hackers"
     ],
     "foreign_forces": [
-      "김정은 방러 OR 방중 서해 구조물 주한미군 감축"
+      "김정은 방중 OR 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 OR 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 12월 12일"
+      "북한 when:1d"
     ],
     "nk_internal": [
-      "북한 합참 12월 12일"
+      "북한 when:1d",
+      "北朝鮮 when:1d"
     ],
     "gov_warning": [
-      "북한 합참 12월 12일"
+      "합참 북한 when:2d",
+      "Japan Ministry of Defense North Korea missile"
     ],
     "hybrid_ops": [
-      "North Korea Reuters December 12 2026"
+      "국가보안법 구속 간첩 when:3d",
+      "FBI 북한 국적자 24명 수배",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 OR 통신선 복원 OR 확성기 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org/category/news/",
-    "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.koreaherald.com/article/10966419",
+    "https://www.koreaherald.com/article/10966433",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-silent-on-latest-missile-launches",
+    "https://www.nhk.or.jp/rss/news/cat6.xml"
   ],
-  "overall_summary": "12/10 SRBM 발사와 김여정·외무성 담화는 24시간을 넘긴 배경이고, 12/12 김정은 강남군 준공 참석 외 신규 군사 징후는 없다. 접경 열점 후보 0건, 국내 수집 묶음도 합참의장 볼음도 점검 등 배경뿐이다.",
+  "overall_summary": "12/10 SRBM 연속 발사와 외무성 담화는 24시간을 넘긴 배경이고, 12/11 김정은 강남군 공장 준공식 참석 외 신규 군사 징후는 없다. 12/12 미 FBI의 북한 국적자 24명 수배(VOA 인용 보도)는 FBI 원문을 열지 못해 배경으로만 기록했고, 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -69,14 +80,13 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none",
-      "summary": "12/10 SRBM·김여정 담화는 24시간 경과 배경이며 신규 경고 없음."
+      "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-12T04:10:54+00:00",
+  "checked_at": "2026-12-12T05:11:15+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

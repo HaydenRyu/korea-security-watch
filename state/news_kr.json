@@ -1,20 +1,20 @@
 {
- "fetched_at": "2026-12-13T02:12:23+00:00",
+ "fetched_at": "2026-12-13T03:08:15+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-13T02:12:23+00:00",
+ "last_ok_at": "2026-12-13T03:08:15+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1115,
-  "hits": 21,
-  "clusters": 15,
+  "hits": 24,
+  "clusters": 16,
   "by_group": {
    "summit": 3,
+   "mine": 3,
    "defect": 1,
    "spy": 1,
-   "mine": 2,
    "drone_balloon": 1,
    "alert": 2,
    "border": 2,
@@ -26,7 +26,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 555,
-   "hits": 17
+   "hits": 18
   },
   "SBS": {
    "feeds": 3,
@@ -44,7 +44,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 6
+   "hits": 8
   },
   "세계일보": {
    "feeds": 2,
@@ -63,8 +63,13 @@
  "groups": {
   "summit": {
    "clusters": 3,
+   "max_independent": 2,
+   "latest": "2026-12-13T02:58:15+00:00"
+  },
+  "mine": {
+   "clusters": 3,
    "max_independent": 1,
-   "latest": "2026-12-13T00:02:39+00:00"
+   "latest": "2026-12-13T02:56:51+00:00"
   },
   "defect": {
    "clusters": 1,
@@ -75,11 +80,6 @@
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-13T00:00:00+00:00"
-  },
-  "mine": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-12T09:45:19+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -141,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -189,7 +189,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 5
+   "hits": 7
   },
   {
    "outlet": "국민일보",

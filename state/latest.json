@@ -1,63 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea troop movement frontline"
+      "북한 합참 발표 미사일 12월 13일",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea missile nuclear Yongbyon Punggye-ri 38 North December 2026",
-      "北朝鮮 ミサイル 防衛省 12月13日"
+      "북한 합참 발표 미사일 12월 13일",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "North Korea ammunition fuel logistics shipment",
-      "북한 군수 탄약 수송"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 NLL",
-      "목함지뢰 해안",
       "North Korea DMZ NLL border"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 해킹 공격",
-      "사이버 공격 랜섬웨어 공격"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 12월"
+      "김정은 방중 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결",
       "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군",
-      "North Korea nationwide mobilization blackout"
+      "북한 준전시 등화관제",
+      "North Korea mobilization blackout"
     ],
     "gov_warning": [
-      "진돗개 데프콘 격상 발령",
-      "North Korea warning US Japan government alert"
+      "진돗개 데프콘 격상",
+      "North Korea warning alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer KCNA statement Dec 13 2026"
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://m.news.nate.com/view/20261212n08048",
-    "https://imnews.imbc.com/replay/2026/nw1200/article/6865960_36967.html",
     "https://www.segye.com/newsView/20261213508285",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890581",
-    "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-says-nuclear-status-will-remain-unchanged-forever",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://news.infoseek.co.jp/article/afpbb_3667083/"
   ],
-  "overall_summary": "12/9~10 단거리 탄도미사일 연속 발사 뒤 12/12 북한 노동당 간부가 일본 장거리타격 무기 배치지를 표적으로 삼겠다고 위협했으나 모두 발언·시험 성격의 정례 범위다. 접경 열점 후보 0건, 24시간 안 새 접경·군사 징후는 없고 FBI 북한인 24명 공개수배(귀속 발표)만 배경성 신규다.",
+  "overall_summary": "직전 회차와 같이 12/12 북한 노동당 간부의 일본 배치 무기 표적 위협 발언만 정례 범위로 유지되며, 24시간 안 새 접경·군사 징후는 없다. 접경 열점 후보 0건, 홍익표 후보자의 확성기·9·19 복원 답변은 정치 일정이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,19 +58,24 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한 노동당 간부 김정식이 12/12 일본 홋카이도 배치 장거리타격 무기 배치지를 주요 표적으로 지정하겠다고 연말 회의 채택을 예고했다(AFP 보도).",
+      "summary": "북한 노동당 간부 김정식이 12/12 KCNA 성명으로 일본 홋카이도 장거리타격 무기 배치지를 표적으로 지정하고 연내 중요 회의에서 조치를 채택하겠다고 밝혔다(AFP).",
       "meaning": "구체적 행동 없는 위협 발언으로 정례 범위다.",
       "sources": [
         {
           "name": "AFPBB(Infoseek)",
           "tier": "B",
           "url": "https://news.infoseek.co.jp/article/afpbb_3667083/"
+        },
+        {
+          "name": "코리아타임스(연합 전재)",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/11 일본 홋카이도에 25식 고속활공탄 배치",
-        "12/12 김정식 성명, 연말 중요 회의에서 조치 채택 예고"
+        "12/11 홋카이도에 25식 고속활공탄 배치",
+        "12/12 김정식 KCNA 성명"
       ],
       "speculation": []
     },
@@ -91,8 +89,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/2~3)은 24시간 경과 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -104,28 +101,10 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "routine": true,
-      "attribution": "nk",
-      "category": "사이버",
-      "summary": "귀속 미확정 — 미 FBI가 가상자산 탈취·IT 위장취업 등 사이버범죄 혐의 북한 국적자 24명을 공개수배했다(12/12 보도).",
-      "meaning": "수사 결과 발표라 배경 성격이다.",
-      "sources": [
-        {
-          "name": "연합뉴스·YTN(네이트)",
-          "tier": "B",
-          "url": "https://m.news.nate.com/view/20261212n08048"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "24명 중 14명은 2024-12 기소된 IT 위장취업 사건"
-      ],
-      "speculation": [],
-      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-13T16:11:23+00:00",
+  "checked_at": "2026-12-13T17:11:04+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

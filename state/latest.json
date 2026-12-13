@@ -1,72 +1,92 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 13일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "nuclear": [
-      "북한 합참 발표 12월 13일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 13일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "border_clash": [
-      "목함지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 12월 13일",
-      "news_kr 접경·지뢰 묶음"
-    ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 12월"
+      "북한 GPS 교란 합참 12월",
+      "해킹 개인정보 유출 사이버 공격 12월 13일"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "북한 김정은 방러 OR 방중 OR 서해 구조물 OR 주한미군 감축 12월 13일"
+      "North Korea news Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 12월",
+      "North Korea Reuters AP December 12 2026 military"
     ],
-    "parade_massing": [
-      "북한 합참 발표 12월 13일"
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "북한 12월 13일 합참 발표 군사 동향"
+    ],
+    "nuclear": [
+      "북한 핵시설 영변 풍계리 위성사진 38 North December 2026"
     ],
     "nk_internal": [
-      "北朝鮮 ミサイル 防衛省 12月13日"
+      "북한 준전시 노농적위군 동원 열병식 병력 이동 진돗개 데프콘"
+    ],
+    "troop_movement": [
+      "북한 준전시 노농적위군 동원 열병식 병력 이동 진돗개 데프콘"
+    ],
+    "parade_massing": [
+      "북한 준전시 노농적위군 동원 열병식 병력 이동 진돗개 데프콘"
     ],
     "gov_warning": [
-      "北朝鮮 ミサイル 防衛省 12月13日",
-      "북한 합참 발표 12월 13일"
+      "북한 준전시 노농적위군 동원 열병식 병력 이동 진돗개 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI North Korea attributed"
+    ],
+    "logistics": [
+      "북한 탄약 연료 군수 수송 비축 전방 증강"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 12월"
     ]
   },
   "opened": [
-    "https://www.hankyung.com/article/2026121023847",
-    "https://kor.theasian.asia/archives/425062",
-    "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563",
-    "https://daily.co.jp/society/world/2026/12/13/0021131170.shtml",
-    "https://m.news.nate.com/view/20261212n08048"
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261207/senior-n-korean-officials-return-home-after-russia-trip",
+    "https://hankyung.com/article/202612125905i",
+    "https://seoul.co.kr/news/international/2026/12/11/20261211500167",
+    "https://www.nknews.org/2026/12/kim-yo-jong-blasts-us-rok-nuclear-talks-reaffirms-north-koreas-nuclear-status/",
+    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
   ],
-  "overall_summary": "최근 24시간 안에 새로 확인된 군사 징후는 없다. 12/9~10 SRBM 연속 발사·김여정 담화는 배경이고, 12/12 북 김정식 제1부부장의 홋카이도 배치지역 「중요 표적」 경고는 위협 발언(routine)이며 접경 열점 신규 후보 보도 대조 결과 없음.",
+  "overall_summary": "12/10~11 이틀 연속 SRBM 발사 뒤 최근 24시간에는 새 물리적 충돌·병력 징후가 없고, 12/12 북한 노동당 간부 명의 대일 전략무기 표적 지정 경고(KCNA)만 새로 확인됐다. 접경 남측 열점 후보 0건, 국내 해킹 사고는 귀속 없는 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "summary": "북한 노동당 고위 간부 김종식이 일본 홋카이도 배치 고속활공탄 등 자위대 장거리타격 무기 배치지를 전략무기 표적 좌표에 추가하겠다고 12/12 KCNA 성명으로 경고했다고 로이터가 전했다.",
+      "meaning": "일본을 겨냥한 전략무기 표적화 위협 발언이며 실제 배치·사용 준비 징후는 아니다.",
+      "region": "동해·일본",
+      "sources": [
+        {
+          "name": "Reuters(The Spokesman-Review 전재)",
+          "tier": "B",
+          "url": "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/12(토) KCNA 보도, 조치는 올해 안 중요 회의에서 채택 예정",
+        "일본은 12/11 Type-25 고속활공탄을 홋카이도에 배치"
+      ],
+      "speculation": [
+        "12월 하순 당 전원회의에서 후속 조치가 나올 수 있다"
+      ]
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/10~11 SRBM 발사는 첫 보도 24시간 경과(합참 12/10 16시 포착); 접경 신규 지뢰·월선·교전 보도 없음."
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "현대카드·SOOP·풀무원 등 국내 해킹은 12/8~10 첫 보도로 24시간 경과했고 북한·중국 귀속 발표가 없어 배경으로만 둔다."
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 12/1~ 방중·김덕훈 방러 귀국(12/7)은 24시간 경과 배경; 주한미군 감축 공식 발표 없음(NDAA 감축 제한 조항만)."
     },
     "parade_massing": {
       "status": "none"
@@ -81,8 +101,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T03:11:28+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-13T03:12:56+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

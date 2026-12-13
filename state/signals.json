@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T03:11:28+00:00",
+  "updated_at": "2026-12-13T03:12:56+00:00",
   "active": [
     {
       "id": "scheduled_event-20261129-32786b9f",
@@ -20,20 +20,17 @@
       }
     },
     {
-      "id": "nk_threat-20261213-e61e1f4e",
+      "id": "nk_threat-20261213-0787fd98",
       "kind": "nk_threat",
-      "summary": "북한 김정식 제1부부장이 12/12 홋카이도 상부후라노 25식 고속활공탄 배치를 「중요 표적」으로 지정하겠다며 이달 중 당 중앙위 전원회의에서 대응조치를 정하겠다고 밝혔다.",
-      "window": {
-        "start": "2026-12-13",
-        "end": "2026-12-31"
-      },
+      "summary": "북한 노동당 간부가 일본 자위대 장거리타격 무기 배치지를 전략무기 표적 좌표에 추가하고 올해 안 중요 회의에서 조치를 채택하겠다고 밝혔다.",
+      "window": null,
       "level": "report",
-      "first_seen": "2026-12-13T03:11:28+00:00",
+      "first_seen": "2026-12-13T03:12:56+00:00",
       "expires": "2026-12-31",
       "source": {
-        "url": "https://daily.co.jp/society/world/2026/12/13/0021131170.shtml",
-        "title": "北朝鮮「日本を重要標的に」",
-        "publisher": "デイリースポーツ(北京共同)"
+        "url": "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
+        "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+        "publisher": "Reuters"
       }
     }
   ],

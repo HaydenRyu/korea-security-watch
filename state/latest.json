@@ -1,20 +1,20 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 핵 풍계리 영변 동향 병력 이동 군수",
+      "북한 미사일 발사 합참 12월",
       "North Korea Reuters December 13 2026"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 병력 이동 군수",
-      "North Korea Reuters December 13 2026"
+      "North Korea Reuters December 13 2026",
+      "북한 미사일 발사 합참 12월"
     ],
     "logistics": [
-      "북한 핵 풍계리 영변 동향 병력 이동 군수",
+      "북한 미사일 발사 합참 12월",
       "North Korea Reuters December 13 2026"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 12월 13일"
+      "news_kr 수집기 mine/defect/border 묶음"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
@@ -26,32 +26,53 @@
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
+      "북한 미사일 발사 합참 12월",
       "North Korea Reuters December 13 2026"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 13일",
-      "North Korea Reuters December 13 2026"
+      "북한 등화관제 준전시 노농적위군 대피 훈련 진돗개 데프콘"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 13일"
+      "북한 등화관제 준전시 노농적위군 대피 훈련 진돗개 데프콘",
+      "북한 미사일 발사 합참 12월"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/"
+    "https://view.asiae.co.kr/article/2026121017422233232",
+    "https://www.dailynk.com/20261211-2/",
+    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "신규 징후는 12/12 북 간부의 홋카이도 표적 경고(위협 발언, routine)뿐이며 접경·군수·병력 이상은 확인되지 않았다. 12/10 단거리 미사일 발사 이후 북한은 침묵을 이어 가고 있고 국내 언론은 통일부 후보자 인사청문(확성기·9·19 복원) 위주다.",
+  "overall_summary": "신규 징후는 12/12 북 노동당 간부의 일본 자위대 타격무기 배치지 표적화 경고(위협 발언, routine)뿐이며, 감지된 fire/summit 묶음(푸틴 사르마트·G20·김정은 방중 후 주북 중국대사 참배)은 한반도 군사 징후가 아니다. 12/9~10 SRBM 발사 이후 북한은 침묵 중이고 접경·군수·병력 이상은 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "summary": "북한 노동당 간부 김정식이 일본 홋카이도 배치 장거리타격 무기 배치지를 전략무기 표적에 추가하겠다고 12/12 KCNA 성명으로 경고했다(Reuters 보도).",
+      "meaning": "위협 발언 수준이며 새 배치·사용 준비 근거는 없다.",
+      "sources": [
+        {
+          "name": "Reuters(Spokesman-Review 재게재)",
+          "tier": "B",
+          "url": "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/12 KCNA 성명을 Reuters 가 보도"
+      ],
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -64,40 +85,40 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "12월 초 김정은 방중과 러시아 경제대표단 파견은 24시간 이전 사건이며 새 군사협력 확인 없음."
+      "summary": "김정은 방중(12/1~2)은 24시간 경과 배경이며 12/13 주북 중국대사 묘역 참배 보도는 외교 일정 수준이라 징후로 올리지 않는다."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "region": "함경남도",
+      "summary": "데일리NK 소식통에 따르면 12/1부터 노농적위군·교도대 동계훈련이 진행 중이고 선제공격 상정 과목이 추가됐다.",
+      "meaning": "정례 동계 민방위 훈련 범주이며 등화관제·준전시 선포·대규모 동원은 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "Daily NK",
+          "tier": "C",
+          "url": "https://www.dailynk.com/20261211-2/"
+        }
+      ],
+      "confidence": "낮음",
+      "facts": [
+        "동계훈련은 통상 보름간 진행"
+      ],
+      "speculation": [
+        "선제공격 과목 추가의 실제 규모는 불명"
+      ]
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "북한 노동당 간부가 일본 홋카이도 배치 장거리타격 무기 배치지를 전략무기 표적에 추가하겠다고 12/12 경고했다(KCNA 인용 Korea Times 보도).",
-      "meaning": "위협 발언 수준이며 새 배치·사용 준비 근거는 없다.",
-      "sources": [
-        {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "12/12 KCNA 발표를 Korea Times 가 보도"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-13T13:11:16+00:00",
+  "checked_at": "2026-12-13T13:16:08+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

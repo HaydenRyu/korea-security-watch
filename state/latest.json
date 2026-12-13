@@ -1,7 +1,7 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 군 동향 합참 12월",
+      "북한 합참 발표 12월 14일",
       "North Korea military Reuters"
     ],
     "nuclear": [
@@ -13,15 +13,15 @@
       "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 귀순 DMZ NLL",
+      "지뢰 발견 귀순 DMZ NLL 북한",
       "North Korea DMZ NLL border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 12월",
+      "북한 GPS 교란",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 12월",
+      "김정은 방중 방러",
       "Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
@@ -48,14 +48,16 @@
   "opened": [
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://www.nknews.org/",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261213508285",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261212/n-korea-criticizes-japans-deployment-of-long-range-missiles-in-hokkaido"
+    "https://www.segye.com/newsView/20261213508285"
   ],
-  "overall_summary": "12/9~10 단거리 탄도미사일 발사 이후 새 군사 징후는 없고, 12/12 북 노동당 간부의 홋카이도 배치지 표적 경고만 정례 위협으로 이어진다. 접경 열점 후보 0건, 접경·병력·군수·정부 경고 이상 없음.",
+  "overall_summary": "12/9~10 단거리 탄도미사일 발사 이후 새 군사 징후는 없고 접경·병력·군수·정부 경고 이상 없음. 국내 수집 묶음(지뢰·귀순·경보)은 12/11 이전 건이거나 정치 기사이며, 접경 열점 후보 신규 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "none",
+      "summary": "24시간 경과 — 12/12 KCNA 홋카이도 표적 경고(정례 위협)는 배경으로만 둔다."
     },
     "logistics": {
       "status": "none"
@@ -68,7 +70,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 12/1~3 방중·북 경제대표단 12/2~6 방러는 24시간 밖 배경이고 새 협정·파병 확인 없음."
+      "summary": "김정은 12/1~3 방중·북 경제대표단 방러는 24시간 밖 배경이고 새 협정·파병 확인 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -81,35 +83,10 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "일본 홋카이도",
-      "summary": "북한 노동당 김정식 제1부부장이 12/12 KCNA로 일본 홋카이도 장거리 미사일 배치지를 주요 표적으로 지정하겠다고 경고했다(코리아타임스·연합 전재).",
-      "meaning": "시한·구체 행동 없는 위협 발언으로 정례 수위다.",
-      "sources": [
-        {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261212/n-korea-criticizes-japans-deployment-of-long-range-missiles-in-hokkaido"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "KCNA 12/12 발표, 시한·구체 행동 없음"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-13T21:10:41+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-13T22:11:09+00:00",
-    "summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없다. 12/12 김정식 KCNA 경고(홋카이도 표적 지정)는 첫 보도 후 24시간이 지나 배경으로 내렸고, 12/9~10 SRBM 발사도 배경이다."
-  }
+  "checked_at": "2026-12-13T23:10:41+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

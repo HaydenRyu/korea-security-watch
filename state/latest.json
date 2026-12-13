@@ -1,57 +1,62 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea Reuters December 13 2026"
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea Reuters December 13 2026",
-      "북한 미사일 발사 합참 12월"
+      "북한 핵 핵시설",
+      "North Korea Reuters"
     ],
     "logistics": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea Reuters December 13 2026"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순",
-      "news_kr 수집기 mine/defect/border 묶음"
+      "북한 미사일 합참 발표",
+      "DMZ NLL incursion"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea GPS jamming"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 미사일 발사 합참 12월",
-      "North Korea Reuters December 13 2026"
+      "북한 열병식",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 대피 훈련 진돗개 데프콘"
+      "북한 등화관제 노농적위군",
+      "North Korea civil defense drill"
     ],
     "gov_warning": [
-      "북한 등화관제 준전시 노농적위군 대피 훈련 진돗개 데프콘",
-      "북한 미사일 발사 합참 12월"
+      "진돗개 데프콘 상향",
+      "South Korea alert warning"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers"
+      "국가보안법 구속",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
-    "https://view.asiae.co.kr/article/2026121017422233232",
-    "https://www.dailynk.com/20261211-2/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890581",
+    "https://www.yna.co.kr/view/AKR20261211020100504",
+    "https://www.yna.co.kr/view/AKR20261213049100108",
     "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
-    "https://www.nknews.org"
+    "https://www.dailynk.com/20261211-2/"
   ],
-  "overall_summary": "신규 징후는 12/12 북 노동당 간부의 일본 자위대 타격무기 배치지 표적화 경고(위협 발언, routine)뿐이며, 감지된 fire/summit 묶음(푸틴 사르마트·G20·김정은 방중 후 주북 중국대사 참배)은 한반도 군사 징후가 아니다. 12/9~10 SRBM 발사 이후 북한은 침묵 중이고 접경·군수·병력 이상은 확인되지 않았다.",
+  "overall_summary": "신규 징후는 12/12 북 노동당 간부의 일본 배치 무기 표적화 경고(위협 발언, routine)뿐이다. 12/9~10 SRBM 발사 이후 북한은 관영매체 침묵 중이며 접경·군수·병력 이상은 확인되지 않았다. 접경 열점 대조는 신규 후보 없음으로 처리했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -78,38 +83,22 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "접경 신규 지뢰·월선·교전 보도 없음. 홍익표 후보자 발언은 정치 일정."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~2)은 24시간 경과 배경이며 12/13 주북 중국대사 묘역 참배 보도는 외교 일정 수준이라 징후로 올리지 않는다."
+      "summary": "주북 중국대사의 중국군 묘역 참배·푸틴 사르마트 공개·G20 화상 참석은 배경이며 새 파병·이전·협정은 없다."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "single",
-      "routine": true,
-      "region": "함경남도",
-      "summary": "데일리NK 소식통에 따르면 12/1부터 노농적위군·교도대 동계훈련이 진행 중이고 선제공격 상정 과목이 추가됐다.",
-      "meaning": "정례 동계 민방위 훈련 범주이며 등화관제·준전시 선포·대규모 동원은 확인되지 않았다.",
-      "sources": [
-        {
-          "name": "Daily NK",
-          "tier": "C",
-          "url": "https://www.dailynk.com/20261211-2/"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "동계훈련은 통상 보름간 진행"
-      ],
-      "speculation": [
-        "선제공격 과목 추가의 실제 규모는 불명"
-      ]
+      "status": "none",
+      "summary": "24시간 경과 — Daily NK 첫 보도 12/11 01시, 단독 출처(single 상한)이며 정례 동계훈련 범주."
     },
     "gov_warning": {
       "status": "none"
@@ -118,7 +107,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T13:16:08+00:00",
+  "checked_at": "2026-12-13T14:10:58+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

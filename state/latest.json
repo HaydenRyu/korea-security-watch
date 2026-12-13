@@ -1,42 +1,56 @@
 {
   "coverage": {
-    "electronic_cyber": [
-      "북한 GPS 교란"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters"
-    ],
-    "border_clash": [
-      "DMZ 지뢰 폭발 김여정 확성기 12월"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "news_kr 수집기"
-    ],
-    "troop_movement": [
-      "news_kr 수집기"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear strategic weapons Hokkaido"
     ],
     "logistics": [
-      "news_kr 수집기"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "북한 지뢰 발견 DMZ NLL 귀순 합참",
+      "목함지뢰 해안"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+    ],
+    "foreign_forces": [
+      "북한 김정은 방중 방러 12월",
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "news_kr 수집기"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "news_kr 수집기"
+      "북한 등화관제 준전시",
+      "North Korea martial state"
     ],
     "gov_warning": [
-      "news_kr 수집기"
+      "진돗개 데프콘 발령",
+      "DEFCON Korea"
     ],
     "hybrid_ops": [
-      "news_kr 수집기"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261213508285",
     "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261213508285",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "12/12 KCNA 김종식 성명(홋카이도 배치 무기를 표적에 추가)은 위협 발언 수준이고 12/9~10 SRBM 발사 이후 새 발사·접경 사건은 없다. 국내 수집기상 24시간 내 새 군사 사건 묶음 없고 접경 열점 후보도 0건이다(검색 도구 제약으로 검색 범위는 제한적).",
+  "overall_summary": "12/12 KCNA 성명(홋카이도 배치 무기 표적화 경고)은 위협 발언 수준이고 12/9~10 SRBM 발사 이후 새 발사·접경 사건은 없다. 수집기 24시간 내 새 군사 사건 없음, 접경 열점 후보 0건, 합참의장 볼음도 점검은 정례 경계 점검이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -44,7 +58,7 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한 노동당 간부 김종식이 일본 홋카이도 배치 고속활공탄 등 장거리타격 무기 배치지를 전략무기 표적에 추가하겠다고 12/12 KCNA 성명으로 경고했다.",
+      "summary": "북한 노동당 간부가 일본 홋카이도 배치 장거리타격 무기 배치지를 전략무기 표적에 추가하겠다고 12/12 경고했다(연합 보도).",
       "meaning": "위협 발언 수준이며 새 배치·사용 준비 근거는 없다.",
       "sources": [
         {
@@ -55,7 +69,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/12 Korea Times 북한 섹션에 홋카이도 배치 비판·표적 경고 기사"
+        "12/12 연합 보도 기반 Korea Times 북한 섹션에 표적 경고 기사"
       ],
       "speculation": []
     },
@@ -63,8 +77,7 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "세계일보·국방일보 원문에 새 접경 사건 없음(합참의장 볼음도 점검, 통일부 장관 후보자 확성기 답변)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -85,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T10:11:33+00:00",
+  "checked_at": "2026-12-13T11:10:40+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

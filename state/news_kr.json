@@ -1,18 +1,20 @@
 {
- "fetched_at": "2026-12-12T23:40:41+00:00",
+ "fetched_at": "2026-12-13T00:56:34+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-12T23:40:41+00:00",
+ "last_ok_at": "2026-12-13T00:56:34+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1116,
-  "hits": 21,
-  "clusters": 14,
+  "fetched": 1115,
+  "hits": 22,
+  "clusters": 15,
   "by_group": {
-   "mine": 2,
    "summit": 3,
+   "defect": 1,
+   "spy": 1,
+   "mine": 2,
    "drone_balloon": 1,
    "alert": 2,
    "border": 2,
@@ -23,8 +25,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 556,
-   "hits": 16
+   "count": 555,
+   "hits": 17
   },
   "SBS": {
    "feeds": 3,
@@ -36,7 +38,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 4
+   "hits": 3
   },
   "국민일보": {
    "feeds": 2,
@@ -59,15 +61,25 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "summit": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-13T00:02:39+00:00"
+  },
+  "defect": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-13T00:00:00+00:00"
+  },
+  "spy": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-13T00:00:00+00:00"
+  },
   "mine": {
    "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-12T09:45:19+00:00"
-  },
-  "summit": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-12T08:09:54+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -96,7 +108,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 76,
+   "count": 75,
    "hits": 14
   },
   {
@@ -129,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -169,7 +181,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "국민일보",

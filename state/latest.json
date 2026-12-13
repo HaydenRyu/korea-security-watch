@@ -1,62 +1,57 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 핵시설",
-      "North Korea Reuters"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Reuters"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 미사일 합참 발표",
-      "DMZ NLL incursion"
+      "지뢰 발견 목함지뢰 해안 북한",
+      "DMZ 귀순 NLL 북한 합참 발표",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격",
-      "North Korea GPS jamming"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식",
+      "북한 열병식 집결",
       "North Korea parade"
     ],
     "nk_internal": [
-      "북한 등화관제 노농적위군",
-      "North Korea civil defense drill"
+      "북한 준전시 등화관제",
+      "North Korea wartime mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "South Korea alert warning"
+      "진돗개 데프콘 상향 합참",
+      "North Korea warning Japan US Korea"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890581",
-    "https://www.yna.co.kr/view/AKR20261211020100504",
-    "https://www.yna.co.kr/view/AKR20261213049100108",
     "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
-    "https://www.dailynk.com/20261211-2/"
+    "https://www.sidae.com/article/2026121017102012743",
+    "https://www.koreaherald.com/article/10922808",
+    "https://www.segye.com/newsView/20261130516353"
   ],
-  "overall_summary": "신규 징후는 12/12 북 노동당 간부의 일본 배치 무기 표적화 경고(위협 발언, routine)뿐이다. 12/9~10 SRBM 발사 이후 북한은 관영매체 침묵 중이며 접경·군수·병력 이상은 확인되지 않았다. 접경 열점 대조는 신규 후보 없음으로 처리했다.",
+  "overall_summary": "신규 징후 없음: 12/9~10 연이틀 SRBM 이후 24시간 안 새 발사·접경 충돌·병력 동향 보도가 없고, 12/12 북 간부의 일본 배치지 표적화 위협 성명(핵 항목, 정례 위협)만 유지된다. 접경 열점 후보·수집기 묶음에서 군사 징후로 볼 보도는 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -83,22 +78,19 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "접경 신규 지뢰·월선·교전 보도 없음. 홍익표 후보자 발언은 정치 일정."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "주북 중국대사의 중국군 묘역 참배·푸틴 사르마트 공개·G20 화상 참석은 배경이며 새 파병·이전·협정은 없다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "24시간 경과 — Daily NK 첫 보도 12/11 01시, 단독 출처(single 상한)이며 정례 동계훈련 범주."
+      "status": "none"
     },
     "gov_warning": {
       "status": "none"
@@ -107,7 +99,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T14:10:58+00:00",
+  "checked_at": "2026-12-13T15:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,56 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 미사일 12월 13일",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 13일",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 합참 발표 미사일 12월 13일",
-      "North Korea nuclear Yongbyon"
+      "North Korea Reuters",
+      "NK News 최근 글"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition logistics"
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL",
-      "North Korea DMZ NLL border"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
     ],
     "electronic_cyber": [
       "GPS 교란",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중 서해 구조물 주한미군 감축"
+      "김정은 방중 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 합참 발표 12월 13일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization blackout"
+      "북한 합참 발표 12월 13일"
     ],
     "gov_warning": [
-      "진돗개 데프콘 격상",
-      "North Korea warning alert"
+      "북한 합참 발표 12월 13일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer"
+      "남북 대화 제안(국내 언론 수집 결과 대조)"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://news.infoseek.co.jp/article/afpbb_3667083/"
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "직전 회차와 같이 12/12 북한 노동당 간부의 일본 배치 무기 표적 위협 발언만 정례 범위로 유지되며, 24시간 안 새 접경·군사 징후는 없다. 접경 열점 후보 0건, 홍익표 후보자의 확성기·9·19 복원 답변은 정치 일정이다.",
+  "overall_summary": "직전 회차와 같이 12/12 북한 일본 배치 무기 표적 위협 발언만 정례 범위로 유지되며 24시간 안 새 접경·군사 징후는 없다. 접경 열점 후보 0건, 홍익표 후보자의 확성기·9·19 답변은 정치 일정이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,24 +50,19 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한 노동당 간부 김정식이 12/12 KCNA 성명으로 일본 홋카이도 장거리타격 무기 배치지를 표적으로 지정하고 연내 중요 회의에서 조치를 채택하겠다고 밝혔다(AFP).",
-      "meaning": "구체적 행동 없는 위협 발언으로 정례 범위다.",
+      "region": "홋카이도(일본)",
+      "summary": "북한 노동당 간부가 12/12 일본 홋카이도 장거리 미사일 배치지를 군사 표적으로 경고했다(코리아타임스).",
+      "meaning": "위협 발언 중심으로 정례 범위.",
       "sources": [
         {
-          "name": "AFPBB(Infoseek)",
-          "tier": "B",
-          "url": "https://news.infoseek.co.jp/article/afpbb_3667083/"
-        },
-        {
-          "name": "코리아타임스(연합 전재)",
+          "name": "Korea Times",
           "tier": "B",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/11 홋카이도에 25식 고속활공탄 배치",
-        "12/12 김정식 KCNA 성명"
+        "12/12 북한이 일본 홋카이도 장거리 미사일 배치를 비판하고 표적 가능성 경고"
       ],
       "speculation": []
     },
@@ -83,7 +70,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "24시간 안 새 접경 사건 보도 없음(12/10 미사일 시험은 24시간 경과)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -104,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T17:11:04+00:00",
+  "checked_at": "2026-12-13T18:10:53+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

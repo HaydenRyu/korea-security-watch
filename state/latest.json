@@ -1,22 +1,24 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters AP December 13 2026"
+      "북한 핵 풍계리 영변 동향 병력 이동 군수",
+      "North Korea Reuters December 13 2026"
     ],
     "nuclear": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters AP December 13 2026"
+      "북한 핵 풍계리 영변 동향 병력 이동 군수",
+      "North Korea Reuters December 13 2026"
     ],
     "logistics": [
-      "북한 합참 발표 오늘"
+      "북한 핵 풍계리 영변 동향 병력 이동 군수",
+      "North Korea Reuters December 13 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 목함지뢰 해안",
-      "북한 귀속 NLL 월선 경고사격 12월 13일"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 12월 13일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러",
@@ -24,30 +26,56 @@
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 발표 오늘"
+      "North Korea Reuters December 13 2026"
     ],
     "nk_internal": [
-      "North Korea Reuters AP December 13 2026"
+      "북한 합참 발표 12월 13일",
+      "North Korea Reuters December 13 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 오늘"
+      "북한 합참 발표 12월 13일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
-    "https://www.etoday.co.kr/news/view/2659548",
-    "https://seoul.co.kr/news/international/2026/12/11/20261211500167",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "신규 징후 없음: 12/9~10 탄도미사일 발사 이후 북한은 일본 홋카이도 배치 무기를 표적에 넣겠다는 위협 발언 수준에 머물렀다. 접경 열점 후보 0건, 국내 언론 수집에서 군 발표 사실 묶음 없음.",
+  "overall_summary": "신규 징후는 12/12 북 간부의 홋카이도 표적 경고(위협 발언, routine)뿐이며 접경·군수·병력 이상은 확인되지 않았다. 12/10 단거리 미사일 발사 이후 북한은 침묵을 이어 가고 있고 국내 언론은 통일부 후보자 인사청문(확성기·9·19 복원) 위주다.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "12월 초 김정은 방중과 러시아 경제대표단 파견은 24시간 이전 사건이며 새 군사협력 확인 없음."
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -67,34 +95,9 @@
         "12/12 KCNA 발표를 Korea Times 가 보도"
       ],
       "speculation": []
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "12/9~10 단거리 탄도미사일 발사와 12/1 북중 정상회담은 24시간 이전 배경이며, 새로 확인된 파병·이전·협정 보도는 없다."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-13T12:11:26+00:00",
+  "checked_at": "2026-12-13T13:11:16+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

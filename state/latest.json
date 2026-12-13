@@ -1,54 +1,54 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 준전시",
-      "합참 발표 12월 13일"
+      "북한 합참 발표 12월 13일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 풍계리 영변 핵시설",
-      "North Korea nuclear Yongbyon"
+      "북한 합참 발표 12월 13일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "North Korea Reuters",
-      "North Korea munitions"
+      "북한 합참 발표 12월 13일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "북한 합참 발표 12월 13일 DMZ"
+      "목함지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 12월 13일",
+      "news_kr 접경·지뢰 묶음"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란 해킹 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "김정은 방러",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축 서해 구조물"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "북한 김정은 방러 OR 방중 OR 서해 구조물 OR 주한미군 감축 12월 13일"
     ],
     "parade_massing": [
-      "North Korea Reuters"
+      "북한 합참 발표 12월 13일"
     ],
     "nk_internal": [
-      "북한 병력 이동 준전시"
+      "北朝鮮 ミサイル 防衛省 12月13日"
     ],
     "gov_warning": [
-      "진돗개 데프콘 북한"
+      "北朝鮮 ミサイル 防衛省 12月13日",
+      "북한 합참 발표 12월 13일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org",
-    "https://www.yna.co.kr/view/AKR20261211150100504"
+    "https://www.hankyung.com/article/2026121023847",
+    "https://kor.theasian.asia/archives/425062",
+    "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563",
+    "https://daily.co.jp/society/world/2026/12/13/0021131170.shtml",
+    "https://m.news.nate.com/view/20261212n08048"
   ],
-  "overall_summary": "최근 24시간 안에 새로 확인된 군사 징후는 없다. 12/10 SRBM 연속 발사·김여정 담화·12/12 KCNA의 일본 장거리미사일 배치 비난은 정례 배경이며, 접경 열점 신규 보도 대조 결과 없음.",
+  "overall_summary": "최근 24시간 안에 새로 확인된 군사 징후는 없다. 12/9~10 SRBM 연속 발사·김여정 담화는 배경이고, 12/12 북 김정식 제1부부장의 홋카이도 배치지역 「중요 표적」 경고는 위협 발언(routine)이며 접경 열점 신규 후보 보도 대조 결과 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -81,7 +81,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T02:11:06+00:00",
+  "checked_at": "2026-12-13T03:11:28+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

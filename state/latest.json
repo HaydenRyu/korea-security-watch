@@ -1,56 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 13일",
-      "North Korea Reuters"
+      "북한 병력 이동 전방 증강 군수 탄약",
+      "North Korea news December 12 2026"
     ],
     "nuclear": [
-      "North Korea 38 North satellite imagery December 2026",
-      "북한 핵 영변 풍계리"
+      "North Korea nuclear Yongbyon Punggye-ri satellite imagery 38 North",
+      "북한 합참 발표 12월 13일"
     ],
     "logistics": [
-      "북한 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 병력 이동 전방 증강 군수 탄약",
+      "North Korea news December 12 2026"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순",
-      "North Korea DMZ NLL"
+      "북한 합참 발표 12월 13일"
     ],
     "electronic_cyber": [
-      "GPS 교란 서북도서",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 해킹 개인정보 유출",
+      "North Korea news December 12 2026"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 준전시 진돗개 발령",
+      "North Korea news December 12 2026"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군",
-      "North Korea blackout mobilization"
+      "북한 열병식 준전시 진돗개 발령",
+      "North Korea news December 12 2026"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 북한 경고",
-      "South Korea Japan US warning North Korea"
+      "북한 열병식 준전시 진돗개 발령",
+      "북한 합참 발표 12월 13일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "North Korea news December 12 2026"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.dailynk.com/english/",
-    "https://www.kmjournal.net/news/articleView.html?idxno=14418",
-    "https://www.hankyung.com/article/2026121023847"
+    "https://kookbang.dema.mil.kr/newsWeb/20261211/11/ATCE_CTGR_0010010000/view.do",
+    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "최근 24시간 신규 군사 징후는 확인되지 않았다. 12/9~10 SRBM 발사와 12/1~3 김정은 방중은 경과한 배경이며 접경 열점 후보·완화 지표 신규 확인 없음.",
+  "overall_summary": "최근 24시간 안에 새로 확인된 징후는 없다. 12/10 SRBM 발사와 12/1 김정은 방중은 모두 24시간이 지난 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -62,13 +61,15 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/10 SRBM 발사는 24시간 경과(첫 보도 12/10)로 배경이고 24시간 안 새 접경 사건 없음."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/1 김정은 방중은 24시간 경과 배경이며 신규 파병·협정 보도 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -83,7 +84,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-13T00:10:57+00:00",
+  "checked_at": "2026-12-13T00:12:01+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

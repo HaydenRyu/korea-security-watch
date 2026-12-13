@@ -1,23 +1,23 @@
 {
- "fetched_at": "2026-12-13T04:22:26+00:00",
+ "fetched_at": "2026-12-13T05:34:31+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-13T04:22:26+00:00",
+ "last_ok_at": "2026-12-13T05:34:31+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1116,
-  "hits": 27,
-  "clusters": 19,
+  "hits": 26,
+  "clusters": 17,
   "by_group": {
-   "summit": 6,
+   "summit": 5,
    "mine": 3,
    "defect": 1,
    "spy": 1,
    "drone_balloon": 1,
    "alert": 2,
-   "border": 2,
+   "border": 1,
    "fire": 5
   }
  },
@@ -44,7 +44,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 8
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
@@ -62,9 +62,9 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "summit": {
-   "clusters": 6,
-   "max_independent": 1,
-   "latest": "2026-12-13T04:05:53+00:00"
+   "clusters": 5,
+   "max_independent": 2,
+   "latest": "2026-12-13T05:00:54+00:00"
   },
   "mine": {
    "clusters": 3,
@@ -92,7 +92,7 @@
    "latest": "2026-12-11T08:08:56+00:00"
   },
   "border": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-11T08:08:56+00:00"
   },
@@ -197,7 +197,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",

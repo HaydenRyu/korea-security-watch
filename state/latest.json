@@ -1,50 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 14일",
-      "North Korea Reuters"
+      "북한 합참 발표 오늘",
+      "North Korea news December 14 2026"
     ],
     "nuclear": [
-      "북한 합참 12월 14일",
-      "North Korea Reuters"
+      "North Korea news December 14 2026"
     ],
     "logistics": [
-      "북한 합참 12월 14일",
-      "North Korea Reuters"
+      "북한 합참 발표 오늘"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순"
+      "북한 합참 발표 오늘",
+      "지뢰 발견 DMZ(수집기 news_kr)"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "해킹 개인정보 유출 12월 14일",
+      "GPS 교란(수집기)"
     ],
     "foreign_forces": [
-      "김정은 방중 서해 구조물 주한미군 감축 Kim Jong Un China Russia visit"
+      "김정은 방중 방러 12월",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 12월 14일"
+      "North Korea news December 14 2026"
     ],
     "nk_internal": [
-      "North Korea Reuters"
+      "북한 합참 발표 오늘"
     ],
     "gov_warning": [
-      "북한 합참 12월 14일"
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "North Korea Reuters"
+      "국가보안법 구속(수집기)"
     ],
     "calm": [
-      "North Korea Reuters"
+      "남북 대화 제안(수집기)"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreaherald.com/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210213"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.yna.co.kr/view/AKR20261214070700504",
+    "https://www.segye.com/newsView/20261204507199"
   ],
-  "overall_summary": "최근 24시간 북한발 군사 징후 없음(미사일 발사·접경 사건 보도 없음, 12/9~10 단거리 발사는 24시간 밖). 접경 남측 열점 0건, 국내 해킹은 귀속 미확인 민간 사고만.",
+  "overall_summary": "최근 24시간 북한발 군사 징후 없음. 접경 열점 후보 0건, 국방일보·연합 원문상 정례 점검·인사청문 발언만 확인.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,27 +58,12 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 나이스정보통신이 12/9 외부 공격자의 침해로 정보 45,980건이 유출됐다고 12/13 발표했다.",
-      "meaning": "북한 연계 근거 없는 민간 해킹 사고로 군사 징후 아님.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "C",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "카드번호·계좌·주민번호는 유출 제외",
-        "공격 주체 언급 없음"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과 — 나이스정보통신 침해 발표 첫 보도 12/13, 신규 사고 보도 없음"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 12/1~4 방중·북한 경제대표단 방러는 24시간 밖 배경"
     },
     "parade_massing": {
       "status": "none"
@@ -94,14 +78,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T06:12:15+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-14T07:11:03+00:00",
-    "summary": "최근 24시간 북한발 군사 징후 없음(12/9~10 단거리 탄도미사일 발사는 24시간 밖, 김정은 12/14 곡물가공공장 시찰만 보도). 접경 열점·국내 귀속 사건 신규 없음."
-  }
+  "checked_at": "2026-12-14T08:10:57+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

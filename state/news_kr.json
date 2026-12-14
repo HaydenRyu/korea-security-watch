@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-14T12:06:51+00:00",
+ "fetched_at": "2026-12-14T13:17:18+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-14T12:06:51+00:00",
+ "last_ok_at": "2026-12-14T13:17:18+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1113,
-  "hits": 20,
+  "hits": 21,
   "clusters": 15,
   "by_group": {
    "summit": 3,
@@ -49,7 +49,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 0
+   "hits": 1
   },
   "국방일보": {
    "feeds": 1,
@@ -63,11 +63,11 @@
   "summit": {
    "clusters": 3,
    "max_independent": 1,
-   "latest": "2026-12-14T11:50:58+00:00"
+   "latest": "2026-12-14T12:46:49+00:00"
   },
   "alert": {
    "clusters": 2,
-   "max_independent": 2,
+   "max_independent": 3,
    "latest": "2026-12-14T11:28:21+00:00"
   },
   "fire": {
@@ -199,7 +199,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "세계일보",

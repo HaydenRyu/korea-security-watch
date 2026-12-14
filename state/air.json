@@ -1,17 +1,24 @@
 {
- "at": "2026-12-13T22:41:20+00:00",
- "south": 57,
- "area": 62,
- "baseline": 54,
- "ratio": 1.06,
- "samples": 5,
+ "at": "2026-12-13T23:56:31+00:00",
+ "south": 63,
+ "area": 74,
+ "baseline": 66.5,
+ "ratio": 0.95,
+ "samples": 6,
  "mil": [
   {
-   "type": "GLEX",
-   "name": "정찰용 비즈니스젯 가능",
-   "call": "",
-   "lat": 37.46,
-   "lon": 127.18
+   "type": "H60",
+   "name": null,
+   "call": "CARD68",
+   "lat": 37.33,
+   "lon": 127.1
+  },
+  {
+   "type": "H60",
+   "name": null,
+   "call": "CARD29",
+   "lat": 36.88,
+   "lon": 127.56
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

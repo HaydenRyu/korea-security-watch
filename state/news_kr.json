@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-14T15:41:14+00:00",
+ "fetched_at": "2026-12-14T16:53:58+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-14T15:41:14+00:00",
+ "last_ok_at": "2026-12-14T16:53:58+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1114,
-  "hits": 21,
+  "hits": 20,
   "clusters": 15,
   "by_group": {
    "summit": 3,
@@ -43,7 +43,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 8
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
@@ -87,8 +87,8 @@
   },
   "border": {
    "clusters": 1,
-   "max_independent": 2,
-   "latest": "2026-12-14T02:20:15+00:00"
+   "max_independent": 1,
+   "latest": "2026-12-14T02:01:22+00:00"
   },
   "defect": {
    "clusters": 1,
@@ -191,7 +191,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",

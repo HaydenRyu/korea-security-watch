@@ -1,10 +1,18 @@
 {
- "at": "2026-12-14T10:53:51+00:00",
- "south": 81,
- "area": 95,
- "baseline": 81.0,
- "ratio": 1.0,
- "samples": 6,
- "mil": [],
+ "at": "2026-12-14T12:06:22+00:00",
+ "south": 79,
+ "area": 101,
+ "baseline": 72.0,
+ "ratio": 1.1,
+ "samples": 4,
+ "mil": [
+  {
+   "type": "H60",
+   "name": null,
+   "call": "CARD60",
+   "lat": 37.66,
+   "lon": 127.13
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

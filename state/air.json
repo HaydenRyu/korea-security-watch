@@ -1,10 +1,25 @@
 {
- "at": "2026-12-14T03:42:32+00:00",
- "south": 70,
- "area": 84,
- "baseline": 83.0,
- "ratio": 0.84,
- "samples": 6,
- "mil": [],
+ "at": "2026-12-14T04:56:39+00:00",
+ "south": 75,
+ "area": 89,
+ "baseline": 79,
+ "ratio": 0.95,
+ "samples": 7,
+ "mil": [
+  {
+   "type": "C30J",
+   "name": "C-130J 수송기",
+   "call": "HRCLS85",
+   "lat": 35.83,
+   "lon": 129.98
+  },
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "CNV7107",
+   "lat": 34.2,
+   "lon": 132.13
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

@@ -1,53 +1,47 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 노농적위군 준전시 등화관제 38 North",
-      "북한 합참 발표 12월 14일"
+      "북한 도발 합참 12월 14일",
+      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters"
+      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
     ],
     "logistics": [
-      "북한 병력 이동 노농적위군 준전시 등화관제 38 North"
+      "북한 도발 합참 12월 14일"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ 귀순 NLL 북한"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 병력 이동 노농적위군 준전시 등화관제 38 North"
+      "북한 도발 합참 12월 14일"
     ],
     "nk_internal": [
-      "북한 병력 이동 노농적위군 준전시 등화관제 38 North"
+      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 14일",
-      "북한 일본 장거리타격 표적 12월 13일 노동당"
+      "북한 도발 합참 12월 14일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea hackers attributed FBI"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.etoday.co.kr/news/view/2659548",
-    "https://www.hankyung.com/article/2026112745287",
-    "https://www.upi.com/Top_News/World-News/2026/11/13/North-Korea-FBI-DOJ-cyber-hackers-video-Binance/5521794552076/",
-    "https://news.nate.com/view/20261214n00114"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
+    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후 없음. 12/9~10 단거리 탄도미사일 발사(정례)와 12/12 북한의 일본 홋카이도 장거리타격기지 표적 위협은 배경이며, 접경 열점 후보 0건·국내 언론 수집에서도 새 접경·군사 사건은 없었다.",
+  "overall_summary": "최근 24시간 새 군사 징후 없음. 12/9~10 SRBM 발사와 12/12 북한의 일본 장거리타격기지 표적 위협은 24시간이 지난 배경이고, 접경 열점 후보 0건·국내 언론 수집에서도 새 접경 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,7 +53,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장의 12/11 강화 접경 점검(국방일보)만 있고 새 충돌·지뢰 발견 보도는 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -80,7 +75,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T11:11:30+00:00",
+  "checked_at": "2026-12-14T11:11:53+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

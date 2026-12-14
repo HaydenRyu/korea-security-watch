@@ -1,45 +1,49 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 14 2026"
-    ],
-    "nuclear": [
-      "North Korea Reuters December 14 2026",
-      "북한 합참 발표 오늘"
-    ],
-    "logistics": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 14 2026"
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 귀순 DMZ"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 GPS 교란 사이버 공격"
+      "지뢰 발견 DMZ 귀순"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 합참 발표 오늘"
-    ],
-    "nk_internal": [
-      "North Korea Reuters December 14 2026"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 오늘"
+    "nuclear": [
+      "North Korea missile nuclear troops December 2026",
+      "NK News North Korea Hokkaido nuclear threat"
     ],
     "hybrid_ops": [
-      "North Korea Reuters December 14 2026"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "troop_movement": [
+      "North Korea missile nuclear troops December 2026",
+      "북한 병력 이동 전방 증강"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 러시아"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 합참"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261214515308",
+    "https://www.cp24.com/news/world/2026/12/10/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.nknews.org/category/news/"
+    "https://www.thestar.com.my/news/world/2026/12/13/north-korea-warns-japan039s-missile-deployments-will-become-targets-for-its-strategic-weapons",
+    "https://www.mt.co.kr/hotissue/4740"
   ],
-  "overall_summary": "신규 군사 징후 없음 — 북한의 일본 미사일 기지 핵 표적 위협(발언)만 이어지고 발사·접경 사건 보도는 없다. 국내 언론 수집 13묶음 중 징후 해당 없음.",
+  "overall_summary": "북한이 일본 장거리무기 배치 장소를 핵·전략무기 표적으로 삼겠다는 위협 발언 외에 새 군사 징후는 없다. 12/9~10 탄도미사일 시험은 24시간이 지나 배경이며 직전 회차와 큰 변화 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -47,29 +51,36 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 일본의 홋카이도 미사일 기지를 핵 표적에 두겠다고 위협했다(NK News 12/14, 발언만).",
-      "meaning": "위협 발언으로 실전 배치 근거는 없다.",
+      "region": "일본 홋카이도",
+      "summary": "북한이 KCNA를 통해 일본 자위대 장거리 타격무기 배치 장소를 전략무기 표적에 넣겠다고 위협했다(12/12 발언, Reuters 12/13 보도, 발언만).",
+      "meaning": "실행 조치 없는 위협 발언으로 정례 범위다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "name": "Reuters(The Star 전재)",
+          "tier": "B",
+          "url": "https://www.thestar.com.my/news/world/2026/12/13/north-korea-warns-japan039s-missile-deployments-will-become-targets-for-its-strategic-weapons"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "Kim Jong Sik 발언을 KCNA가 12/12 보도",
+        "일본 12/11 Type-25 활공탄 홋카이도 배치 직후"
+      ],
+      "speculation": []
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "새 지뢰·월선 발견 보도 없음; 9월 DMZ 지뢰 사건은 배경."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "12/1 김정은 방중 등은 24시간 이전 배경."
+      "summary": "12/1 김정은 방중·김덕훈 방러 경제대표단은 24시간 경과한 배경 사안."
     },
     "parade_massing": {
       "status": "none"
@@ -84,7 +95,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T15:10:50+00:00",
+  "checked_at": "2026-12-14T16:11:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

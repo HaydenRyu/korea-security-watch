@@ -1,56 +1,58 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "nuclear": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 NLL",
-      "북한 합참 발표 12월 14일"
+      "북한 합참 발표 오늘 도발"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격",
-      "North Korea Kim Jong Un China Russia visit"
+      "GPS 교란"
     ],
     "foreign_forces": [
       "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
+      "김정은 방중",
+      "서해 구조물 주한미군 감축"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "North Korea talks offer"
+    ],
+    "troop_movement": [
+      "북한 합참 발표 오늘 도발",
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "nuclear": [
+      "북한 합참 발표 오늘 도발",
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "logistics": [
+      "북한 합참 발표 오늘 도발",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 14일",
+      "북한 합참 발표 오늘 도발",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 14일",
+      "북한 합참 발표 오늘 도발",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "hybrid_ops": [
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "calm": [
-      "북한 합참 발표 12월 14일",
+      "북한 합참 발표 오늘 도발",
       "North Korea Kim Jong Un China Russia visit"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261213508285",
     "https://www.nknews.org/category/news/",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210213"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210213",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "감지된 border 묶음(파주 DMZ 평화관광 시설 사용료 조정)은 군사 사건이 아닌 행정 기사로 징후가 아니다. 12/9~10 SRBM 발사(정례) 이후 24시간 안의 새 군사 징후는 없고, 국내 사고는 나이스정보통신 해킹(귀속 미확인)뿐이다.",
+  "overall_summary": "24시간 안의 새 군사 징후는 없다(12/10 SRBM 이후 NK News·Korea Times 최신글은 일상 동정·대일 비난). 국내 사고는 나이스정보통신 해킹(귀속 미확인)뿐이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,8 +70,8 @@
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 나이스정보통신이 12/9 외부 공격자의 침해로 임직원·가맹점 임직원 정보 45,980건이 유출됐다고 12/13 발표했다.",
-      "meaning": "북한 연계는 공개되지 않았고 금융거래 정보는 유출되지 않아 등급 근거가 되지 않는다.",
+      "summary": "귀속 미확인 — 나이스정보통신이 12/9 외부 공격자의 침해로 정보 45,980건이 유출됐다고 12/13 발표했다.",
+      "meaning": "북한 연계가 공개되지 않아 등급 근거가 되지 않는다.",
       "sources": [
         {
           "name": "데일리시큐",
@@ -79,7 +81,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/9 23:28경 침입, 12/10 06:59 확인, 12/13 공식 발표"
+        "12/9 침입, 12/10 확인, 12/13 발표; 북한 언급 없음"
       ],
       "speculation": []
     },
@@ -99,14 +101,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T02:24:49+00:00",
+  "checked_at": "2026-12-14T04:10:46+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-14T03:10:51+00:00",
-    "summary": "접경 새 군사 징후 없음(파주 DMZ 시설 사용료 행정 기사, 홍익표 후보자 확성기·9·19 발언은 정치 기사). 12/10 SRBM 발사 이후 NK News 최신글도 12/11로 24시간 내 신규 동향 없음."
-  }
+  "active": []
 }

@@ -1,52 +1,52 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops deployment Reuters December 14 2026"
-    ],
-    "nuclear": [
-      "North Korea Reuters missile troops December 14 2026",
-      "북한 핵 일본 홋카이도 위협"
-    ],
-    "logistics": [
-      "North Korea munitions Russia shipment",
-      "북한 탄약 러시아 수송"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "DMZ NLL North Korea border clash"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순"
     ],
     "foreign_forces": [
       "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군",
-      "North Korea wartime alert blackout"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향 합참",
-      "DEFCON Korea raised"
+    "electronic_cyber": [
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hackers"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 North Korea nuclear Japan missile targets"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 물자 수송"
+    ],
+    "logistics": [
+      "North Korea troop movement ammunition logistics December 2026"
+    ],
+    "parade_massing": [
+      "북한 열병식 준전시 등화관제 노농적위군 동원",
+      "North Korea parade wartime mobilization December 2026"
+    ],
+    "nk_internal": [
+      "북한 열병식 준전시 등화관제 노농적위군 동원",
+      "North Korea parade wartime mobilization December 2026"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향 긴급 경고 한미일 정부",
+      "DEFCON Korea government warning North Korea December 2026"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261214515308",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/"
+    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
+    "https://www.dawn.com/news/2050896/north-korea-to-designate-japans-missile-sites-as-major-targets",
+    "https://www.nknews.org/",
+    "https://www3.nhk.or.jp/rss/news/cat6.xml",
+    "https://mbiz.heraldcorp.com/article/10966256",
+    "https://mbiz.heraldcorp.com/article/10955350"
   ],
-  "overall_summary": "새 군사 징후는 없고 일본 배치 무기에 대한 북한 위협 발언만 이어진다. 국내 언론 수집·접경 열점 모두 징후 후보가 없어 직전 회차와 같다.",
+  "overall_summary": "일본 배치 무기에 대한 북한의 위협 발언만 이어지며 새 군사 징후는 없다. 국내 언론 수집(16묶음)에서도 접경 징후 후보가 없고 직전 회차와 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,8 +61,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "NK News 12/14: 북중 국경위원회 회담 재개·러시아 선박 제재 보도(제목만, 신규 군사협력 확인 아님) — 배경."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -77,26 +76,33 @@
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "일본 홋카이도",
-      "summary": "북한이 일본 장거리 타격무기 배치지를 핵 타격 대상으로 삼겠다고 위협했다(12/12~14 보도, 발언만).",
+      "lat": 43.0,
+      "lon": 141.35,
+      "summary": "북한이 일본 장거리 타격무기 배치지를 전략무기 표적으로 삼겠다고 위협했다(12/12~14 보도, 발언만).",
       "meaning": "실행 조치 없는 위협 발언으로 정례 범위다.",
       "sources": [
         {
-          "name": "Korea Times",
+          "name": "Reuters(Spokesman-Review 전재)",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+          "url": "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
+        },
+        {
+          "name": "AFP(Dawn)",
+          "tier": "B",
+          "url": "https://www.dawn.com/news/2050896/north-korea-to-designate-japans-missile-sites-as-major-targets"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/12 북한이 일본 홋카이도 미사일 배치지를 표적 가능하다고 경고"
+        "12/12 북한 당 간부가 일본 배치 장거리 타격무기 기지를 전략무기 표적에 추가한다고 발언"
       ],
       "speculation": []
     }
   },
-  "checked_at": "2026-12-14T18:10:50+00:00",
+  "checked_at": "2026-12-14T19:11:54+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

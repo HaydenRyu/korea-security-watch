@@ -1,56 +1,61 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 14일",
-      "North Korea troops Reuters"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear 38 North"
+      "북한 핵시설 영변 강선",
+      "North Korea nuclear enrichment"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한",
-      "NLL 귀순 월선"
+      "지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안 발견",
+      "북한 합참 발표 12월 14일"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 공격",
+      "랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
+      "김정은 방중 방러",
       "Kim Jong Un China Russia visit",
-      "주한미군 감축",
-      "서해 구조물"
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 발령 데프콘",
+      "North Korea Reuters December 14 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원",
-      "확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261213508285",
+    "https://koreaherald.com/article/10968471",
     "https://www.dailysecu.com/news/articleView.html?idxno=210213",
-    "https://m.news.nate.com/view/20261209n29106"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261213508285",
+    "https://view.asiae.co.kr/article/2026121411394409891",
+    "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now"
   ],
-  "overall_summary": "수집기 알림 묶음(합참의장 후보자 청문 발언)과 신규 접경·군사 사건은 확인되지 않았고, 12/9~10 미사일 발사 이후 24시간 내 새 징후는 없다. 접경 열점 후보는 직전 회차 이후 신규 없음, 나이스정보통신 해킹은 귀속 미확인으로 배경 수준이다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없다(김정은 곡물공장 시찰, 합참의장 후보자 청문 답변뿐). 12/9~10 미사일 발사와 12/1~3 방중은 24시간이 지난 배경이고, 접경 열점 신규 후보도 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,6 +68,26 @@
     },
     "border_clash": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "국내",
+      "summary": "귀속 미확인 — 나이스정보통신이 12/9 외부 공격자의 침해로 정보 45,980건이 유출됐다고 12/13 발표했다.",
+      "meaning": "북한 연계는 확인되지 않은 민간 침해 사고로 군사 의미는 제한적이다.",
+      "sources": [
+        {
+          "name": "데일리시큐",
+          "tier": "B",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "나이스정보통신 개인정보 45,980건 유출 보도"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none"
@@ -78,29 +103,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 나이스정보통신이 12/9 외부 공격자의 침해로 정보 45,980건이 유출됐다고 12/13 발표했다.",
-      "meaning": "북한 연계 근거 없는 민간 해킹 사고로 군사 징후 아님.",
-      "sources": [
-        {
-          "name": "데일리시큐",
-          "tier": "C",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210213"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "카드번호·계좌·주민번호는 유출 제외",
-        "공격 주체 언급 없음"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-14T05:29:50+00:00",
+  "checked_at": "2026-12-14T06:11:17+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

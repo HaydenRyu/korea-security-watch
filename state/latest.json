@@ -1,59 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한군 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 15일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 핵실험 영변 풍계리",
-      "North Korea nuclear Yongbyon"
-    ],
-    "logistics": [
-      "북한 탄약 수송 군수",
-      "North Korea ammunition shipment"
+      "North Korea threatens Japanese missile sites nuclear crosshairs"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순",
-      "North Korea DMZ border"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 12월"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 시진핑 지진 위로전문",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "North Korea China border committee talks first time in eight years"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약 라선"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
+      "북한 열병식 집결 준비"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea wartime mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning Japan government"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 12월",
+      "North Korea attributed FBI hackers December 2026"
     ],
     "calm": [
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261214515308",
-    "https://www.nknews.org",
-    "https://www.nknews.org/2026/12/north-korea-threatens-to-put-japanese-missile-sites-in-nuclear-crosshairs/",
-    "https://www.koreajoongangdaily.com/korea/north-korea-threatens-to-target-japans-longrange-missile-deployment-sites/13020527",
-    "https://www.khan.co.kr/article/202612142018001/",
-    "https://www.ytn.co.kr/_ln/0101_202612122312243982"
+    "https://www.nknews.org/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "신규 징후는 법무부 K-ETA 해킹(귀속 미확인) 1건뿐이다. 북한 군수공업부의 일본 미사일 기지 위협 성명(12/12~13)과 FBI 북한인 24명 수배(12/12)는 24시간 경과 배경이고, 접경 열점 후보는 0건이다.",
+  "overall_summary": "24시간 내 새 접경·군사 징후는 확인되지 않았다. 12/12~13 북한의 일본 장거리 미사일 배치 경고(성명)와 12/1~3 김정은 방중은 배경이다. 이번 회차는 검색·원문 범위가 제한적이었다(항목별 한·영 검색 일부 미수행, 접경 열점 후보 0건).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,30 +57,10 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "lat": 37.57,
-      "lon": 126.98,
-      "summary": "귀속 미확인 — 법무부 전자여행허가(K-ETA) 사이트가 취약점 공격으로 뚫려 외국인 약 1만2000명 정보가 유출됐고 비자포털·하이코리아도 조사 중이다.",
-      "meaning": "정부 사이트 해킹이나 북한·중국 소행으로 밝혀진 바 없고 서비스 마비도 없다.",
-      "sources": [
-        {
-          "name": "경향신문",
-          "tier": "B",
-          "url": "https://www.khan.co.kr/article/202612142018001/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "법무부가 K-ETA 홈페이지 취약점 공격으로 약 1만2000명 정보 유출 추정이라고 밝혔다"
-      ],
-      "speculation": []
+      "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은의 시진핑 지진 위로전문(12/14~15)은 정상 간 의례 서신으로 군사 협력 신호가 아니며, 원문을 열지 못해 징후로 올리지 않는다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -103,12 +72,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "FBI 북한인 24명 수배 보도(YTN 12/12)는 24시간 경과 배경이다."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-14T23:10:59+00:00",
-  "grade": 1,
-  "grade_label": "주의",
+  "checked_at": "2026-12-14T23:11:51+00:00",
+  "grade": 0,
+  "grade_label": "평시",
   "active": []
 }

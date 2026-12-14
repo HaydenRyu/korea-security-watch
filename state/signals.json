@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T08:10:57+00:00",
+  "updated_at": "2026-12-14T09:11:27+00:00",
   "active": [
     {
       "id": "scheduled_event-20261129-32786b9f",
@@ -31,6 +31,20 @@
         "url": "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/",
         "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
         "publisher": "Reuters"
+      }
+    },
+    {
+      "id": "nk_threat-20261214-58eb1c4b",
+      "kind": "nk_threat",
+      "summary": "북한이 12/13 일본 홋카이도 배치 장거리 활공미사일 기지를 전략무기 표적으로 삼겠다고 예고했다.",
+      "window": null,
+      "level": "report",
+      "first_seen": "2026-12-14T09:11:27+00:00",
+      "expires": "2026-12-28",
+      "source": {
+        "url": "https://www.dawn.com/news/2050896/north-korea-to-designate-japans-missile-sites-as-major-targets",
+        "title": "North Korea to designate Japan's missile sites as 'major targets'",
+        "publisher": "Dawn(AFP)"
       }
     }
   ],

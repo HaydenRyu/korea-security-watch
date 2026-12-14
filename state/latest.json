@@ -1,55 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters December 14 2026"
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "North Korea Reuters December 14 2026",
-      "북한 합참 발표 12월 14일"
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters December 14 2026"
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "parade_massing": [
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "nk_internal": [
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "gov_warning": [
+      "북한 합참 발표 12월 14일 속보",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ",
-      "북한 합참 발표 12월 14일"
+      "목함지뢰 해안 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출",
-      "North Korea Reuters December 14 2026"
+      "GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "김정은 방중 방러",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters December 14 2026"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters December 14 2026"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 12월 14일",
-      "North Korea Reuters December 14 2026"
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea Reuters December 14 2026"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261013513547",
+    "https://www.segye.com/newsView/20261214515308",
+    "https://www.nknews.org",
     "https://www.koreatimes.co.kr/southkorea/defense",
     "https://www.koreaherald.com/list.php?ct=020300"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후 없음. 12월 초 김정은 방중·12/9~10 SRBM 등은 배경이며 국내 언론 수집에서도 새 접경 사건은 없었다.",
+  "overall_summary": "최근 24시간 새 군사 징후 없음. 합참의장 후보자 청문 관련 보도와 김정은 12월 초 방중은 배경이며 접경 새 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,15 +62,13 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "새 충돌·지뢰 발견 보도 없음(강화 해안 지뢰는 8~10월 배경)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12월 초 방중은 24시간 지난 배경이며 새 파병·협정 보도 없음."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -84,7 +83,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T12:11:20+00:00",
+  "checked_at": "2026-12-14T13:11:24+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

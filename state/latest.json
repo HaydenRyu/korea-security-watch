@@ -1,31 +1,27 @@
 {
   "coverage": {
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troops deployment Reuters"
     ],
     "nuclear": [
-      "North Korea missile nuclear troops December 2026",
-      "NK News North Korea Hokkaido nuclear threat"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
-    ],
-    "troop_movement": [
-      "North Korea missile nuclear troops December 2026",
-      "북한 병력 이동 전방 증강"
+      "North Korea missile nuclear Japan Hokkaido"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 탄약 군수 수송 러시아",
+      "North Korea munitions Russia shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "합참 지뢰 목함지뢰 해안"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
@@ -35,52 +31,37 @@
     ],
     "gov_warning": [
       "진돗개 발령 데프콘 상향 합참"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.cp24.com/news/world/2026/12/10/north-korea-fires-ballistic-missiles-into-sea-for-second-straight-day/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.thestar.com.my/news/world/2026/12/13/north-korea-warns-japan039s-missile-deployments-will-become-targets-for-its-strategic-weapons",
-    "https://www.mt.co.kr/hotissue/4740"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/",
+    "https://www.koreaherald.com/list/North-Korea"
   ],
-  "overall_summary": "북한이 일본 장거리무기 배치 장소를 핵·전략무기 표적으로 삼겠다는 위협 발언 외에 새 군사 징후는 없다. 12/9~10 탄도미사일 시험은 24시간이 지나 배경이며 직전 회차와 큰 변화 없다.",
+  "overall_summary": "새 군사 징후는 없고 일본 배치 무기에 대한 북한 위협 발언만 이어진다. 접경 열점·국내 언론 수집에서도 징후 후보가 없어 직전 회차와 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "일본 홋카이도",
-      "summary": "북한이 KCNA를 통해 일본 자위대 장거리 타격무기 배치 장소를 전략무기 표적에 넣겠다고 위협했다(12/12 발언, Reuters 12/13 보도, 발언만).",
-      "meaning": "실행 조치 없는 위협 발언으로 정례 범위다.",
-      "sources": [
-        {
-          "name": "Reuters(The Star 전재)",
-          "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/13/north-korea-warns-japan039s-missile-deployments-will-become-targets-for-its-strategic-weapons"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "Kim Jong Sik 발언을 KCNA가 12/12 보도",
-        "일본 12/11 Type-25 활공탄 홋카이도 배치 직후"
-      ],
-      "speculation": []
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "새 지뢰·월선 발견 보도 없음; 9월 DMZ 지뢰 사건은 배경."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "12/1 김정은 방중·김덕훈 방러 경제대표단은 24시간 경과한 배경 사안."
+      "summary": "NK News 12/14: 북중 국경위원회 회담 8년 만에 재개 보도(제목만, 신규 군사협력 아님) — 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -93,9 +74,28 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "region": "일본 홋카이도",
+      "summary": "북한이 일본 장거리 타격무기 배치지를 전략무기 표적으로 삼겠다고 위협했다(12/12 발언, 발언만).",
+      "meaning": "실행 조치 없는 위협 발언으로 정례 범위다.",
+      "sources": [
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/12 북한이 일본 홋카이도 미사일 배치지를 표적 가능하다고 경고"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-14T16:11:01+00:00",
+  "checked_at": "2026-12-14T17:10:54+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,47 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 도발 합참 12월 14일",
-      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
+      "북한 합참 발표 12월 14일",
+      "North Korea Reuters December 14 2026"
     ],
     "nuclear": [
-      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
+      "North Korea Reuters December 14 2026",
+      "북한 합참 발표 12월 14일"
     ],
     "logistics": [
-      "북한 도발 합참 12월 14일"
+      "북한 합참 발표 12월 14일",
+      "North Korea Reuters December 14 2026"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "목함지뢰 해안 발견 DMZ",
+      "북한 합참 발표 12월 14일"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 개인정보 유출",
+      "North Korea Reuters December 14 2026"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
+      "김정은 방중 방러",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 도발 합참 12월 14일"
+      "북한 합참 발표 12월 14일",
+      "North Korea Reuters December 14 2026"
     ],
     "nk_internal": [
-      "North Korea missile launch OR nuclear test OR troops news this week December 2026"
+      "북한 합참 발표 12월 14일",
+      "North Korea Reuters December 14 2026"
     ],
     "gov_warning": [
-      "북한 도발 합참 12월 14일"
+      "북한 합참 발표 12월 14일",
+      "North Korea Reuters December 14 2026"
     ],
     "hybrid_ops": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "North Korea Reuters December 14 2026"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
-    "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles",
-    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
+    "https://www.segye.com/newsView/20261013513547",
+    "https://www.koreatimes.co.kr/southkorea/defense",
+    "https://www.koreaherald.com/list.php?ct=020300"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후 없음. 12/9~10 SRBM 발사와 12/12 북한의 일본 장거리타격기지 표적 위협은 24시간이 지난 배경이고, 접경 열점 후보 0건·국내 언론 수집에서도 새 접경 사건은 없었다.",
+  "overall_summary": "최근 24시간 새 군사 징후 없음. 12월 초 김정은 방중·12/9~10 SRBM 등은 배경이며 국내 언론 수집에서도 새 접경 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,13 +62,14 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "합참의장의 12/11 강화 접경 점검(국방일보)만 있고 새 충돌·지뢰 발견 보도는 없다."
+      "summary": "새 충돌·지뢰 발견 보도 없음(강화 해안 지뢰는 8~10월 배경)."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 12월 초 방중은 24시간 지난 배경이며 새 파병·협정 보도 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -75,7 +84,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-14T11:11:53+00:00",
+  "checked_at": "2026-12-14T12:11:20+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

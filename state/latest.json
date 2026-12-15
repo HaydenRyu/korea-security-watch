@@ -1,67 +1,69 @@
 {
   "coverage": {
-    "nuclear": [
-      "김정은 핵무기 기지 시찰 핵무기 생산 확대 조선중앙통신",
-      "North Korea Kim Jong Un nuclear weapons Reuters"
-    ],
-    "border_clash": [
-      "북한 목함지뢰 지뢰 발견 DMZ 합참"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한 서해 구조물 주한미군 감축 김정은 방중",
-      "북한 해킹 사이버 공격 12월 15일",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "gov_warning": [
-      "North Korea missile launch OR border OR GPS jamming December 15 2026"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 North Korea troop movement"
+      "북한 병력 이동",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 핵무기 기지 김정은",
+      "North Korea nuclear Kim Jong Un"
     ],
     "logistics": [
-      "북한 군수 수송 탄약 North Korea logistics ammunition"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "North Korea DMZ NLL"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 North Korea parade"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 North Korea wartime mobilization"
+      "북한 준전시 대피훈련",
+      "North Korea mobilization"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘",
+      "South Korea DEFCON alert"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
-    "https://www.segye.com/newsView/20261215509441",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.segye.com/newsView/20261215509441"
   ],
-  "overall_summary": "김정은의 12/14 핵무기 기지 시찰(KCNA 12/15, 북한 주장)이 유일한 신규 보도이며 연말 전원회의 의제 예고 수준이다. 접경 열점 후보 0건, 국내 언론 수집에서도 군사 징후 없음.",
+  "overall_summary": "김정은 핵기지 시찰 주장(KCNA)은 정례 범위의 발언·시찰이며 신규 군사 징후는 없다. 접경 열점·국내 언론 수집에서도 도발 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
       "region": "북한",
-      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 핵무기 생산 확대를 논의했다고 조선중앙통신이 12/15 전했다(NK News·코리아타임스/연합 보도, 북한 주장).",
-      "meaning": "연말 당 전원회의에서 핵 분야가 주요 의제가 될 것을 예고하는 발언·시찰 단계다.",
+      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 연말 전원회의에서 핵 분야를 안건으로 다룬다고 조선중앙통신 김정식 담화(12/15)가 밝혔다(코리아타임스 보도, 북한 주장).",
+      "meaning": "연말 전원회의 핵 분야 의제화를 예고한 시찰·발언 단계다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "B",
-          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
-        },
-        {
-          "name": "코리아타임스(연합)",
+          "name": "코리아타임스",
           "tier": "B",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
         }
@@ -69,7 +71,7 @@
       "confidence": "중간",
       "facts": [
         "KCNA 12/15 김정식 담화: 김정은 12/14 핵무기 기지 시찰",
-        "연말 당 전원회의에서 핵 분야 의제화"
+        "한미 NCG 7차 회의를 핵 활동 가속 계기로 주장"
       ],
       "speculation": []
     },
@@ -77,13 +79,15 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장이 12/11 볼음도 경계태세를 점검했으나 신규 도발·지뢰 발견 보도는 없다."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/1 김정은 방중 정상회담과 12/2 북 경제대표단 방러는 24시간 경과 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -98,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T07:11:18+00:00",
+  "checked_at": "2026-12-15T08:11:05+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

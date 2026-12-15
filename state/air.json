@@ -1,24 +1,24 @@
 {
- "at": "2026-12-15T10:10:03+00:00",
- "south": 80,
- "area": 92,
- "baseline": 81.5,
- "ratio": 0.98,
- "samples": 6,
+ "at": "2026-12-15T11:26:30+00:00",
+ "south": 79,
+ "area": 96,
+ "baseline": 71,
+ "ratio": 1.11,
+ "samples": 7,
  "mil": [
   {
    "type": "H64",
    "name": null,
-   "call": "MERCS20",
-   "lat": 36.86,
-   "lon": 127.0
+   "call": "MERCS78",
+   "lat": 37.07,
+   "lon": 127.14
   },
   {
    "type": "BE20",
    "name": null,
    "call": "CATS93",
-   "lat": 33.86,
-   "lon": 131.14
+   "lat": 36.96,
+   "lon": 127.2
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

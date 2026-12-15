@@ -1,56 +1,45 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 속보 합참 12월 15일",
-      "North Korea Reuters December 15 2026"
+      "북한 합참 발표 오늘"
     ],
     "nuclear": [
-      "북한 전원회의 핵 증강 NK News",
-      "North Korea Reuters December 15 2026"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 속보 합참 12월 15일",
-      "North Korea Reuters December 15 2026"
+      "북한 합참 발표 오늘"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea Reuters December 15 2026"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 12월",
-      "서해 구조물 주한미군 감축 GPS 교란",
-      "North Korea attributed FBI hackers"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 GPS 교란"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 속보 합참 12월 15일",
-      "North Korea Reuters December 15 2026"
+      "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "북한 속보 합참 12월 15일",
-      "North Korea Reuters December 15 2026"
+      "북한 합참 발표 오늘"
     ],
     "gov_warning": [
-      "북한 속보 합참 12월 15일",
-      "North Korea Reuters December 15 2026"
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hackers"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "calm": [
-      "North Korea talks offer 남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261215509441",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "북한은 한미 NCG 회의를 빌미로 연말 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔으나(북한 주장), 24시간 안에 새로 확인된 군사 도발·병력 이동 징후는 없다. 접경 남측 열점·국내 신규 사이버 사건·귀속 발표도 확인되지 않았다.",
+  "overall_summary": "북한이 한미 NCG 회의를 빌미로 연말 전원회의에서 핵 증강을 채택하겠다는 주장(KCNA 경유, 직전 회차와 동일 사건)만 있고, 24시간 안에 새로 확인된 병력 이동·도발·접경 사건은 없다. 접경 열점 후보 0건, 국내 신규 사이버·귀속 발표·완화 지표도 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,18 +47,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한 대남담당 부부장급 인사가 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔다(북한 주장).",
+      "summary": "북한 김정식이 KCNA를 통해 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 안건으로 올리겠다고 밝혔다(북한 주장).",
       "meaning": "위협 발언 수위 상승이나 실행 징후는 확인되지 않는다.",
       "sources": [
         {
-          "name": "Korea Times(연합 기반)",
+          "name": "Korea Times",
           "tier": "B",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정식이 12/15 전원회의에서 핵 증강이 주요 의제라고 밝힘",
+        "김정식이 12/15 KCNA 성명으로 핵 증강을 연말 전원회의 주요 안건으로 올리겠다고 밝힘",
         "김정은이 전날 핵무기 기지를 방문했다는 북한 측 주장"
       ],
       "speculation": []
@@ -81,8 +70,7 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "12월 초 산업은행·예탁원 해킹은 24시간 이전 사건이며 귀속 미확인이라 배경으로만 둔다."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -100,7 +88,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T15:11:45+00:00",
+  "checked_at": "2026-12-15T16:10:41+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

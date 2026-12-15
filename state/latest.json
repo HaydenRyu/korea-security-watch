@@ -1,19 +1,20 @@
 {
   "coverage": {
     "nuclear": [
-      "북한 합참 발표 12월 15일",
-      "North Korea Kim Jong Un nuclear base plenary"
+      "North Korea Kim Jong Un nuclear base plenary",
+      "북한 핵 전원회의"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "북한 합참 발표 12월 15일 지뢰 DMZ 귀순",
+      "지뢰 발견 목함지뢰 해안"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "랜섬웨어 공격 해킹 개인정보 유출 12월"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "North Korea Kim Jong Un China Russia visit",
-      "주한미군 감축 서해 구조물"
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의"
@@ -38,11 +39,11 @@
     ]
   },
   "opened": [
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261215509441",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
-    "https://www.sidae.com/article/2026121415151649840"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
   ],
-  "overall_summary": "북한 12/15 담화(핵기지 시찰·연말 전원회의 핵 안건화 예고)는 발언 단계로 정례 범위이며 새 징후는 없다. 국내 언론 감지 묶음 mine 은 호르무즈 기뢰·정치 기사로 한반도 지뢰와 무관했고, 접경 열점 보도 없음.",
+  "overall_summary": "북한 12/15 담화(핵기지 시찰·연말 전원회의 핵 안건화)는 발언 단계로 정례 범위이며 새 징후는 없다. 국내 수집 묶음은 호르무즈 기뢰·정치·합참의장 인사 기사로 한반도 군사 징후와 무관했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,8 +52,7 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "감지 묶음 mine 은 호르무즈 기뢰·정치 기사라 한반도와 무관하며, 11월 중순 이후 MDL 침범 식별도 없다(시대일보)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -87,13 +87,12 @@
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 12/15 담화: 김정은 12/14 핵무기 기지 시찰",
-        "한미 NCG 7차 회의를 핵 활동 가속 계기로 주장"
+        "KCNA 12/15 담화: 김정은 핵무기 기지 시찰"
       ],
       "speculation": []
     }
   },
-  "checked_at": "2026-12-15T09:54:22+00:00",
+  "checked_at": "2026-12-15T10:10:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

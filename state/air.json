@@ -1,31 +1,66 @@
 {
- "at": "2026-12-15T04:54:06+00:00",
- "south": 77,
- "area": 99,
- "baseline": 78,
- "ratio": 0.99,
- "samples": 7,
+ "at": "2026-12-15T06:07:04+00:00",
+ "south": 91,
+ "area": 108,
+ "baseline": 72,
+ "ratio": 1.26,
+ "samples": 5,
  "mil": [
-  {
-   "type": "H60",
-   "name": null,
-   "call": "",
-   "lat": 37.55,
-   "lon": 126.6
-  },
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.37,
-   "lon": 126.74
+   "lat": 37.32,
+   "lon": 126.23
   },
   {
    "type": "H60",
    "name": null,
-   "call": "CARD97",
-   "lat": 37.91,
-   "lon": 127.15
+   "call": "CARD66",
+   "lat": 37.34,
+   "lon": 126.69
+  },
+  {
+   "type": "H64",
+   "name": null,
+   "call": "MERCS40",
+   "lat": 36.96,
+   "lon": 127.09
+  },
+  {
+   "type": "H60",
+   "name": null,
+   "call": "",
+   "lat": 37.03,
+   "lon": 127.13
+  },
+  {
+   "type": "B190",
+   "name": null,
+   "call": "CATS21",
+   "lat": 36.26,
+   "lon": 128.06
+  },
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "CATS13",
+   "lat": 35.84,
+   "lon": 128.55
+  },
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "CATS93",
+   "lat": 33.77,
+   "lon": 129.77
+  },
+  {
+   "type": "C68A",
+   "name": null,
+   "call": "PLUTO33",
+   "lat": 34.11,
+   "lon": 131.32
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

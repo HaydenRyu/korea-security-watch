@@ -1,58 +1,47 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
     "nuclear": [
-      "김정은 핵무기 기지 시찰 조선중앙통신",
-      "North Korea nuclear base Kim inspects"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "김정은 핵무기 기지 시찰 핵무기 생산 확대 조선중앙통신",
+      "North Korea Kim Jong Un nuclear weapons Reuters"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "DMZ 귀순",
-      "북한 합참 지뢰 발견 DMZ 귀순 12월"
-    ],
-    "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "북한 목함지뢰 지뢰 발견 DMZ 합참"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade preparations"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea civil defense drill"
-    ],
-    "gov_warning": [
-      "진돗개 발령",
-      "DEFCON North Korea"
+    "electronic_cyber": [
+      "GPS 교란 북한 서해 구조물 주한미군 감축 김정은 방중",
+      "북한 해킹 사이버 공격 12월 15일",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "gov_warning": [
+      "North Korea missile launch OR border OR GPS jamming December 15 2026"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 North Korea troop movement"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약 North Korea logistics ammunition"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결 North Korea parade"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 North Korea wartime mobilization"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261215509441",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
     "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
+    "https://www.segye.com/newsView/20261215509441",
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do"
   ],
   "overall_summary": "김정은의 12/14 핵무기 기지 시찰(KCNA 12/15, 북한 주장)이 유일한 신규 보도이며 연말 전원회의 의제 예고 수준이다. 접경 열점 후보 0건, 국내 언론 수집에서도 군사 징후 없음.",
   "items": {
@@ -109,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T06:10:49+00:00",
+  "checked_at": "2026-12-15T07:11:18+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

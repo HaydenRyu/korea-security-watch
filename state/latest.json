@@ -1,92 +1,80 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
+      "북한 병력 이동",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵무기 기지 시찰",
-      "North Korea nuclear plenum"
+      "북한 핵 시설 전원회의",
+      "North Korea Reuters Kim Jong Un nuclear plenary"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 지뢰"
+      "북한 지뢰 발견 DMZ 귀순 12월 15일",
+      "DMZ NLL North Korea"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade massing"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시",
-      "North Korea blackout wartime"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 경고 진돗개",
-      "JCS DEFCON alert Korea"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261215509441",
-    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
-    "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://nknews.org/",
+    "https://www.koreatimes.co.kr/southkorea/defense"
   ],
-  "overall_summary": "김정은 핵무기 기지 시찰·연말 당 회의 핵 증강 예고(북한 주장)가 이어지나 새 발사·접경 충돌·병력 이동은 확인되지 않았다. 국내 감지 묶음(합참의장 후보자 청문)은 경고 사안이 아니며 접경 열점 신규 후보도 없어 직전과 같은 정례 범위다.",
+  "overall_summary": "김정은 핵시설 시찰·전원회의 핵 증강 예고(북한 주장)가 이어지나 새 발사·접경 충돌·병력 이동은 확인되지 않았다. 접경 열점 신규 후보 없음, 국내 묶음은 정례 범위다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
-      "region": "북한(미공개 핵무기 기지)",
-      "summary": "김정은이 12/14 미공개 핵무기 기지를 시찰했고 연말 당 회의에서 핵 증강 조치를 제안한다고 조선중앙통신 담화(12/15)가 주장했다(NK News·알자지라 보도, 북한 주장).",
-      "meaning": "핵 증강 의지 과시 단계이며 실제 배치·사용 준비 근거는 없다.",
+      "summary": "김정은이 12/14 핵무기 시설을 시찰했고 북한이 곧 열릴 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔다(NK News, 북한 주장). 이번 회차 원문 확인은 NK News 1곳이라 직전 corroborated에서 single로 조정.",
+      "meaning": "핵 증강 예고 발언이며 실제 발사·배치 정황은 없다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
-        },
-        {
-          "name": "Al Jazeera",
-          "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+          "url": "https://nknews.org/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 담화 12/15, 시찰 12/14",
-        "시설명·위치 미공개"
+        "NK News 12/15 제목: 곧 열릴 전원회의에서 핵 증강 신규 조치 채택 예고"
       ],
-      "speculation": [
-        "연말 당 회의에서 핵 증강 조치 확정 가능성"
-      ]
+      "speculation": []
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "신규 접경 충돌·지뢰 발견 보도 없음(국방일보 12/13 합참의장 볼음도 점검은 정례 격려)."
     },
     "electronic_cyber": {
       "status": "none"
@@ -101,13 +89,14 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장 후보자 청문 서면답변(전작권 등)은 경고 사안이 아니다."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T12:11:19+00:00",
+  "checked_at": "2026-12-15T12:11:42+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

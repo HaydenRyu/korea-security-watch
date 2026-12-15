@@ -1,102 +1,59 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 15일",
-      "North Korea Reuters December 15 2026"
-    ],
     "nuclear": [
-      "북한 합참 발표 12월 15일",
-      "North Korea Reuters December 15 2026"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 15일",
-      "North Korea Reuters December 15 2026"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 목함지뢰 해안"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 해킹 공격 사이버 공격 랜섬웨어"
+      "북한 김정은 핵무기 기지 시찰 전원회의",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "김정은 방중 방러",
+      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
     ],
-    "parade_massing": [
-      "북한 합참 발표 12월 15일"
+    "border_clash": [
+      "지뢰 발견 DMZ 합참",
+      "북한 귀순 NLL 확성기 남북 대화 제안 통신선"
     ],
-    "nk_internal": [
-      "North Korea Reuters December 15 2026"
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 15일"
+      "북한 탄도미사일 발사 합참 12월",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
     ],
     "hybrid_ops": [
-      "North Korea Reuters December 15 2026"
+      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "North Korea Reuters December 15 2026"
+      "북한 귀순 NLL 확성기 남북 대화 제안 통신선"
+    ],
+    "troop_movement": [
+      "북한 김정은 핵무기 기지 시찰 전원회의",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
+    ],
+    "logistics": [
+      "북한 김정은 핵무기 기지 시찰 전원회의",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
+    ],
+    "parade_massing": [
+      "북한 김정은 핵무기 기지 시찰 전원회의",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
+    ],
+    "nk_internal": [
+      "북한 김정은 핵무기 기지 시찰 전원회의",
+      "North Korea Kim Jong Un nuclear plenum December 2026"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://biz.heraldcorp.com/article/10960008",
+    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
+    "https://www.segye.com/newsView/20261214515308",
     "https://view.asiae.co.kr/article/2026121420215739179",
-    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-says-nuclear-status-will-remain-unchanged-forever"
   ],
-  "overall_summary": "새 군사·접경 징후는 없고 직전 회차의 김정은 핵기지 시찰(KCNA, 정례 single)과 K-ETA 해킹(귀속 미확인)을 유지했다. 접경 열점 후보·완화 지표는 없었다.",
+  "overall_summary": "김정은 12/14 핵무기 기지 시찰과 곧 열릴 전원회의 예고(조선중앙통신 인용)가 있었으나 시험·발언 성격이며, 법무부 K-ETA 해킹은 귀속 미확인이다. 접경 남측 열점 0건, 12/10 SRBM 발사 이후 새 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "북한",
-      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 핵무기 생산 확대 방안을 논의했다고 조선중앙통신이 12/15 전했다(NK News 보도).",
-      "meaning": "전원회의를 앞둔 핵 증강 의지 표명으로 시험·발언 성격이다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "KCNA 12/15 보도: 12/14 핵무기 기지 시찰"
-      ],
-      "speculation": [
-        "12월 하순 전원회의에서 증강 조치 채택 가능"
-      ]
-    },
     "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "summary": "귀속 미확인 — 법무부 K-ETA 홈페이지가 12/13 보안 취약점 악용 공격을 받아 외국인 약 1만2000명 신청 정보가 유출됐고 비자포털·하이코리아도 같은 유형 공격이 확인됐다.",
-      "meaning": "정부 시스템 대상 공격이나 북한 귀속 발표가 없다.",
-      "sources": [
-        {
-          "name": "아시아경제",
-          "tier": "B",
-          "url": "https://view.asiae.co.kr/article/2026121420215739179"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "법무부 12/14 발표"
-      ],
-      "speculation": []
-    },
-    "foreign_forces": {
       "status": "none"
     },
     "parade_massing": {
@@ -110,9 +67,58 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "새 지뢰·월선·교전 보도 없음(9~10월 DMZ 지뢰는 배경)."
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "region": "북한(미공개 핵무기 기지)",
+      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 핵무기 생산 확대 방안을 논의했다고 조선중앙통신이 12/15 전했다(NK News 보도).",
+      "meaning": "핵 생산 확대 의지의 발언·시찰로 실전 배치·사용 준비 근거는 없다.",
+      "sources": [
+        {
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/14 핵무기 기지 시찰",
+        "전원회의에서 핵 증강 조치 예고"
+      ],
+      "speculation": [
+        "전원회의에서 추가 핵 정책 발표 가능"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — 법무부 K-ETA 홈페이지가 12/13 보안 취약점 악용 공격을 받아 외국인 약 1만2000명 신청 정보가 유출됐고 비자포털·하이코리아도 같은 유형 공격이 확인됐다.",
+      "meaning": "정부 시스템 대상 공격이나 북한·중국 소행으로 밝혀지지 않았다.",
+      "sources": [
+        {
+          "name": "아시아경제",
+          "tier": "B",
+          "url": "https://view.asiae.co.kr/article/2026121420215739179"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/13 15:50 유출 확인, 12/14 공개"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-15T03:10:57+00:00",
+  "checked_at": "2026-12-15T04:11:08+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

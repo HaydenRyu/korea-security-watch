@@ -2,43 +2,38 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 15일",
-      "North Korea troop Reuters"
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "김정은 핵무기 기지 시찰 조선중앙통신",
-      "North Korea vows new measures nuke buildup plenum"
+      "North Korea Reuters",
+      "김정은 핵무기 기지 전원회의"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment"
+      "북한 합참 발표 12월 15일",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한 군 12월",
-      "DMZ NLL 귀순 North Korea border"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "서해 구조물 주한미군 감축 GPS 교란",
-      "해킹 개인정보 유출 랜섬웨어 공격"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중 방러"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 합참 발표 12월 15일"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시",
-      "North Korea martial mobilization"
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "North Korea emergency warning evacuation"
+      "북한 합참 발표 12월 15일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
@@ -46,10 +41,10 @@
   },
   "opened": [
     "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
-    "https://news.web.nhk/newsweb/na/nd-20261215de91668",
-    "https://www.nknews.org/2026/12/north-korea-china-hold-border-committee-talks-for-first-time-in-eight-years/"
+    "https://www.segye.com/newsView/20261215509441",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "김정은의 핵무기 기지 시찰과 연말 전원회의 핵 증강 예고(북한 주장)가 있으나 새 군사 행동은 없어 직전과 같은 수준이다. 접경 열점 후보 0건, 국내 수집기에서 북한 관련 새 군사 징후는 없었다.",
+  "overall_summary": "접경 열점 후보 0건, 국내 언론 수집(15묶음)에서 새 군사 징후 없음. 김정은 핵무기 기지 시찰·연말 전원회의 핵증강 예고(북한 주장)만 이어지며 평소 범위다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,23 +53,18 @@
       "status": "single",
       "routine": true,
       "region": "북한(미특정)",
-      "summary": "조선중앙통신이 김정은의 핵무기 기지 시찰과 연내 전원회의에서 핵전력 강화 추가 조치를 논의한다고 12/15 보도했다(북한 주장).",
+      "summary": "조선중앙통신이 김정은의 핵무기 기지 시찰과 핵 증강 논의를 12/15 보도했다(북한 주장).",
       "meaning": "실전 배치·사용 준비 근거는 없고 연말 전원회의 앞선 핵 증강 의지 표명이다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
           "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
-        },
-        {
-          "name": "NHK",
-          "tier": "B",
-          "url": "https://news.web.nhk/newsweb/na/nd-20261215de91668"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 보도를 NK News·NHK가 인용"
+        "KCNA 보도를 NK News가 인용"
       ],
       "speculation": [
         "12월 하순 전원회의에서 핵 증강 조치 채택 가능"
@@ -90,8 +80,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "북중 국경위원회 실무회담(8년 만)은 외교 일정으로 신규 군사협력 근거가 아니다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -106,7 +95,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T18:12:52+00:00",
+  "checked_at": "2026-12-15T19:10:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

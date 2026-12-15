@@ -1,13 +1,16 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters December 15"
     ],
     "nuclear": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Reuters December 15",
+      "북한 합참 발표 오늘"
     ],
     "logistics": [
-      "북한 합참 발표 오늘"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters December 15"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
@@ -16,30 +19,32 @@
       "GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "북한 합참 발표 오늘"
+      "North Korea Reuters December 15"
     ],
     "gov_warning": [
       "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
+    "https://www.segye.com/newsView/20261215509441",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do"
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "북한이 한미 NCG 회의를 빌미로 연말 전원회의에서 핵 증강을 채택하겠다는 주장(KCNA 경유, 직전 회차와 동일 사건)만 있고, 24시간 안에 새로 확인된 병력 이동·도발·접경 사건은 없다. 접경 열점 후보 0건, 국내 신규 사이버·귀속 발표·완화 지표도 확인되지 않았다.",
+  "overall_summary": "북한이 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 채택하겠다는 주장(직전 회차와 동일 사건)만 있고, 24시간 안에 새로 확인된 병력 이동·도발·접경 사건은 없다. 접경 열점 후보 0건, 국내 신규 사이버·귀속 발표·완화 지표도 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -47,19 +52,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한 김정식이 KCNA를 통해 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 안건으로 올리겠다고 밝혔다(북한 주장).",
-      "meaning": "위협 발언 수위 상승이나 실행 징후는 확인되지 않는다.",
+      "summary": "북한이 KCNA를 통해 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 안건으로 올리겠다고 밝혔다(북한 주장).",
+      "meaning": "위협 발언 성격으로 실제 배치·시험 징후는 확인되지 않는다.",
       "sources": [
         {
-          "name": "Korea Times",
+          "name": "코리아타임스",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정식이 12/15 KCNA 성명으로 핵 증강을 연말 전원회의 주요 안건으로 올리겠다고 밝힘",
-        "김정은이 전날 핵무기 기지를 방문했다는 북한 측 주장"
+        "12/15 코리아타임스·NK News가 북한 주장을 보도"
       ],
       "speculation": []
     },
@@ -88,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T16:10:41+00:00",
+  "checked_at": "2026-12-15T17:11:04+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

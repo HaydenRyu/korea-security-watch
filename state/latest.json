@@ -1,24 +1,29 @@
 {
   "coverage": {
-    "nuclear": [
-      "북한 김정은 전원회의 핵 증강",
-      "North Korea Kim Jong Un news December 15 2026"
-    ],
-    "border_clash": [
-      "목함지뢰 발견 북한 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출"
-    ],
     "troop_movement": [
-      "North Korea troop movement border buildup"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 핵기지 시찰 전원회의",
+      "North Korea nuclear Kim Jong Un base"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "목함지뢰 발견 해안 DMZ 귀순",
+      "North Korea DMZ NLL mine"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 Kim Jong Un China Russia visit"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
@@ -27,45 +32,44 @@
       "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 발령 합참 경고"
+      "진돗개 발령 데프콘 상향",
+      "북한 미사일 발사 합참 12월"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "북한 해킹 귀속 FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
-    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/n-korea-fires-multiple-short-range-missiles-toward-east-sea-s-korean-military"
+    "https://www.segye.com/newsView/20261216502785",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261215509441",
+    "https://www.koreatimes.co.kr/southkorea/defense/20261008/s-korean-military-detonates-suspected-n-korean-land-mine-washed-ashore-on-west-coast"
   ],
-  "overall_summary": "북한은 12/14 핵기지 시찰과 12/15 담화로 연말 전원회의 핵 증강을 예고했으나 정례 수사 범위이며 새 군사 행동 보도는 없다. 12/9~10 단거리 미사일 발사 이후 접경 충돌·병력 이동 징후는 확인되지 않았다.",
+  "overall_summary": "북한은 12/14 핵기지 시찰과 12/15 담화로 연말 전원회의 핵 증강을 예고했으나 정례 수사 범위이며 새 군사 행동 보도는 없다. 접경 열점 후보는 없고 새 충돌·병력 이동·귀속 확정 사건은 확인되지 않았다.",
   "items": {
     "troop_movement": {
-      "status": "none",
-      "summary": "이번 회차 검색·수집기에서 새 병력 이동 보도 없음."
+      "status": "none"
     },
     "nuclear": {
       "status": "single",
       "routine": true,
       "region": "북한",
-      "summary": "김정은의 핵무기 기지 시찰과 연말 전원회의 핵 증강 조치 예고, 노동당 군사위원 담화를 KCNA 인용으로 NK News·코리아타임스가 12/15 보도했다(북한 주장, 같은 KCNA 발표).",
-      "meaning": "핵 증강 의지 표명이며 실전 배치·사용 준비 근거는 없다.",
+      "summary": "김정은의 핵무기 기지 시찰과 한미 핵협의그룹 비난·핵 증강 담화가 12/15 보도됐다(북한 주장, KCNA 인용).",
+      "meaning": "핵 증강 명분 강화 발언이나 새 배치·실험 근거는 없다.",
       "sources": [
         {
           "name": "Korea Times",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/14 김정은 핵무기 기지 시찰(KCNA)",
-        "12/15 김정식 담화: 연말 전원회의서 핵 증강 조치 논의"
+        "Korea Times 북한 섹션이 12/15 핵기지 시찰·핵 증강 주장을 보도"
       ],
       "speculation": []
     },
@@ -94,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T22:11:13+00:00",
+  "checked_at": "2026-12-15T23:11:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

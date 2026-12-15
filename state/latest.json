@@ -1,58 +1,79 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troop movement"
-    ],
     "nuclear": [
-      "북한 핵무기 기지 김정은",
-      "North Korea nuclear Kim Jong Un"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition logistics"
+      "북한 핵무기 기지 시찰 김정은 전원회의",
+      "김정식 담화 핵무기 기지 시찰 전원회의 12월 15일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea DMZ NLL"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
+      "GPS 교란 북한",
       "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
-    ],
-    "nk_internal": [
-      "북한 준전시 대피훈련",
-      "North Korea mobilization"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘",
-      "South Korea DEFCON alert"
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 김정은 방러",
+      "North Korea Reuters December 15 2026"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "troop_movement": [
+      "합참 북한 병력 이동 진돗개 데프콘"
+    ],
+    "logistics": [
+      "합참 북한 군수 병력 이동 진돗개 데프콘 군수 열병식 준전시"
+    ],
+    "parade_massing": [
+      "합참 북한 열병식 준전시"
+    ],
+    "nk_internal": [
+      "합참 북한 준전시"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 합참"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.segye.com/newsView/20261215509441"
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://newsis.com/view/NISX20261126_0003884378",
+    "https://www.segye.com/newsView/20260807512333"
   ],
-  "overall_summary": "김정은 핵기지 시찰 주장(KCNA)은 정례 범위의 발언·시찰이며 신규 군사 징후는 없다. 접경 열점·국내 언론 수집에서도 도발 보도는 확인되지 않았다.",
+  "overall_summary": "북한이 12/15 담화로 연말 전원회의 핵 안건화를 예고했으나 시험·발언 단계로 정례 범위다. 접경·사이버·정부 경고 등 새 징후는 확인되지 않았고 접경 열점 보도 없음.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "김정은 방중(12/1~3)·경제대표단 방러는 24시간 경과 배경이다."
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -74,35 +95,9 @@
         "한미 NCG 7차 회의를 핵 활동 가속 계기로 주장"
       ],
       "speculation": []
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none",
-      "summary": "합참의장이 12/11 볼음도 경계태세를 점검했으나 신규 도발·지뢰 발견 보도는 없다."
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "12/1 김정은 방중 정상회담과 12/2 북 경제대표단 방러는 24시간 경과 배경이다."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-15T08:11:05+00:00",
+  "checked_at": "2026-12-15T09:11:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

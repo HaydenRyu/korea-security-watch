@@ -2,56 +2,44 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "북한 전원회의 핵 증강",
-      "North Korea nuclear plenary Kim Jong Un"
+      "북한 김정은 전원회의 핵 12월 15일",
+      "North Korea Kim Jong Un news December 15 2026"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition logistics"
+      "북한 군수 탄약 수송"
     ],
     "border_clash": [
-      "북한 합참 발표 12월 15일 지뢰 DMZ 귀순",
-      "DMZ NLL North Korea"
+      "목함지뢰 해안 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "확성기 방송 중단"
+      "국가보안법 구속"
     ]
   },
   "opened": [
-    "https://nknews.org/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
     "https://www.segye.com/newsView/20261215509441",
-    "https://www.koreatimes.co.kr/southkorea/defense"
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "김정은 핵무기 시설 시찰·전원회의 핵 증강 예고(북한 주장)와 일본 미사일 기지 핵 타격 위협 발언이 이어지나 새 발사·접경 충돌·병력 이동은 확인되지 않았다. 접경 열점 신규 후보는 없고 국내 언론 묶음은 합참의장 후보 청문 등 정례 범위다.",
+  "overall_summary": "신규 군사 징후는 없고, 김정은의 핵무기 시설 시찰과 전원회의 핵 증강 예고(NK News, 북한 주장)만 정례 수준의 단일 출처로 남는다. 접경 남측 열점 후보에 대한 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,20 +47,22 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 핵무기 시설을 시찰했고 북한이 곧 열릴 전원회의에서 핵 증강 조치를 채택하겠다고 예고했다(NK News, 북한 주장).",
-      "meaning": "핵 증강 예고 발언이며 실제 발사·배치 정황은 없다.",
+      "summary": "김정은이 핵무기 시설을 시찰했고 북한이 곧 열릴 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔다(NK News, 북한 주장).",
+      "meaning": "전원회의 전 핵 능력 과시 성격이며 실제 사용 준비 근거는 없다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
-          "url": "https://nknews.org/"
+          "url": "https://www.nknews.org/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "NK News 12/15: 전원회의 핵 증강 신규 조치 예고, 김정은 핵무기 시설 시찰"
+        "NK News 12/15 보도: 전원회의에서 핵 증강 조치 채택 예고"
       ],
-      "speculation": []
+      "speculation": [
+        "전원회의 12월 하순 개최 예정"
+      ]
     },
     "logistics": {
       "status": "none"
@@ -84,7 +74,8 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 방중(12/1)은 24시간 경과 배경이며 신규 파병·협정 보도 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -99,7 +90,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T13:10:27+00:00",
+  "checked_at": "2026-12-15T13:11:32+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

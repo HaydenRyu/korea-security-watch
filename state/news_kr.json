@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-15T16:20:48+00:00",
+ "fetched_at": "2026-12-15T17:35:52+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-15T16:20:48+00:00",
+ "last_ok_at": "2026-12-15T17:35:52+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1115,
-  "hits": 21,
-  "clusters": 18,
+  "hits": 22,
+  "clusters": 19,
   "by_group": {
+   "mine": 4,
    "summit": 5,
    "alert": 3,
-   "mine": 3,
    "drone_balloon": 1,
    "gps": 1,
    "border": 1,
@@ -26,7 +26,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 555,
-   "hits": 21
+   "hits": 22
   },
   "SBS": {
    "feeds": 3,
@@ -61,6 +61,11 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "mine": {
+   "clusters": 4,
+   "max_independent": 2,
+   "latest": "2026-12-15T17:26:57+00:00"
+  },
   "summit": {
    "clusters": 5,
    "max_independent": 1,
@@ -70,11 +75,6 @@
    "clusters": 3,
    "max_independent": 2,
    "latest": "2026-12-15T11:23:26+00:00"
-  },
-  "mine": {
-   "clusters": 3,
-   "max_independent": 2,
-   "latest": "2026-12-15T09:47:54+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -141,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 5
   },
   {
    "outlet": "SBS",

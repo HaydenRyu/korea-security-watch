@@ -1,63 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참",
-      "North Korea Reuters"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 기지 시찰",
-      "North Korea nuclear Reuters"
+      "김정은 핵무기 기지 시찰 조선중앙통신",
+      "North Korea nuclear base Kim inspects"
     ],
     "logistics": [
-      "North Korea Reuters",
-      "북한 미사일 발사 합참"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "북한 DMZ 귀순"
+      "지뢰 발견",
+      "DMZ 귀순",
+      "북한 합참 지뢰 발견 DMZ 귀순 12월"
     ],
     "electronic_cyber": [
       "GPS 교란",
       "해킹 개인정보 유출",
-      "사이버 공격 K-ETA"
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 준비",
+      "North Korea parade preparations"
     ],
     "nk_internal": [
       "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "North Korea civil defense drill"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea warning Japan"
+      "진돗개 발령",
+      "DEFCON North Korea"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
-      "간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원",
-      "확성기 방송 중단",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261215509441",
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
     "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
   ],
-  "overall_summary": "김정은의 핵무기 기지 시찰과 연말 전원회의 핵 증강 예고가 12/15 보도됐으나 시험·발언 성격이며 접경·병력 이상 징후는 없다. 접경 열점 대조 결과 별도 보도 없음.",
+  "overall_summary": "김정은의 12/14 핵무기 기지 시찰(KCNA 12/15, 북한 주장)이 유일한 신규 보도이며 연말 전원회의 의제 예고 수준이다. 접경 열점 후보 0건, 국내 언론 수집에서도 군사 징후 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,8 +63,8 @@
       "status": "corroborated",
       "routine": true,
       "region": "북한",
-      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 핵무기 생산 확대를 논의했다고 조선중앙통신이 12/15 전했다(NK News·연합/코리아타임스 보도, 북한 주장).",
-      "meaning": "연말 전원회의에서 핵 증강 조치가 의제가 될 것을 예고하는 발언·시찰 단계다.",
+      "summary": "김정은이 12/14 핵무기 기지를 시찰하고 핵무기 생산 확대를 논의했다고 조선중앙통신이 12/15 전했다(NK News·코리아타임스/연합 보도, 북한 주장).",
+      "meaning": "연말 당 전원회의에서 핵 분야가 주요 의제가 될 것을 예고하는 발언·시찰 단계다.",
       "sources": [
         {
           "name": "NK News",
@@ -83,7 +80,7 @@
       "confidence": "중간",
       "facts": [
         "KCNA 12/15 김정식 담화: 김정은 12/14 핵무기 기지 시찰",
-        "연말 당 전원회의에서 핵 증강 의제화"
+        "연말 당 전원회의에서 핵 분야 의제화"
       ],
       "speculation": []
     },
@@ -94,8 +91,7 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "원문 재확인 실패 — K-ETA 유출 보도를 이번 회차에 열지 못했고 검색에서도 확인되지 않아 배경으로 둔다(귀속 미확인)."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -113,7 +109,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T05:11:33+00:00",
+  "checked_at": "2026-12-15T06:10:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

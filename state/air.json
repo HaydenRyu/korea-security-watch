@@ -1,52 +1,24 @@
 {
- "at": "2026-12-15T07:30:47+00:00",
- "south": 80,
- "area": 95,
- "baseline": 79.0,
- "ratio": 1.01,
- "samples": 6,
+ "at": "2026-12-15T08:55:33+00:00",
+ "south": 79,
+ "area": 98,
+ "baseline": 81,
+ "ratio": 0.98,
+ "samples": 5,
  "mil": [
   {
    "type": "H64",
    "name": null,
-   "call": "MERCS20",
-   "lat": 36.88,
-   "lon": 127.0
-  },
-  {
-   "type": "H47",
-   "name": null,
-   "call": "KEEP11",
-   "lat": 37.0,
-   "lon": 127.06
+   "call": "MERCS40",
+   "lat": 37.65,
+   "lon": 127.2
   },
   {
    "type": "H60",
    "name": null,
-   "call": "CARD66",
-   "lat": 37.47,
-   "lon": 127.1
-  },
-  {
-   "type": "GLEX",
-   "name": "정찰용 비즈니스젯 가능",
-   "call": "",
-   "lat": 37.67,
-   "lon": 127.69
-  },
-  {
-   "type": "BE20",
-   "name": null,
-   "call": "CNV7108",
-   "lat": 35.89,
-   "lon": 129.02
-  },
-  {
-   "type": "BE20",
-   "name": null,
-   "call": "CNV7508",
-   "lat": 33.39,
-   "lon": 131.86
+   "call": "TALON08",
+   "lat": 36.81,
+   "lon": 127.22
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

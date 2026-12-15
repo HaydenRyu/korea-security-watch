@@ -1,55 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup border"
+      "북한 속보 합참 12월 15일",
+      "North Korea Reuters December 15 2026"
     ],
     "nuclear": [
-      "북한 핵시설 핵무기 전원회의",
-      "North Korea nuclear plenum"
+      "북한 전원회의 핵 증강 NK News",
+      "North Korea Reuters December 15 2026"
     ],
     "logistics": [
-      "북한 군수 물자 수송 탄약",
-      "North Korea ammunition shipment"
+      "북한 속보 합참 12월 15일",
+      "North Korea Reuters December 15 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한",
-      "North Korea DMZ NLL"
+      "지뢰 발견 DMZ 귀순",
+      "North Korea Reuters December 15 2026"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "North Korea hacking attributed"
+      "해킹 개인정보 유출 12월",
+      "서해 구조물 주한미군 감축 GPS 교란",
+      "North Korea attributed FBI hackers"
     ],
     "foreign_forces": [
       "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물 주한미군 감축 GPS 교란"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 속보 합참 12월 15일",
+      "North Korea Reuters December 15 2026"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 속보 합참 12월 15일",
+      "North Korea Reuters December 15 2026"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea missile launch Reuters December 15 2026"
+      "북한 속보 합참 12월 15일",
+      "North Korea Reuters December 15 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hackers"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "North Korea talks offer 남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261215509441"
+    "https://www.segye.com/newsView/20261215509441",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "신규 징후 없음: 12/15 NK News가 전한 전원회의 핵 증강 조치 예고(북한 주장)만 이어지고 접경·군사 이상은 없다. 합참의장 서해 최전방 점검과 합참의장 후보자 청문 준비는 정례 활동이다.",
+  "overall_summary": "북한은 한미 NCG 회의를 빌미로 연말 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔으나(북한 주장), 24시간 안에 새로 확인된 군사 도발·병력 이동 징후는 없다. 접경 남측 열점·국내 신규 사이버 사건·귀속 발표도 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,18 +58,19 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 곧 열릴 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔다(NK News, 북한 주장).",
-      "meaning": "전원회의 전 위협 수위 상승이나 실행 징후는 확인되지 않는다.",
+      "summary": "북한 대남담당 부부장급 인사가 한미 NCG 회의를 계기로 연말 전원회의에서 핵 증강 조치를 채택하겠다고 밝혔다(북한 주장).",
+      "meaning": "위협 발언 수위 상승이나 실행 징후는 확인되지 않는다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "Korea Times(연합 기반)",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "NK News 12/15 헤드라인"
+        "김정식이 12/15 전원회의에서 핵 증강이 주요 의제라고 밝힘",
+        "김정은이 전날 핵무기 기지를 방문했다는 북한 측 주장"
       ],
       "speculation": []
     },
@@ -79,7 +81,8 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "12월 초 산업은행·예탁원 해킹은 24시간 이전 사건이며 귀속 미확인이라 배경으로만 둔다."
     },
     "foreign_forces": {
       "status": "none"
@@ -97,7 +100,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T14:10:20+00:00",
+  "checked_at": "2026-12-15T15:11:45+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

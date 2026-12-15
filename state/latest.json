@@ -5,23 +5,23 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "김정은 핵 시설 시찰",
-      "North Korea nuclear Kim Jong Un news"
+      "김정은 핵무기 시설 시찰",
+      "North Korea nuclear plenum"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순"
+      "북한 지뢰 발견 DMZ NLL 귀순 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란",
+      "GPS 교란 북한",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 주한미군 감축 서해 구조물",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 집결"
@@ -42,12 +42,12 @@
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261215509441",
+    "https://kookbang.dema.mil.kr/newsWeb/20261214/8/ATCE_CTGR_0010010000/view.do",
     "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261212/n-korea-criticizes-japans-deployment-of-long-range-missiles-in-hokkaido",
-    "https://www.spokesman.com/stories/2026/dec/12/north-korea-warns-japans-missile-deployments-will-/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "직전과 같이 김정은 핵시설 시찰·전원회의 예고만 북한 주장 단독 보도(정례)로 유지되고 새 도발 징후는 없다. 국내 수집 후보 묶음은 해외·정치 기사 위주로 접경 사건은 확인되지 않았다.",
+  "overall_summary": "직전과 같이 김정은 핵시설 시찰·전원회의 핵 증강 예고만 북한 주장 보도(정례)로 유지되고 새 도발 징후는 없다. 감지 묶음 summit(12/15 한중 정상회동, 대통령 한반도 평화 당부)은 SBS·국민일보 제목만 확인되고 원문은 제한 매체라 열지 않았으며 외교 일정으로 징후가 아니다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -56,18 +56,24 @@
       "status": "single",
       "routine": true,
       "region": "평양 일대",
-      "summary": "김정은의 핵무기 관련 시설 시찰과 다음 전원회의 핵 증강 조치 예고를 NK News가 12/15 보도했다(북한 주장).",
+      "summary": "김정은의 핵무기 시설 시찰과 전원회의 핵 증강 조치 예고, 노동당 군사위원 담화를 NK News·코리아타임스가 12/15 보도했다(북한 주장).",
       "meaning": "전원회의 전 핵 증강 선전으로 정례적 위협 발언 범주다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "C",
           "url": "https://www.nknews.org/"
+        },
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/14 김정은 핵무기 기지 시찰 보도"
+        "12/15 김정은 핵무기 시설 방문 보도",
+        "전원회의에서 핵 증강 신규 조치 예고"
       ],
       "speculation": []
     },
@@ -75,13 +81,15 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "국방일보: 합참의장이 12/11 볼음도 점검, 일반 경계 강화 지시뿐 새 사건 없음."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "한중 정상회동(12/15)은 외교 일정으로 북중·북러 군사협력 신규 확인 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -96,14 +104,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-15T20:11:17+00:00",
+  "checked_at": "2026-12-15T21:21:55+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-15T21:10:53+00:00",
-    "summary": "새 도발 징후는 확인되지 않았다. 직전 회차의 핵시설 시찰은 11/25 건(KCNA 11/26 보도)으로 24시간이 지나 배경으로 내렸고, 접경 열점 후보도 없다."
-  }
+  "active": []
 }

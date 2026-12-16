@@ -1,17 +1,24 @@
 {
- "at": "2026-12-16T04:57:00+00:00",
- "south": 78,
- "area": 96,
- "baseline": 78,
- "ratio": 1.0,
- "samples": 7,
+ "at": "2026-12-16T06:27:01+00:00",
+ "south": 82,
+ "area": 105,
+ "baseline": 75,
+ "ratio": 1.09,
+ "samples": 5,
  "mil": [
   {
    "type": "B762",
    "name": null,
    "call": "GALOP62",
-   "lat": 33.04,
-   "lon": 128.49
+   "lat": 33.5,
+   "lon": 128.5
+  },
+  {
+   "type": "C30J",
+   "name": "C-130J 수송기",
+   "call": "",
+   "lat": 34.21,
+   "lon": 129.88
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

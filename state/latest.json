@@ -1,44 +1,59 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 미사일 발사 합참 12월 16일"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 공격"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+    "troop_movement": [
+      "합참 발표 12월 16일",
+      "North Korea troop Reuters"
     ],
     "nuclear": [
-      "North Korea missile launch Japan Reuters"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 수송 탄약"
+      "북한 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 12월 16일",
+      "북한 서해 탄도미사일 합참 12월 16일"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출 12월",
+      "North Korea hacking attributed"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea parade massing"
+      "북한 열병식 12월"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "합참 진돗개 데프콘",
+      "North Korea ballistic missile Reuters Yellow Sea December 16"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hacking"
+      "중국 반간첩법 한국 반도체 기술자 징역 8년",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.nknews.org/"
+    "https://www.yna.co.kr/view/AKR20261216156251504",
+    "https://www.yna.co.kr/view/AKR20261216190700083",
+    "https://www.yna.co.kr/view/AKR20261216169300504"
   ],
-  "overall_summary": "12/16 평북 정주 서해상 근거리탄도미사일 시험 발사(정례 범주)가 유일한 신규 사건이며 직전 회차와 동일하다. 병력·군수·정부 경고 겹침과 접경 열점 보도는 없고, 접경 열점 후보 0건이다.",
+  "overall_summary": "12/16 오후 평북 정주발 서해 CRBM 포함 수 발 발사가 세계·연합 2곳으로 확인됐으나 시험 발사 성격이라 정례로 본다. 감지 묶음 hybrid/spy(중국 법원의 한국인 기술자 징역 8년)는 북·중·러 귀속 발표가 아닌 외국 판결이라 징후가 아니다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,8 +70,8 @@
       "region": "평북 정주 → 서해",
       "lat": 39.7,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
-      "meaning": "시험 발사 성격으로 군은 한미일 정보공유 속에 감시·경계를 강화 중이다.",
+      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일(CRBM) 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
+      "meaning": "한미정상회담·미중 한반도 논의 직후의 무력 시위성 시험 발사로, 남측 표적 정황이 없어 정례로 본다.",
       "sources": [
         {
           "name": "세계일보",
@@ -64,23 +79,25 @@
           "url": "https://www.segye.com/newsView/20261216518088"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261216156251504"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "합참 발표, 평북 정주 일대, 서해상 근거리탄도미사일 포함 수 발, 사거리 300km 이하 추정"
+        "합참, 12/16 오후 평북 정주에서 서해상 근거리탄도미사일 포함 여러 발 포착",
+        "연합뉴스: 올해 21번째 발사, 엿새 만의 추가 발사"
       ],
-      "speculation": []
+      "speculation": [
+        "한미정상회담 발표 직후 시점상 정치적 메시지 가능성"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12/2~4 방중은 24시간 경과한 배경이며 신규 군사협력 발표 없음."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -92,10 +109,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "중국 법원의 한국인 반도체 기술자 반간첩법 징역 8년 선고(12/16)는 외국 법원 판결로, 한국·우방 정부의 북·중·러 귀속 발표가 아니라 배경으로만 기록한다."
     }
   },
-  "checked_at": "2026-12-16T21:11:14+00:00",
+  "checked_at": "2026-12-16T21:20:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

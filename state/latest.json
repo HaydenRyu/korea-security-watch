@@ -1,49 +1,49 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "nuclear": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
-    "logistics": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 오늘"
+      "지뢰 발견 DMZ 합참",
+      "귀순 NLL 합참"
     ],
     "electronic_cyber": [
-      "North Korea Reuters"
+      "GPS 교란",
+      "해킹 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 합참 발표 오늘"
-    ],
-    "nk_internal": [
-      "North Korea Reuters"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 오늘"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit"
     ],
     "hybrid_ops": [
-      "North Korea Reuters"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
-    "calm": [
-      "North Korea Reuters"
+    "nuclear": [
+      "북한 핵 전원회의 (NK News 원문)"
+    ],
+    "calm": [],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement munitions logistics December 2026"
+    ],
+    "logistics": [
+      "North Korea troop movement munitions logistics December 2026"
+    ],
+    "parade_massing": [
+      "북한 열병식 준전시 등화관제 노농적위군"
+    ],
+    "nk_internal": [
+      "북한 열병식 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 북한"
     ]
   },
   "opened": [
-    "https://www.nknews.org/feed/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.segye.com/newsView/20261216502785",
+    "https://www.nknews.org/",
+    "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
   ],
-  "overall_summary": "새 징후 없음: 12/15 KCNA 인용 핵 증강 예고(연말 전원회의)만 유지, 접경·병력·정부 경고 징후는 확인되지 않았다. 국내 수집 묶음은 정상회담·정치 기사 위주이고 접경 열점 신규 후보 없음.",
+  "overall_summary": "신규 징후는 김정은의 핵 기지 방문·전원회의 핵 증강 예고(북한 주장)뿐이며 직전과 동일하다. 접경 열점 보고 0건, 국내 언론 수집에서 군사 징후 묶음 없음. calm 검색은 하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,25 +51,23 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 한미 핵협의그룹을 핵 증강의 계기로 내세우며 이달 말 전원회의에서 핵 증강 조치를 예고했다고 NK News·코리아타임스가 12/15 보도했다(북한 주장, 같은 KCNA 발표).",
-      "meaning": "발언·예고 단계의 위협이며 실물 배치·실험 징후는 없다.",
+      "region": "북한",
+      "summary": "김정은이 12/14 핵무기 기지를 방문하고 이달 말 전원회의에서 핵 증강 조치를 예고했다고 12/15 NK News가 조선중앙통신 발표를 인용해 보도했다(북한 주장).",
+      "meaning": "핵 생산 확대 의지를 담은 발언·주장이며 실전 배치 징후는 확인되지 않았다.",
       "sources": [
         {
           "name": "NK News",
-          "tier": "B",
-          "url": "https://www.nknews.org/feed/"
-        },
-        {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+          "tier": "C",
+          "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/15 NK News·코리아타임스가 전원회의 핵 증강 조치 예고 보도"
+        "조선중앙통신 인용 보도"
       ],
-      "speculation": []
+      "speculation": [
+        "전원회의에서 구체 조치 발표 가능성"
+      ]
     },
     "logistics": {
       "status": "none"
@@ -96,7 +94,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T01:11:14+00:00",
+  "checked_at": "2026-12-16T02:11:26+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

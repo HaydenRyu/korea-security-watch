@@ -1,63 +1,92 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
+    ],
+    "nuclear": [
+      "북한 핵 영변 풍계리",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "북한 미사일 합참 12월 16일",
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea draws closer to China Russia"
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "진돗개 데프콘 격상",
+      "North Korea Reuters missile December 16"
     ],
     "hybrid_ops": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
-    ],
-    "border_clash": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
-    ],
-    "nuclear": [
-      "북한 미사일 발사 합참 12월 16일",
-      "North Korea missile launch Reuters December 16 2026"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.nhk.or.jp/rss/news/cat6.xml",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-west-sea-jcs",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261215/nk-says-s-korea-us-ncg-meeting-provided-impetus-to-advance-nuclear-activities"
   ],
-  "overall_summary": "12/16 평북 정주 서해상 근거리탄도미사일 시험 발사(정례 범주)가 유일한 신규 사건이며 병력·군수·정부 경고 겹침은 없다. 접경 열점 후보·firms 근거 없음, 영변 보도는 24시간 경과로 배경 처리.",
+  "overall_summary": "12/16 평북 정주 서해상 근거리탄도미사일 시험 발사(정례 범주)가 유일한 신규 사건이며 병력·군수·정부 경고 겹침은 없다. 접경 열점 후보 없음, 방중 등 이전 보도는 배경.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
+    "nuclear": {
+      "status": "none"
+    },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평북 정주 → 서해",
+      "lat": 39.7,
+      "lon": 125.2,
+      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발이 발사됐다고 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
+      "meaning": "시험 발사 성격으로 군은 한미일 정보공유 속에 감시·경계를 강화 중이다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261216518088"
+        },
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-west-sea-jcs"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참 발표, 평북 정주군 일대, 서해상 근거리탄도미사일 포함 수 발"
+      ],
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -76,37 +105,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "평북 정주 → 서해",
-      "lat": 39.7,
-      "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발이 발사됐다고 밝혔다(올해 21번째, 6일 만).",
-      "meaning": "시험 발사 성격으로 군은 한미일 정보공유 속에 감시·경계를 강화 중이며 남측 표적 정황은 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261216518088"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "합참 발표, 평북 정주 일대, 서해상 근거리탄도미사일 포함 수 발",
-        "비행거리 등 제원 미공개, 북한 별도 입장 없음"
-      ],
-      "speculation": [
-        "일부 매체는 화성-11라 포함 추정"
-      ]
-    },
-    "nuclear": {
-      "status": "none",
-      "summary": "24시간 경과 — RFA 영변 보도는 11/22 첫 보도이고 이번 회차 새 핵시설 보도 없음"
     }
   },
-  "checked_at": "2026-12-16T18:10:44+00:00",
+  "checked_at": "2026-12-16T19:11:06+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

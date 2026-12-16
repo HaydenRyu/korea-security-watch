@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T14:11:23+00:00",
+  "updated_at": "2026-12-16T15:10:33+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -684,6 +684,15 @@
     },
     {
       "date": "2026-12-16",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 1
+      }
+    },
+    {
+      "date": "2026-12-17",
       "tilt": "hold",
       "on": {
         "calm": 0,

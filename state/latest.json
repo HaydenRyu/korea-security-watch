@@ -1,56 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 핵 풍계리 영변 병력 이동 준전시 12월"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 병력 이동 준전시 12월"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 핵 풍계리 영변 병력 이동 준전시 12월"
     ],
     "border_clash": [
-      "합참 북한 서해 탄도미사일 발사",
-      "지뢰 발견 DMZ 귀순",
-      "North Korea ballistic missile Yellow Sea Reuters"
+      "북한 지뢰 발견 DMZ 귀순 12월 16일",
+      "North Korea missile Yellow Sea Reuters December 16"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea warning alert"
+      "Kim Jong Un China Russia visit North Korea"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "parade_massing": [
+      "북한 열병식 집결 준전시 등화관제 진돗개 데프콘 발령"
+    ],
+    "nk_internal": [
+      "북한 열병식 집결 준전시 등화관제 진돗개 데프콘 발령"
+    ],
+    "gov_warning": [
+      "북한 열병식 집결 준전시 등화관제 진돗개 데프콘 발령"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261216518088",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-yellow-sea-jcs",
-    "https://www.koreajoongangdaily.com/korea/north-fires-unidentified-projectile-toward-yellow-sea/13026729",
-    "https://www.ajupress.com/view/20261216174848289",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784234"
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/11/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "합참이 12/16 16:20경 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발이 발사됐다고 밝혔다(12/10 동해 발사 후 엿새 만, 시험 발사 성격으로 routine). 병력·핵·정부 경고 등 다른 항목에는 새 징후가 없고, 접경 열점·국내 사이버 신규 사건도 확인되지 않았다.",
+  "overall_summary": "합참이 12/16 16시경 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 발표했다(12/10 동해 발사 후 엿새 만, 시험 발사 성격으로 routine). 그 밖의 항목에서 24시간 내 새 징후는 확인되지 않았고 접경 열점 신규 보도 대조 건도 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,43 +50,6 @@
     },
     "logistics": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평북 정주→서해",
-      "lat": 39.7,
-      "lon": 125.2,
-      "summary": "합참이 12/16 16시 20분경 북한이 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발을 발사했다고 밝혔다(제원·비행거리 분석 중).",
-      "meaning": "12/10 동해 발사에 이은 단거리 탄도미사일 시험 발사로 보이며 표적이 남측·미군 시설로 확인되지 않아 정례로 본다.",
-      "sources": [
-        {
-          "name": "코리아중앙데일리",
-          "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-fires-unidentified-projectile-toward-yellow-sea/13026729"
-        },
-        {
-          "name": "코리아타임스",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-yellow-sea-jcs"
-        },
-        {
-          "name": "국제뉴스",
-          "tier": "B",
-          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784234"
-        },
-        {
-          "name": "아주경제",
-          "tier": "B",
-          "url": "https://www.ajupress.com/view/20261216174848289"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "합참: 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사",
-        "합참은 제원·비행거리 분석 중이며 한미일 정보 공유, 감시·경계 강화"
-      ],
-      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -115,9 +68,38 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평북 정주→서해",
+      "lat": 39.7,
+      "lon": 125.2,
+      "summary": "합참이 12/16 16시경 북한이 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발을 발사했다고 밝혔다(제원 분석 중).",
+      "meaning": "12/10 동해 발사에 이은 시험 발사로 보이며 표적이 남측·미군 시설로 확인되지 않아 정례로 본다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261216518088"
+        },
+        {
+          "name": "코리아타임스",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-yellow-sea-jcs"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참 발표: 16시경 정주 일대 서해상 근거리탄도미사일 포함 수 발",
+        "군은 추가 발사 대비 감시 강화"
+      ],
+      "speculation": [
+        "사거리 300km 이하 화성-11라 계열 가능성"
+      ]
     }
   },
-  "checked_at": "2026-12-16T10:10:52+00:00",
+  "checked_at": "2026-12-16T11:10:54+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

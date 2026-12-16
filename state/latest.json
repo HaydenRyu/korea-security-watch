@@ -1,69 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 병력 이동 전방 증강 예비군 동원"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리 동향 12월"
+      "북한 핵시설 영변 풍계리 동향"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 군수 탄약 수송 러시아"
     ],
     "border_clash": [
-      "North Korea missile launch Yellow Sea December 16 Reuters"
+      "북한 탄도미사일 서해 발사 합참 일본 방위성",
+      "목함지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 12월",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란 합참",
+      "해킹 개인정보 유출 사이버 공격 12월 16일"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
+      "Kim Jong Un China Russia visit December 2026",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결 위성사진"
+      "북한 열병식 병력 집결 평양 위성"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 준전시 등화관제 노농적위군 동원"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "진돗개 데프콘 상향 한미일 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.koreajoongangdaily.com/korea/pyongyang-fires-missiles-as-trump-offers-talks-seoul-seeks-beijings-help-to-revive-north-korea-diplomacy/12834681",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.etoday.co.kr/news/view/2661871",
+    "https://www.kado.net/news/articleView.html?idxno=2091953",
+    "https://www.yna.co.kr/view/AKR20261216156251504",
+    "https://view.asiae.co.kr/article/2026121618244896117"
   ],
-  "overall_summary": "12/16 오후 평북 정주 일대 서해상 근거리탄도미사일 등 수 발 발사(합참 발표)는 시험 발사로 routine이며 다른 항목과 겹치지 않는다. 이번 회차는 검색 범위가 좁아 나머지 항목은 새 징후를 확인하지 못했다.",
+  "overall_summary": "12/16 평북 정주발 서해 근거리탄도미사일 수 발 발사(합참)는 시험 발사로 routine이고 RFA 영변 확장 보도도 기존 흐름의 연속이라 다른 항목과 겹치지 않는다. 국내 해킹(스마일게이트·본죽 랜섬웨어)은 귀속 미확인이라 원문 미열람으로 등급에 반영하지 않았다.",
   "items": {
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "평북 정주 → 서해",
-      "lat": 39.7,
-      "lon": 125.2,
-      "summary": "합참이 12/16 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발이 발사됐다고 밝혔다.",
-      "meaning": "시험 발사 성격으로 군은 감시·경계를 강화 중이며 지상 표적 정황은 없다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261216518088"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "합참 발표, 평북 정주 일대, 서해상, 근거리탄도미사일 포함 수 발"
-      ],
-      "speculation": []
-    },
     "troop_movement": {
-      "status": "none"
-    },
-    "nuclear": {
       "status": "none"
     },
     "logistics": {
@@ -86,9 +66,61 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "region": "평북 정주 → 서해",
+      "lat": 39.7,
+      "lon": 125.2,
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발이 발사됐다고 밝혔다(올해 21번째, 6일 만).",
+      "meaning": "시험 발사 성격으로 군은 한미일 정보공유 속에 감시·경계를 강화 중이며 남측 표적 정황은 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261216518088"
+        },
+        {
+          "name": "이투데이",
+          "tier": "B",
+          "url": "https://www.etoday.co.kr/news/view/2661871"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참 발표, 평북 정주 일대, 서해상 근거리탄도미사일 포함 수 발",
+        "비행거리 등 제원 미공개, 북한 별도 입장 없음"
+      ],
+      "speculation": [
+        "일부 매체는 화성-11라 포함 추정"
+      ]
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "region": "평북 영변",
+      "lat": 39.8,
+      "lon": 125.75,
+      "summary": "RFA가 11/22 위성사진 분석으로 영변 5MWe 원자로·경수로 가동과 농축시설 증축·가동 준비 정황을 12/15(미국시간) 보도했다.",
+      "meaning": "이미 알려진 영변 확장(IAEA 11월 우려 표명)의 연속으로 새 핵실험·사용 준비 정황은 없다.",
+      "sources": [
+        {
+          "name": "아시아경제(RFA 인용)",
+          "tier": "B",
+          "url": "https://view.asiae.co.kr/article/2026121618244896117"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "RFA 위성사진 분석, 영변 L자형 건물 증축·신축 농축시설 가동 준비"
+      ],
+      "speculation": [
+        "가동 시 연 85~160kg HEU 추가 생산 가능(해외 전문기관 추정)"
+      ]
     }
   },
-  "checked_at": "2026-12-16T15:12:42+00:00",
+  "checked_at": "2026-12-16T16:11:45+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

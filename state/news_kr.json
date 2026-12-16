@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-16T22:39:35+00:00",
+ "fetched_at": "2026-12-16T23:51:32+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-16T22:39:35+00:00",
+ "last_ok_at": "2026-12-16T23:51:32+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1117,
-  "hits": 30,
-  "clusters": 20,
+  "fetched": 1118,
+  "hits": 33,
+  "clusters": 21,
   "by_group": {
    "usfk": 1,
+   "spy": 2,
+   "summit": 6,
    "fire": 4,
    "alert": 5,
-   "spy": 2,
-   "summit": 5,
    "border": 3,
    "hybrid": 1,
    "mine": 1
@@ -25,14 +25,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 557,
-   "hits": 28
+   "count": 558,
+   "hits": 29
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 3
+   "hits": 4
   },
   "동아일보": {
    "feeds": 2,
@@ -64,7 +64,17 @@
   "usfk": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-16T22:39:35+00:00"
+   "latest": "2026-12-16T23:51:32+00:00"
+  },
+  "spy": {
+   "clusters": 2,
+   "max_independent": 2,
+   "latest": "2026-12-16T23:41:58+00:00"
+  },
+  "summit": {
+   "clusters": 6,
+   "max_independent": 2,
+   "latest": "2026-12-16T23:41:46+00:00"
   },
   "fire": {
    "clusters": 4,
@@ -75,16 +85,6 @@
    "clusters": 5,
    "max_independent": 3,
    "latest": "2026-12-16T22:26:00+00:00"
-  },
-  "spy": {
-   "clusters": 2,
-   "max_independent": 2,
-   "latest": "2026-12-16T21:13:45+00:00"
-  },
-  "summit": {
-   "clusters": 5,
-   "max_independent": 1,
-   "latest": "2026-12-16T19:30:00+00:00"
   },
   "border": {
    "clusters": 3,
@@ -108,7 +108,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 77,
+   "count": 78,
    "hits": 16
   },
   {
@@ -141,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "SBS",
@@ -165,7 +165,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "동아일보",

@@ -1,56 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troop movement"
+      "북한 미사일 서해 합참 12월 17일",
+      "North Korea missile Reuters December 2026"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear site 38 North"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 탄도미사일 서해 합참 12월 16일",
-      "목함지뢰 해안 발견",
-      "DMZ NLL 귀순"
+      "목함지뢰 발견 DMZ 귀순",
+      "North Korea NLL DMZ"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축 서해 구조물"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea Reuters missile launch"
+      "진돗개 발령 데프콘",
+      "North Korea warning Japan J-Alert"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261216519466",
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.nocutnews.co.kr/news/6622994",
-    "https://www.etoday.co.kr/news/view/2661871",
-    "https://www.segye.com/newsView/20261216519466"
+    "https://www.nocutnews.co.kr/news/6622994"
   ],
-  "overall_summary": "12/16 오후 평북 정주발 서해 근거리탄도미사일 포함 수 발 발사가 세계일보·노컷뉴스 등으로 확인됐으나 시험 발사 성격이라 정례로 본다(엿새 만, 서해는 10/31 이후 처음). 앞당긴 회차의 감지 묶음(alert)은 이 발사 보도이며 다른 항목에 겹치는 징후와 직전 회차 대비 변화는 없다.",
+  "overall_summary": "12/16 오후 평북 정주발 서해 근거리탄도미사일 포함 수 발 발사(합참)가 최근 24시간 내 유일한 징후이며 시험 발사 성격이라 정례로 본다. 직전 회차 대비 변화 없고 다른 항목에 겹치는 징후는 없다. 접경 남측 열점 관련 신규 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,8 +64,8 @@
       "region": "평북 정주 → 서해",
       "lat": 39.7,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
-      "meaning": "한·미 회담 직후의 시험성 발사로 실전 배치·표적 정황은 없다.",
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
+      "meaning": "G20·한미 회담 직후의 시험성 발사로 실전 배치·표적 정황은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -83,16 +80,15 @@
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 16일 오후 4시 20분께 평북 정주군 일대에서 서해상으로 근거리탄도미사일 포함 수 발 포착",
-        "엿새 만의 발사, 서해상은 10/31 이후 처음"
+        "합참: 16일 오후 4시 20분께 평북 정주군 일대에서 서해상으로 근거리탄도미사일 등 수 발 포착",
+        "군은 추가 발사 대비 감시·경계 강화, 한·미·일 정보 공유"
       ],
       "speculation": [
         "G20 미중 회동·한미 회담 직후 시점 선택"
       ]
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "귀속 미확인 국내 해킹(법무부 K-ETA 외국인 1.2만명 유출, 언론중재위 전자신청시스템)은 12/14 보도이고 북한 귀속 발표가 없어 배경으로만 둔다."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none"
@@ -110,7 +106,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T22:31:15+00:00",
+  "checked_at": "2026-12-16T23:10:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

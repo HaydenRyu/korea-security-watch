@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-15T23:13:11+00:00",
+  "computed_at": "2026-12-16T00:10:39+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-15T11:39:45+00:00",
-    "latest_updated_at": "2026-12-15T23:13:11+00:00"
+    "linkage_judged_at": "2026-12-15T23:39:34+00:00",
+    "latest_updated_at": "2026-12-16T00:10:39+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 미중 정상회담 쟁점에 대만 문제가 미해결 사안으로 남아 있다고 전했다.",
+      "summary": "대만 국방부가 예비군 소집훈련 확대를 해외 사례에 따른 것이라 설명했고 BBC는 대만 문제가 미중 정상회담의 미해결 사안이라고 전했다.",
       "sources": [
+        {
+          "name": "Focus Taiwan",
+          "tier": "B",
+          "url": "https://focustaiwan.tw/politics/202612150012",
+          "published_at": "2026-12-15T15:47:00+08:00"
+        },
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o",
-          "published_at": "2026-12-15T08:47:00+00:00"
+          "published_at": "2026-12-15T08:47:52+00:00"
         }
       ],
-      "judged_at": "2026-12-15T11:39:45+00:00"
+      "judged_at": "2026-12-15T23:39:34+00:00"
     },
     {
       "key": "ukraine",
@@ -41,16 +47,16 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "G20에서 푸틴이 화상 연설했고 전쟁은 계속되는 가운데 러시아는 성탄·신년 휴전을 확인했다.",
+      "summary": "BBC는 러시아·우크라이나가 전쟁 중 최대 규모 포로 교환을 시작했다고 전했다(전선 휴전 발효 아님).",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
-          "published_at": "2026-12-15T10:24:00+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "published_at": "2026-12-15T21:32:38+00:00"
         }
       ],
-      "judged_at": "2026-12-15T11:39:45+00:00"
+      "judged_at": "2026-12-15T23:39:34+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,16 +81,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 이스라엘이 신임 총리 취임 첫 이틀간 가자 전역에 공습을 벌여 구조대 집계 최소 15명이 숨졌다고 전했다.",
+      "summary": "BBC는 EU와 이스라엘 외교수장이 가자 전쟁과 서안 정착민 폭력을 논의했다고 전했고, 전쟁 종료 발표는 없다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
-          "published_at": "2026-12-12T12:44:00+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+          "published_at": "2026-12-15T14:46:47+00:00"
         }
       ],
-      "judged_at": "2026-12-15T11:39:45+00:00"
+      "judged_at": "2026-12-15T23:39:34+00:00"
     },
     {
       "key": "us_posture",
@@ -134,6 +140,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-15T23:13:11+00:00"
+    "computed_at": "2026-12-16T00:10:39+00:00"
   }
 }

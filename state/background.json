@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "at": "2026-12-15T23:39:34+00:00",
+  "at": "2026-12-16T05:40:11+00:00",
   "opened": 15,
   "blocks": {
     "world": {
       "status": "checked",
-      "last_ok": "2026-12-15T23:39:34+00:00",
+      "last_ok": "2026-12-16T05:40:11+00:00",
       "raw": 3,
       "kept": 3
     },
     "factors": {
       "status": "checked",
-      "last_ok": "2026-12-15T23:39:34+00:00",
-      "raw": 1,
-      "kept": 1
+      "last_ok": "2026-12-16T05:40:11+00:00",
+      "raw": 4,
+      "kept": 4
     },
     "linkage": {
       "status": "no_findings",
-      "last_ok": "2026-12-15T23:39:34+00:00",
+      "last_ok": "2026-12-16T05:40:11+00:00",
       "raw": 0,
       "kept": 0
     },
     "theaters": {
       "status": "checked",
-      "last_ok": "2026-12-15T23:39:34+00:00",
+      "last_ok": "2026-12-16T05:40:11+00:00",
       "raw": 3,
       "kept": 3,
-      "note": "scs_ecs: Rappler 피드 비어 있고 Philstar 피드에 남중국해 기사 없음, 직전 값(1) 유지·평온 확인 불가 / us_posture: Stars and Stripes 목록은 피드 아님, DVIDS 피드에 해당 기사 없음 — 직전 값 유지"
+      "note": "scs_ecs: Philstar·Rappler 피드에 72시간 안 남중국해 기사 없고 직전 값(1)이 72시간 안이라 평온 확인 불가, 직전 값 유지 / us_posture: DVIDS에 USS Mustin 정례 기항 기사뿐이라 직전 값(1) 유지"
     },
     "incidents": {
       "status": "no_findings",
-      "last_ok": "2026-12-15T23:39:34+00:00",
+      "last_ok": "2026-12-16T05:40:11+00:00",
       "raw": 0,
       "kept": 0
     }

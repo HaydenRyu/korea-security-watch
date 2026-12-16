@@ -1,5 +1,18 @@
 {
   "coverage": {
+    "border_clash": [
+      "북한 합참 발표 12월 16일 미사일 후속",
+      "목함지뢰 발견 DMZ 귀순 NLL"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters missile launch Kim Jong Un China Russia visit"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 12월"
+    ],
     "troop_movement": [
       "북한 병력 이동 전방 증강 예비군 동원"
     ],
@@ -7,19 +20,7 @@
       "북한 핵시설 영변 풍계리 동향"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 러시아"
-    ],
-    "border_clash": [
-      "북한 탄도미사일 서해 발사 합참 일본 방위성",
-      "목함지뢰 발견 DMZ 귀순 북한"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 사이버 공격 12월 16일"
-    ],
-    "foreign_forces": [
-      "Kim Jong Un China Russia visit December 2026",
-      "서해 구조물 주한미군 감축"
+      "북한 군수 탄약 수송 러시아 파병"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결 평양 위성"
@@ -30,18 +31,17 @@
     "gov_warning": [
       "진돗개 데프콘 상향 한미일 긴급 경고"
     ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
     "https://www.etoday.co.kr/news/view/2661871",
-    "https://www.kado.net/news/articleView.html?idxno=2091953",
-    "https://www.yna.co.kr/view/AKR20261216156251504",
-    "https://view.asiae.co.kr/article/2026121618244896117"
+    "https://view.asiae.co.kr/article/2026121618244896117",
+    "https://www.nknews.org"
   ],
-  "overall_summary": "12/16 평북 정주발 서해 근거리탄도미사일 수 발 발사(합참)는 시험 발사로 routine이고 RFA 영변 확장 보도도 기존 흐름의 연속이라 다른 항목과 겹치지 않는다. 국내 해킹(스마일게이트·본죽 랜섬웨어)은 귀속 미확인이라 원문 미열람으로 등급에 반영하지 않았다.",
+  "overall_summary": "12/16 평북 정주발 서해 근거리탄도미사일 수 발 발사(합참)는 직전 회차와 같은 시험 발사 routine이며 다른 항목과 겹치지 않는다. RFA 영변 확장 보도도 기존 흐름의 연속이고, 신규 도발·경고·완화 정황은 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -102,8 +102,8 @@
       "region": "평북 영변",
       "lat": 39.8,
       "lon": 125.75,
-      "summary": "RFA가 11/22 위성사진 분석으로 영변 5MWe 원자로·경수로 가동과 농축시설 증축·가동 준비 정황을 12/15(미국시간) 보도했다.",
-      "meaning": "이미 알려진 영변 확장(IAEA 11월 우려 표명)의 연속으로 새 핵실험·사용 준비 정황은 없다.",
+      "summary": "RFA가 11/22 위성사진 분석으로 영변 5MWe 원자로·경수로 가동과 농축시설 증축·가동 준비 정황을 보도했다.",
+      "meaning": "이미 알려진 영변 확장의 연속으로 새 핵실험·사용 준비 정황은 없다.",
       "sources": [
         {
           "name": "아시아경제(RFA 인용)",
@@ -120,7 +120,7 @@
       ]
     }
   },
-  "checked_at": "2026-12-16T16:11:45+00:00",
+  "checked_at": "2026-12-16T17:11:17+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

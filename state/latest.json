@@ -1,55 +1,58 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea ballistic missile Yellow Sea JCS Reuters"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 북한 GPS 교란",
-      "GPS 교란"
-    ],
-    "foreign_forces": [
-      "Kim Jong Un China Russia visit North Korea",
-      "주한미군 감축 서해 구조물 한미회담"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "calm": [
-      "남북 대화 제안"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 물자",
-      "North Korea troop deployment"
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
     ],
     "nuclear": [
-      "북한 풍계리 영변 핵시설 동향 North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 강선 핵시설 동향",
+      "North Korea nuclear Yongbyon Punggye-ri 38 North"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 물자"
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "border_clash": [
+      "북한 탄도미사일 서해 발사 합참 일본 방위성",
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 러시아 파병 북러 군사협력",
+      "Kim Jong Un China Russia visit military cooperation",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 노농적위군 준전시 열병식 집결 North Korea parade mobilization"
+      "북한 열병식 준비 노농적위군 준전시 등화관제"
     ],
     "nk_internal": [
-      "북한 노농적위군 준전시 열병식 집결 North Korea parade mobilization"
+      "북한 열병식 준비 노농적위군 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 합참 긴급 경고"
+      "진돗개 발령 데프콘 상향 북한 긴급 경고 대피",
+      "North Korea ballistic missile launch Reuters December 16"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-yellow-sea-jcs",
-    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
+    "https://www.etoday.co.kr/news/view/2661871"
   ],
-  "overall_summary": "12/16 16시경 평북 정주발 서해 근거리탄도미사일 포함 수 발 발사가 합참 발표로 확인됐으나 시험 발사로 정례 판정, 그 외 항목은 신규 징후가 없다. 직전 회차와 동일한 판단이다.",
+  "overall_summary": "12/16 16시 20분경 북한이 평북 정주에서 서해로 근거리탄도미사일 등 수 발을 발사했으나(올해 21번째, 엿새 만) 시험 발사로 routine이며 다른 항목의 겹침은 없다. 영변 농축시설 증축 보도는 기존 배경이고 접경 열점 후보·신규 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 농축시설 증축·가동 준비 보도(RFA·중앙데일리 12/16)는 IAEA·WSJ가 이미 알린 기존 사안의 반복이라 배경으로만 둔다."
     },
     "logistics": {
       "status": "none"
@@ -57,11 +60,11 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평북 정주→서해",
+      "region": "평북 정주 → 서해",
       "lat": 39.7,
-      "lon": 125.2,
-      "summary": "합참이 12/16 16시경 북한이 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발을 발사했다고 밝혔다(제원 분석 중).",
-      "meaning": "12/10 동해 발사에 이은 시험 발사로 보이며 표적이 남측·미군 시설로 확인되지 않아 정례로 본다.",
+      "lon": 125.19,
+      "summary": "합참이 12/16 16시 20분경 북한이 평북 정주 일대에서 서해상으로 근거리탄도미사일을 포함한 수 발을 발사했다고 밝혔다(제원 분석 중, 화성-11라 추정).",
+      "meaning": "한미 NCG·한미정상회담 발표 직후의 시험 발사 성격이며 남측 표적이나 실전 배치 근거는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -69,26 +72,33 @@
           "url": "https://www.segye.com/newsView/20261216518088"
         },
         {
-          "name": "코리아타임스",
+          "name": "Stars and Stripes",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-korea-fires-unidentified-projectile-toward-yellow-sea-jcs"
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
+        },
+        {
+          "name": "이투데이",
+          "tier": "B",
+          "url": "https://www.etoday.co.kr/news/view/2661871"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참 발표: 16시경 정주 일대 서해상 근거리탄도미사일 포함 수 발",
-        "군은 추가 발사 대비 감시 강화"
+        "합참 오후 4시 20분경 포착, 발사 지점 평북 정주, 서해 방향",
+        "올해 21번째 탄도미사일 발사, 엿새 만",
+        "한미일 정보 공유, 추가 발사 대비 감시 강화"
       ],
       "speculation": [
-        "사거리 300km 이하 화성-11라 계열 가능성"
+        "화성-11라 포함 추정(일부 매체)"
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "국내 랜섬웨어·해킹 사고(본그룹·본아이에프 등)는 북한 귀속이 없어 징후로 올리지 않는다."
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 방중(12/1~3)은 24시간 경과한 배경이며 신규 파병·협정 보도 없음."
+      "summary": "김정은 12월 초 방중과 북러 협력 보도는 기존 사안의 반복이고 24시간 내 새로 확인된 파병·협정은 없다."
     },
     "parade_massing": {
       "status": "none"
@@ -100,10 +110,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "FBI 북한인 24명 공개수배(12/12)는 24시간을 지난 기존 보도라 배경으로만 둔다."
     }
   },
-  "checked_at": "2026-12-16T12:11:26+00:00",
+  "checked_at": "2026-12-16T13:11:00+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

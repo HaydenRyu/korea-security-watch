@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T03:40:33+00:00",
+ "fetched_at": "2026-12-16T04:57:21+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-16T02:26:18+00:00",
@@ -7,8 +7,8 @@
  "counts": {
   "feeds": 15,
   "feeds_failed": 1,
-  "fetched": 1052,
-  "hits": 24,
+  "fetched": 1053,
+  "hits": 23,
   "clusters": 14,
   "by_group": {
    "summit": 7,
@@ -24,8 +24,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 553,
-   "hits": 15
+   "count": 554,
+   "hits": 14
   },
   "SBS": {
    "feeds": 3,
@@ -102,7 +102,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 73,
+   "count": 74,
    "hits": 13
   },
   {
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "SBS",

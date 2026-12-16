@@ -1,10 +1,18 @@
 {
- "at": "2026-12-16T03:40:13+00:00",
- "south": 71,
+ "at": "2026-12-16T04:57:00+00:00",
+ "south": 78,
  "area": 96,
- "baseline": 75.0,
- "ratio": 0.95,
- "samples": 6,
- "mil": [],
+ "baseline": 78,
+ "ratio": 1.0,
+ "samples": 7,
+ "mil": [
+  {
+   "type": "B762",
+   "name": null,
+   "call": "GALOP62",
+   "lat": 33.04,
+   "lon": 128.49
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

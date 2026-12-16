@@ -1,58 +1,55 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변 강선 핵시설 동향",
-      "North Korea nuclear Yongbyon Punggye-ri 38 North"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
     "border_clash": [
-      "북한 탄도미사일 서해 발사 합참 일본 방위성",
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순"
+      "북한 미사일 서해 합참 12월 16일",
+      "GPS 교란 해킹 개인정보 유출 지뢰 발견 DMZ"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 공격 랜섬웨어 공격 피해 12월",
+      "GPS 교란 해킹 개인정보 유출 지뢰 발견 DMZ"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 러시아 파병 북러 군사협력",
-      "Kim Jong Un China Russia visit military cooperation",
-      "서해 구조물 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
-    ],
-    "nk_internal": [
-      "북한 열병식 준비 노농적위군 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향 북한 긴급 경고 대피",
-      "North Korea ballistic missile launch Reuters December 16"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "North Korea Reuters missile Kim Jong Un China Russia visit"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear Yongbyon"
+    ],
+    "troop_movement": [
+      "북한 전선 병력 증강 탄약 수송"
+    ],
+    "logistics": [
+      "북한 전선 병력 증강 탄약 수송"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 평양 동향 노농적위군"
+    ],
+    "nk_internal": [
+      "북한 열병식 준비 평양 동향 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 발령 한미 정부 경고"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
     "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
-    "https://www.etoday.co.kr/news/view/2661871"
+    "https://www.etoday.co.kr/news/view/2661871",
+    "https://www.cp24.com/news/world/2026/12/09/north-korea-resumes-missile-tests-days-after-leader-kims-visit-to-china/"
   ],
-  "overall_summary": "12/16 16시 20분경 북한이 평북 정주에서 서해로 근거리탄도미사일 등 수 발을 발사했으나(올해 21번째, 엿새 만) 시험 발사로 routine이며 다른 항목의 겹침은 없다. 영변 농축시설 증축 보도는 기존 배경이고 접경 열점 후보·신규 군사 징후는 확인되지 않았다.",
+  "overall_summary": "12/16 16시 20분경 평북 정주에서 서해로 근거리탄도미사일 등 수 발 발사(올해 21번째, 엿새 만)는 시험 발사로 routine이며 다른 항목과 겹치지 않는다. 이번 회차는 검색 결과가 빈약해 핵·병력·군수 등은 새 징후를 확인하지 못했고, 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "영변 농축시설 증축·가동 준비 보도(RFA·중앙데일리 12/16)는 IAEA·WSJ가 이미 알린 기존 사안의 반복이라 배경으로만 둔다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -93,12 +90,10 @@
       ]
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "국내 랜섬웨어·해킹 사고(본그룹·본아이에프 등)는 북한 귀속이 없어 징후로 올리지 않는다."
+      "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12월 초 방중과 북러 협력 보도는 기존 사안의 반복이고 24시간 내 새로 확인된 파병·협정은 없다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -110,11 +105,10 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "FBI 북한인 24명 공개수배(12/12)는 24시간을 지난 기존 보도라 배경으로만 둔다."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-16T13:11:00+00:00",
+  "checked_at": "2026-12-16T14:11:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

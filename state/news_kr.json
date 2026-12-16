@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T18:47:59+00:00",
+ "fetched_at": "2026-12-16T19:57:00+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-16T17:29:09+00:00",
@@ -7,17 +7,17 @@
  "counts": {
   "feeds": 15,
   "feeds_failed": 1,
-  "fetched": 1056,
-  "hits": 26,
-  "clusters": 18,
+  "fetched": 1057,
+  "hits": 27,
+  "clusters": 19,
   "by_group": {
    "usfk": 1,
-   "fire": 4,
    "hybrid": 2,
    "spy": 1,
+   "summit": 6,
+   "fire": 5,
    "border": 3,
    "drone_balloon": 1,
-   "summit": 6,
    "alert": 3,
    "mine": 1
   }
@@ -26,7 +26,7 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 556,
+   "count": 557,
    "hits": 30
   },
   "SBS": {
@@ -39,7 +39,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 6
+   "hits": 7
   },
   "국민일보": {
    "feeds": 2,
@@ -65,22 +65,27 @@
   "usfk": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-16T18:47:59+00:00"
-  },
-  "fire": {
-   "clusters": 4,
-   "max_independent": 4,
-   "latest": "2026-12-16T16:59:07+00:00"
+   "latest": "2026-12-16T19:57:00+00:00"
   },
   "hybrid": {
    "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-16T15:36:31+00:00"
+   "max_independent": 2,
+   "latest": "2026-12-16T19:30:00+00:00"
   },
   "spy": {
    "clusters": 1,
+   "max_independent": 2,
+   "latest": "2026-12-16T19:30:00+00:00"
+  },
+  "summit": {
+   "clusters": 6,
    "max_independent": 1,
-   "latest": "2026-12-16T15:36:31+00:00"
+   "latest": "2026-12-16T19:30:00+00:00"
+  },
+  "fire": {
+   "clusters": 5,
+   "max_independent": 4,
+   "latest": "2026-12-16T19:30:00+00:00"
   },
   "border": {
    "clusters": 3,
@@ -91,11 +96,6 @@
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-16T11:05:34+00:00"
-  },
-  "summit": {
-   "clusters": 6,
-   "max_independent": 1,
-   "latest": "2026-12-16T09:49:40+00:00"
   },
   "alert": {
    "clusters": 3,
@@ -114,7 +114,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 76,
+   "count": 77,
    "hits": 16
   },
   {
@@ -187,7 +187,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "국민일보",

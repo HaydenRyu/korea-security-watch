@@ -1,47 +1,57 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 합참 발표 12월 16일 미사일 후속",
-      "목함지뢰 발견 DMZ 귀순 NLL"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters missile launch Kim Jong Un China Russia visit"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 12월"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군 동원"
-    ],
-    "nuclear": [
-      "북한 핵시설 영변 풍계리 동향"
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 러시아 파병"
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
+    ],
+    "electronic_cyber": [
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "North Korea draws closer to China Russia"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 평양 위성"
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원"
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 한미일 긴급 경고"
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
+    ],
+    "hybrid_ops": [
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
+    ],
+    "border_clash": [
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
+    ],
+    "nuclear": [
+      "북한 미사일 발사 합참 12월 16일",
+      "North Korea missile launch Reuters December 16 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.etoday.co.kr/news/view/2661871",
-    "https://view.asiae.co.kr/article/2026121618244896117",
-    "https://www.nknews.org"
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/11/ATCE_CTGR_0010010000/view.do",
+    "https://www.nhk.or.jp/rss/news/cat6.xml",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "12/16 평북 정주발 서해 근거리탄도미사일 수 발 발사(합참)는 직전 회차와 같은 시험 발사 routine이며 다른 항목과 겹치지 않는다. RFA 영변 확장 보도도 기존 흐름의 연속이고, 신규 도발·경고·완화 정황은 확인되지 않았다.",
+  "overall_summary": "12/16 평북 정주 서해상 근거리탄도미사일 시험 발사(정례 범주)가 유일한 신규 사건이며 병력·군수·정부 경고 겹침은 없다. 접경 열점 후보·firms 근거 없음, 영변 보도는 24시간 경과로 배경 처리.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -80,11 +90,6 @@
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261216518088"
-        },
-        {
-          "name": "이투데이",
-          "tier": "B",
-          "url": "https://www.etoday.co.kr/news/view/2661871"
         }
       ],
       "confidence": "중간",
@@ -97,30 +102,11 @@
       ]
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "평북 영변",
-      "lat": 39.8,
-      "lon": 125.75,
-      "summary": "RFA가 11/22 위성사진 분석으로 영변 5MWe 원자로·경수로 가동과 농축시설 증축·가동 준비 정황을 보도했다.",
-      "meaning": "이미 알려진 영변 확장의 연속으로 새 핵실험·사용 준비 정황은 없다.",
-      "sources": [
-        {
-          "name": "아시아경제(RFA 인용)",
-          "tier": "B",
-          "url": "https://view.asiae.co.kr/article/2026121618244896117"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "RFA 위성사진 분석, 영변 L자형 건물 증축·신축 농축시설 가동 준비"
-      ],
-      "speculation": [
-        "가동 시 연 85~160kg HEU 추가 생산 가능(해외 전문기관 추정)"
-      ]
+      "status": "none",
+      "summary": "24시간 경과 — RFA 영변 보도는 11/22 첫 보도이고 이번 회차 새 핵시설 보도 없음"
     }
   },
-  "checked_at": "2026-12-16T17:11:17+00:00",
+  "checked_at": "2026-12-16T18:10:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

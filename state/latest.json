@@ -1,25 +1,25 @@
 {
   "coverage": {
     "troop_movement": [
-      "합참 발표 12월 16일",
-      "North Korea troop Reuters"
+      "북한 병력 이동 전방 증강",
+      "North Korea troops buildup"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 12월 16일",
-      "북한 서해 탄도미사일 합참 12월 16일"
+      "지뢰 발견 DMZ 귀순",
+      "North Korea missile launch Reuters December 16",
+      "합참 북한 발사"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 12월",
-      "North Korea hacking attributed"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러",
@@ -28,32 +28,32 @@
       "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 12월"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "North Korea ballistic missile Reuters Yellow Sea December 16"
+      "진돗개 발령 데프콘",
+      "합참 발표"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "중국 반간첩법 한국 반도체 기술자 징역 8년",
+      "국가보안법 구속",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안"
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261216519466",
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.yna.co.kr/view/AKR20261216156251504",
-    "https://www.yna.co.kr/view/AKR20261216190700083",
-    "https://www.yna.co.kr/view/AKR20261216169300504"
+    "https://www.nknews.org/",
+    "https://www.nknews.org/2026/12/",
+    "https://www.koreaherald.com/"
   ],
-  "overall_summary": "12/16 오후 평북 정주발 서해 CRBM 포함 수 발 발사가 세계·연합 2곳으로 확인됐으나 시험 발사 성격이라 정례로 본다. 감지 묶음 hybrid/spy(중국 법원의 한국인 기술자 징역 8년)는 북·중·러 귀속 발표가 아닌 외국 판결이라 징후가 아니다.",
+  "overall_summary": "12/16 오후 평북 정주발 서해 CRBM 포함 수 발 발사가 세계일보·NK News 2곳으로 확인됐으나 시험 발사 성격이라 정례로 본다(NK News: 일주일 새 세 번째). 다른 항목에 겹치는 징후는 없고 직전 회차와 같은 판정이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -70,8 +70,8 @@
       "region": "평북 정주 → 서해",
       "lat": 39.7,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일(CRBM) 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
-      "meaning": "한미정상회담·미중 한반도 논의 직후의 무력 시위성 시험 발사로, 남측 표적 정황이 없어 정례로 본다.",
+      "summary": "합참이 12/16 오후 4시께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
+      "meaning": "한·미 회담 직후의 시험성 발사로 실전 배치·표적 정황은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -79,18 +79,18 @@
           "url": "https://www.segye.com/newsView/20261216518088"
         },
         {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261216156251504"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org/"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참, 12/16 오후 평북 정주에서 서해상 근거리탄도미사일 포함 여러 발 포착",
-        "연합뉴스: 올해 21번째 발사, 엿새 만의 추가 발사"
+        "합참: 16일 오후 4시 20분께 정주군 일대에서 서해상 발사 포착",
+        "NK News: 일주일 새 세 번째 발사"
       ],
       "speculation": [
-        "한미정상회담 발표 직후 시점상 정치적 메시지 가능성"
+        "G20 미중 회동·한미 회담 직후 시점 선택"
       ]
     },
     "electronic_cyber": {
@@ -110,10 +110,10 @@
     },
     "hybrid_ops": {
       "status": "none",
-      "summary": "중국 법원의 한국인 반도체 기술자 반간첩법 징역 8년 선고(12/16)는 외국 법원 판결로, 한국·우방 정부의 북·중·러 귀속 발표가 아니라 배경으로만 기록한다."
+      "summary": "중국 법원의 한국인 기술자 판결은 북·중·러 귀속 발표가 아닌 외국 판결이라 징후가 아니다."
     }
   },
-  "checked_at": "2026-12-16T21:20:51+00:00",
+  "checked_at": "2026-12-16T22:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

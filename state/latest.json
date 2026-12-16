@@ -1,44 +1,58 @@
 {
   "coverage": {
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순 NLL"
+      "합참 북한 서해상 미상 발사체 발사",
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "GPS 교란 북한 서해 구조물 주한미군 감축"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "GPS 교란 북한 서해 구조물 주한미군 감축"
-    ],
-    "gov_warning": [
-      "북한 합참 속보 12월 16일"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery December 2026"
-    ],
-    "parade_massing": [
-      "북한 열병식 준비 전시태세 노농적위군 국가보안법 간첩 혐의 구속"
-    ],
-    "nk_internal": [
-      "북한 열병식 준비 전시태세 노농적위군 국가보안법 간첩 혐의 구속"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit December 2026",
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "북한 열병식 준비 전시태세 노농적위군 국가보안법 간첩 혐의 구속"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "gov_warning": [
+      "North Korea launch projectile Yellow Sea JCS December 16",
+      "진돗개 발령 데프콘"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement border"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향",
+      "North Korea nuclear site activity"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment Russia"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 대피훈련",
+      "North Korea mobilization civil defense"
     ]
   },
   "opened": [
+    "https://www.yna.co.kr/view/AKR20261216155700504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251",
+    "https://seoul.co.kr/news/politics/2026/12/16/20261216500271",
     "https://www.segye.com/newsView/20261216508051",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/"
+    "https://www.yna.co.kr/view/AKR20261216143100504",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "24시간 안에 새로 확인된 북한발 군사 징후는 없었다. 국내 수집 묶음은 한미중 정상회담과 합참의장 후보자 서면답변(북러 기술이전 우려, 배경)이 전부였다. 접경 열점 대조와 일부 항목 검색은 이번 회차에서 제한적으로만 수행했다.",
+  "overall_summary": "합참이 16시53분 북한의 서해상 미상 발사체 발사를 발표했으며 기종·낙탄은 분석 중이고 시험 발사 성격(routine)으로 본다. 그 밖의 항목은 새 징후가 없고, 접경 열점은 보도 대조 대상이 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,13 +64,43 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "corroborated",
+      "routine": true,
+      "region": "서해",
+      "summary": "합참이 12/16 16:53(KST) 북한이 서해상으로 미상 발사체를 발사했다고 밝혔다(제원·기종 분석 중, 속보 단계).",
+      "meaning": "시험 발사로 보이나 기종·낙탄 지점이 확인되기 전까지 단정할 수 없다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261216155700504"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251"
+        },
+        {
+          "name": "서울신문",
+          "tier": "B",
+          "url": "https://seoul.co.kr/news/politics/2026/12/16/20261216500271"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "합참, 16일 16:53 북한 서해상 미상 발사체 발사 발표(연합·SBS·서울신문 속보)",
+        "발사체 종류·사거리는 아직 발표 없음"
+      ],
+      "speculation": [
+        "탄도미사일 여부는 합참 분석 후 확인"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장 후보자 서면답변(러 군사기술 이전 가능성 평가)은 평가 발언이고 새로 확인된 이전·파병이 아니라 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -71,8 +115,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T07:11:05+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-16T07:59:47+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

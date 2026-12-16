@@ -1,57 +1,50 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 NLL 12월 16일",
+      "North Korea ballistic missile launch West Sea Reuters",
+      "북한 서해 탄도미사일 발사 합참 12월 16일"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear test site"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 서해 발사체 합참 탄도미사일",
-      "North Korea launch projectile Yellow Sea Joint Chiefs"
-    ],
-    "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "North Korea nuclear Yongbyon Punggye-ri 38 North December 2026"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘"
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란 국가보안법 구속 간첩 혐의"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition parade massing December 2026"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "parade_massing": [
+      "North Korea troop movement ammunition parade massing December 2026"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 진돗개 데프콘 상향",
+      "South Korea DEFCON alert North Korea wartime blackout"
+    ],
+    "gov_warning": [
+      "북한 준전시 등화관제 진돗개 데프콘 상향",
+      "South Korea DEFCON alert North Korea wartime blackout"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://seoul.co.kr/news/politics/2026/12/16/20261216500271",
-    "https://www.segye.com/newsView/20261216508051",
-    "https://en.yna.co.kr/",
-    "https://www.yna.co.kr/view/AKR20261216155700504",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251"
+    "https://www.yna.co.kr/view/AKR20261216169300504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251",
+    "https://seoul.co.kr/news/politics/2026/12/16/20261216500271"
   ],
-  "overall_summary": "합참이 16:53(KST) 북한의 서해상 미상 발사체 발사를 발표했으나 기종·낙탄은 아직 미확인이며 시험 발사 성격(routine)으로 본다. 그 밖의 항목은 새 징후가 없고 접경 열점 후보도 없다.",
+  "overall_summary": "합참이 서해상 발사체 발사를 발표했고 연합뉴스는 근거리탄도미사일 포함 여러 발이라고 속보했다(12/10 동해 발사 후 엿새 만, 시험 발사로 routine). 그 밖의 항목은 새 징후가 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,13 +59,15 @@
       "status": "corroborated",
       "routine": true,
       "region": "서해",
-      "summary": "합참이 12/16 16:53(KST) 북한이 서해상으로 미상 발사체를 발사했다고 밝혔다(제원·기종 분석 중, 속보 단계).",
-      "meaning": "시험 발사로 보이나 기종·낙탄 지점이 확인되기 전까지 단정할 수 없다.",
+      "lat": 39.6,
+      "lon": 124.8,
+      "summary": "합참이 12/16 서해상 미상 발사체 발사를 밝혔고, 연합뉴스는 합참 발표로 근거리탄도미사일 포함 여러 발 포착을 속보했다(시험 발사 성격, 낙탄·제원 분석 중).",
+      "meaning": "탄도미사일 시험 발사로 routine이나 서해 방향이라 서북도서 사정권 여부와 낙탄 지점 확인이 필요하다.",
       "sources": [
         {
           "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261216155700504"
+          "url": "https://www.yna.co.kr/view/AKR20261216169300504"
         },
         {
           "name": "SBS",
@@ -87,19 +82,19 @@
       ],
       "confidence": "중간",
       "facts": [
-        "합참, 16일 북한 서해상 미상 발사체 발사 발표",
-        "발사 시각·종류·제원 추가 설명 없음"
+        "합참, 16일 오후 북한 서해상 발사체 발사 발표",
+        "연합뉴스 속보: 합참 '근거리탄도미사일 포함 여러발 포착'",
+        "SBS: 직전 발사는 12/10 평양 일대 동해상 SRBM 수 발"
       ],
       "speculation": [
-        "탄도미사일 여부는 합참 분석 후 확인"
+        "낙탄 지점·사거리는 미확인"
       ]
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "합참의장 후보자 서면답변(러 군사기술 이전 가능성 평가)은 평가 발언이고 새로 확인된 이전·파병이 아니라 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -114,7 +109,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T08:10:58+00:00",
+  "checked_at": "2026-12-16T09:13:04+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,59 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops buildup"
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
+      "북한 탄약 군수 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea missile launch Reuters December 16",
-      "합참 북한 발사"
+      "북한 탄도미사일 서해 합참 12월 16일",
+      "목함지뢰 해안 발견",
+      "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
       "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "김정은 방중 방러",
       "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "합참 발표"
+      "진돗개 데프콘 발령",
+      "North Korea Reuters missile launch"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261216519466",
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/",
-    "https://www.koreaherald.com/"
+    "https://www.nocutnews.co.kr/news/6622994",
+    "https://www.etoday.co.kr/news/view/2661871",
+    "https://www.segye.com/newsView/20261216519466"
   ],
-  "overall_summary": "12/16 오후 평북 정주발 서해 CRBM 포함 수 발 발사가 세계일보·NK News 2곳으로 확인됐으나 시험 발사 성격이라 정례로 본다(NK News: 일주일 새 세 번째). 다른 항목에 겹치는 징후는 없고 직전 회차와 같은 판정이다.",
+  "overall_summary": "12/16 오후 평북 정주발 서해 근거리탄도미사일 포함 수 발 발사가 세계일보·노컷뉴스 등으로 확인됐으나 시험 발사 성격이라 정례로 본다(엿새 만, 서해는 10/31 이후 처음). 앞당긴 회차의 감지 묶음(alert)은 이 발사 보도이며 다른 항목에 겹치는 징후와 직전 회차 대비 변화는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -79,22 +76,23 @@
           "url": "https://www.segye.com/newsView/20261216518088"
         },
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "노컷뉴스",
+          "tier": "B",
+          "url": "https://www.nocutnews.co.kr/news/6622994"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 16일 오후 4시 20분께 정주군 일대에서 서해상 발사 포착",
-        "NK News: 일주일 새 세 번째 발사"
+        "합참: 16일 오후 4시 20분께 평북 정주군 일대에서 서해상으로 근거리탄도미사일 포함 수 발 포착",
+        "엿새 만의 발사, 서해상은 10/31 이후 처음"
       ],
       "speculation": [
         "G20 미중 회동·한미 회담 직후 시점 선택"
       ]
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "귀속 미확인 국내 해킹(법무부 K-ETA 외국인 1.2만명 유출, 언론중재위 전자신청시스템)은 12/14 보도이고 북한 귀속 발표가 없어 배경으로만 둔다."
     },
     "foreign_forces": {
       "status": "none"
@@ -109,11 +107,10 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "중국 법원의 한국인 기술자 판결은 북·중·러 귀속 발표가 아닌 외국 판결이라 징후가 아니다."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-16T22:11:12+00:00",
+  "checked_at": "2026-12-16T22:31:15+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,58 +1,57 @@
 {
   "coverage": {
-    "border_clash": [
-      "합참 북한 서해상 미상 발사체 발사",
-      "지뢰 발견 DMZ 귀순 북한"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 12월"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit December 2026",
-      "서해 구조물 주한미군 감축"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
-    ],
-    "gov_warning": [
-      "North Korea launch projectile Yellow Sea JCS December 16",
-      "진돗개 발령 데프콘"
-    ],
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement border"
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear site activity"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment Russia"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "북한 서해 발사체 합참 탄도미사일",
+      "North Korea launch projectile Yellow Sea Joint Chiefs"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피훈련",
-      "North Korea mobilization civil defense"
+      "북한 준전시 등화관제"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261216155700504",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251",
     "https://seoul.co.kr/news/politics/2026/12/16/20261216500271",
     "https://www.segye.com/newsView/20261216508051",
-    "https://www.yna.co.kr/view/AKR20261216143100504",
-    "https://www.nknews.org/"
+    "https://en.yna.co.kr/",
+    "https://www.yna.co.kr/view/AKR20261216155700504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896251"
   ],
-  "overall_summary": "합참이 16시53분 북한의 서해상 미상 발사체 발사를 발표했으며 기종·낙탄은 분석 중이고 시험 발사 성격(routine)으로 본다. 그 밖의 항목은 새 징후가 없고, 접경 열점은 보도 대조 대상이 없었다.",
+  "overall_summary": "합참이 16:53(KST) 북한의 서해상 미상 발사체 발사를 발표했으나 기종·낙탄은 아직 미확인이며 시험 발사 성격(routine)으로 본다. 그 밖의 항목은 새 징후가 없고 접경 열점 후보도 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -88,8 +87,8 @@
       ],
       "confidence": "중간",
       "facts": [
-        "합참, 16일 16:53 북한 서해상 미상 발사체 발사 발표(연합·SBS·서울신문 속보)",
-        "발사체 종류·사거리는 아직 발표 없음"
+        "합참, 16일 북한 서해상 미상 발사체 발사 발표",
+        "발사 시각·종류·제원 추가 설명 없음"
       ],
       "speculation": [
         "탄도미사일 여부는 합참 분석 후 확인"
@@ -115,7 +114,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T07:59:47+00:00",
+  "checked_at": "2026-12-16T08:10:58+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

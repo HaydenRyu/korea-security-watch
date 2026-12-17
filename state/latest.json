@@ -5,7 +5,7 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
+      "북한 핵 영변 풍계리",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
@@ -13,52 +13,39 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ 귀순",
-      "북한 지뢰 발견 DMZ 귀순 12월 17일"
+      "지뢰 발견 DMZ 귀순",
+      "North Korea missile launch Yellow Sea December 17 2026 Reuters"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격",
-      "North Korea GPS jamming"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피",
-      "North Korea martial mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "Korea government emergency warning"
+      "합참 진돗개 데프콘 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
-    "https://www.yna.co.kr/view/AKR20261216156251504",
-    "https://www.nknews.org/category/news/",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896930",
-    "https://www3.nhk.or.jp/news/"
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
+    "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
   ],
-  "overall_summary": "12/16 오후 평북 정주 일대 서해상 근거리탄도미사일 발사(올해 21번째)는 시험 발사 성격의 정례 범주로 직전 판정을 유지한다. 그 밖에 새 병력·핵·접경·사이버 징후는 확인되지 않았고, 접경 열점 후보도 없다.",
+  "overall_summary": "12/16 평북 정주발 근거리탄도미사일 등 서해상 발사가 합참 발표로 확인됐으나 시험 발사 성격(routine)이며 병력·군수·정부 경고 징후는 없다. 국내 해킹 사고는 다수 보도됐으나 귀속 발표가 없어 징후로 올리지 않았고, 접경 열점 후보에 대한 별도 보도는 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,11 +59,11 @@
     "border_clash": {
       "status": "corroborated",
       "routine": true,
-      "region": "평북 정주·서해",
-      "lat": 39.7,
+      "region": "평안북도 정주",
+      "lat": 39.6,
       "lon": 125.2,
       "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
-      "meaning": "시험 발사 성격으로 남측 표적 정황이 없어 정례 범주다.",
+      "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고, 합참은 감시·경계를 강화했다.",
       "sources": [
         {
           "name": "세계일보",
@@ -84,18 +71,28 @@
           "url": "https://www.segye.com/newsView/20261216519466"
         },
         {
-          "name": "연합뉴스",
+          "name": "국방일보",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261216156251504"
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
+        },
+        {
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "tier": "B",
+          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
         }
       ],
       "confidence": "높음",
       "facts": [
-        "합참 발표: 정주 일대 서해상 근거리탄도미사일 포함 수 발",
-        "올해 21번째, 10일 이후 엿새 만"
+        "합참: 12/16 16:20경 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 포착",
+        "한·미 정보당국 추적, 한·미·일 정보 공유"
       ],
       "speculation": [
-        "한미정상회담 직전 무력시위 관측"
+        "G20 직후 무력시위·미사일 신뢰성 시험 가능성(관측)"
       ]
     },
     "electronic_cyber": {
@@ -117,7 +114,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T03:11:09+00:00",
+  "checked_at": "2026-12-17T04:10:35+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

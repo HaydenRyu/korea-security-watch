@@ -1,31 +1,17 @@
 {
- "at": "2026-12-17T10:17:38+00:00",
- "south": 77,
- "area": 99,
- "baseline": 80,
- "ratio": 0.96,
- "samples": 5,
+ "at": "2026-12-17T11:29:24+00:00",
+ "south": 86,
+ "area": 113,
+ "baseline": 76,
+ "ratio": 1.13,
+ "samples": 7,
  "mil": [
   {
-   "type": "H64",
-   "name": null,
-   "call": "MERCS70",
-   "lat": 36.93,
-   "lon": 127.05
-  },
-  {
-   "type": "H64",
-   "name": null,
-   "call": "MERCS24",
-   "lat": 36.85,
-   "lon": 127.23
-  },
-  {
-   "type": "BE20",
-   "name": null,
-   "call": "CATS00",
-   "lat": 35.85,
-   "lon": 128.55
+   "type": "C17",
+   "name": "C-17 수송기",
+   "call": "RCH220",
+   "lat": 35.95,
+   "lon": 128.42
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

@@ -1,19 +1,20 @@
 {
- "fetched_at": "2026-12-17T10:18:12+00:00",
+ "fetched_at": "2026-12-17T11:29:55+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-17T10:18:12+00:00",
+ "last_ok_at": "2026-12-17T11:29:55+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1120,
-  "hits": 33,
-  "clusters": 23,
+  "fetched": 1119,
+  "hits": 35,
+  "clusters": 25,
   "by_group": {
+   "alert": 9,
+   "drone_balloon": 1,
    "usfk": 2,
    "defect": 2,
-   "alert": 8,
    "border": 3,
    "fire": 3,
    "hybrid": 2,
@@ -26,8 +27,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 561,
-   "hits": 25
+   "count": 560,
+   "hits": 24
   },
   "SBS": {
    "feeds": 3,
@@ -39,7 +40,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 7
+   "hits": 9
   },
   "국민일보": {
    "feeds": 2,
@@ -51,7 +52,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 2
+   "hits": 3
   },
   "국방일보": {
    "feeds": 1,
@@ -62,6 +63,16 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "alert": {
+   "clusters": 9,
+   "max_independent": 5,
+   "latest": "2026-12-17T11:06:00+00:00"
+  },
+  "drone_balloon": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-17T10:21:57+00:00"
+  },
   "usfk": {
    "clusters": 2,
    "max_independent": 1,
@@ -71,11 +82,6 @@
    "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-17T09:18:42+00:00"
-  },
-  "alert": {
-   "clusters": 8,
-   "max_independent": 5,
-   "latest": "2026-12-17T08:02:31+00:00"
   },
   "border": {
    "clusters": 3,
@@ -114,7 +120,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 81,
+   "count": 80,
    "hits": 12
   },
   {
@@ -147,7 +153,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -179,7 +185,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 5
+   "hits": 6
   },
   {
    "outlet": "동아일보",
@@ -187,7 +193,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "국민일보",
@@ -219,7 +225,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
    "ok": true,
    "count": 20,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "국방일보",

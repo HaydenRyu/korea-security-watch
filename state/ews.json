@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-17T11:12:33+00:00",
+  "computed_at": "2026-12-17T12:11:09+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-17T05:40:11+00:00",
-    "latest_updated_at": "2026-12-17T11:12:33+00:00"
+    "linkage_judged_at": "2026-12-17T11:40:23+00:00",
+    "latest_updated_at": "2026-12-17T12:11:09+00:00"
   },
   "theaters": [
     {
@@ -24,7 +24,7 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "중앙사는 미중 정상회담 후 신화사의 대만 관련 발표를 트럼프가 부인하는 등 양측 설명이 엇갈렸다고 전했다.",
+      "summary": "중앙사는 미중 정상회담 후 대만·반도체 현안에 대한 트럼프와 중국 측 설명이 엇갈린다고 전했다.",
       "sources": [
         {
           "name": "CNA",
@@ -33,7 +33,7 @@
           "published_at": "2026-12-17T12:12:33+08:00"
         }
       ],
-      "judged_at": "2026-12-17T05:40:11+00:00"
+      "judged_at": "2026-12-17T11:40:23+00:00"
     },
     {
       "key": "ukraine",
@@ -43,16 +43,16 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "BBC는 러·우가 개전 후 최대 포로 교환을 벨라루스에서 마쳤으나 전선 휴전은 아니라고 전했다.",
+      "summary": "BBC는 전쟁이 이어지는 가운데 트럼프의 협상 의지 발언을 놓고 젤렌스키가 '터무니없다'고 반박했다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
-          "published_at": "2026-12-16T14:22:58+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "published_at": "2026-12-17T10:58:14+00:00"
         }
       ],
-      "judged_at": "2026-12-17T05:40:11+00:00"
+      "judged_at": "2026-12-17T11:40:23+00:00"
     },
     {
       "key": "scs_ecs",
@@ -79,26 +79,24 @@
           "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "judged_at": "2026-12-17T05:40:11+00:00"
+      "judged_at": "2026-12-17T11:40:23+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
       "contribution": 0,
-      "channels": [
-        "c2_nk_ru_cn"
-      ],
-      "summary": "스타스앤스트라이프스는 북한 관영매체가 일본 미사일 체계 기지를 '주요 표적'으로 지정하겠다고 밝혔다고 전했다.",
+      "channels": [],
+      "summary": "스타스앤스트라이프스는 북한이 서해 방향으로 근거리 탄도미사일 여러 발을 쐈고 한국군이 한미 연합방위태세를 유지 중이라고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-14/japan-type-25-missile-russia-north-korea-23754363.html",
-          "published_at": "2026-12-14T09:00:00+00:00"
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
+          "published_at": "2026-12-16T08:28:42+00:00"
         }
       ],
-      "judged_at": "2026-12-17T05:40:11+00:00"
+      "judged_at": "2026-12-17T11:40:23+00:00"
     }
   ],
   "channels": [
@@ -109,7 +107,7 @@
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": true,
+      "observed": false,
       "value": 0
     },
     {
@@ -131,6 +129,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-17T11:12:33+00:00"
+    "computed_at": "2026-12-17T12:11:09+00:00"
   }
 }

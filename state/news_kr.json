@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-17T20:43:48+00:00",
+ "fetched_at": "2026-12-17T21:54:29+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-17T20:43:48+00:00",
+ "last_ok_at": "2026-12-17T21:54:29+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1115,
-  "hits": 32,
-  "clusters": 21,
+  "fetched": 1113,
+  "hits": 31,
+  "clusters": 20,
   "by_group": {
-   "mine": 2,
-   "alert": 8,
+   "mine": 1,
+   "alert": 7,
    "drone_balloon": 1,
    "usfk": 1,
    "defect": 2,
-   "border": 3,
+   "border": 2,
    "fire": 2,
    "hybrid": 2,
    "spy": 2,
@@ -27,8 +27,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 555,
-   "hits": 23
+   "count": 553,
+   "hits": 22
   },
   "SBS": {
    "feeds": 3,
@@ -40,7 +40,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 3
+   "hits": 2
   },
   "국민일보": {
    "feeds": 2,
@@ -64,12 +64,12 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "mine": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 2,
    "latest": "2026-12-17T14:04:01+00:00"
   },
   "alert": {
-   "clusters": 8,
+   "clusters": 7,
    "max_independent": 4,
    "latest": "2026-12-17T12:36:04+00:00"
   },
@@ -89,7 +89,7 @@
    "latest": "2026-12-17T09:18:42+00:00"
   },
   "border": {
-   "clusters": 3,
+   "clusters": 2,
    "max_independent": 2,
    "latest": "2026-12-17T07:28:00+00:00"
   },
@@ -120,7 +120,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 75,
+   "count": 73,
    "hits": 10
   },
   {
@@ -153,7 +153,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -185,7 +185,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "동아일보",

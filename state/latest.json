@@ -13,16 +13,15 @@
       "North Korea munitions logistics"
     ],
     "border_clash": [
-      "북한 발사 합참 12월 17일",
-      "지뢰 발견 DMZ 귀순 군 발표"
+      "북한 합참 발표 12월 17일",
+      "지뢰 발견 귀순 DMZ 북한군 월선"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 12월 17일"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방러",
+      "서해 구조물 주한미군 감축 김정은 방중",
       "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
@@ -45,10 +44,13 @@
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
+    "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
+    "https://www.koreatimes.com/article/11635638",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784234",
+    "https://fnnews.com/news/202612171342538145",
+    "https://m.news.nate.com/view/20261217n19450"
   ],
-  "overall_summary": "12/16 평북 정주발 근거리탄도미사일 등 서해상 발사(합참 확인)가 24시간 안의 유일한 징후이며 시험 발사 성격(routine)이다. 병력·군수·정부 경고 징후와 신규 해킹 귀속 발표는 확인되지 않았다.",
+  "overall_summary": "알림 묶음은 12/16 평북 정주발 서해상 근거리탄도미사일 발사(합참 확인) 후속·재보도로, 이미 반영된 시험 발사(routine)이며 12/17 새 합참 발표는 없다. 국내 기업·은행 해킹(귀속 미확인)이 새로 보도됐으나 병력·군수·정부 경고 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +62,25 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — 티머니모빌리티 PG 해킹으로 결제내역 8만6천여 건이 유출됐고 우리은행·스마일게이트도 12/17 유출을 공지했으나 북한·중국 소행 발표는 없다.",
+      "meaning": "금융·결제 부문 연쇄 해킹이지만 귀속과 시스템 마비가 없어 군사 징후로 보기 어렵다.",
+      "sources": [
+        {
+          "name": "파이낸셜뉴스",
+          "tier": "B",
+          "url": "https://fnnews.com/news/202612171342538145"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "티머니모빌리티 14일 사고 인지, 17일 사과문",
+        "우리은행 1만4175건 유출(주민번호 제외)"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none"
@@ -92,11 +112,6 @@
           "url": "https://www.segye.com/newsView/20261216519466"
         },
         {
-          "name": "국방일보",
-          "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
-        },
-        {
           "name": "Korea JoongAng Daily",
           "tier": "B",
           "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
@@ -105,14 +120,14 @@
       "confidence": "높음",
       "facts": [
         "합참: 12/16 16:20경 정주 일대에서 서해상 근거리탄도미사일 포함 수 발 포착",
-        "한·미 정보당국 추적, 한·미·일 정보 공유"
+        "한·미·일 정보 공유"
       ],
       "speculation": [
         "G20 직후 무력시위·신뢰성 시험 가능성(관측)"
       ]
     }
   },
-  "checked_at": "2026-12-17T05:10:49+00:00",
+  "checked_at": "2026-12-17T05:26:55+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

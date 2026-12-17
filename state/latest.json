@@ -2,85 +2,65 @@
   "coverage": {
     "troop_movement": [
       "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "North Korea troop movement DMZ"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear test site"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
+      "북한 탄약 수송 군수",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "목함지뢰 해안",
-      "귀순 월선",
-      "울산 북한 목선 발견 상황종료"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
+      "울산 목선 북한 추정 대공용의점 낮아 상황종료"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란",
+      "티머니모빌리티 해킹 결제내역 유출"
     ],
     "foreign_forces": [
-      "북한 김정은 방중 방러 12월",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 12월 17일"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "Kim Jong Un Russia Putin visit Pyongyang December 2026",
+      "국가보안법 구속 간첩 혐의 남북 대화 제안 확성기 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning government"
+      "진돗개 데프콘 합참 발표",
+      "North Korea missile launch December 2026 Yonhap NK News"
     ],
     "hybrid_ops": [
-      "간첩 혐의 국가보안법 구속 북한 해킹 귀속",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer"
+      "남북 대화 제안",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261216519466",
-    "https://www.newspim.com/news/view/20261217001257",
-    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
     "https://www.yna.co.kr/view/AKR20261217177300057",
-    "https://koreaherald.com/article/10972219"
+    "https://www.yna.co.kr/view/AKR20261216155700504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898176",
+    "https://www.segye.com/newsView/20261216519466",
+    "https://www.segye.com/newsView/20261216516520",
+    "https://www.newspim.com/news/view/20261217001257"
   ],
-  "overall_summary": "12/17 울산 해상 북한 목선 추정 발견은 군·당국이 대공용의점 낮음·상황종료로 발표한 정례 표류 건이다. 국내 언론 신규 감지분(합참의장 청문회·서북도서 사격훈련 종료)은 정치·정례 훈련이며 접경 이상은 없다. 12/16 서해 탄도미사일은 24시간 경과한 배경이다.",
+  "overall_summary": "12/17 울산 해상 북한 추정 목선은 표류 건으로 상황 종료, 티머니모빌리티 PG 해킹은 귀속 미확인이다. 12/16 서해 탄도미사일은 첫 보도 24시간 경과한 배경이며 접경 이상·열점 후보 보도는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "12/15 KCNA 핵 가속 발언은 24시간 경과한 위협 발언이라 배경으로만 둔다."
+      "status": "none"
     },
     "logistics": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "border_clash": {
@@ -100,7 +80,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "연합뉴스 12/17 보도, 대공용의점 낮아 상황종료"
+        "연합뉴스 12/17 보도, 15일 표류 목선 인양, 대공용의점 낮아 상황종료"
       ],
       "speculation": []
     },
@@ -109,6 +89,8 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
+      "lat": 37.57,
+      "lon": 126.98,
       "summary": "귀속 미확인 — 티머니모빌리티 PG 해킹으로 결제내역 8만6천여 건이 유출됐으나 북한·중국 소행 발표는 없다.",
       "meaning": "결제 부문 해킹이지만 귀속과 시스템 마비가 없어 군사 징후로 보기 어렵다.",
       "sources": [
@@ -120,12 +102,27 @@
       ],
       "confidence": "중간",
       "facts": [
-        "티머니모빌리티 14일 사고 인지, 17일 공지"
+        "티머니모빌리티 17일 공지, 결제내역 8.6만건 유출"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-17T12:45:40+00:00",
+  "checked_at": "2026-12-17T13:11:27+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

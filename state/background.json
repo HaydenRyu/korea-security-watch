@@ -1,38 +1,38 @@
 {
   "version": 1,
-  "at": "2026-12-17T05:40:11+00:00",
-  "opened": 15,
+  "at": "2026-12-17T11:40:23+00:00",
+  "opened": 18,
   "blocks": {
     "world": {
       "status": "checked",
-      "last_ok": "2026-12-17T05:40:11+00:00",
+      "last_ok": "2026-12-17T11:40:23+00:00",
       "raw": 3,
       "kept": 3
     },
     "factors": {
       "status": "checked",
-      "last_ok": "2026-12-17T05:40:11+00:00",
+      "last_ok": "2026-12-17T11:40:23+00:00",
       "raw": 4,
       "kept": 4
     },
     "linkage": {
       "status": "no_findings",
-      "last_ok": "2026-12-17T05:40:11+00:00",
+      "last_ok": "2026-12-17T11:40:23+00:00",
       "raw": 0,
       "kept": 0
     },
     "theaters": {
       "status": "checked",
-      "last_ok": "2026-12-17T05:40:11+00:00",
+      "last_ok": "2026-12-17T11:40:23+00:00",
       "raw": 4,
       "kept": 4,
-      "note": "scs_ecs: Philstar 피드에 72시간 안 남중국해 기사 없고 Rappler 피드 미확인·직전 값 1(12-13) 유지; us_posture: 직전 값 유지"
+      "note": "scs_ecs: Philstar·Rappler 피드에 72시간 안 남중국해 기사 없으나 직전 값 1(12-13 CNA)이 72시간 안이라 평온 확인으로 낮추지 않고 직전 값 유지; us_posture: 미 전략자산 전개 보도 없어 12-16 북 미사일 발사 기사로 판정"
     },
     "incidents": {
-      "status": "no_findings",
-      "last_ok": "2026-12-17T05:40:11+00:00",
-      "raw": 0,
-      "kept": 0
+      "status": "checked",
+      "last_ok": "2026-12-17T11:40:23+00:00",
+      "raw": 1,
+      "kept": 1
     }
   }
 }

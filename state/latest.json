@@ -1,86 +1,65 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 목함지뢰",
-      "NK News RSS 서해 발사",
-      "news_kr 수집기(접경·귀순)"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속"
-    ],
     "troop_movement": [
-      "news_kr 수집기 전방·병력",
-      "NK News RSS"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "NK News RSS 핵",
-      "news_kr 수집기"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "NK News RSS 군수",
-      "news_kr 수집기"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ 귀순",
+      "북한 지뢰 발견 DMZ 귀순 12월 17일"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격",
+      "North Korea GPS jamming"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "NK News RSS",
-      "news_kr 수집기"
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "NK News RSS 김정은 동정"
+      "북한 준전시 등화관제 대피",
+      "North Korea martial mobilization"
     ],
     "gov_warning": [
-      "news_kr 수집기 진돗개·합참 발표"
+      "합참 진돗개 데프콘",
+      "Korea government emergency warning"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "news_kr 수집기 남북 대화·통신선"
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
-    "https://www.segye.com/newsView/20261216516520",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/11/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/2026/12/north-korea-launches-unidentified-projectile-toward-west-sea-seoul/",
-    "https://www.nknews.org/2026/12/belarus-appoints-ex-general-as-north-korea-envoy-seeking-military-technology/",
-    "https://www.nknews.org/2026/12/at-guided-missile-factory-kim-jong-un-orders-increased-production-in-2027/",
-    "https://en.yna.co.kr/view/AEN20261217002500315"
+    "https://www.yna.co.kr/view/AKR20261216156251504",
+    "https://www.nknews.org/category/news/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896930",
+    "https://www3.nhk.or.jp/news/"
   ],
-  "overall_summary": "12/16 오후 평북 정주 일대 서해상 근거리탄도미사일 발사(올해 21번째)는 시험 발사 성격의 정례 범주이고, 18일 한미 정상회담을 앞둔 무력시위 관측이 있다. 그 밖에 새 병력·핵·접경 징후는 확인되지 않았다.",
+  "overall_summary": "12/16 오후 평북 정주 일대 서해상 근거리탄도미사일 발사(올해 21번째)는 시험 발사 성격의 정례 범주로 직전 판정을 유지한다. 그 밖에 새 병력·핵·접경·사이버 징후는 확인되지 않았고, 접경 열점 후보도 없다.",
   "items": {
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평북 정주 → 서해",
-      "lat": 39.7,
-      "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음; 첫 보도 12/16 오후).",
-      "meaning": "한미 정상회담을 앞둔 시험 발사로 남측 표적 정황이 없어 정례 범주다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261216519466"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korea-launches-unidentified-projectile-toward-west-sea-seoul/"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 16일 오후 4시 20분께 평북 정주군 일대 서해상 발사 포착",
-        "한·미·일 정보 공유, 감시·경계 강화"
-      ],
-      "speculation": [
-        "한·미·일 겨냥 무력시위라는 관측"
-      ]
-    },
     "troop_movement": {
       "status": "none"
     },
@@ -88,15 +67,42 @@
       "status": "none"
     },
     "logistics": {
-      "status": "none",
-      "summary": "김정은이 12/16 소형 유도무기 공장을 시찰해 2027년 생산 확대를 지시했다는 관영 보도는 정례 동정이라 배경으로만 둔다."
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평북 정주·서해",
+      "lat": 39.7,
+      "lon": 125.2,
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
+      "meaning": "시험 발사 성격으로 남측 표적 정황이 없어 정례 범주다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261216519466"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261216156251504"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참 발표: 정주 일대 서해상 근거리탄도미사일 포함 수 발",
+        "올해 21번째, 10일 이후 엿새 만"
+      ],
+      "speculation": [
+        "한미정상회담 직전 무력시위 관측"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "벨라루스가 12/15 전직 장성을 북한 대사로 임명한 것은 외교 인사로 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -105,14 +111,13 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none",
-      "summary": "합참의장이 12/16 방공진지를 점검하며 즉각 대응태세를 당부했으나 정례 점검이다."
+      "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T02:11:47+00:00",
+  "checked_at": "2026-12-17T03:11:09+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

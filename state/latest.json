@@ -15,12 +15,13 @@
     "border_clash": [
       "지뢰 발견",
       "합참 DMZ 귀순",
+      "해병대 서북도서 해상사격훈련 K9",
       "North Korea missile launch Yellow Sea"
     ],
     "electronic_cyber": [
       "GPS 교란",
       "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 공격 개인정보 유출 12월 17일"
     ],
     "foreign_forces": [
       "김정은 방중",
@@ -35,7 +36,8 @@
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘"
+      "진돗개 발령 데프콘",
+      "북한 합참 12월 17일 속보"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
@@ -47,6 +49,14 @@
       "North Korea talks offer"
     ]
   },
+  "opened": [
+    "https://www.segye.com/newsView/20261216519466",
+    "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898176",
+    "https://fnnews.com/news/202612171342538145"
+  ],
+  "overall_summary": "12/16 서해 근거리탄도미사일 발사(정례 시험)와 귀속 미확인 국내 해킹이 이어지나 새 징후는 없다. 감지된 12/17 해병대 서북도서 해상사격훈련은 NLL 이남 정례 분기 훈련이며 북한 반응 보도는 없다. 접경 열점 신규 후보 대조 결과 관련 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,7 +73,7 @@
       "region": "평안북도 정주",
       "lat": 39.6,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후). 12/17 해병대 서북도서 분기 해상사격훈련은 NLL 이남에서 실시한 정례 훈련이다.",
       "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고, 합참은 감시·경계를 강화했다.",
       "sources": [
         {
@@ -75,6 +85,11 @@
           "name": "Korea JoongAng Daily",
           "tier": "B",
           "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
+        },
+        {
+          "name": "국방일보",
+          "tier": "B",
+          "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
         }
       ],
       "confidence": "높음",
@@ -123,14 +138,7 @@
       "status": "none"
     }
   },
-  "opened": [
-    "https://www.segye.com/newsView/20261216519466",
-    "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://fnnews.com/news/202612171342538145"
-  ],
-  "overall_summary": "12/16 서해 근거리탄도미사일 발사(정례 시험)와 귀속 미확인 국내 해킹이 이어지나 새 징후는 없다. 12/17 신규 접경·핵·병력 보도는 확인되지 않았다.",
-  "checked_at": "2026-12-17T07:10:33+00:00",
+  "checked_at": "2026-12-17T07:33:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

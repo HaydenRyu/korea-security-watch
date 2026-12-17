@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-16T23:10:37+00:00",
+  "computed_at": "2026-12-17T00:11:36+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-16T11:39:53+00:00",
-    "latest_updated_at": "2026-12-16T23:10:37+00:00"
+    "linkage_judged_at": "2026-12-16T23:39:35+00:00",
+    "latest_updated_at": "2026-12-17T00:11:36+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "대만 대륙위원회는 중국이 대만에 대한 무력 위협을 멈추지 않았다고 밝혔다.",
+      "summary": "포커스타이완은 타이베이 시장의 양안 대치 완화 촉구에 대륙위원회가 응답했다고 전했다.",
       "sources": [
         {
-          "name": "CNA",
+          "name": "Focus Taiwan",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612160243.aspx",
-          "published_at": "2026-12-16T17:06:53+08:00"
+          "url": "https://focustaiwan.tw/politics/202612160018",
+          "published_at": "2026-12-16T18:59:02+08:00"
         }
       ],
-      "judged_at": "2026-12-16T11:39:53+00:00"
+      "judged_at": "2026-12-16T23:39:35+00:00"
     },
     {
       "key": "ukraine",
@@ -41,16 +41,16 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "BBC는 러시아·우크라이나가 개전 후 최대 규모 포로 교환을 시작했으나 전선 전체 휴전은 아니라고 전했다.",
+      "summary": "BBC는 러·우가 개전 후 최대 포로 교환을 이틀째 이어갔으나 전선 휴전은 아니라고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
-          "published_at": "2026-12-15T21:32:38+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+          "published_at": "2026-12-16T14:22:58+00:00"
         }
       ],
-      "judged_at": "2026-12-16T11:39:53+00:00"
+      "judged_at": "2026-12-16T23:39:35+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,22 +75,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 EU와 이스라엘 외교수장이 가자 전쟁과 서안 정착민 폭력을 논의했고 레바논에서는 헤즈볼라 무장해제를 둘러싼 소요가 이어진다고 전했다.",
+      "summary": "BBC는 이스라엘 포격으로 시리아 내 유엔 평화유지군 4명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
-          "published_at": "2026-12-15T14:46:47+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
-          "published_at": "2026-12-16T06:09:13+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "published_at": "2026-12-16T20:46:34+00:00"
         }
       ],
-      "judged_at": "2026-12-16T11:39:53+00:00"
+      "judged_at": "2026-12-16T23:39:35+00:00"
     },
     {
       "key": "us_posture",
@@ -140,6 +134,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-16T23:10:37+00:00"
+    "computed_at": "2026-12-17T00:11:36+00:00"
   }
 }

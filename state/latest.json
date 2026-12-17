@@ -1,53 +1,52 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 미사일 서해 합참 12월 17일",
-      "North Korea missile Reuters December 2026"
-    ],
-    "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear site 38 North"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순",
-      "North Korea NLL DMZ"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "합참 북한 발사 12월 17일",
+      "지뢰 발견",
+      "DMZ"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning Japan J-Alert"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안"
+    ],
+    "troop_movement": [
+      "North Korea military troop movement"
+    ],
+    "nuclear": [
+      "North Korea military nuclear Yongbyon"
+    ],
+    "logistics": [
+      "North Korea military ammunition logistics"
+    ],
+    "parade_massing": [
+      "North Korea military parade"
+    ],
+    "nk_internal": [
+      "North Korea military blackout civil defense"
+    ],
+    "gov_warning": [
+      "North Korea military DEFCON alert"
+    ],
+    "hybrid_ops": [
+      "North Korea military espionage FBI attributed"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261216519466",
     "https://www.segye.com/newsView/20261216518088",
-    "https://www.nocutnews.co.kr/news/6622994"
+    "https://www.nocutnews.co.kr/news/6622994",
+    "https://www.segye.com/newsView/20261216516520",
+    "https://www.aljazeera.com/amp/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
   ],
-  "overall_summary": "12/16 오후 평북 정주발 서해 근거리탄도미사일 포함 수 발 발사(합참)가 최근 24시간 내 유일한 징후이며 시험 발사 성격이라 정례로 본다. 직전 회차 대비 변화 없고 다른 항목에 겹치는 징후는 없다. 접경 남측 열점 관련 신규 보도 없음.",
+  "overall_summary": "12/16 평북 정주발 서해 근거리탄도미사일 발사(합참)가 유일한 징후이며 시험 발사 성격이라 정례로 본다. 직전 회차 대비 변화 없고 접경 열점 신규 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,7 +63,7 @@
       "region": "평북 정주 → 서해",
       "lat": 39.7,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음).",
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 밝혔다(시험 발사 성격, 남측 표적 정황 없음). (12/16 16시 발사, 24시간 경과 임박 — 첫 보도 12/16 오후)",
       "meaning": "G20·한미 회담 직후의 시험성 발사로 실전 배치·표적 정황은 없다.",
       "sources": [
         {
@@ -106,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-16T23:10:37+00:00",
+  "checked_at": "2026-12-17T00:11:36+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

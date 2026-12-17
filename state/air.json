@@ -1,31 +1,24 @@
 {
- "at": "2026-12-17T06:19:45+00:00",
- "south": 79,
- "area": 103,
- "baseline": 77.5,
- "ratio": 1.02,
- "samples": 6,
+ "at": "2026-12-17T07:32:15+00:00",
+ "south": 80,
+ "area": 105,
+ "baseline": 80,
+ "ratio": 1.0,
+ "samples": 5,
  "mil": [
   {
-   "type": "B190",
+   "type": "H64",
    "name": null,
-   "call": "MOJO27",
-   "lat": 37.06,
-   "lon": 126.94
-  },
-  {
-   "type": "H60",
-   "name": null,
-   "call": "CARD47",
-   "lat": 36.95,
-   "lon": 127.07
+   "call": "",
+   "lat": 36.76,
+   "lon": 126.97
   },
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.47,
-   "lon": 127.22
+   "lat": 37.65,
+   "lon": 127.66
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

@@ -1,60 +1,64 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 17일",
-      "North Korea Reuters December 17"
+      "북한 전원회의 준전시 등화관제 병력 이동 동향",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "RFA 영변 핵단지 확장(연합 RSS 제목 확인)",
-      "NK News North Korea"
+      "North Korea nuclear Yongbyon Punggye-ri 38 North December 2026",
+      "북한 핵 풍계리 영변"
     ],
     "logistics": [
-      "연합뉴스 북한 RSS 군수공장 현지지도"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "목함지뢰 지뢰 발견 DMZ 귀순",
-      "울산 북한 목선"
+      "지뢰 발견",
+      "목함지뢰 해안",
+      "DMZ NLL 귀순",
+      "북한 합참 발표 12월 17일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 12월",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "북한 GPS 교란 12월",
+      "해킹 개인정보 유출 사이버 공격 12월 17일"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월",
-      "서해 구조물 주한미군 감축 12월",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "김정일 15주기 추모대회 연합뉴스 북한 RSS"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "연합뉴스 북한 RSS 12/17"
+      "북한 전원회의 준전시 등화관제 병력 이동 동향"
     ],
     "gov_warning": [
-      "합참의장 후보 청문회 뉴스 수집"
+      "진돗개 데프콘 격상",
+      "North Korea missile launch Japan Ministry of Defense NK News latest"
     ],
     "hybrid_ops": [
-      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
+    "https://www.newspim.com/news/view/20261217000780",
+    "https://www.segye.com/newsView/20261216516520",
+    "https://www.spnews.co.kr/news/articleView.html?idxno=113626",
     "https://www.yna.co.kr/view/AKR20261217177300057",
-    "https://www.yna.co.kr/view/AKR20261217011452504",
-    "https://www.yna.co.kr/view/AKR20261217154300504",
-    "https://www.segye.com/newsView/20261216519466",
-    "https://www.newspim.com/news/view/20261217001257"
+    "https://nocutnews.co.kr/news/6623361"
   ],
-  "overall_summary": "12/16 16시20분 서해 근거리탄도미사일 발사(37시간 경과, 시험발사로 배경)와 12/16 김정은 군수공장 시찰 외에 24시간 내 새 군사 징후는 없다. 울산 표류 목선(상황 종료)과 귀속 미확인 티머니 해킹만 정례 단일 보도로 이어진다. 접경 열점 후보 0건.",
+  "overall_summary": "12/16 서해 CRBM 발사(시험발사, 24시간 경과)와 합참의장 청문회 외에 24시간 내 새 군사 징후는 없다. 울산 표류 목선(상황 종료)과 귀속 미확인 은행권 해킹만 정례 단일 보도로 이어지며 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
       "status": "none",
-      "summary": "RFA의 영변 확장 보도(12/16)는 24시간 경과 배경이다."
+      "summary": "영변 농축시설 확장·풍계리 복구는 IAEA 사무총장 발언과 기존 분석의 반복으로 24시간 내 새 사건이 아니라 배경이다."
     },
     "logistics": {
       "status": "none"
@@ -64,9 +68,9 @@
       "routine": true,
       "region": "울산 앞바다",
       "lat": 35.5,
-      "lon": 129.4,
+      "lon": 129.45,
       "summary": "울산 앞바다에서 북한 선박 추정 목선이 발견·인양됐으나 대공 용의점이 낮아 상황이 종료됐다.",
-      "meaning": "표류 목선으로 군사적 위협 근거는 낮다.",
+      "meaning": "표류 목선으로 군사 도발 근거가 없다.",
       "sources": [
         {
           "name": "연합뉴스",
@@ -76,7 +80,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "당국 대공 용의점 낮다 판단, 상황 종료"
+        "대공 용의점 낮아 상황 종료"
       ],
       "speculation": []
     },
@@ -85,19 +89,20 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — 티머니모빌리티 PG 관리자 시스템 해킹으로 결제내역 약 8.6만건이 유출됐으나 북한·중국 소행 발표는 없다.",
-      "meaning": "귀속 없는 민간 사고라 등급 근거가 아니다.",
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary": "귀속 미확인 — 우리은행 외부 제휴서비스 시스템이 해킹돼 개인정보 약 1.4만건이 유출됐으나 북한·중국 소행 발표는 없다.",
+      "meaning": "금융권 연쇄 해킹이나 귀속이 없어 등급에 반영하지 않는다.",
       "sources": [
         {
-          "name": "뉴스핌",
+          "name": "노컷뉴스",
           "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261217001257"
+          "url": "https://nocutnews.co.kr/news/6623361"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/13 침입, 12/14 발견",
-        "결제내역 약 8.6만건 유출(기사 제목)"
+        "우리은행 외부 제휴서비스 해킹, 개인정보 1만4천건 유출"
       ],
       "speculation": []
     },
@@ -117,7 +122,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T20:12:14+00:00",
+  "checked_at": "2026-12-17T21:11:29+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

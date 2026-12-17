@@ -14,16 +14,16 @@
     ],
     "border_clash": [
       "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "울산 목선 북한 추정 대공용의점 낮아 상황종료"
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "티머니모빌리티 해킹 결제내역 유출"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "Kim Jong Un Russia Putin visit Pyongyang December 2026",
-      "국가보안법 구속 간첩 혐의 남북 대화 제안 확성기 서해 구조물 주한미군 감축"
+      "김정은 방중",
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 집결"
@@ -33,7 +33,7 @@
     ],
     "gov_warning": [
       "진돗개 데프콘 합참 발표",
-      "North Korea missile launch December 2026 Yonhap NK News"
+      "North Korea missile nuclear Yonhap NK News December 17"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
@@ -46,13 +46,10 @@
   },
   "opened": [
     "https://www.yna.co.kr/view/AKR20261217177300057",
-    "https://www.yna.co.kr/view/AKR20261216155700504",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898176",
     "https://www.segye.com/newsView/20261216519466",
-    "https://www.segye.com/newsView/20261216516520",
     "https://www.newspim.com/news/view/20261217001257"
   ],
-  "overall_summary": "12/17 울산 해상 북한 추정 목선은 표류 건으로 상황 종료, 티머니모빌리티 PG 해킹은 귀속 미확인이다. 12/16 서해 탄도미사일은 첫 보도 24시간 경과한 배경이며 접경 이상·열점 후보 보도는 없다.",
+  "overall_summary": "12/17 울산 해상 북한 추정 목선은 표류 건으로 상황 종료, 티머니모빌리티 PG 해킹은 귀속 미확인이다. 12/16 서해 탄도미사일은 24시간 경과한 배경이며 서북도서 해병대 사격은 정례 훈련이고 새 접경 이상은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,9 +65,9 @@
       "routine": true,
       "region": "울산 해상",
       "lat": 35.5,
-      "lon": 129.6,
+      "lon": 129.5,
       "summary": "울산 앞바다에서 북한 선박 추정 목선이 발견됐으나 대공용의점이 낮아 상황이 종료됐다.",
-      "meaning": "표류 추정 목선으로 군사 도발 근거가 없다.",
+      "meaning": "표류 추정 선박 건으로 접경 군사 긴장과 직접 연결되지 않는다.",
       "sources": [
         {
           "name": "연합뉴스",
@@ -80,7 +77,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "연합뉴스 12/17 보도, 15일 표류 목선 인양, 대공용의점 낮아 상황종료"
+        "대공용의점이 낮아 상황 종료"
       ],
       "speculation": []
     },
@@ -89,10 +86,8 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "lat": 37.57,
-      "lon": 126.98,
       "summary": "귀속 미확인 — 티머니모빌리티 PG 해킹으로 결제내역 8만6천여 건이 유출됐으나 북한·중국 소행 발표는 없다.",
-      "meaning": "결제 부문 해킹이지만 귀속과 시스템 마비가 없어 군사 징후로 보기 어렵다.",
+      "meaning": "국내 민간 결제망 침해로 귀속 발표 전에는 등급에 쓰지 않는다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -102,7 +97,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "티머니모빌리티 17일 공지, 결제내역 8.6만건 유출"
+        "17일 회사 공지로 유출 확인"
       ],
       "speculation": []
     },
@@ -116,13 +111,14 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "24시간 경과 — 12/16 서해 근거리 탄도미사일 발사 첫 보도 16일, 합참 추가 경계 외 새 경고 없음."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T13:11:27+00:00",
+  "checked_at": "2026-12-17T14:10:55+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

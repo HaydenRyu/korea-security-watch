@@ -13,19 +13,19 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견",
+      "목함지뢰 해안 지뢰 발견",
       "DMZ 귀순",
       "North Korea DMZ"
     ],
     "electronic_cyber": [
       "GPS 교란",
       "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 공격"
     ],
     "foreign_forces": [
       "김정은 방중",
       "서해 구조물",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식",
@@ -36,8 +36,8 @@
       "North Korea civil defense"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "North Korea warning"
+      "북한 합참 발표 12월 17일",
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속",
@@ -47,17 +47,18 @@
     "calm": [
       "남북 대화 제안",
       "통신선 복원",
+      "확성기 방송 중단",
       "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261216519466",
     "https://www.segye.com/newsView/20261217518668",
     "https://www.newspim.com/news/view/20261217001257",
+    "https://www.segye.com/newsView/20261216519466",
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
     "https://www.yna.co.kr/view/AKR20261217177300057"
   ],
-  "overall_summary": "12/16 16시20분 서해 근거리 탄도미사일 발사는 24시간이 지나 배경이며 새 징후는 없다. 울산 표류 목선·티머니 해킹은 직전과 같은 정례 단일 출처 상태다.",
+  "overall_summary": "12/16 16시20분 서해 근거리 탄도미사일 발사는 24시간이 지나 배경이며 새 징후는 없다. 울산 표류 목선·티머니 해킹은 직전과 같은 정례 단일 출처 상태이고 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -107,7 +108,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "티머니모빌리티 17일 공지, 결제내역 8.6만건 유출"
+        "티머니모빌리티 PG관리자웹 외부 침해, 결제내역 62,659건(중복 86,734건) 유출, 공격 주체 언급 없음"
       ],
       "speculation": []
     },
@@ -127,7 +128,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T14:12:38+00:00",
+  "checked_at": "2026-12-17T15:11:17+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

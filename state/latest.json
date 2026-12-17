@@ -1,68 +1,67 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troop movement"
+      "북한 병력 이동 증강",
+      "North Korea troop movement mobilization 38 North"
     ],
     "nuclear": [
-      "북한 핵 풍계리",
-      "North Korea nuclear"
+      "북한 영변 핵시설 우라늄 농축",
+      "North Korea nuclear Yongbyon 38 North"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 수송 탄약 비축",
+      "North Korea logistics ammunition stockpile"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "합참 DMZ 귀순",
-      "해병대 서북도서 해상사격훈련 K9",
-      "North Korea missile launch Yellow Sea"
+      "목함지뢰 해안 발견 DMZ 귀순",
+      "North Korea DMZ NLL clash"
     ],
     "electronic_cyber": [
-      "GPS 교란",
+      "GPS 교란 북한",
       "해킹 개인정보 유출",
-      "해킹 공격 개인정보 유출 12월 17일"
+      "티머니모빌리티 해킹 우리은행 스마일게이트 유출"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식"
+      "북한 열병식 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제 노농적위군",
+      "North Korea wartime posture civil defense"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "북한 합참 12월 17일 속보"
+      "진돗개 데프콘 상향 발령",
+      "North Korea State Department warning"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
+    "https://www.segye.com/newsView/20261216516520",
+    "https://www.voakorea.com/a/8236645.html",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3784234",
     "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898176",
-    "https://fnnews.com/news/202612171342538145"
+    "https://www.newspim.com/news/view/20261217001257"
   ],
-  "overall_summary": "12/16 서해 근거리탄도미사일 발사(정례 시험)와 귀속 미확인 국내 해킹이 이어지나 새 징후는 없다. 감지된 12/17 해병대 서북도서 해상사격훈련은 NLL 이남 정례 분기 훈련이며 북한 반응 보도는 없다. 접경 열점 신규 후보 대조 결과 관련 보도 없음.",
+  "overall_summary": "12/16 서해 근거리탄도미사일 발사(합참 확인)가 최신 사건이며 시험 발사 성격이라 정례로 본다. 신규 접경 충돌·전시 징후는 없고, 국내 해킹은 귀속 미확인이다. 접경 열점 후보는 대조하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 농축시설 확장 위성 보도는 반복 보도라 배경이다."
     },
     "logistics": {
       "status": "none"
@@ -73,8 +72,8 @@
       "region": "평안북도 정주",
       "lat": 39.6,
       "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후). 12/17 해병대 서북도서 분기 해상사격훈련은 NLL 이남에서 실시한 정례 훈련이다.",
-      "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고, 합참은 감시·경계를 강화했다.",
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
+      "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고 합참은 감시·경계를 강화했다.",
       "sources": [
         {
           "name": "세계일보",
@@ -87,9 +86,9 @@
           "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
         },
         {
-          "name": "국방일보",
+          "name": "VOA 한국어",
           "tier": "B",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
+          "url": "https://www.voakorea.com/a/8236645.html"
         }
       ],
       "confidence": "높음",
@@ -98,7 +97,7 @@
         "한·미·일 정보 공유"
       ],
       "speculation": [
-        "G20 직후 무력시위·신뢰성 시험 가능성(관측)"
+        "G20 직후 무력시위 가능성(관측)"
       ]
     },
     "electronic_cyber": {
@@ -106,24 +105,24 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — 티머니모빌리티 PG 해킹으로 결제내역 8만6천여 건이 유출됐고 우리은행·스마일게이트도 12/17 유출을 공지했으나 북한·중국 소행 발표는 없다.",
-      "meaning": "금융·결제 부문 연쇄 해킹이지만 귀속과 시스템 마비가 없어 군사 징후로 보기 어렵다.",
+      "summary": "귀속 미확인 — 티머니모빌리티 PG 해킹으로 결제내역 8만6천여 건이 유출됐으나 북한·중국 소행 발표는 없다.",
+      "meaning": "결제 부문 해킹이지만 귀속과 시스템 마비가 없어 군사 징후로 보기 어렵다.",
       "sources": [
         {
-          "name": "파이낸셜뉴스",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://fnnews.com/news/202612171342538145"
+          "url": "https://www.newspim.com/news/view/20261217001257"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "티머니모빌리티 14일 사고 인지, 17일 사과문",
-        "우리은행 1만4175건 유출(주민번호 제외)"
+        "티머니모빌리티 14일 사고 인지, 17일 공지"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장 후보자의 북러 기술이전 우려 답변은 새 협력 확인이 아니라 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -138,7 +137,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T07:33:13+00:00",
+  "checked_at": "2026-12-17T08:11:28+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,37 +1,39 @@
 {
   "version": 1,
-  "computed_at": "2026-12-17T05:26:55+00:00",
+  "computed_at": "2026-12-17T06:11:03+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 28,
   "band": "관찰",
   "d": 6,
-  "e": 4,
+  "e": 6,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
-    "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-16T23:39:35+00:00",
-    "latest_updated_at": "2026-12-17T05:26:55+00:00"
+    "observed_theaters": 4,
+    "linkage_judged_at": "2026-12-17T05:40:11+00:00",
+    "latest_updated_at": "2026-12-17T06:11:03+00:00"
   },
   "theaters": [
     {
       "key": "taiwan",
       "observed": true,
       "state": 1,
-      "contribution": 0,
-      "channels": [],
-      "summary": "포커스타이완은 타이베이 시장의 양안 대치 완화 촉구에 대륙위원회가 응답했다고 전했다.",
+      "contribution": 1,
+      "channels": [
+        "c5_diplomacy"
+      ],
+      "summary": "중앙사는 미중 정상회담 후 신화사의 대만 관련 발표를 트럼프가 부인하는 등 양측 설명이 엇갈렸다고 전했다.",
       "sources": [
         {
-          "name": "Focus Taiwan",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://focustaiwan.tw/politics/202612160018",
-          "published_at": "2026-12-16T18:59:02+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612170102.aspx",
+          "published_at": "2026-12-17T12:12:33+08:00"
         }
       ],
-      "judged_at": "2026-12-16T23:39:35+00:00"
+      "judged_at": "2026-12-17T05:40:11+00:00"
     },
     {
       "key": "ukraine",
@@ -41,7 +43,7 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "BBC는 러·우가 개전 후 최대 포로 교환을 이틀째 이어갔으나 전선 휴전은 아니라고 전했다.",
+      "summary": "BBC는 러·우가 개전 후 최대 포로 교환을 벨라루스에서 마쳤으나 전선 휴전은 아니라고 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -50,24 +52,17 @@
           "published_at": "2026-12-16T14:22:58+00:00"
         }
       ],
-      "judged_at": "2026-12-16T23:39:35+00:00"
+      "judged_at": "2026-12-17T05:40:11+00:00"
     },
     {
       "key": "scs_ecs",
-      "observed": true,
-      "state": 1,
+      "observed": false,
+      "state": null,
       "contribution": 0,
       "channels": [],
-      "summary": "중앙사는 중국 해경이 남중국해 민주초(황옌다오) 해역에서 난징대학살 희생자 해상 공제를 열었다고 전했다.",
-      "sources": [
-        {
-          "name": "CNA",
-          "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612130153.aspx",
-          "published_at": "2026-12-13T20:27:52+08:00"
-        }
-      ],
-      "judged_at": "2026-12-15T05:39:59+00:00"
+      "summary": "",
+      "sources": [],
+      "judged_at": null
     },
     {
       "key": "mideast",
@@ -75,33 +70,35 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 이스라엘 포격으로 시리아 내 유엔 평화유지군 4명이 숨졌다고 전했다.",
+      "summary": "BBC는 이스라엘 포격으로 시리아 골란고원 유엔 진지의 평화유지군 4명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-          "published_at": "2026-12-16T20:46:34+00:00"
+          "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "judged_at": "2026-12-16T23:39:35+00:00"
+      "judged_at": "2026-12-17T05:40:11+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
       "contribution": 0,
-      "channels": [],
-      "summary": "성조지는 일본이 홋카이도에 Type 25 장거리 미사일 부대를 배치하자 북한이 해당 기지를 주요 표적으로 삼겠다고 국영매체로 위협했다고 전했다.",
+      "channels": [
+        "c2_nk_ru_cn"
+      ],
+      "summary": "스타스앤스트라이프스는 북한 관영매체가 일본 미사일 체계 기지를 '주요 표적'으로 지정하겠다고 밝혔다고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
           "tier": "B",
           "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-14/japan-type-25-missile-russia-north-korea-23754363.html",
-          "published_at": "2026-12-14T08:40:00+00:00"
+          "published_at": "2026-12-14T09:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-15T05:39:59+00:00"
+      "judged_at": "2026-12-17T05:40:11+00:00"
     }
   ],
   "channels": [
@@ -112,7 +109,7 @@
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": false,
+      "observed": true,
       "value": 0
     },
     {
@@ -128,12 +125,12 @@
     {
       "key": "c5_diplomacy",
       "observed": true,
-      "value": 4
+      "value": 6
     }
   ],
   "last_good": {
     "ews": 28,
     "band": "관찰",
-    "computed_at": "2026-12-17T05:26:55+00:00"
+    "computed_at": "2026-12-17T06:11:03+00:00"
   }
 }

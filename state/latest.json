@@ -1,56 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
+      "북한 병력 이동",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리",
+      "North Korea nuclear"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea munitions logistics"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 발표 12월 17일",
-      "지뢰 발견 귀순 DMZ 북한군 월선"
+      "지뢰 발견",
+      "합참 DMZ 귀순",
+      "North Korea missile launch Yellow Sea"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월 17일"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축 김정은 방중",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령"
+      "진돗개 발령 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속",
+      "간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원",
+      "남북 대화 제안",
       "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
     "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
-    "https://www.koreatimes.com/article/11635638",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3784234",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://fnnews.com/news/202612171342538145",
-    "https://m.news.nate.com/view/20261217n19450"
+    "https://www.segye.com/newsView/20261216516520"
   ],
-  "overall_summary": "알림 묶음은 12/16 평북 정주발 서해상 근거리탄도미사일 발사(합참 확인) 후속·재보도로, 이미 반영된 시험 발사(routine)이며 12/17 새 합참 발표는 없다. 국내 기업·은행 해킹(귀속 미확인)이 새로 보도됐으나 병력·군수·정부 경고 징후는 없다.",
+  "overall_summary": "12/16 정주 일대 서해상 근거리탄도미사일 발사(정례 시험 성격)와 귀속 미확인 국내 해킹이 이어지나 새 징후는 없다. 접경 열점 후보 보도 대조 결과 별도 징후 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,6 +64,35 @@
     },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평안북도 정주",
+      "lat": 39.6,
+      "lon": 125.2,
+      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
+      "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고, 합참은 감시·경계를 강화했다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261216519466"
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "tier": "B",
+          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "합참: 12/16 16:20경 정주 일대에서 서해상 근거리탄도미사일 포함 수 발 포착",
+        "한·미·일 정보 공유"
+      ],
+      "speculation": [
+        "G20 직후 무력시위·신뢰성 시험 가능성(관측)"
+      ]
     },
     "electronic_cyber": {
       "status": "single",
@@ -96,38 +129,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "평안북도 정주",
-      "lat": 39.6,
-      "lon": 125.2,
-      "summary": "합참이 12/16 오후 4시 20분께 평북 정주 일대에서 서해상으로 근거리탄도미사일 등 수 발 발사를 밝혔다(첫 보도 12/16 오후).",
-      "meaning": "시험 발사 성격으로 표적이 남측·미군 시설이라는 근거는 없고, 합참은 감시·경계를 강화했다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261216519466"
-        },
-        {
-          "name": "Korea JoongAng Daily",
-          "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "합참: 12/16 16:20경 정주 일대에서 서해상 근거리탄도미사일 포함 수 발 포착",
-        "한·미·일 정보 공유"
-      ],
-      "speculation": [
-        "G20 직후 무력시위·신뢰성 시험 가능성(관측)"
-      ]
     }
   },
-  "checked_at": "2026-12-17T05:26:55+00:00",
+  "checked_at": "2026-12-17T06:11:03+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

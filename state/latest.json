@@ -1,63 +1,69 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
+      "합참 북한 병력 이동",
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "North Korea Reuters AP Kim Jong Un December 2026",
+      "북한 핵 풍계리 영변"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 군수 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순",
-      "북한 목선 울산 대공용의점",
-      "북한 미사일 발사 합참 12월"
+      "지뢰 발견 DMZ 귀순 합참",
+      "NLL DMZ North Korea clash"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Kim Jong Un China Russia visit"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "합참 북한 미사일 발사 12월"
+      "진돗개 발령 데프콘",
+      "합참 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
+      "국가보안법 구속",
+      "간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261218502881",
-    "https://www.nknews.org/",
-    "https://www.news1.kr/diplomacy/defense-diplomacy/6389392",
-    "https://view.asiae.co.kr/article/2026121617310789622"
+    "https://www.yna.co.kr/view/AKR20261216156251504",
+    "https://www.yna.co.kr/view/AKR20261217149700504",
+    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
+    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883",
+    "https://view.asiae.co.kr/article/2026121617310789622",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "국내 언론 감지 묶음(탈북·목선)은 울산 표류 목선으로 대공 용의점이 낮아 종료된 건이며 정례 범주다. 12/16 서해 CRBM 발사는 24시간을 넘겨 배경이고 새 비정례 징후는 확인되지 않았다.",
+  "overall_summary": "신규 징후는 울산 표류 목선(대공 용의점 낮음)·귀속 미확인 랜섬웨어뿐으로 모두 정례 수준이다. 12/16 탄도미사일 발사와 12/17 서북도서 해병대 정례 사격 이후 추가 도발·병력 이상은 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/15 김정은 핵무기 기지 시찰·연말 전원회의 예고는 24시간 경과한 배경이며 임박 신호로만 기록."
     },
     "logistics": {
       "status": "none"
@@ -122,7 +128,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T23:03:07+00:00",
+  "checked_at": "2026-12-17T23:11:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

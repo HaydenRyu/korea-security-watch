@@ -5,47 +5,50 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리",
+      "북한 핵 풍계리 영변",
       "North Korea nuclear Yongbyon"
     ],
     "logistics": [
       "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "North Korea munitions logistics"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea missile launch Yellow Sea December 17 2026 Reuters"
+      "북한 발사 합참 12월 17일",
+      "지뢰 발견 DMZ 귀순 군 발표"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+      "서해 구조물 주한미군 감축 김정은 방러",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 등화관제 준전시 노농적위군"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘 경고"
+      "진돗개 데프콘 발령"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261216519466",
     "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
     "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
   ],
-  "overall_summary": "12/16 평북 정주발 근거리탄도미사일 등 서해상 발사가 합참 발표로 확인됐으나 시험 발사 성격(routine)이며 병력·군수·정부 경고 징후는 없다. 국내 해킹 사고는 다수 보도됐으나 귀속 발표가 없어 징후로 올리지 않았고, 접경 열점 후보에 대한 별도 보도는 확인하지 못했다.",
+  "overall_summary": "12/16 평북 정주발 근거리탄도미사일 등 서해상 발사(합참 확인)가 24시간 안의 유일한 징후이며 시험 발사 성격(routine)이다. 병력·군수·정부 경고 징후와 신규 해킹 귀속 발표는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,6 +57,24 @@
       "status": "none"
     },
     "logistics": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "border_clash": {
@@ -76,11 +97,6 @@
           "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
         },
         {
-          "name": "Stars and Stripes",
-          "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html"
-        },
-        {
           "name": "Korea JoongAng Daily",
           "tier": "B",
           "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729"
@@ -88,33 +104,15 @@
       ],
       "confidence": "높음",
       "facts": [
-        "합참: 12/16 16:20경 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 포착",
+        "합참: 12/16 16:20경 정주 일대에서 서해상 근거리탄도미사일 포함 수 발 포착",
         "한·미 정보당국 추적, 한·미·일 정보 공유"
       ],
       "speculation": [
-        "G20 직후 무력시위·미사일 신뢰성 시험 가능성(관측)"
+        "G20 직후 무력시위·신뢰성 시험 가능성(관측)"
       ]
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-17T04:10:35+00:00",
+  "checked_at": "2026-12-17T05:10:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

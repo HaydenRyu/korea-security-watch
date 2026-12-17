@@ -1,58 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참 12월 17일",
-      "North Korea Reuters"
+      "북한 합참 발표 12월 17일",
+      "North Korea Reuters December 17"
     ],
     "nuclear": [
-      "북한 미사일 발사 합참 12월 17일",
-      "G20 직후 北 서해로 탄도미사일"
+      "RFA 영변 핵단지 확장(연합 RSS 제목 확인)",
+      "NK News North Korea"
     ],
     "logistics": [
-      "서해 구조물 주한미군 감축"
+      "연합뉴스 북한 RSS 군수공장 현지지도"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "울산 앞바다 북한 목선 추정 발견 대공용의점 낮아"
+      "목함지뢰 지뢰 발견 DMZ 귀순",
+      "울산 북한 목선"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "티머니모빌리티 해킹 결제내역 유출"
+      "GPS 교란 북한 12월",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 미사일 발사 합참 12월 17일"
-    ],
-    "nk_internal": [
+      "김정은 방중 방러 12월",
+      "서해 구조물 주한미군 감축 12월",
       "Kim Jong Un China Russia visit"
     ],
+    "parade_massing": [
+      "김정일 15주기 추모대회 연합뉴스 북한 RSS"
+    ],
+    "nk_internal": [
+      "연합뉴스 북한 RSS 12/17"
+    ],
     "gov_warning": [
-      "북한 미사일 발사 합참 12월 17일"
+      "합참의장 후보 청문회 뉴스 수집"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261217518668",
+    "https://www.yna.co.kr/view/AKR20261217177300057",
+    "https://www.yna.co.kr/view/AKR20261217011452504",
+    "https://www.yna.co.kr/view/AKR20261217154300504",
     "https://www.segye.com/newsView/20261216519466",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261217/n-korea-complete-more-regional-facilities-ahead-of-key-party-meeting",
-    "https://www.newspim.com/news/view/20261217001257",
-    "https://www.yna.co.kr/view/AKR20261217177300057"
+    "https://www.newspim.com/news/view/20261217001257"
   ],
-  "overall_summary": "직전 회차와 같이 울산 표류 목선(정례)·티머니 해킹(귀속 미확인)만 새 징후이며, 12/16 서해 근거리 탄도미사일 발사는 24시간이 지나 배경이다. 접경 열점 후보는 대조하지 않았다.",
+  "overall_summary": "12/16 16시20분 서해 근거리탄도미사일 발사(37시간 경과, 시험발사로 배경)와 12/16 김정은 군수공장 시찰 외에 24시간 내 새 군사 징후는 없다. 울산 표류 목선(상황 종료)과 귀속 미확인 티머니 해킹만 정례 단일 보도로 이어진다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
       "status": "none",
-      "summary": "12/16 16:20경 정주 일대 서해상 근거리 탄도미사일 등 수 발 발사(첫 보도 24시간 경과, 시험 발사로 배경)."
+      "summary": "RFA의 영변 확장 보도(12/16)는 24시간 경과 배경이다."
     },
     "logistics": {
       "status": "none"
@@ -83,7 +85,7 @@
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — 티머니모빌리티 PG 관리자 시스템 해킹으로 결제내역 62,659건 등이 유출됐으나 북한·중국 소행 발표는 없다.",
+      "summary": "귀속 미확인 — 티머니모빌리티 PG 관리자 시스템 해킹으로 결제내역 약 8.6만건이 유출됐으나 북한·중국 소행 발표는 없다.",
       "meaning": "귀속 없는 민간 사고라 등급 근거가 아니다.",
       "sources": [
         {
@@ -95,7 +97,7 @@
       "confidence": "중간",
       "facts": [
         "12/13 침입, 12/14 발견",
-        "결제내역 62,659건 유출"
+        "결제내역 약 8.6만건 유출(기사 제목)"
       ],
       "speculation": []
     },
@@ -115,7 +117,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T19:11:37+00:00",
+  "checked_at": "2026-12-17T20:12:14+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

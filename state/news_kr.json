@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-17T14:52:54+00:00",
+ "fetched_at": "2026-12-17T16:05:10+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-17T14:52:54+00:00",
+ "last_ok_at": "2026-12-17T16:05:10+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1114,
-  "hits": 37,
-  "clusters": 25,
+  "fetched": 1115,
+  "hits": 36,
+  "clusters": 24,
   "by_group": {
    "mine": 2,
-   "alert": 9,
+   "alert": 8,
    "drone_balloon": 1,
    "usfk": 2,
    "defect": 2,
@@ -28,13 +28,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 555,
-   "hits": 24
+   "hits": 23
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
-   "count": 159,
-   "hits": 5
+   "count": 160,
+   "hits": 4
   },
   "동아일보": {
    "feeds": 2,
@@ -69,7 +69,7 @@
    "latest": "2026-12-17T14:04:01+00:00"
   },
   "alert": {
-   "clusters": 9,
+   "clusters": 8,
    "max_independent": 5,
    "latest": "2026-12-17T12:36:04+00:00"
   },
@@ -153,7 +153,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 3
   },
   {
    "outlet": "SBS",
@@ -161,7 +161,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -176,7 +176,7 @@
    "section": "속보",
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
-   "count": 101,
+   "count": 102,
    "hits": 3
   },
   {

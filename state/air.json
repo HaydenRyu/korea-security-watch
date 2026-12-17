@@ -1,17 +1,24 @@
 {
- "at": "2026-12-17T11:29:24+00:00",
- "south": 86,
- "area": 113,
- "baseline": 76,
- "ratio": 1.13,
- "samples": 7,
+ "at": "2026-12-17T12:42:12+00:00",
+ "south": 80,
+ "area": 97,
+ "baseline": 72,
+ "ratio": 1.11,
+ "samples": 5,
  "mil": [
   {
-   "type": "C17",
-   "name": "C-17 수송기",
-   "call": "RCH220",
-   "lat": 35.95,
-   "lon": 128.42
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 37.32,
+   "lon": 126.27
+  },
+  {
+   "type": "H64",
+   "name": null,
+   "call": "MERCS90",
+   "lat": 36.58,
+   "lon": 127.06
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

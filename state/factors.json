@@ -1,38 +1,53 @@
 {
   "version": 1,
-  "at": "2026-11-11T05:39:54+00:00",
+  "at": "2026-12-18T05:39:54+00:00",
   "domains": {
     "inter_korean": {
       "level": "보통",
-      "sources": [],
-      "summary": "전단·확성기 등 새 대남 조치 보도를 확인하지 못했다.",
-      "at": "2026-11-11T05:39:54+00:00",
-      "since": "2026-11-05T03:30:01+00:00"
+      "sources": [
+        {
+          "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
+          "publisher": "세계일보"
+        }
+      ],
+      "summary": "전단·확성기 재개나 복원 같은 구체 조치 보도는 없다.",
+      "at": "2026-12-18T05:39:54+00:00",
+      "since": "2026-12-06T11:40:23+00:00"
     },
     "nk_domestic": {
       "level": "보통",
-      "sources": [],
-      "summary": "당 노선 변경이나 숙청 공식 보도를 이번 열람 원문에서 확인하지 못했다.",
-      "at": "2026-11-11T05:39:54+00:00",
+      "sources": [
+        {
+          "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
+          "publisher": "세계일보"
+        }
+      ],
+      "summary": "당 노선 변경이나 숙청 공식 보도는 이번에 연 원문에 없다.",
+      "at": "2026-12-18T05:39:54+00:00",
       "since": "2026-11-05T03:30:01+00:00"
     },
     "great_powers": {
       "level": "보통",
       "sources": [
         {
-          "url": "https://www.cna.com.tw/news/acn/202611110114.aspx",
-          "publisher": "중앙통신사(CNA)"
+          "url": "https://focustaiwan.tw/politics/202612180003",
+          "publisher": "Focus Taiwan"
         }
       ],
-      "summary": "APEC 심천 정상회의(18일)를 앞두고 중국이 대만 참석 문제에 정례 입장만 반복했고 북한 관련 새 합의 보도는 없다.",
-      "at": "2026-11-11T05:39:54+00:00",
+      "summary": "트럼프·시진핑 만찬 후 대만 발언 해석이 엇갈리나 북한 관련 새 합의·고위급 접촉 발표는 없다.",
+      "at": "2026-12-18T05:39:54+00:00",
       "since": "2026-11-05T03:30:01+00:00"
     },
     "public_opinion": {
       "level": "보통",
-      "sources": [],
-      "summary": "북 관영매체의 지목형 대남 비난 보도를 열람 원문에서 확인하지 못했다.",
-      "at": "2026-11-11T05:39:54+00:00",
+      "sources": [
+        {
+          "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
+          "publisher": "세계일보"
+        }
+      ],
+      "summary": "북 관영매체의 대남 지목 비난이나 공식 조치로 이어진 충돌은 확인되지 않았다.",
+      "at": "2026-12-18T05:39:54+00:00",
       "since": "2026-10-23T04:11:01+00:00"
     }
   },
@@ -85,6 +100,20 @@
       "from": "긴장",
       "to": "보통",
       "why": ""
+    },
+    {
+      "at": "2026-11-26T23:39:43+00:00",
+      "key": "inter_korean",
+      "from": "보통",
+      "to": "긴장",
+      "why": "직전 보통에서 MDL 침범 지속 보도로 상향."
+    },
+    {
+      "at": "2026-12-06T11:40:23+00:00",
+      "key": "inter_korean",
+      "from": "긴장",
+      "to": "보통",
+      "why": "직전 긴장의 근거 원문이 이번 회차 확인 범위에 없고 긴장 사실을 새로 확인하지 못해 보통으로 낮춘다."
     }
   ]
 }

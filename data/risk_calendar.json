@@ -1595,57 +1595,21 @@
   }
  },
  "tempo": {
-  "last30": 8,
+  "last30": 2,
   "avg30": 1.4,
-  "ratio": 5.8,
+  "ratio": 1.4,
   "recent": [
    {
-    "date": "2026-11-04",
-    "event": "Anti-aircraft Missile Launch",
-    "event_ko": "미사일 발사",
-    "src": "https://www.koreaherald.com/article/10926818"
-   },
-   {
-    "date": "2026-11-03",
-    "event": "Ballistic Missile Launch",
-    "event_ko": "탄도미사일 발사",
-    "src": "https://en.yna.co.kr/view/AEN20261104005500315"
-   },
-   {
-    "date": "2026-11-02",
-    "event": "Strategic cruise missile",
-    "event_ko": "순항미사일 발사",
-    "src": "https://www.asiae.co.kr/en/article/2026110310142366828"
-   },
-   {
-    "date": "2026-11-01",
-    "event": "Ballistic Missile Launch",
-    "event_ko": "탄도미사일 발사",
-    "src": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261101/n-korea-tests-cluster-bomb-mountable-on-tactical-ballistic-missiles"
-   },
-   {
-    "date": "2026-10-29",
+    "date": "2026-12-10",
     "event": "Short-range Ballistic Missile Launch",
     "event_ko": "단거리 탄도미사일 발사",
-    "src": "https://en.yna.co.kr/view/AEN20261019003553315"
+    "src": "https://www.nbcnews.com/world/asia/north-korea-fires-short-range-ballistic-missiles-second-straight-day-rcna613859"
    },
    {
-    "date": "2026-10-15",
-    "event": "Mixed Tactical Weapons Test",
-    "event_ko": null,
-    "src": "https://www.reuters.com/world/asia-pacific/north-korea-tests-new-ai-equipped-torpedo-kcna-says-2026-10-16/"
-   },
-   {
-    "date": "2026-10-14",
-    "event": "Submarine Launched Cruise Missile Launch",
-    "event_ko": "잠수함 발사 순항미사일",
-    "src": "https://en.yna.co.kr/view/AEN20261015000751315"
-   },
-   {
-    "date": "2026-10-12",
-    "event": "Ballistic Missile Launch",
-    "event_ko": "탄도미사일 발사",
-    "src": "https://en.yna.co.kr/view/AEN20261012002700315?section=national/defense"
+    "date": "2026-12-09",
+    "event": "Short-range Ballistic Missile Launch",
+    "event_ko": "단거리 탄도미사일 발사",
+    "src": "https://en.yna.co.kr/view/AEN20261209009252315"
    }
   ],
   "per_year": {
@@ -1771,20 +1735,20 @@
    },
    "2026": {
     "nuclear": 0,
-    "missile": 28,
-    "other": 10,
-    "launch": 28
+    "missile": 31,
+    "other": 15,
+    "launch": 31
    }
   },
   "basis": "CSIS 미사일·핵 도발 날짜, 평소 = 2016~2025 평균"
  },
  "data": {
-  "updated_at": "2026-11-10T21:17:04+00:00",
-  "csis_rows": 521,
-  "csis_last": "2026-11-10",
+  "updated_at": "2026-12-18T00:28:45+00:00",
+  "csis_rows": 530,
+  "csis_last": "2026-12-26",
   "cns_days": 153,
   "cns_last": "2024-11-05",
-  "launch_days": 276
+  "launch_days": 279
  },
  "_verify": "훈련 연도별 check = 원문 인용·판정(2016~ 2026-10-18 검증 · 2006~2015 2026-10-18 조사 추가). confirmed 36 · start_only 4(note 참고). USFK.mil 은 403 이라 보도·Wayback 으로 대체. GlobalSecurity 정리 페이지는 1차 원문 아님(note 표기)",
  "cns": {
@@ -2039,8 +2003,8 @@
     "pct": 79
    }
   },
-  "last": "2026-11-04",
-  "since": 7,
+  "last": "2026-12-10",
+  "since": 8,
   "basis": "발사한 날 228일(2006~2025) 각각의 다음 발사까지 간격"
  },
  "signal_check": {
@@ -2050,6 +2014,14 @@
    "nk_threat": {
     "n": 2,
     "hit": 2
+   },
+   "scheduled_event": {
+    "n": 3,
+    "hit": 1
+   },
+   "site_activity": {
+    "n": 1,
+    "hit": 1
    }
   },
   "baseline": 0.43,

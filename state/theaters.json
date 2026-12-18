@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-11-11T05:39:54+00:00",
+  "judged_at": "2026-12-18T05:39:54+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -11,76 +11,70 @@
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o",
-          "published_at": "2026-11-10T21:21:55+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+          "published_at": "2026-12-17T14:55:05+00:00"
         }
       ],
-      "summary": "러·우·미 3자 회담 첫날이 끝났으나 휴전 발효 보도는 없어 전쟁은 계속 중이다.",
-      "judged_at": "2026-11-11T05:39:54+00:00"
+      "summary": "BBC는 전쟁이 이어지는 가운데 젤렌스키가 트럼프의 우크라이나 평화 거부 발언을 '터무니없다'고 반박했다고 전했다.",
+      "judged_at": "2026-12-18T05:39:54+00:00"
     },
     "mideast": {
       "state": 3,
-      "channels": [
-        "c4_sea_energy"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly3mjx958eo",
-          "published_at": "2026-11-08T21:37:36+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cq5yny4nl2d3o",
-          "published_at": "2026-11-10T09:40:31+00:00"
-        }
-      ],
-      "summary": "후티 측이 리야드 업무지구를 타격해 아람코 타워가 피해를 입었고, 트럼프는 대이란 추가 공격이 \"매우 낮다\"고 말했다.",
-      "judged_at": "2026-11-11T05:39:54+00:00"
-    },
-    "taiwan": {
-      "state": 1,
       "channels": [],
       "sources": [
         {
-          "name": "중앙통신사",
+          "name": "BBC",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202611100355.aspx",
-          "published_at": "2026-11-10T22:00:30+08:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+          "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "summary": "G7 외교장관이 대만해협 평화에 우려를 표하고 무력 위협에 의한 현상 변경 반대를 재확인했다.",
-      "judged_at": "2026-11-10T23:39:46+00:00"
+      "summary": "BBC는 이스라엘 포격으로 시리아 골란고원 유엔 진지의 네팔 평화유지군 4명이 숨졌다고 전했다.",
+      "judged_at": "2026-12-18T05:39:54+00:00"
+    },
+    "taiwan": {
+      "state": 1,
+      "channels": [
+        "c5_diplomacy"
+      ],
+      "sources": [
+        {
+          "name": "Focus Taiwan",
+          "tier": "B",
+          "url": "https://focustaiwan.tw/politics/202612180003",
+          "published_at": "2026-12-18T10:34:01+08:00"
+        }
+      ],
+      "summary": "Focus Taiwan은 트럼프·시진핑 만찬 후 대만 발언을 두고 중국 측 설명과 미 당국자 설명이 엇갈린다고 전했다.",
+      "judged_at": "2026-12-18T05:39:54+00:00"
     },
     "scs_ecs": {
       "state": 1,
       "channels": [],
       "sources": [
         {
-          "name": "중앙통신사",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202611090280.aspx",
-          "published_at": "2026-11-09T21:28:43+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612130153.aspx",
+          "published_at": "2026-12-13T20:27:52+08:00"
         }
       ],
-      "summary": "중국 해경 함정 편대가 센카쿠(댜오위타이) 영해에 진입했다(일본 공동통신 집계 올해 18일째).",
-      "judged_at": "2026-11-10T11:39:48+00:00"
+      "summary": "중앙사는 중국 해경이 남중국해 민주초(황옌다오) 해역에서 난징대학살 희생자 해상 공제를 열었다고 전했다.",
+      "judged_at": "2026-12-15T05:39:59+00:00"
     },
     "us_posture": {
-      "state": 0,
+      "state": 1,
       "channels": [],
       "sources": [
         {
-          "name": "DVIDS",
-          "tier": "A",
-          "url": "https://www.dvidshub.net/news/579136/projecting-precision-25th-infantry-division-executes-himars-rapid-infiltration-jpmrc-27-01",
-          "published_at": "2026-11-10T23:25:33-05:00"
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
+          "published_at": "2026-12-16T08:28:42+00:00"
         }
       ],
-      "summary": "미 25사단이 하와이에서 JPMRC 27-01 HIMARS 신속 침투 훈련을 한 정례 훈련 보도뿐이며 새 전략자산 전개 보도는 없다.",
-      "judged_at": "2026-11-11T05:39:54+00:00"
+      "summary": "스타스앤스트라이프스는 북한이 서해 방향으로 단거리 탄도미사일 여러 발을 발사했다고 전했다.",
+      "judged_at": "2026-12-18T05:39:54+00:00"
     }
   }
 }

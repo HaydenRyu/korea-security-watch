@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-11T05:10:15+00:00",
+  "updated_at": "2026-12-18T06:11:16+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -37,7 +37,7 @@
           "id": "no_launch_30",
           "label": "30일간 발사 없음",
           "state": "off",
-          "note": "마지막 발사 11/04"
+          "note": "마지막 발사 12/10"
         }
       ],
       "on": 0,
@@ -53,28 +53,28 @@
           "id": "tempo_up",
           "label": "최근 30일 발사가 평소 이상",
           "state": "on",
-          "note": "평소의 5.8배"
+          "note": "평소의 1.4배"
         },
         {
           "id": "signal",
           "label": "임박 신호 1건 이상",
-          "state": "off",
-          "note": "0건"
+          "state": "on",
+          "note": "3건"
         },
         {
           "id": "grade",
           "label": "상황판 주의 이상",
-          "state": "off",
-          "note": "평시"
+          "state": "on",
+          "note": "주의"
         },
         {
           "id": "ladder_low",
           "label": "긴장 국면 0~1단계",
           "state": "on",
-          "note": "평상"
+          "note": "수사 격화"
         }
       ],
-      "on": 2,
+      "on": 4,
       "known": 4
     },
     {
@@ -92,7 +92,7 @@
         {
           "id": "targeted_threat",
           "label": "대상·시점 지목 위협",
-          "state": "off",
+          "state": "on",
           "note": ""
         },
         {
@@ -180,12 +180,12 @@
           "note": ""
         }
       ],
-      "on": 0,
+      "on": 1,
       "known": 16
     }
   ],
   "calm": {},
-  "calm_judged_at": "2026-11-11T05:10:15+00:00",
+  "calm_judged_at": "2026-12-18T06:11:16+00:00",
   "history": [
     {
       "date": "2026-10-22",
@@ -372,8 +372,341 @@
       "tilt": "hold",
       "on": {
         "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
         "hold": 2,
         "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 2,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 2,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 2,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 2,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "tilt": "hold",
+      "on": {
+        "calm": 1,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 3,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 1
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 1
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 1
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 1
       }
     }
   ]

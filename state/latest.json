@@ -1,48 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "North Korea military news December 18 2026",
-      "북한 준전시 등화관제 열병식 병력 집결 탄약 러시아 수송"
+      "북한 전방 병력 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 12월"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear test site"
     ],
     "logistics": [
-      "북한 준전시 등화관제 열병식 병력 집결 탄약 러시아 수송"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "목함지뢰 발견 해안",
+      "NK News 목선 DMZ NLL 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월 18일"
+      "GPS 교란 서북도서",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 김정은 방러"
+      "김정은 방중 방러 12월",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 열병식 병력 집결 탄약 러시아 수송"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 열병식 병력 집결 탄약 러시아 수송"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "합참 진돗개 발령 북한 긴급 경고 12월 18일"
+      "진돗개 데프콘 발령"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261218505958",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/2026/12/north-korea-russia-agree-to-switch-to-updated-aviation-data-system-in-2027/",
+    "https://www.nknews.org/feed/",
+    "https://www.yna.co.kr/rss/northkorea.xml",
     "https://www.dailysecu.com/news/articleView.html?idxno=210315"
   ],
-  "overall_summary": "24시간 안 새 보도는 울산 북한 추정 목선(종결, 정례)과 티머니모빌리티 해킹(귀속 미확인)뿐이며 격상 요인은 없다. 12/16 정주 근거리 탄도미사일 발사는 24시간 경과 배경이다.",
+  "overall_summary": "24시간 안 새 보도는 울산 북한 추정 목선(종결, 정례)과 티머니모빌리티 해킹(귀속 미확인)뿐이며 격상 요인은 없다. 접경 열점 후보 0건, 12/16 탄도미사일 발사는 24시간 경과 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +65,7 @@
       "lat": 35.52,
       "lon": 129.42,
       "summary": "울산 방어진 동쪽 해상에서 북한 추정 목선이 발견됐으나 대공 용의점이 낮아 종결됐다.",
-      "meaning": "유실 표류 사례로 의도된 도발 근거가 없다.",
+      "meaning": "해상 표류 사건으로 군사적 위협 근거는 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -70,20 +75,17 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/15 오전 상선이 표류 목선 발견·신고, 울산해경 인양",
-        "대공 용의점 낮아 종결"
+        "12/15 발견, 12/18 종결 보도"
       ],
-      "speculation": [
-        "해류 표류 추정"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
       "region": "서울",
-      "summary": "귀속 미확인 — 티머니모빌리티가 PG 관리자웹 외부 침해로 결제내역 8만6734건 등 유출을 12/17 공개했다.",
-      "meaning": "북한·중국 소행으로 밝혀지지 않은 국내 민간 해킹이다.",
+      "summary": "귀속 미확인 — 티머니모빌리티가 PG 관리자웹 외부 침해로 결제내역 8만6734건 등 유출을 공개했다.",
+      "meaning": "북한 연관은 확인되지 않았다.",
       "sources": [
         {
           "name": "데일리시큐",
@@ -93,7 +95,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "카드·전화번호 마스킹·암호화, 복호화 키 미유출"
+        "결제내역 8만6734건 유출"
       ],
       "speculation": []
     },
@@ -113,7 +115,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-18T04:11:47+00:00",
+  "checked_at": "2026-12-18T05:11:02+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

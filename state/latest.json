@@ -1,69 +1,48 @@
 {
   "coverage": {
-    "troop_movement": [
-      "합참 북한 병력 이동",
-      "North Korea troop movement"
-    ],
-    "nuclear": [
-      "North Korea Reuters AP Kim Jong Un December 2026",
-      "북한 핵 풍계리 영변"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "NLL DMZ North Korea clash"
+      "울산 북한 목선 대공 용의점(news_kr 수집 결과)"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "랜섬웨어 공격"
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축",
-      "서해 구조물"
-    ],
-    "parade_massing": [
-      "북한 열병식 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "합참 긴급 경고"
+      "북한 합참 발표 12월 18일"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 동향"
+    ],
+    "troop_movement": [
+      "북한 전방 병력 이동 증강 군수 탄약 수송"
+    ],
+    "logistics": [
+      "북한 전방 병력 이동 증강 군수 탄약 수송"
+    ],
+    "parade_massing": [
+      "북한 준전시 등화관제 노농적위군 열병식 집결"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군 열병식 집결"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261218502881",
-    "https://www.yna.co.kr/view/AKR20261216156251504",
-    "https://www.yna.co.kr/view/AKR20261217149700504",
-    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise",
-    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883",
-    "https://view.asiae.co.kr/article/2026121617310789622",
-    "https://www.nknews.org/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.aljazeera.com/amp/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
   ],
-  "overall_summary": "신규 징후는 울산 표류 목선(대공 용의점 낮음)·귀속 미확인 랜섬웨어뿐으로 모두 정례 수준이다. 12/16 탄도미사일 발사와 12/17 서북도서 해병대 정례 사격 이후 추가 도발·병력 이상은 확인되지 않았다.",
+  "overall_summary": "울산 앞바다 북한 추정 목선 인양(대공 용의점 낮음, 정례)만 24시간 안 새 보도이며 접경 열점 대조·핵심 항목 징후는 없다. 12/16 탄도미사일 발사와 12/1 김정은 방중은 24시간 경과 배경이다(수집 제한으로 검색 범위는 제한적).",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "12/15 김정은 핵무기 기지 시찰·연말 전원회의 예고는 24시간 경과한 배경이며 임박 신호로만 기록."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -71,11 +50,11 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "region": "울산 앞바다",
-      "lat": 35.5,
-      "lon": 129.4,
+      "region": "울산 동구",
+      "lat": 35.52,
+      "lon": 129.42,
       "summary": "울산 동구 앞바다에서 12/15 표류 목선이 인양됐고 북한에서 유실된 것으로 추정되나 대공 용의점이 낮아 상황이 종료됐다.",
-      "meaning": "표류 유실 선박으로 군사적 위협 근거는 없다.",
+      "meaning": "유실 표류 사례로 의도된 도발 근거가 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -85,32 +64,16 @@
       ],
       "confidence": "중간",
       "facts": [
-        "울산해경이 동구 앞바다 표류 목선 인양, 대공 용의점 낮다고 판단해 종결",
-        "귀순·탑승자 언급 없음"
+        "울산해경이 12/15 목선 인양",
+        "대공 용의점 낮아 상황 종료"
       ],
       "speculation": [
-        "해류로 북한에서 떠내려왔을 가능성"
+        "북한 유실 후 해류 표류 추정"
       ]
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "국내",
-      "summary": "귀속 미확인 — 본아이에프(본죽)가 12/12 랜섬웨어 공격을 받아 직원 개인정보 유출 가능성을 12/16 공지했으나 북한·중국 소행 발표는 없다.",
-      "meaning": "귀속 없는 민간 사고로 등급 근거가 아니다.",
-      "sources": [
-        {
-          "name": "아시아경제",
-          "tier": "B",
-          "url": "https://view.asiae.co.kr/article/2026121617310789622"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "12/12 23시경 랜섬웨어 공격, KISA 신고"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과 — 본아이에프 랜섬웨어 첫 보도 12/16, 귀속 미확인."
     },
     "foreign_forces": {
       "status": "none"
@@ -128,7 +91,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-17T23:11:02+00:00",
+  "checked_at": "2026-12-18T00:11:08+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -4,10 +4,10 @@
   "https://www.data.go.kr/data/15057792/openapi.do",
   "https://www.data.go.kr/data/15058193/openapi.do"
  ],
- "fetched_at": "2026-12-18T03:34:36.864594+00:00",
- "status": "error",
- "status_detail": "getNavigationalWarningInfo(date=20261215,pageNo=1): RemoteDisconnected: Remote end closed connection without response",
- "last_ok_at": "2026-12-17T07:47:11.911647+00:00",
+ "fetched_at": "2026-12-18T05:00:14.108355+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-18T05:00:14.108355+00:00",
  "warnings": [
   {
    "doc_num": "26-427",
@@ -4199,23 +4199,6 @@
    "foreign_relay": false
   },
   {
-   "doc_num": "26-435",
-   "doc_type": "기타",
-   "unit": "해양수산부",
-   "noti_cat": "항해안전",
-   "app_cat": "항행정보",
-   "title": "북한 동해상 미상 발사체 발사 알림",
-   "basis": "해양수산부 종합상황실 문자메시지(2026. 12. 10.)",
-   "content": "1. 해양수산부 종합상황실 문자메시지(2026. 12. 10.) 관련입니다.\r\n\r\n2. 북한이 오늘(12.10, 시간미상) 동해상으로 미상의 발사체를 발사한 것으로 \r\n확인되었으니, 항해 및 조업선박이 안전항해에 주의하도록 알려주시기 바랍니다.  끝.",
-   "areas": [],
-   "first_seen": "2026-12-10T08:08:51.662245+00:00",
-   "source": "국립해양조사원 항행경보(공공데이터포털)",
-   "url": "https://www.data.go.kr/data/15057792/openapi.do",
-   "active_now": false,
-   "exercise": false,
-   "foreign_relay": true
-  },
-  {
    "doc_num": "26-438",
    "doc_type": "상설",
    "unit": "합동참모본부",
@@ -4295,15 +4278,15 @@
   }
  ],
  "counts": {
-  "listed_docs": 18,
+  "listed_docs": 16,
   "new_details": 1,
-  "valid": 11,
+  "valid": 10,
   "active_now": 8,
   "by_kind": {
    "해상사격": 4,
    "해상훈련": 2,
    "장애물": 3,
-   "항해안전": 2
+   "항해안전": 1
   }
  },
  "zones": {

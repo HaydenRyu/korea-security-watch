@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-18T03:34:57+00:00",
+ "fetched_at": "2026-12-18T05:01:35+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-18T03:34:57+00:00",
+ "last_ok_at": "2026-12-18T05:01:35+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1113,
-  "hits": 26,
+  "hits": 25,
   "clusters": 15,
   "by_group": {
    "spy": 2,
@@ -33,7 +33,7 @@
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 1
+   "hits": 0
   },
   "동아일보": {
    "feeds": 2,
@@ -89,13 +89,13 @@
   },
   "border": {
    "clusters": 2,
-   "max_independent": 2,
-   "latest": "2026-12-17T07:28:00+00:00"
+   "max_independent": 1,
+   "latest": "2026-12-17T07:15:01+00:00"
   },
   "fire": {
    "clusters": 2,
    "max_independent": 3,
-   "latest": "2026-12-17T07:28:00+00:00"
+   "latest": "2026-12-17T07:15:01+00:00"
   },
   "hybrid": {
    "clusters": 1,
@@ -155,7 +155,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "SBS",

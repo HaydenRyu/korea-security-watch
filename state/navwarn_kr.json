@@ -4,10 +4,10 @@
   "https://www.data.go.kr/data/15057792/openapi.do",
   "https://www.data.go.kr/data/15058193/openapi.do"
  ],
- "fetched_at": "2026-12-18T06:54:56.441831+00:00",
- "status": "error",
- "status_detail": "getNavigationalWarningInfo(date=20261218,pageNo=1): URLError: <urlopen error timed out>",
- "last_ok_at": "2026-12-18T05:00:14.108355+00:00",
+ "fetched_at": "2026-12-18T08:07:28.820270+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-18T08:07:28.820270+00:00",
  "warnings": [
   {
    "doc_num": "26-427",
@@ -4199,67 +4199,6 @@
    "foreign_relay": false
   },
   {
-   "doc_num": "26-438",
-   "doc_type": "상설",
-   "unit": "합동참모본부",
-   "noti_cat": "해상사격",
-   "app_cat": "해상사격",
-   "title": "12월 3주 해상사격훈련(합동참모본부) 계획 변경 알림",
-   "basis": "항행경보(제26-427호) 및 합동참모본부 합동화력과-5783(2026.12.14.)호",
-   "content": "1. 항행경보(제26-427호) 및 합동참모본부 합동화력과-5783(2026.12.14.)호 관련입니다.\r\n\r\n2. 합동참모본부에서 실시하는 해상사격훈련의 일정이 붙임과 같이 변경되었으므로, 항해 및 조업 선박에 해당 내용을 알려주시기 바랍니다.\r\n  * 상세위치는 항행경보 상황판(https://www.khoa.go.kr/nwb)에서 확인할 수 있습니다.",
-   "areas": [
-    {
-     "area": "1",
-     "name": "서해안 ~ 외연도항부근",
-     "polygon": [
-      [
-       36.5692,
-       126.1925
-      ],
-      [
-       36.5267,
-       126.0939
-      ],
-      [
-       35.915,
-       126.14
-      ],
-      [
-       35.8664,
-       126.1669
-      ],
-      [
-       35.9142,
-       126.1956
-      ],
-      [
-       36.5214,
-       126.2872
-      ]
-     ],
-     "radius_km": null,
-     "shape": "해당 지점을 순차 연결한 선내 해역",
-     "windows": [
-      {
-       "from": "2026-12-17T05:30:00+00:00",
-       "to": "2026-12-17T07:30:00+00:00"
-      },
-      {
-       "from": "2026-12-18T06:00:00+00:00",
-       "to": "2026-12-18T08:00:00+00:00"
-      }
-     ],
-     "chart": "3100"
-    }
-   ],
-   "first_seen": "2026-12-16T21:28:53.139689+00:00",
-   "source": "국립해양조사원 항행경보(공공데이터포털)",
-   "url": "https://www.data.go.kr/data/15057792/openapi.do",
-   "active_now": false,
-   "exercise": true,
-   "foreign_relay": false
-  },
-  {
    "doc_num": "26-444",
    "doc_type": "기타",
    "unit": "해양수산부",
@@ -4280,10 +4219,10 @@
  "counts": {
   "listed_docs": 16,
   "new_details": 1,
-  "valid": 10,
+  "valid": 9,
   "active_now": 8,
   "by_kind": {
-   "해상사격": 4,
+   "해상사격": 3,
    "해상훈련": 2,
    "장애물": 3,
    "항해안전": 1

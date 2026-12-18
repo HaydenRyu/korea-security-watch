@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T19:21:27+00:00",
+  "updated_at": "2026-12-18T20:13:13+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -71,7 +71,7 @@
           "id": "ladder_low",
           "label": "긴장 국면 0~1단계",
           "state": "on",
-          "note": "수사 격화"
+          "note": "평상"
         }
       ],
       "on": 4,
@@ -92,7 +92,7 @@
         {
           "id": "targeted_threat",
           "label": "대상·시점 지목 위협",
-          "state": "on",
+          "state": "off",
           "note": ""
         },
         {
@@ -180,12 +180,12 @@
           "note": ""
         }
       ],
-      "on": 1,
+      "on": 0,
       "known": 16
     }
   ],
   "calm": {},
-  "calm_judged_at": "2026-12-18T19:21:27+00:00",
+  "calm_judged_at": "2026-12-18T20:13:13+00:00",
   "history": [
     {
       "date": "2026-10-22",
@@ -715,7 +715,7 @@
       "on": {
         "calm": 0,
         "hold": 4,
-        "esc": 1
+        "esc": 0
       }
     }
   ]

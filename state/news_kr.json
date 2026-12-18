@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-18T08:07:59+00:00",
+ "fetched_at": "2026-12-18T08:38:14+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-18T08:07:59+00:00",
+ "last_ok_at": "2026-12-18T08:38:14+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1113,
-  "hits": 21,
+  "fetched": 1112,
+  "hits": 20,
   "clusters": 13,
   "by_group": {
    "alert": 5,
@@ -25,7 +25,7 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 554,
+   "count": 553,
    "hits": 16
   },
   "SBS": {
@@ -50,7 +50,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 1
+   "hits": 0
   },
   "국방일보": {
    "feeds": 1,
@@ -73,8 +73,8 @@
   },
   "defect": {
    "clusters": 1,
-   "max_independent": 2,
-   "latest": "2026-12-18T01:47:32+00:00"
+   "max_independent": 1,
+   "latest": "2026-12-17T09:18:42+00:00"
   },
   "border": {
    "clusters": 2,
@@ -108,7 +108,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 74,
+   "count": 73,
    "hits": 9
   },
   {
@@ -213,7 +213,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_society.xml",
    "ok": true,
    "count": 20,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "국방일보",

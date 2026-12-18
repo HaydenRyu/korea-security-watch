@@ -1,58 +1,54 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 물자",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 18일",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear Punggye-ri Yongbyon 38 North"
+      "North Korea Reuters",
+      "38 North 최근 글(403 열람 실패)"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 물자",
-      "North Korea ammunition logistics"
+      "북한 합참 발표 12월 18일",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안",
-      "DMZ NLL 귀순 북한 합참",
-      "울산 해상 북한 목선 발견 대공용의점 상황종료"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "북한 합참 발표 12월 18일"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 개인정보 유출",
-      "North Korea attributed FBI hackers"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 노동당 전원회의 12월 하순 개최 보도"
+      "North Korea Reuters",
+      "북한 합참 발표 12월 18일"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 동원"
+      "북한 합참 발표 12월 18일",
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참 긴급"
+      "북한 합참 발표 12월 18일",
+      "North Korea Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers",
-      "FBI IC3 PSA CITA Lab TraderTraitor fake blockchain company"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.upi.com/Top_News/World-News/2026/12/18/North-Korea-hackers-crypto-theft-fake-firm-FBI/9101797583209",
-    "https://www.dailynk.com/20261211-2/",
-    "https://www.segye.com/newsView/20261218505958",
-    "https://www.ic3.gov/PSA/2026/PSA261217"
+    "https://www.nknews.org/",
+    "https://www.newspim.com/news/view/20261218001031",
+    "https://www.fnnews.com/news/202612142006294614"
   ],
-  "overall_summary": "12/16 서해 근거리 탄도미사일 발사는 24시간이 지나 배경으로 내렸고, 새로 확인된 것은 FBI의 북한 TraderTraitor 귀속 PSA(12/17, 정례 수사 발표)뿐이다. 접경 열점·군사 징후는 없고 울산 목선(12/15 발견)은 대공용의점 없이 종결돼 직전과 같은 평시 범위다.",
+  "overall_summary": "12/16 서해 탄도미사일 발사 이후 24시간 안에 새로 확인된 군사 징후는 없고, 12/17 FBI의 북한 TraderTraitor 귀속 발표(NK News 18일 보도)만 정례 수사 발표로 이어진다. 접경 열점·지뢰·월선 신규 보도 없이 직전과 같은 평시 범위이며, 한미약품 해킹(12/14)은 귀속 미확인이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,33 +60,25 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "울산 방어진 해상 북한 추정 목선(12/15 발견, 12/17~18 보도)은 대공용의점 없이 종결됐고 첫 보도 24시간이 지났다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261218505958"
-        }
-      ]
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "nk",
-      "region": "미국(대상: 가상자산 업계)",
-      "summary": "FBI가 12/17 북한 TraderTraitor 가 가짜 블록체인 기업 CITA Lab 으로 가상자산 업체 DevOps 직원을 노렸다고 귀속 발표했다(10월 인프라 차단).",
-      "meaning": "가상자산 탈취 귀속 성명으로 정례 수사 발표이며 한국 직접 피해는 확인되지 않았다.",
+      "summary": "FBI가 12/17 북한 TraderTraitor 가 가짜 블록체인 기업으로 가상자산 업체 개발자를 노렸다고 귀속 발표했고 NK News 가 18일 보도했다.",
+      "meaning": "가상자산 탈취 수법 공개로 정례 수사 발표 성격이며 군사 행동과 직접 관련은 없다.",
       "sources": [
         {
-          "name": "FBI IC3",
-          "tier": "A",
-          "url": "https://www.ic3.gov/PSA/2026/PSA261217"
+          "name": "NK News",
+          "tier": "B",
+          "url": "https://www.nknews.org/"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "2026-07 하순부터 운영, 도메인 4개 식별, 10월 인프라 차단"
+        "NK News 18일 헤드라인에 FBI 귀속 기사 게재",
+        "한미약품그룹 해킹(12/10 발생, 12/14 공개)은 귀속 언급 없음"
       ],
       "speculation": []
     },
@@ -101,41 +89,16 @@
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "민방위 동계훈련 선제공격 과목 추가 보도는 12/11 데일리NK 단독 소식통 보도라 24시간이 지났고 단독이면 single 상한이다."
+      "status": "none"
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "routine": true,
-      "attribution": "nk",
-      "category": "사이버",
-      "region": "미국",
-      "summary": "귀속 미확정 — FBI 가 12/17 CITA Lab 위장 기업 작전을 북한 TraderTraitor 소행으로 공식 귀속했다.",
-      "meaning": "수사기관 귀속 발표로 배경 성격이며 다른 항목과 겹치지 않아 등급 근거가 아니다.",
-      "sources": [
-        {
-          "name": "FBI IC3",
-          "tier": "A",
-          "url": "https://www.ic3.gov/PSA/2026/PSA261217"
-        },
-        {
-          "name": "UPI",
-          "tier": "B",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/18/North-Korea-hackers-crypto-theft-fake-firm-FBI/9101797583209"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "FBI PSA 12/17, UPI 12/18 보도"
-      ],
-      "speculation": [],
-      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-18T16:11:34+00:00",
+  "checked_at": "2026-12-18T17:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

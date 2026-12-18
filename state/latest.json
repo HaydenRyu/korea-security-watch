@@ -1,68 +1,90 @@
 {
   "coverage": {
     "troop_movement": [
-      "North Korea troop movement nuclear warning Yonhap",
-      "북한 준전시 노농적위군 등화관제 진돗개 합참 통지문"
+      "북한 병력 이동",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향 38 North",
-      "North Korea missile launch Reuters December 2026"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "North Korea troop movement nuclear warning Yonhap"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 DMZ 귀순 북한",
-      "울산 북한 목선 발견 대공용의점"
+      "지뢰 발견 DMZ 귀순 북한",
+      "목함지뢰 해안",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격 12월 18일"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea troop movement nuclear warning Yonhap"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 노농적위군 등화관제 진돗개 합참 통지문"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 준전시 노농적위군 등화관제 진돗개 합참 통지문",
-      "북한 탄도미사일 서해 발사 합참 12월 16일"
+      "합참 발표 진돗개 데프콘",
+      "US State Department Korea travel advisory"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea talks offer attributed FBI hacking"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안",
+      "North Korea talks offer",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.wsbtv.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
-    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455214",
-    "https://www.fnnews.com/news/202612171830192967"
+    "https://en.yna.co.kr/view/AEN20261218003000315",
+    "https://en.yna.co.kr/view/AEN20261218003800315",
+    "https://en.yna.co.kr/view/AEN20261218001300315",
+    "https://en.yna.co.kr/view/AEN20261218001200315",
+    "https://www.fnnews.com/news/202612171830192967",
+    "https://www.nhk.or.jp/rss/news/cat6.xml"
   ],
-  "overall_summary": "신규 징후는 없고 직전 회차와 같이 금융권 정보 유출(귀속 미확인)만 유지된다. 12/16 서해 단거리 탄도미사일 발사는 24시간이 지나 배경이며 12월 하순 당 전원회의 전까지 핵태세 강화 발언이 이어지는 흐름이다. 열점·접경 후보 대조는 이번에 새 후보 확인 없이 생략했다.",
+  "overall_summary": "신규 징후는 없고 금융권 정보 유출(귀속 미확인)만 유지된다. 12/16 서해 탄도미사일 발사는 24시간이 지나 배경이며, 열점 후보는 새로 없고 12월 하순 전원회의 흐름은 그대로다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "12/16 서해 탄도미사일 발사는 첫 보도 후 24시간 경과 — 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "12/17 울산 해상 북한 목선은 대공용의점 없음·상황종료로 발표되어 징후 아님."
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
@@ -71,7 +93,7 @@
       "region": "서울",
       "lat": 37.57,
       "lon": 126.98,
-      "summary": "귀속 미확인 — 우리은행(1만4175건)·SC제일은행(236명) 정보 유출이 12/17 공개됐고 공격 주체는 특정되지 않았다.",
+      "summary": "귀속 미확인 — 우리은행·SC제일은행 정보 유출이 12/17 공개됐고 공격 주체는 특정되지 않았다.",
       "meaning": "금융권 해킹이나 귀속이 없어 등급 근거는 아니다.",
       "sources": [
         {
@@ -85,25 +107,9 @@
         "해외 IP 15개 확인, 공격 주체 미특정"
       ],
       "speculation": []
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/1~4)은 24시간 경과 — 배경."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-18T11:11:22+00:00",
+  "checked_at": "2026-12-18T12:11:34+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

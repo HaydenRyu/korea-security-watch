@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-18T11:11:22+00:00",
+  "computed_at": "2026-12-18T12:11:34+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -11,9 +11,9 @@
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
-    "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-18T05:39:54+00:00",
-    "latest_updated_at": "2026-12-18T11:11:22+00:00"
+    "observed_theaters": 5,
+    "linkage_judged_at": "2026-12-18T11:40:05+00:00",
+    "latest_updated_at": "2026-12-18T12:11:34+00:00"
   },
   "theaters": [
     {
@@ -33,7 +33,7 @@
           "published_at": "2026-12-18T10:34:01+08:00"
         }
       ],
-      "judged_at": "2026-12-18T05:39:54+00:00"
+      "judged_at": "2026-12-18T11:40:05+00:00"
     },
     {
       "key": "ukraine",
@@ -43,26 +43,39 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "BBC는 전쟁이 이어지는 가운데 젤렌스키가 트럼프의 우크라이나 평화 거부 발언을 '터무니없다'고 반박했다고 전했다.",
+      "summary": "BBC는 우크라이나가 크림대교를 다시 공격했다는 러시아 임명 수장의 발표를 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
-          "published_at": "2026-12-17T14:55:05+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+          "published_at": "2026-12-18T10:55:10+00:00"
         }
       ],
-      "judged_at": "2026-12-18T05:39:54+00:00"
+      "judged_at": "2026-12-18T11:40:05+00:00"
     },
     {
       "key": "scs_ecs",
-      "observed": false,
-      "state": null,
+      "observed": true,
+      "state": 0,
       "contribution": 0,
       "channels": [],
-      "summary": "",
-      "sources": [],
-      "judged_at": null
+      "summary": "Philstar·BBC 아시아 피드에 72시간 안 남중국해 관련 기사 없음",
+      "sources": [
+        {
+          "name": "Philstar",
+          "url": "https://www.philstar.com/rss/nation",
+          "published_at": "2026-12-18T10:38:00+08:00",
+          "kind": "feed"
+        },
+        {
+          "name": "BBC 아시아",
+          "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+          "published_at": "2026-12-18T07:05:36+00:00",
+          "kind": "feed"
+        }
+      ],
+      "judged_at": "2026-12-18T11:40:05+00:00"
     },
     {
       "key": "mideast",
@@ -79,7 +92,7 @@
           "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "judged_at": "2026-12-18T05:39:54+00:00"
+      "judged_at": "2026-12-18T11:40:05+00:00"
     },
     {
       "key": "us_posture",
@@ -87,7 +100,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "스타스앤스트라이프스는 북한이 서해 방향으로 단거리 탄도미사일 여러 발을 발사했다고 전했다.",
+      "summary": "Stars and Stripes는 북한이 황해 쪽으로 다수의 단거리 탄도미사일을 발사했다고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
@@ -96,7 +109,7 @@
           "published_at": "2026-12-16T08:28:42+00:00"
         }
       ],
-      "judged_at": "2026-12-18T05:39:54+00:00"
+      "judged_at": "2026-12-18T11:40:05+00:00"
     }
   ],
   "channels": [
@@ -129,6 +142,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-18T11:11:22+00:00"
+    "computed_at": "2026-12-18T12:11:34+00:00"
   }
 }

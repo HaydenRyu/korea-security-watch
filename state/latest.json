@@ -1,33 +1,31 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 전방 병력 이동",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
-      "North Korea nuclear site 38 North"
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "North Korea ammunition shipments"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격",
-      "랜섬웨어 공격"
+      "북한 GPS 교란 합참",
+      "해킹 개인정보 유출 공격",
+      "North Korea hackers FBI"
     ],
     "foreign_forces": [
-      "김정은 방러 방중",
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축",
-      "트럼프 주한미군 철수 가능성 무역적자",
-      "Trump U.S. troops South Korea withdraw trade deficit"
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
@@ -36,27 +34,25 @@
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "진돗개 데프콘 발령",
+      "합참 북한 발표"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
+      "국가보안법 구속 간첩 혐의",
       "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원"
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://wtop.com/national/2026/12/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-at-a-place-to-be-announced/",
-    "https://www.khan.co.kr/article/202612190639001/",
-    "https://www.yna.co.kr/view/AKR20261219013300071",
-    "https://www.yna.co.kr/view/AKR20261217018800504",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
-    "https://www.nknews.org/category/news/"
+    "https://www.yna.co.kr/view/AKR20261219014400071",
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://wtop.com/national/2026/12/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-at-a-place-to-be-announced/"
   ],
-  "overall_summary": "국내 언론 감지 건(usfk)은 트럼프 대통령이 한미 정상회담 중 무역·안보비용 합의가 없으면 주한미군 철수를 거론했다는 AP·연합 속보로, 조건부 발언일 뿐 철수 결정·공식 감축 발표는 없다. 접경 군사 징후는 새로 확인되지 않았고 이달 북한 탄도미사일 3회 발사는 기존 배경이다.",
+  "overall_summary": "트럼프의 조건부 주한미군 철수 거론(AP·연합)이 새 변수이나 공식 발표는 없고, 접경 군사 징후는 새로 확인되지 않았다. 12/16 서해 근거리 탄도미사일 발사 등 이달 발사는 기존 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,30 +67,15 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "nk",
-      "summary": "FBI가 북한 해커의 가짜 기업 가상자산 개발자 노리기를 귀속 발표했고 NK News가 18일 보도했다.",
-      "meaning": "가상자산 탈취 수사 발표로 정례 사이버 활동이다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "NK News 18일 헤드라인: FBI, 북한 해커 가짜 회사 설립해 개발자 속여 가상자산 탈취"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "원문 재확인 결과 이번 회차에 새로 연 A~C 원문이 없고 FBI 귀속 건은 직전 회차 보도(24시간 경과 임박)라 배경으로 내린다."
     },
     "foreign_forces": {
       "status": "corroborated",
       "routine": true,
       "region": "한반도",
-      "summary": "트럼프 대통령이 18일 한미 정상회담 중 무역·군사비용 합의가 없으면 주한미군 철수 가능성을 거론했다고 AP·연합뉴스가 속보했다.",
-      "meaning": "조건부 압박 발언이고 철수·감축 공식 발표나 일정은 없어 태세 변화로 확정되지 않았다.",
+      "summary": "트럼프 대통령이 18일 한미 정상회담에서 무역·군사비용 합의가 없으면 주한미군 철수가 필요할 수 있다고 거론했다고 AP·연합뉴스가 보도했다.",
+      "meaning": "조건부 압박 발언이며 공식 철수·감축 발표나 일정은 없어 태세 변화로 확정되지 않았다.",
       "sources": [
         {
           "name": "AP(WTOP)",
@@ -104,17 +85,16 @@
         {
           "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219013300071"
+          "url": "https://www.yna.co.kr/view/AKR20261219014400071"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "AP 속보: 무역·군사비용 합의가 없으면 주한미군을 철수시키겠다고 위협",
-        "연합 속보 제목: 무역적자 불만 표하며 주한미군 철수 가능성 거론",
-        "경향신문은 같은 회담에서 무역적자 논의 발언만 전함(철수 언급 없음)"
+        "AP: 합의가 없으면 한반도 미군을 뺄 수 있다고 발언, 주한미군 약 28,500명",
+        "연합: '해결책을 마련하지 못하면 철수해야 할 것'"
       ],
       "speculation": [
-        "협상 압박 수단이라는 해석이 가능하나 본문 근거는 확인하지 못했다"
+        "적자 해소·대미투자 요구 압박 수단이라는 연합 해석"
       ]
     },
     "parade_massing": {
@@ -130,7 +110,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-18T21:55:49+00:00",
+  "checked_at": "2026-12-18T22:11:35+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

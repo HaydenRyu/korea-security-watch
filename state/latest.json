@@ -1,40 +1,41 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 군수 열병식",
-      "North Korea troop movement"
+      "합참 발표 12월 18일",
+      "북한 병력 이동 전방"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 병력 이동 군수 열병식 등화관제 진돗개 데프콘",
-      "North Korea Yongbyon"
+      "North Korea nuclear Reuters",
+      "풍계리 영변 핵시설"
     ],
     "logistics": [
-      "북한 병력 이동 군수 열병식"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "NLL 북한 목선"
+      "지뢰 발견 DMZ 귀순 NLL 12월",
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 12월"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 서해 구조물 주한미군 감축",
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "주한미군 감축 전략적 유연성 12월 18일"
+      "서해 구조물 주한미군 감축 김정은 방러"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 진돗개 데프콘"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "북한 진돗개 데프콘 합참"
+      "합참 진돗개 데프콘",
+      "미 국무부 한국 여행경보"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
@@ -43,18 +44,16 @@
   "opened": [
     "https://www.segye.com/newsView/20261218505958",
     "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/11/ATCE_CTGR_0010010000/view.do",
-    "https://view.asiae.co.kr/article/2026121618244896117",
+    "https://www.newspim.com/news/view/20261218001031",
     "https://www.fnnews.com/news/202612171830192967"
   ],
-  "overall_summary": "신규 징후는 없고 정례·배경 수준이다. 12/16 서해 근거리탄도미사일 발사와 영변 확장 보도는 24시간이 지나 배경이며, 울산 북한 추정 목선(종결)과 은행 해킹(귀속 미확인)만 정례 징후로 유지한다. 감지 묶음 alert/usfk(합참의장 환송식)는 의례 행사로 징후 아님.",
+  "overall_summary": "신규 징후 없이 울산 표류 목선(종결)과 금융권 해킹(귀속 미확인)만 정례로 이어지고, 12/16 서해 탄도미사일은 24시간이 지나 배경이다. 접경 열점 후보는 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "24시간 경과 — RFA 영변 확장 위성 분석(12/15~16 보도)은 배경."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -114,13 +113,13 @@
     },
     "gov_warning": {
       "status": "none",
-      "summary": "진영승 합참의장 방공·공군 태세 점검(12/16)과 환송식은 정례 활동이며 경보·발령 보도 없음."
+      "summary": "12/16 서해 탄도미사일 발사는 24시간 경과해 배경으로만 둔다 — 합참 추가 발사 대비 감시 강화(국방일보)."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-18T07:42:27+00:00",
+  "checked_at": "2026-12-18T08:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

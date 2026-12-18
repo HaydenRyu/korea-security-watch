@@ -1,62 +1,58 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
+      "북한 병력 이동 전방 증강",
       "North Korea troop movement"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
-      "North Korea nuclear Kim visits nuclear base"
+      "North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea munitions shipment"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "목함지뢰 지뢰 발견 해안",
-      "NLL 귀순 DMZ 북한군",
-      "North Korea DMZ border"
+      "지뢰 발견 DMZ 귀순 북한",
+      "북한 합참 발표 12월 18일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서해",
-      "해킹 개인정보 유출 은행 12월",
-      "North Korean hackers fake firm developers crypto FBI"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit December 2026",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
       "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "북한 합참 12월 18일 발사 도발 속보",
-      "진돗개 발령"
+      "North Korea Reuters December 18 2026",
+      "진돗개 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
+      "간첩 혐의 국가보안법 구속",
       "North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안",
-      "North Korea talks offer"
+      "통신선 복원"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/",
+    "https://www.yna.co.kr/view/AKR20261217177300057",
+    "https://www.yna.co.kr/view/AKR20261217018800504",
+    "https://www.nknews.org/category/news/",
     "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/",
-    "https://www.fnnews.com/news/202612171830192967",
-    "https://www.news1.kr/diplomacy/defense-diplomacy/6389392",
-    "https://www.ic3.gov/PSA/2026/PSA261217"
+    "https://www.fnnews.com/news/202612171830192967"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고 12/16 서해 탄도미사일은 24시간이 지난 배경이다. FBI의 12/17 북한 가상자산 탈취 귀속(정례 수사 발표)이 새로 확인됐고, 국내 은행 해킹은 귀속 미확인이다. 접경 열점 대조 대상은 없었고 국내 언론 수집 후보 묶음 중 alert 최신 건은 프랑스 시위 기사로 한반도와 무관했다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고 12/16 서해 발사 이후 북한 관영 침묵 및 12월 하순 전원회의 예고가 배경으로 이어진다. 국내 금융권 해킹은 귀속 미확인 단일 보도뿐이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -68,18 +64,6 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
       "status": "none"
     },
     "electronic_cyber": {
@@ -104,35 +88,23 @@
       ],
       "speculation": []
     },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
     "hybrid_ops": {
-      "status": "none",
-      "routine": true,
-      "attribution": "nk",
-      "category": "가상자산",
-      "region": "미국·해외",
-      "summary": "귀속 미확정 — FBI가 12/17 북한 TraderTraitor가 가짜 회사 CITA Lab으로 암호화폐 기업 DevOps 직원을 노려 가상자산을 탈취했다고 공식 귀속했다.",
-      "meaning": "가상자산 탈취 귀속 성명으로 수사 결과 발표 성격이며 현재 진행 중 작전 근거는 없다.",
-      "sources": [
-        {
-          "name": "FBI IC3",
-          "tier": "A",
-          "url": "https://www.ic3.gov/PSA/2026/PSA261217"
-        },
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "캠페인 인프라는 10월 차단, 7월 말부터 위장 운영"
-      ],
-      "speculation": [],
-      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-18T14:45:03+00:00",
+  "checked_at": "2026-12-18T15:11:18+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

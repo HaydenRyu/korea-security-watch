@@ -1,54 +1,64 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 18일",
-      "North Korea Reuters"
+      "북한 병력 이동",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea Reuters",
-      "38 North 최근 글(403 열람 실패)"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear site"
     ],
     "logistics": [
-      "북한 합참 발표 12월 18일",
-      "North Korea Reuters"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "북한 합참 발표 12월 18일"
+      "지뢰 발견",
+      "DMZ NLL 귀순",
+      "North Korea DMZ border"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격",
+      "North Korea hackers FBI"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea Reuters",
-      "북한 합참 발표 12월 18일"
+      "북한 열병식 병력 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 18일",
-      "North Korea Reuters"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 18일",
-      "North Korea Reuters"
+      "진돗개 발령 데프콘",
+      "North Korea warning government"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.newspim.com/news/view/20261218001031",
-    "https://www.fnnews.com/news/202612142006294614"
+    "https://www.yna.co.kr/view/AKR20261218137500504",
+    "https://www.yna.co.kr/view/AKR20261217177300057",
+    "https://www.nknews.org/category/news/",
+    "https://www.yna.co.kr/nk/index",
+    "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/"
   ],
-  "overall_summary": "12/16 서해 탄도미사일 발사 이후 24시간 안에 새로 확인된 군사 징후는 없고, 12/17 FBI의 북한 TraderTraitor 귀속 발표(NK News 18일 보도)만 정례 수사 발표로 이어진다. 접경 열점·지뢰·월선 신규 보도 없이 직전과 같은 평시 범위이며, 한미약품 해킹(12/14)은 귀속 미확인이다.",
+  "overall_summary": "12/16 서해 탄도미사일 발사 이후 24시간 안에 새로 확인된 군사 징후는 없고, 12/17 FBI 북한 귀속 발표(NK News 18일 보도)만 정례 수사 발표로 이어진다. 접경 열점 후보 0건, 지뢰·월선 신규 보도 없이 직전과 같은 평시 범위다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,25 +70,26 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "울산 앞바다 북한 추정 목선(12/15 발견)은 당국이 대공용의점 낮다며 상황 종료, 신규 월선·지뢰 보도 없음."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "nk",
+      "region": "미국·국제",
       "summary": "FBI가 12/17 북한 TraderTraitor 가 가짜 블록체인 기업으로 가상자산 업체 개발자를 노렸다고 귀속 발표했고 NK News 가 18일 보도했다.",
       "meaning": "가상자산 탈취 수법 공개로 정례 수사 발표 성격이며 군사 행동과 직접 관련은 없다.",
       "sources": [
         {
           "name": "NK News",
           "tier": "B",
-          "url": "https://www.nknews.org/"
+          "url": "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "NK News 18일 헤드라인에 FBI 귀속 기사 게재",
-        "한미약품그룹 해킹(12/10 발생, 12/14 공개)은 귀속 언급 없음"
+        "NK News 18일 FBI 귀속 기사 게재"
       ],
       "speculation": []
     },
@@ -98,7 +109,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-18T17:10:48+00:00",
+  "checked_at": "2026-12-18T18:11:19+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

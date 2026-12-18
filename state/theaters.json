@@ -1,22 +1,20 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-12-18T11:40:05+00:00",
+  "judged_at": "2026-12-18T23:40:13+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
-      "channels": [
-        "c5_diplomacy"
-      ],
+      "channels": [],
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "published_at": "2026-12-18T10:55:10+00:00"
+          "published_at": "2026-12-18T21:45:15+00:00"
         }
       ],
-      "summary": "BBC는 우크라이나가 크림대교를 다시 공격했다는 러시아 임명 수장의 발표를 전했다.",
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "summary": "BBC는 러시아 발표를 인용해 우크라이나가 크림대교를 공격했고 열차 운행이 일시 중단됐다고 전했다.",
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     "mideast": {
       "state": 3,
@@ -29,8 +27,8 @@
           "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "summary": "BBC는 이스라엘 포격으로 시리아 골란고원 유엔 진지의 네팔 평화유지군 4명이 숨졌다고 전했다.",
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "summary": "BBC는 유엔 기구 발표로 이스라엘 포격에 시리아 남부에서 유엔 평화유지군 4명이 숨졌다고 전했다.",
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -45,8 +43,8 @@
           "published_at": "2026-12-18T10:34:01+08:00"
         }
       ],
-      "summary": "Focus Taiwan은 트럼프·시진핑 만찬 후 대만 발언을 두고 중국 측 설명과 미 당국자 설명이 엇갈린다고 전했다.",
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "summary": "Focus Taiwan은 트럼프·시진핑 회담 중 대만 발언을 두고 중국 측과 미 국무부 당국자 설명이 엇갈린다고 전했다.",
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     "scs_ecs": {
       "state": 0,
@@ -55,18 +53,18 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-18T10:38:00+08:00",
+          "published_at": "2026-12-19T00:00:00+08:00",
           "kind": "feed"
         },
         {
           "name": "BBC 아시아",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-18T07:05:36+00:00",
+          "published_at": "2026-12-18T23:01:59+00:00",
           "kind": "feed"
         }
       ],
       "summary": "Philstar·BBC 아시아 피드에 72시간 안 남중국해 관련 기사 없음",
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     "us_posture": {
       "state": 1,
@@ -79,8 +77,8 @@
           "published_at": "2026-12-16T08:28:42+00:00"
         }
       ],
-      "summary": "Stars and Stripes는 북한이 황해 쪽으로 다수의 단거리 탄도미사일을 발사했다고 전했다.",
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "summary": "Stars and Stripes는 북한이 서해 쪽으로 미상 발사체를 발사했다고 전했다.",
+      "judged_at": "2026-12-18T23:40:13+00:00"
     }
   }
 }

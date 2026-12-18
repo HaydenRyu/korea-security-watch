@@ -1,23 +1,19 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 18일",
-      "North Korea Reuters December 18 2026"
+      "북한 병력 이동 전방 증강 탄약 수송"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 동향"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 병력 이동 전방 증강 탄약 수송"
     ],
     "border_clash": [
-      "목함지뢰 해안 지뢰 발견 DMZ 귀순",
-      "DMZ NLL North Korea border"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란",
+      "GPS 교란 서북도서",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
@@ -25,30 +21,32 @@
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 진돗개 데프콘 준전시 열병식 전원회의"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 진돗개 데프콘 준전시 열병식 전원회의"
     ],
     "gov_warning": [
-      "진돗개 데프콘 경고"
+      "북한 합참 발표 12월 18일",
+      "북한 진돗개 데프콘 준전시 열병식 전원회의"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "general": [
+      "North Korea Reuters December 18 2026"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/n-koreas-kim-pays-tribute-to-late-father-at-family-mausoleum-on-death-anniv",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261217/n-korea-complete-more-regional-facilities-ahead-of-key-party-meeting",
-    "https://en.yna.co.kr/view/AEN20261218000400315"
+    "https://www.nknews.org",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org/2026/12/north-korean-hackers-set-up-fake-firm-to-trick-developers-and-steal-crypto-fbi/"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고 12/16 서해 발사 이후 조용하며 연말 전원회의 준비 선전만 보인다. 직전 회차와 판정 동일.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고 12/16 서해 발사(합참 확인) 이후 조용하며 FBI 귀속 발표와 김정은 군수공장 시찰 보도 정도다. 직전 회차와 판정 동일(영문 검색은 일부 항목에서 생략).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -89,8 +87,7 @@
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "연말 당 전원회의를 앞두고 지방발전 20x10 시설 준공식이 이어지는 정례 선전 활동이다."
+      "status": "none"
     },
     "gov_warning": {
       "status": "none"
@@ -99,7 +96,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-18T19:12:38+00:00",
+  "checked_at": "2026-12-18T19:21:27+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

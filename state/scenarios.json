@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:11:48+00:00",
+  "updated_at": "2026-12-18T21:55:49+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -12,8 +12,8 @@
         {
           "id": "dialogue_offer",
           "label": "남북·북미 대화 제안·수용",
-          "state": "off",
-          "note": ""
+          "state": "on",
+          "note": "트럼프 대통령이 내년 중 김정은과 만날 계획이라고 18일 밝혔으나 북한은 응하지 않았다."
         },
         {
           "id": "channel_restored",
@@ -40,7 +40,7 @@
           "note": "마지막 발사 12/10"
         }
       ],
-      "on": 0,
+      "on": 1,
       "known": 5
     },
     {
@@ -184,8 +184,20 @@
       "known": 16
     }
   ],
-  "calm": {},
-  "calm_judged_at": "2026-12-18T20:13:13+00:00",
+  "calm": {
+    "dialogue_offer": {
+      "summary": "트럼프 대통령이 내년 중 김정은과 만날 계획이라고 18일 밝혔으나 북한은 응하지 않았다.",
+      "sources": [
+        {
+          "url": "https://wtop.com/national/2026/12/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-at-a-place-to-be-announced/",
+          "publisher": "AP(WTOP)"
+        }
+      ],
+      "first_seen": "2026-12-18T21:55:49+00:00",
+      "last_seen": "2026-12-18T21:55:49+00:00"
+    }
+  },
+  "calm_judged_at": "2026-12-18T21:55:49+00:00",
   "history": [
     {
       "date": "2026-10-22",
@@ -713,7 +725,7 @@
       "date": "2026-12-19",
       "tilt": "hold",
       "on": {
-        "calm": 0,
+        "calm": 1,
         "hold": 4,
         "esc": 0
       }

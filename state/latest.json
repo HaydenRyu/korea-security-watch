@@ -1,52 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 19일",
-      "북한군 전방 병력 이동 증강"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea nuclear plenary December 2026 38 North Yongbyon",
-      "North Korea Reuters missile launch plenary December 19 2026"
+      "북한 노동당 전원회의 핵",
+      "North Korea nuclear plenary"
     ],
     "logistics": [
-      "북한 탄약 군수 물자 수송 러시아"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition logistics"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "북한 합참 지뢰 발견 DMZ NLL 귀순",
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격",
-      "North Korea attributed FBI hackers indictment December 2026"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사고",
+      "North Korea hackers FBI"
     ],
     "foreign_forces": [
       "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 북한 등화관제 준전시"
+      "김정은 방중",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비 병력 집결 위성사진"
+      "북한 열병식 준비",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "서해 구조물 주한미군 감축 북한 등화관제 준전시"
+      "북한 준전시 등화관제",
+      "North Korea wartime mobilization"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 12월"
+      "진돗개 발령 데프콘",
+      "South Korea emergency warning"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 12월",
-      "North Korea attributed FBI hackers indictment December 2026"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261219000034",
     "https://www.segye.com/newsView/20261219505423",
-    "https://kor.theasian.asia/archives/426437",
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630"
+    "https://www.newspim.com/news/view/20261219000034",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630",
+    "https://www.boannews.com/news/articleView.html?idxno=148112",
+    "https://www.segye.com/newsView/20261219504622",
+    "https://kor.theasian.asia/archives/426437"
   ],
-  "overall_summary": "북한이 12/18 노동당 제9기 제3차 전원회의 확대회의를 열었으나 첫 보도에는 구체적 핵·군사 결정이 없고, 트럼프의 주한미군 철수 거론은 협상 압박 발언이다. 새 군사 충돌·경고 보도는 없고 접경 열점 후보 대조는 하지 않았다.",
+  "overall_summary": "노동당 전원회의 확대회의가 열리고 트럼프의 주한미군 철수 거론이 있었으나 직전 회차와 같은 정례·발언 수준이며 군사 징후는 새로 없다. 접경 열점·지뢰 등 신규 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,11 +62,8 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "region": "평양",
-      "lat": 39.03,
-      "lon": 125.75,
       "summary": "조선중앙통신이 12/19 노동당 전원회의 확대회의가 12/18 평양에서 열렸다고 전했으나 핵무력 관련 구체 결정은 아직 공개되지 않았다.",
-      "meaning": "핵 태세 강화 조치가 이번 회의에서 제안될 수 있다고 앞서 예고됐으나 첫 보도에는 결정 내용이 없다.",
+      "meaning": "핵 태세 강화 조치가 제안될 수 있다고 예고됐으나 첫 보도에는 결정 내용이 없다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -68,11 +73,10 @@
       ],
       "confidence": "중간",
       "facts": [
-        "전원회의 확대회의 12/18 개최, 김정은 주재",
-        "결과는 신년사 대신 발표 예정"
+        "김정은 사회로 확대회의 개최"
       ],
       "speculation": [
-        "핵무력 추가 조치 채택 가능성"
+        "핵태세 강화 조치 포함 가능성"
       ]
     },
     "logistics": {
@@ -84,9 +88,8 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "nk",
       "summary": "SBS가 FBI 확인을 인용해 북한 정찰총국 산하 조직이 가짜 블록체인 업체로 가상자산 엔지니어를 노렸다고 12/19 전했다(바이낸스 연계는 블룸버그 단독 보도).",
-      "meaning": "가상자산 탈취 수사 발표로 정례 범주다.",
+      "meaning": "가상자산 탈취 수사 보도로 정례 범주다.",
       "sources": [
         {
           "name": "SBS",
@@ -129,7 +132,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-19T18:11:46+00:00",
+  "checked_at": "2026-12-19T19:11:00+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

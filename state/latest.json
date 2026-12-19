@@ -1,55 +1,49 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters missile nuclear December 19"
-    ],
-    "nuclear": [
-      "North Korea Reuters missile nuclear December 19",
-      "북한 핵 풍계리 영변"
-    ],
-    "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition logistics Russia"
-    ],
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "목함지뢰 해안"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 북한 서해 구조물 주한미군 감축",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "북한 목함지뢰 발견 DMZ 귀순 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "GPS 교란 북한 서해 구조물 주한미군 감축"
+      "Kim Jong Un China Russia visit North Korea"
     ],
-    "parade_massing": [
-      "북한 열병식 집결",
-      "North Korea parade preparation"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization civil defense"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 상향",
-      "North Korea Reuters missile nuclear December 19"
+    "electronic_cyber": [
+      "북한 GPS 교란 12월 2026",
+      "해킹 개인정보 유출 사이버 공격 12월 19일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI North Korea attributed"
+      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon Punggye-ri Reuters December 19"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troops mobilization wartime footing parade massing"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "parade_massing": [
+      "North Korea troops mobilization wartime footing parade massing"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 진돗개 합참 경고 발령"
+    ],
+    "gov_warning": [
+      "북한 준전시 등화관제 진돗개 합참 경고 발령",
+      "North Korea US State Department warning alert Japan defense ministry"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261219505423",
     "https://www.segye.com/newsView/20261219504622",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.yna.co.kr/view/AKR20261219017200091"
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://biz.heraldcorp.com/article/10921557"
   ],
-  "overall_summary": "이번 회차 새 군사 징후는 없고, 바이낸스 해킹의 북한 위장회사 세부(FBI 확인)와 한미정상회담의 트럼프 주한미군 철수 거론(청와대 과도한 해석 자제 요청)이 정례 수준의 일반 징후로 이어진다. 접경 지뢰·귀순·핵·병력 24시간 내 신규 보도는 확인되지 않았고 12/16 탄도미사일 발사는 24시간이 지나 배경이다. 접경 열점 신규 후보 없음.",
+  "overall_summary": "이번 회차 새 군사 징후는 없고, 주한미군 철수 거론(공식 발표 없음)과 바이낸스 해킹 세부 보도만 정례 수준의 일반 징후다. 12/16 탄도미사일 발사는 24시간이 지나 배경이며 접경 열점 신규 후보 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,34 +55,33 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/16 서해상 탄도미사일 발사(국방일보)는 24시간 경과 배경이며 신규 접경 지뢰·귀순 보도 없음."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "nk",
-      "region": "해외(미국)",
-      "summary": "블룸버그 보도를 인용한 연합뉴스에 따르면 북한 정찰총국 소속 트레이더트레이터가 가짜 블록체인 스타트업 시타랩을 세워 바이낸스 엔지니어에게 접근해 63억 달러를 탈취했고 FBI가 위장 업체임을 확인했다.",
-      "meaning": "북한 가상자산 탈취의 수법 세부이며 군사 행동 징후는 아니다.",
+      "summary": "바이낸스 63억 달러 탈취는 FBI가 북한 TraderTraitor 소행으로 귀속(11/1 보도)했고, 12/19 연합·SBS가 블룸버그 인용으로 위장 블록체인 업체 세부를 보도했다(제목만 확인).",
+      "meaning": "북한 가상자산 탈취 수법 보도로 배경 성격이다.",
       "sources": [
         {
-          "name": "연합뉴스",
+          "name": "헤럴드경제",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
+          "url": "https://biz.heraldcorp.com/article/10921557"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "연합뉴스 12/19 보도"
+        "FBI가 바이낸스 탈취를 TraderTraitor로 지목(11/1)"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "한미",
-      "summary": "트럼프 대통령이 18일 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석을 삼가달라고 했고 공식 정책 발표는 없다.",
-      "meaning": "공식 감축 발표가 아닌 협상 압박성 발언이라 군사 징후로 보기 어렵다.",
+      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석 자제를 요청했고 공식 정책 발표는 없다.",
+      "meaning": "공식 감축 발표가 아닌 협상 발언이라 정례 수준이다.",
       "sources": [
         {
           "name": "세계일보",
@@ -103,10 +96,10 @@
       ],
       "confidence": "중간",
       "facts": [
-        "청와대 고위관계자 '과도한 해석 삼가달라'"
+        "공식 정책 발표 없음"
       ],
       "speculation": [
-        "방위비 분담 인상 압박 전술이라는 분석"
+        "무역 협상 전술이라는 외신 해석"
       ]
     },
     "parade_massing": {
@@ -122,7 +115,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-19T12:11:12+00:00",
+  "checked_at": "2026-12-19T13:11:22+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

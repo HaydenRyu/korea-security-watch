@@ -1,14 +1,14 @@
 {
  "source": "접경 지자체 공지(철원 RSS · 고성 공지 · 파주 새소식+HWP · 화천 공지+PDF) — 군 사격훈련 주민 안내",
  "note": "참고 자료 · 등급 판정과 무관. 일정은 부대 사정·기상으로 바뀔 수 있다.",
- "fetched_at": "2026-12-19T13:24:48.169629+00:00",
+ "fetched_at": "2026-12-19T14:29:00.894502+00:00",
  "sources": {
   "cheorwon": {
    "name": "철원군",
    "page": "https://www.cwg.go.kr/www/selectBbsNttList.do?bbsNo=24&key=206",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-19T13:24:48.169629+00:00",
+   "last_ok_at": "2026-12-19T14:29:00.894502+00:00",
    "count": 9
   },
   "goseong": {
@@ -16,14 +16,14 @@
    "page": "https://www.gwgs.go.kr/prog/bbsArticle/BBSMSTR_000000000412/list.do",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-19T13:24:48.169629+00:00",
+   "last_ok_at": "2026-12-19T14:29:00.894502+00:00",
    "count": 9
   },
   "paju": {
    "name": "파주시",
    "page": "https://www.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001",
-   "status": "ok",
-   "status_detail": "",
+   "status": "error",
+   "status_detail": "URLError: <urlopen error [Errno 111] Connection refused>",
    "last_ok_at": "2026-12-19T13:24:48.169629+00:00",
    "count": 8
   },

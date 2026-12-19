@@ -1,59 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
+      "North Korea Reuters missile nuclear December 19"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear Yongbyon"
+      "North Korea Reuters missile nuclear December 19",
+      "북한 핵 풍계리 영변"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
-      "North Korea ammunition shipment"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition logistics Russia"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순 12월",
-      "DMZ NLL North Korea clash"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격",
-      "해킹 개인정보 유출",
-      "사이버 공격",
-      "North Korea hack Binance"
+      "GPS 교란 북한 서해 구조물 주한미군 감축",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월 북한 동향",
-      "서해 구조물 주한미군 감축 발표 합참",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "GPS 교란 북한 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
+      "북한 열병식 집결",
+      "North Korea parade preparation"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피",
-      "North Korea wartime mobilization"
+      "북한 준전시 등화관제",
+      "North Korea mobilization civil defense"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참",
-      "北朝鮮 ミサイル 防衛省 発表 12月19日"
+      "진돗개 데프콘 상향",
+      "North Korea Reuters missile nuclear December 19"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI North Korea attributed"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261219504622",
     "https://www.segye.com/newsView/20261219505423",
-    "https://www.yna.co.kr/view/AKR20261219017200091",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261219504622",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.yna.co.kr/view/AKR20261219017200091"
   ],
-  "overall_summary": "이번 회차 새 군사 징후는 없고, 북한 위장회사를 통한 바이낸스 해킹 세부 내용(FBI 확인)과 한미정상회담의 트럼프 주한미군 철수 거론(청와대 과도한 해석 자제 요청)이 정례 수준의 일반 징후로 남았다. 접경 지뢰·귀순·핵·병력 관련 24시간 내 신규 보도는 확인되지 않았고 12/16 탄도미사일 발사는 24시간이 지나 배경이다.",
+  "overall_summary": "이번 회차 새 군사 징후는 없고, 바이낸스 해킹의 북한 위장회사 세부(FBI 확인)와 한미정상회담의 트럼프 주한미군 철수 거론(청와대 과도한 해석 자제 요청)이 정례 수준의 일반 징후로 이어진다. 접경 지뢰·귀순·핵·병력 24시간 내 신규 보도는 확인되지 않았고 12/16 탄도미사일 발사는 24시간이 지나 배경이다. 접경 열점 신규 후보 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -71,8 +67,9 @@
       "status": "single",
       "routine": true,
       "attribution": "nk",
-      "summary": "블룸버그 보도를 인용한 연합뉴스에 따르면 북한 정찰총국 소속 트레이더트레이터가 가짜 블록체인 스타트업 시타랩을 세워 바이낸스 엔지니어에게 접근해 63억 달러를 탈취했고 FBI가 위장 업체임을 확인했다(서울대 텝스 개인정보 유출은 귀속 미확인 배경).",
-      "meaning": "가상자산 탈취를 통한 북한의 외화벌이·정찰총국 사이버 작전이 구체화된 기존 귀속 사건의 후속 세부 사항이다.",
+      "region": "해외(미국)",
+      "summary": "블룸버그 보도를 인용한 연합뉴스에 따르면 북한 정찰총국 소속 트레이더트레이터가 가짜 블록체인 스타트업 시타랩을 세워 바이낸스 엔지니어에게 접근해 63억 달러를 탈취했고 FBI가 위장 업체임을 확인했다.",
+      "meaning": "북한 가상자산 탈취의 수법 세부이며 군사 행동 징후는 아니다.",
       "sources": [
         {
           "name": "연합뉴스",
@@ -82,31 +79,34 @@
       ],
       "confidence": "중간",
       "facts": [
-        "북한 정찰총국 소속 트레이더트레이터가 가짜 블록체인 스타트업 시타랩을 세워 바이낸스 엔지니어에 접근",
-        "FBI IC3가 시타랩이 트레이더트레이터가 만든 위장 업체임을 확인",
-        "FBI는 지난 10월 31일 바이낸스 해킹의 북한 배후를 공식 지목했다"
+        "연합뉴스 12/19 보도"
       ],
       "speculation": []
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
+      "region": "한미",
       "summary": "트럼프 대통령이 18일 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석을 삼가달라고 했고 공식 정책 발표는 없다.",
-      "meaning": "정상 발언 수준의 압박이며 공식 감축·재배치 발표가 아니므로 정례적 협상 국면으로 본다.",
+      "meaning": "공식 감축 발표가 아닌 협상 압박성 발언이라 군사 징후로 보기 어렵다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219505423"
+        },
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261219504622"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "트럼프는 한국이 공짜로 군사 지원을 받고 무역 적자를 안긴다며 주한미군 철수를 언급",
-        "청와대 고위관계자는 무역적자 문제 제기 과정의 발언이라며 과도한 해석 자제를 요청"
+        "청와대 고위관계자 '과도한 해석 삼가달라'"
       ],
       "speculation": [
-        "추가 대미 투자 압박용 협상 전술이라는 분석"
+        "방위비 분담 인상 압박 전술이라는 분석"
       ]
     },
     "parade_massing": {
@@ -122,7 +122,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-19T11:12:27+00:00",
+  "checked_at": "2026-12-19T12:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

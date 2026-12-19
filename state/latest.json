@@ -1,64 +1,64 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition Russia December 2026"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri"
+      "North Korea nuclear Yongbyon Punggye-ri 38 North December 2026"
     ],
     "logistics": [
-      "북한 탄약 군수 수송"
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition Russia December 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 미사일 발사 합참"
+      "합참 북한 발표 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출 공격",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어",
       "바이낸스 해킹 북한 위장회사 블록체인 스타트업"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
-      "주한미군 철수"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방러 서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 준전시 등화관제 열병식 집결 진돗개 데프콘"
     ],
     "nk_internal": [
-      "북한 준전시 노농적위군 등화관제"
+      "북한 준전시 등화관제 열병식 집결 진돗개 데프콘"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "북한 준전시 등화관제 열병식 집결 진돗개 데프콘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "김정은 방러 서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261219504622",
-    "https://www.segye.com/newsView/20261219503057",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
+    "https://www.yna.co.kr/view/AKR20261219017200091",
+    "https://www.jemin.com/news/articleView.html?idxno=853137",
+    "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
   ],
-  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다. 12/16 서해 탄도미사일 발사는 24시간이 지나 배경이며 새 군사 징후는 확인되지 않았다.",
+  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자와 연계해 주한미군 철수를 거론했으나 공식 정책 발표는 없다. 12/17 FBI 경보·블룸버그 보도로 바이낸스 해킹과 연계된 북한 위장회사 시타랩이 드러났고, 군사적 새 징후는 확인되지 않았다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/15 김정은 핵무기 기지 시찰·핵전력 목표 보도는 24시간 경과 배경이며 신규 시설 활동 보도 없음."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "12/16 서해 미상·탄도 발사체는 24시간 경과 배경이며 이번 회차 신규 접경 사건은 없다."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -74,17 +74,12 @@
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219504622"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219503057"
         }
       ],
       "confidence": "중간",
       "facts": [
         "트럼프, 주한미군 철수 가능성 언급",
-        "주한미군 실제 규모 약 2만8500명"
+        "기사는 공식 철수 정책 발표 없음으로 전함"
       ],
       "speculation": [
         "방위비·대미 투자 압박용이라는 분석"
@@ -100,10 +95,35 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "routine": true,
+      "attribution": "nk",
+      "category": "가상자산",
+      "region": "미국·싱가포르",
+      "summary": "귀속 미확정 — FBI가 가상자산 엔지니어를 노린 위장 업체 시타랩을 북한 트레이더트레이터 소행으로 밝혔고, 블룸버그는 이 업체가 바이낸스 63억 달러 해킹에 쓰였다고 18일 보도했다.",
+      "meaning": "수사 결과 발표 성격이며 현재 진행 중인 작전은 아니다(FBI 경보에 바이낸스 직접 언급은 없음).",
+      "sources": [
+        {
+          "name": "제민일보",
+          "tier": "B",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853137"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "FBI 12/17 경보에서 시타랩이 트레이더트레이터 위장업체로 확인",
+        "블룸버그: 10/29 바이낸스 63억 달러 탈취"
+      ],
+      "speculation": [],
+      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
     }
   },
-  "checked_at": "2026-12-19T06:11:54+00:00",
+  "checked_at": "2026-12-19T07:11:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -5,7 +5,7 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 전원회의",
+      "북한 전원회의 핵 김정은 보도",
       "North Korea nuclear"
     ],
     "logistics": [
@@ -13,18 +13,16 @@
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 DMZ 귀순 12월 19일",
+      "북한 합참 지뢰 DMZ 귀순 12월 20일",
       "목함지뢰 해안"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "Binance hack North Korea front company"
+      "해킹 공격 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 12월",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 국방부 발표"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 발표"
     ],
     "parade_massing": [
       "북한 열병식 집결"
@@ -40,19 +38,17 @@
       "North Korea attributed FBI CITA Lab"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "확성기 방송 중단"
+      "North Korea talks offer hotline restored",
+      "통신선 복원"
     ]
   },
   "opened": [
-    "https://www.ic3.gov/PSA/2026/PSA261217",
-    "https://www.news24.com/business/tech/how-the-6bn-binance-heist-happened-20261219/",
     "https://www.segye.com/newsView/20261219505423",
     "https://www.newspim.com/news/view/20261219000034",
+    "https://www.ic3.gov/PSA/2026/PSA261217",
     "https://www.boannews.com/news/articleView.html?idxno=148112"
   ],
-  "overall_summary": "노동당 전원회의 확대회의와 트럼프의 주한미군 철수 거론은 직전과 같은 배경 수준이다. 새로 FBI가 12/17 바이낸스 해킹 관련 위장회사를 북한 TraderTraitor 소행으로 귀속했으나 정례 수사 발표 성격이라 등급은 그대로이며, 접경 열점 후보 0건·신규 군사 징후는 없다.",
+  "overall_summary": "노동당 전원회의 확대회의는 핵 구체 결정이 아직 공개되지 않았고, 트럼프의 주한미군 철수 거론도 청와대가 과도한 해석을 경계해 직전과 같은 배경 수준이다. FBI의 TraderTraitor 귀속(12/17)과 국내 기업 해킹은 수사·보고 성격이라 등급 변화 없으며, 접경 열점 후보 0건·신규 군사 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +56,7 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "뉴스핌은 노동당 전원회의 확대회의가 열렸고 핵무력 강화 방안 등을 논의한다고 전했으나 핵 관련 구체 결정은 공개되지 않았다.",
+      "summary": "뉴스핌은 노동당 전원회의 확대회의가 12/18 개막해 핵무력 강화 방안 등을 논의한다고 전했으나 핵 관련 구체 결정은 공개되지 않았다.",
       "meaning": "정례 연말 당 회의 범위로 구체 결정 전까지 배경이다.",
       "sources": [
         {
@@ -120,25 +116,20 @@
       "routine": true,
       "attribution": "nk",
       "category": "가상자산",
-      "summary": "귀속 미확정 — FBI가 12/17 공지에서 가상자산 업계 개발자를 노린 위장 스타트업 CITA Lab을 북한 TraderTraitor 운영으로 귀속했고 국내 언론이 12/19 바이낸스 해킹과 연결해 보도했다.",
+      "summary": "귀속 미확정 — FBI가 12/17 공지에서 가상자산 업계 개발자를 노린 위장 스타트업 CITA Lab을 북한 TraderTraitor 운영으로 귀속했다.",
       "meaning": "북한의 가상자산 탈취 공작에 대한 수사 결과 발표라 배경 성격이며 진행 중 작전은 아니다.",
       "sources": [
         {
           "name": "FBI IC3",
           "tier": "A",
           "url": "https://www.ic3.gov/PSA/2026/PSA261217"
-        },
-        {
-          "name": "News24",
-          "tier": "B",
-          "url": "https://www.news24.com/business/tech/how-the-6bn-binance-heist-happened-20261219/"
         }
       ],
       "confidence": "높음",
       "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
     }
   },
-  "checked_at": "2026-12-19T22:12:30+00:00",
+  "checked_at": "2026-12-19T23:10:42+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

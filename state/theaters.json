@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-12-18T23:40:13+00:00",
+  "judged_at": "2026-12-19T05:39:50+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -10,11 +10,11 @@
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "published_at": "2026-12-18T21:45:15+00:00"
+          "published_at": "2026-12-19T05:13:33+00:00"
         }
       ],
       "summary": "BBC는 러시아 발표를 인용해 우크라이나가 크림대교를 공격했고 열차 운행이 일시 중단됐다고 전했다.",
-      "judged_at": "2026-12-18T23:40:13+00:00"
+      "judged_at": "2026-12-19T05:39:50+00:00"
     },
     "mideast": {
       "state": 3,
@@ -28,7 +28,7 @@
         }
       ],
       "summary": "BBC는 유엔 기구 발표로 이스라엘 포격에 시리아 남부에서 유엔 평화유지군 4명이 숨졌다고 전했다.",
-      "judged_at": "2026-12-18T23:40:13+00:00"
+      "judged_at": "2026-12-19T05:39:50+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -40,45 +40,43 @@
           "name": "Focus Taiwan",
           "tier": "B",
           "url": "https://focustaiwan.tw/politics/202612180003",
-          "published_at": "2026-12-18T10:34:01+08:00"
+          "published_at": "2026-12-18T10:34:00+08:00"
         }
       ],
       "summary": "Focus Taiwan은 트럼프·시진핑 회담 중 대만 발언을 두고 중국 측과 미 국무부 당국자 설명이 엇갈린다고 전했다.",
-      "judged_at": "2026-12-18T23:40:13+00:00"
+      "judged_at": "2026-12-19T05:39:50+00:00"
     },
     "scs_ecs": {
-      "state": 0,
-      "channels": [],
+      "state": 1,
+      "channels": [
+        "c5_diplomacy"
+      ],
       "sources": [
         {
-          "name": "Philstar",
-          "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-19T00:00:00+08:00",
-          "kind": "feed"
-        },
-        {
-          "name": "BBC 아시아",
-          "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-18T23:01:59+00:00",
-          "kind": "feed"
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+          "published_at": "2026-12-19T03:10:23+00:00"
         }
       ],
-      "summary": "Philstar·BBC 아시아 피드에 72시간 안 남중국해 관련 기사 없음",
-      "judged_at": "2026-12-18T23:40:13+00:00"
+      "summary": "일본 방위 계획이 중국을 최대 전략 과제로 규정하자 중국이 일본의 지역 평화 위협이라고 비난했다고 BBC가 전했다.",
+      "judged_at": "2026-12-19T05:39:50+00:00"
     },
     "us_posture": {
       "state": 1,
-      "channels": [],
+      "channels": [
+        "c1_us_gap"
+      ],
       "sources": [
         {
-          "name": "Stars and Stripes",
+          "name": "세계일보",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-16/north-korea-missile-launch-yellow-sea-23774904.html",
-          "published_at": "2026-12-16T08:28:42+00:00"
+          "url": "https://www.segye.com/newsView/20261219504622",
+          "published_at": "2026-12-19T04:19:48+00:00"
         }
       ],
-      "summary": "Stars and Stripes는 북한이 서해 쪽으로 미상 발사체를 발사했다고 전했다.",
-      "judged_at": "2026-12-18T23:40:13+00:00"
+      "summary": "세계일보는 트럼프가 한·미 정상회담에서 주한미군 철수를 언급하며 안보와 무역을 연계해 압박했다고 전했다.",
+      "judged_at": "2026-12-19T05:39:50+00:00"
     }
   }
 }

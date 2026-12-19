@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T21:46:35+00:00",
+ "fetched_at": "2026-12-19T22:58:44+00:00",
  "status": "partial",
  "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out; 국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-19T21:19:00+00:00",
@@ -8,15 +8,13 @@
   "feeds": 15,
   "feeds_failed": 3,
   "fetched": 965,
-  "hits": 24,
-  "clusters": 17,
+  "hits": 21,
+  "clusters": 14,
   "by_group": {
    "usfk": 10,
-   "mine": 1,
-   "defect": 2,
    "alert": 2,
    "gps": 2,
-   "fire": 1
+   "defect": 1
   }
  },
  "outlets": {
@@ -24,7 +22,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 565,
-   "hits": 19
+   "hits": 17
   },
   "SBS": {
    "feeds": 3,
@@ -62,17 +60,7 @@
   "usfk": {
    "clusters": 10,
    "max_independent": 3,
-   "latest": "2026-12-19T14:03:00+00:00"
-  },
-  "mine": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-19T10:11:39+00:00"
-  },
-  "defect": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-19T09:31:14+00:00"
+   "latest": "2026-12-19T22:53:00+00:00"
   },
   "alert": {
    "clusters": 2,
@@ -84,10 +72,10 @@
    "max_independent": 1,
    "latest": "2026-12-18T22:45:11+00:00"
   },
-  "fire": {
+  "defect": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-16T22:28:18+00:00"
+   "latest": "2026-12-17T09:18:42+00:00"
   }
  },
  "feeds": [
@@ -129,7 +117,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 0
   },
   {
    "outlet": "SBS",

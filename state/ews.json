@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-18T23:12:08+00:00",
+  "computed_at": "2026-12-19T00:11:07+00:00",
   "weights_version": 1,
   "status": "ok",
-  "ews": 31,
+  "ews": 27,
   "band": "관찰",
-  "d": 12,
-  "e": 6,
+  "d": 4,
+  "e": 1,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-18T11:40:05+00:00",
-    "latest_updated_at": "2026-12-18T23:12:08+00:00"
+    "linkage_judged_at": "2026-12-18T23:40:13+00:00",
+    "latest_updated_at": "2026-12-19T00:11:07+00:00"
   },
   "theaters": [
     {
@@ -24,7 +24,7 @@
       "channels": [
         "c5_diplomacy"
       ],
-      "summary": "Focus Taiwan은 트럼프·시진핑 만찬 후 대만 발언을 두고 중국 측 설명과 미 당국자 설명이 엇갈린다고 전했다.",
+      "summary": "Focus Taiwan은 트럼프·시진핑 회담 중 대만 발언을 두고 중국 측과 미 국무부 당국자 설명이 엇갈린다고 전했다.",
       "sources": [
         {
           "name": "Focus Taiwan",
@@ -33,26 +33,24 @@
           "published_at": "2026-12-18T10:34:01+08:00"
         }
       ],
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 4,
-      "channels": [
-        "c5_diplomacy"
-      ],
-      "summary": "BBC는 우크라이나가 크림대교를 다시 공격했다는 러시아 임명 수장의 발표를 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "BBC는 러시아 발표를 인용해 우크라이나가 크림대교를 공격했고 열차 운행이 일시 중단됐다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "published_at": "2026-12-18T10:55:10+00:00"
+          "published_at": "2026-12-18T21:45:15+00:00"
         }
       ],
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     {
       "key": "scs_ecs",
@@ -65,17 +63,17 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-18T10:38:00+08:00",
+          "published_at": "2026-12-19T00:00:00+08:00",
           "kind": "feed"
         },
         {
           "name": "BBC 아시아",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-18T07:05:36+00:00",
+          "published_at": "2026-12-18T23:01:59+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     {
       "key": "mideast",
@@ -83,7 +81,7 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 이스라엘 포격으로 시리아 골란고원 유엔 진지의 네팔 평화유지군 4명이 숨졌다고 전했다.",
+      "summary": "BBC는 유엔 기구 발표로 이스라엘 포격에 시리아 남부에서 유엔 평화유지군 4명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -92,7 +90,7 @@
           "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     },
     {
       "key": "us_posture",
@@ -100,7 +98,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "Stars and Stripes는 북한이 황해 쪽으로 다수의 단거리 탄도미사일을 발사했다고 전했다.",
+      "summary": "Stars and Stripes는 북한이 서해 쪽으로 미상 발사체를 발사했다고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
@@ -109,7 +107,7 @@
           "published_at": "2026-12-16T08:28:42+00:00"
         }
       ],
-      "judged_at": "2026-12-18T11:40:05+00:00"
+      "judged_at": "2026-12-18T23:40:13+00:00"
     }
   ],
   "channels": [
@@ -136,12 +134,12 @@
     {
       "key": "c5_diplomacy",
       "observed": true,
-      "value": 6
+      "value": 1
     }
   ],
   "last_good": {
-    "ews": 31,
+    "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-18T23:12:08+00:00"
+    "computed_at": "2026-12-19T00:11:07+00:00"
   }
 }

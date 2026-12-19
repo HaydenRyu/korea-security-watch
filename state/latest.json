@@ -1,54 +1,114 @@
 {
   "coverage": {
-    "foreign_forces": [
-      "트럼프 주한미군 철수 거론 한미 정상회담",
-      "Kim Jong Un China Russia visit",
-      "Trump says US troops may leave South Korea trade deficit Reuters"
-    ],
-    "electronic_cyber": [
-      "North Korea Binance hack front company FBI attributed",
-      "바이낸스 해킹 북한 위장회사 가짜 블록체인 스타트업"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 합참 북한"
+    "troop_movement": [
+      "북한 병력 이동 전방",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea news December 19 2026"
-    ],
-    "troop_movement": [
-      "news_kr.py 국내 수집"
+      "북한 핵 풍계리 영변",
+      "North Korea nuclear"
     ],
     "logistics": [
-      "news_kr.py 국내 수집"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견",
+      "DMZ 귀순",
+      "North Korea DMZ NLL"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "North Korea hack Binance"
+    ],
+    "foreign_forces": [
+      "김정은 방중",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축",
+      "서해 구조물"
     ],
     "parade_massing": [
-      "news_kr.py 국내 수집"
+      "북한 열병식 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "news_kr.py 국내 수집"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "news_kr.py 국내 수집"
+      "진돗개 발령",
+      "South Korea alert"
     ],
     "hybrid_ops": [
-      "news_kr.py 국내 수집"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883",
-    "https://www.wsbtv.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/",
-    "https://wtop.com/national/2026/12/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-at-a-place-to-be-announced/",
-    "https://www.yna.co.kr/view/AKR20261219014400071",
-    "https://www.yna.co.kr/view/AKR20261219017200091"
+    "https://www.yna.co.kr/view/AKR20261219014451071",
+    "https://www.yna.co.kr/view/AKR20261219017200091",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "트럼프가 18일 한미 정상회담에서 무역적자 해소 없으면 주한미군 철수 가능성을 거론했으나 공식 감축 발표는 없는 압박 발언이다. 16일 북한 서해 탄도미사일 발사(정례 시험) 이후 신규 군사 징후는 없고 접경 열점 보도 대조 대상도 없었다.",
+  "overall_summary": "최근 24시간 신규 군사 징후는 없고, 트럼프 대통령의 주한미군 철수 거론(공식 발표 아님)과 바이낸스 해킹의 북한 위장회사 보도가 새로 나왔다. 12/16 이후 접경·핵 관련 신규 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
+    "nuclear": {
+      "status": "none",
+      "summary": "24시간 경과 — 북한 성명 첫 보도 12/15"
+    },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "none",
+      "summary": "24시간 경과 — 12/16 서해 발사 첫 보도, 신규 접경 사건 없음"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "해외",
+      "summary": "귀속 미확인 — 연합이 바이낸스 63억 달러 탈취에 북한 위장회사 '시타랩'이 쓰였다고 12/19 보도했다(정부 귀속 발표는 아님).",
+      "meaning": "북한 가상자산 탈취 수법 보도로 군사 위협 직접성은 낮다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "연합뉴스 12/19 보도"
+      ],
+      "speculation": []
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "region": "워싱턴",
+      "summary": "트럼프 대통령이 18일 무역적자 미해결 시 주한미군 철수를 거론했다(공식 감축 발표 아님).",
+      "meaning": "동맹 태세 관련 발언이나 공식 재배치 결정은 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261219014451071"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "연합 종합 기사: 트럼프 '무역적자 해결 못하면 주한미군 철수' 발언"
+      ],
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -61,99 +121,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "북한이 15일 김정식 명의 성명으로 한미 NCG를 핵활동 가속 계기라 주장하고 연말 전원회의에서 추가 핵 조치를 예고했다(북한 주장 인용 보도).",
-      "meaning": "위협 발언·성명 수준으로 실제 배치·사용 준비 정황은 없다.",
-      "sources": [
-        {
-          "name": "코리아중앙데일리",
-          "tier": "B",
-          "url": "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "12/14 핵기지 방문, 연말 전원회의 예정"
-      ],
-      "speculation": []
-    },
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "서해",
-      "lat": 39.7,
-      "lon": 125.0,
-      "summary": "합참은 16일 오후 평북 정주 일대에서 서해상으로 근거리탄도미사일 포함 수 발 발사를 포착했다고 밝혔다.",
-      "meaning": "시험 발사로 정례 범주이며 남측 표적·피해는 확인되지 않았다.",
-      "sources": [
-        {
-          "name": "국방일보",
-          "tier": "A",
-          "url": "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
-        },
-        {
-          "name": "AP(WSB-TV)",
-          "tier": "B",
-          "url": "https://www.wsbtv.com/news/world/north-korea-again/7M74B2JRPI4TXLBAUXO7UXFPWQ/"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "12/9·10일 동해, 16일 서해 발사"
-      ],
-      "speculation": []
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "nk",
-      "summary": "연합이 바이낸스 63억 달러 탈취에 북한이 가짜 블록체인 스타트업 '시타랩' 위장회사를 활용했다고 보도했다(FBI 귀속은 11/1 기발표).",
-      "meaning": "기존 귀속 사건의 수법 보도로 배경 성격이다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "FBI가 11/1 TraderTraitor 소행 발표"
-      ],
-      "speculation": []
-    },
-    "foreign_forces": {
-      "status": "corroborated",
-      "routine": true,
-      "region": "한반도",
-      "summary": "트럼프 대통령이 18일 한미 정상회담에서 무역·군사비용 합의가 없으면 주한미군 철수가 필요할 수 있다고 거론했다고 AP·연합뉴스가 보도했다.",
-      "meaning": "조건부 압박 발언이며 공식 철수·감축 발표나 일정은 없어 태세 변화로 확정되지 않았다.",
-      "sources": [
-        {
-          "name": "AP(WTOP)",
-          "tier": "B",
-          "url": "https://wtop.com/national/2026/12/trump-says-a-meeting-will-be-scheduled-sometime-next-year-with-north-koreas-kim-jong-un-at-a-place-to-be-announced/"
-        },
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219014400071"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "AP: 합의 없으면 미군 철수 가능, 주한미군 약 28,500명",
-        "연합: '해결책을 마련하지 못하면 철수해야 할 것'"
-      ],
-      "speculation": [
-        "적자 해소·대미투자 요구 압박 수단이라는 연합 해석"
-      ]
     }
   },
-  "checked_at": "2026-12-18T23:12:08+00:00",
+  "checked_at": "2026-12-19T00:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

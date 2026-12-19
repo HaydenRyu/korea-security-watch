@@ -1,64 +1,65 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동",
-      "North Korea troops"
+      "북한 병력 이동 군수 탄약 수송 동향",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "북한 핵 풍계리 영변 강선 동향",
+      "North Korea nuclear missile launch Reuters December 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 병력 이동 군수 탄약 수송 동향",
+      "North Korea ammunition logistics Russia"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견",
-      "DMZ 귀순 NLL",
-      "합참 북한 발사"
+      "목함지뢰 지뢰 발견 DMZ 귀순 NLL",
+      "North Korea DMZ border incident"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월 19일",
+      "바이낸스 해킹 북한 위장회사 가짜 블록체인 스타트업"
     ],
     "foreign_forces": [
       "김정은 방중 방러",
-      "North Korea Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit North Korea",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 전원회의 개최 노동당",
-      "North Korea Reuters"
+      "북한 준전시 등화관제 노농적위군 동원",
+      "North Korea internal mobilization"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "합참 북한 발사"
+      "진돗개 데프콘 상향 합참 경고",
+      "North Korea warning government alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 확성기",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261219504622",
     "https://www.segye.com/newsView/20261219505423",
-    "https://www.yna.co.kr/view/AKR20261219017200091",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
+    "https://www.segye.com/newsView/20261219504622",
+    "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+    "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi",
+    "https://www.news1.kr/society/incident-accident/6392354"
   ],
-  "overall_summary": "12/18 한미정상회담에서 트럼프의 주한미군 철수 거론이 있었으나 공식 발표는 없고, 12/16 서해 탄도미사일 이후 24시간 안 새 군사 징후는 없다. 국내 해킹 사고(우리은행·TEPS 등)는 귀속 미확인이며 접경 열점 후보 0건.",
+  "overall_summary": "한미정상회담(12/18)에서 트럼프가 무역적자와 연계해 주한미군 철수를 거론했으나 청와대는 과도한 해석을 삼가달라고 했고 공식 정책 발표는 없다. 군사적 이상 징후는 새로 확인되지 않았고, 12/16 서해 단거리 탄도미사일 이후 12월 하순 당 전원회의가 예고돼 있다. 접경 남측 열점 후보는 별도 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/16 단거리 탄도미사일 발사는 24시간 경과 배경이며 핵 배치·사용 준비 보도는 없다."
     },
     "logistics": {
       "status": "none"
@@ -67,33 +68,48 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 서울대 텝스관리위원회가 12/14~16 외부 공격으로 회원 정보가 유출됐다고 19일 밝혔으나 공격 주체는 언급되지 않았다.",
+      "meaning": "국내 민간 시스템 침해로 군사적 의미는 제한적이며 귀속이 없어 등급에 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "뉴스1",
+          "tier": "B",
+          "url": "https://www.news1.kr/society/incident-accident/6392354"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "외부 비정상 접근으로 아이디·성명·생년월일·전화번호 등 유출"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
       "region": "미국·한국",
       "summary": "트럼프 대통령이 18일 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석을 삼가달라고 했고 공식 정책 발표는 없다.",
-      "meaning": "동맹 비용 분담 압박 성격이며 실제 태세 변화 발표는 확인되지 않았다.",
+      "meaning": "공식 감축·재배치 발표가 아닌 협상 압박성 발언이라 태세 변화로 보기 어렵다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219504622"
+          "url": "https://www.segye.com/newsView/20261219505423"
         },
         {
           "name": "세계일보",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219505423"
+          "url": "https://www.segye.com/newsView/20261219504622"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "트럼프, 주한미군 철수 가능성 언급",
-        "청와대 「무역적자 제기 과정서 나온 얘기」"
+        "청와대 고위관계자: 무역적자와 연결된 발언, 과도한 해석 삼가달라"
       ],
       "speculation": [
-        "방위비·대미 투자 압박용이라는 분석"
+        "방위비 분담 증액 압박용이라는 해석"
       ]
     },
     "parade_massing": {
@@ -107,28 +123,10 @@
     },
     "hybrid_ops": {
       "status": "none",
-      "routine": true,
-      "attribution": "nk",
-      "category": "가상자산",
-      "region": "미국·싱가포르",
-      "summary": "귀속 미확정 — FBI 경보로 드러난 북한 위장업체 시타랩이 바이낸스 해킹에 쓰였다고 연합뉴스가 19일 보도했다.",
-      "meaning": "수사 결과 성격이며 현재 진행 중인 작전은 아니다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "FBI 경보: 시타랩은 트레이더트레이터 위장업체"
-      ],
-      "speculation": [],
-      "attribution_dropped": "A 등급 기관의 귀속 발표 없음"
+      "summary": "바이낸스 해킹의 FBI 북한 귀속은 10/31 발표된 기존 건이고 12/19 보도는 위장회사 수법 상세라 배경이다."
     }
   },
-  "checked_at": "2026-12-19T08:11:29+00:00",
+  "checked_at": "2026-12-19T09:11:50+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

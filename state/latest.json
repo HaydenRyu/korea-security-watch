@@ -1,48 +1,51 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 12월 19일"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "Binance hack North Korea shell company fake blockchain startup"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 국가보안법 간첩 혐의 구속"
-    ],
-    "hybrid_ops": [
-      "서해 구조물 주한미군 감축 국가보안법 간첩 혐의 구속"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군 동원"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "North Korea nuclear test site Punggye-ri Yongbyon enrichment December 2026"
+      "North Korea nuclear Yongbyon Punggye-ri"
     ],
     "logistics": [
-      "북한 탄약 군수 물자 수송 러시아"
+      "북한 탄약 군수 수송"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순",
+      "북한 미사일 발사 합참"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 공격",
+      "바이낸스 해킹 북한 위장회사 블록체인 스타트업"
+    ],
+    "foreign_forces": [
+      "Kim Jong Un China Russia visit",
+      "주한미군 철수"
     ],
     "parade_massing": [
-      "북한 열병식 전원회의 12월 병력 집결"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원 외국 공관"
+      "북한 준전시 노농적위군 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 North Korea alert"
+      "진돗개 데프콘 상향 합참"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261219504622",
     "https://www.segye.com/newsView/20261219503057",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다. 항목별 검색에서 24시간 내 새 군사 징후는 확인되지 않았고, 접경 열점 대조·항행경보 확인은 생략했다.",
+  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다. 12/16 서해 탄도미사일 발사는 24시간이 지나 배경이며 새 군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -54,7 +57,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/16 서해 미상·탄도 발사체는 24시간 경과 배경이며 이번 회차 신규 접경 사건은 없다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -62,23 +66,28 @@
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "워싱턴·서울",
+      "region": "미국·한국",
       "summary": "트럼프 대통령이 18일 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다.",
-      "meaning": "압박성 발언이며 공식 감축·재배치 발표는 아직 없다.",
+      "meaning": "동맹 비용 분담 압박 성격이며 실제 태세 변화 발표는 확인되지 않았다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219504622"
+        },
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261219503057"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "트럼프가 철수 가능성을 발언",
-        "공식 감축 발표 없음"
+        "트럼프, 주한미군 철수 가능성 언급",
+        "주한미군 실제 규모 약 2만8500명"
       ],
       "speculation": [
-        "기사는 협상 압박용으로 분석"
+        "방위비·대미 투자 압박용이라는 분석"
       ]
     },
     "parade_massing": {
@@ -94,7 +103,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-19T06:11:33+00:00",
+  "checked_at": "2026-12-19T06:11:54+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,60 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 노동당 전원회의 확대회의 결과 핵무력",
-      "North Korea Reuters plenary meeting Kim Jong Un December 19"
+      "북한 핵 전원회의",
+      "North Korea nuclear"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition logistics"
+      "북한 군수 탄약 수송"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참 북한",
-      "목함지뢰 해안"
+      "북한 지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 공격 개인정보 유출 랜섬웨어",
-      "North Korea hackers FBI"
+      "북한 GPS 교란 서해",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
+      "Kim Jong Un China Russia visit North Korea",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea wartime mobilization"
+      "북한 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘",
-      "South Korea emergency warning"
+      "진돗개 데프콘 상향"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 FBI"
     ],
     "calm": [
       "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer",
-      "확성기 방송 중단"
+      "통신선 복원"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261219505423",
     "https://www.segye.com/newsView/20261219504622",
+    "https://www.nknews.org/",
     "https://www.newspim.com/news/view/20261219000034",
     "https://www.boannews.com/news/articleView.html?idxno=148112"
   ],
-  "overall_summary": "노동당 제9기 3차 전원회의 확대회의가 12/18 열렸다고 12/19 보도됐으나 핵 관련 구체 결정은 공개되지 않았고, 트럼프의 주한미군 철수 거론도 공식 발표 없는 발언 수준이다. 접경 남측 열점 후보 0건이며 신규 군사 징후는 없다.",
+  "overall_summary": "노동당 전원회의 확대회의 진행 보도와 트럼프의 주한미군 철수 거론은 직전과 같은 배경 수준이며 접경 열점 후보 0건·신규 군사 징후는 없다. 공개 출처에서 새 도발·동원 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -62,8 +54,8 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "조선중앙통신이 노동당 3차 전원회의 확대회의가 12/18 평양에서 열렸다고 12/19 전했으나 핵무력 관련 구체 결정은 공개되지 않았다.",
-      "meaning": "연말 전원회의 결과에 따라 2027년 핵무력 노선이 구체화될 수 있다.",
+      "summary": "뉴스핌은 노동당 전원회의 확대회의가 열렸고 핵무력 강화 방안 등을 논의한다고 전했으나 핵 관련 구체 결정은 공개되지 않았다.",
+      "meaning": "정례 연말 당 회의 범위로 구체 결정 전까지 배경이다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -71,13 +63,7 @@
           "url": "https://www.newspim.com/news/view/20261219000034"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "회의 12/18 개최, 핵 의제 미공개"
-      ],
-      "speculation": [
-        "핵무력 강화 방안 후속 공개 가능"
-      ]
+      "confidence": "중간"
     },
     "logistics": {
       "status": "none"
@@ -90,7 +76,7 @@
       "routine": true,
       "attribution": "unknown",
       "summary": "귀속 미확인 — 한컴위드가 외부 해킹으로 개인정보 약 2.6만 건이 유출됐다고 밝혔다(북한 연계 발표 없음).",
-      "meaning": "국내 해킹 사고이며 귀속 전까지 등급에 반영하지 않는다.",
+      "meaning": "국내 기업 해킹이나 귀속이 없어 등급에 쓰지 않는다.",
       "sources": [
         {
           "name": "보안뉴스",
@@ -98,31 +84,26 @@
           "url": "https://www.boannews.com/news/articleView.html?idxno=148112"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "11/25~12/8 사이 유출"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다.",
-      "meaning": "협상 압박 발언으로 보이며 실제 태세 변화 근거는 없다.",
+      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석 자제를 요청했고 공식 정책 발표는 없다.",
+      "meaning": "협상 압박 발언 수준으로 태세 변화 공식 발표가 아니다.",
       "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261219505423"
+        },
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219504622"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "공식 철수 결정·문서 없음"
-      ],
-      "speculation": [
-        "방위비·투자 압박 의도"
-      ]
+      "confidence": "중간"
     },
     "parade_massing": {
       "status": "none"
@@ -137,7 +118,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-19T20:11:44+00:00",
+  "checked_at": "2026-12-19T21:11:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

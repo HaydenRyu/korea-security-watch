@@ -1,38 +1,39 @@
 {
   "version": 1,
-  "at": "2026-12-19T11:40:20+00:00",
-  "opened": 17,
+  "at": "2026-12-19T23:39:45+00:00",
+  "opened": 18,
   "blocks": {
     "world": {
       "status": "checked",
-      "last_ok": "2026-12-19T11:40:20+00:00",
+      "last_ok": "2026-12-19T23:39:45+00:00",
       "raw": 4,
       "kept": 4
     },
     "factors": {
       "status": "checked",
-      "last_ok": "2026-12-19T11:40:20+00:00",
+      "last_ok": "2026-12-19T23:39:45+00:00",
       "raw": 4,
       "kept": 4
     },
     "linkage": {
       "status": "no_findings",
-      "last_ok": "2026-12-19T11:40:20+00:00",
+      "last_ok": "2026-12-19T23:39:45+00:00",
       "raw": 0,
       "kept": 0
     },
     "theaters": {
       "status": "checked",
-      "last_ok": "2026-12-19T11:40:20+00:00",
+      "last_ok": "2026-12-19T23:39:45+00:00",
       "raw": 5,
       "kept": 5,
-      "note": "philstar 피드 응답 없음(타임아웃) — scs_ecs 는 BBC 아시아 기사로 판정"
+      "note": "philstar 피드는 열렸으나 필리핀 관련 해당 없음; scs_ecs 는 BBC 아시아 기사로 판정"
     },
     "incidents": {
       "status": "no_findings",
-      "last_ok": "2026-12-19T11:40:20+00:00",
+      "last_ok": "2026-12-19T23:39:45+00:00",
       "raw": 0,
-      "kept": 0
+      "kept": 0,
+      "note": "국내 사건 중 안보 연결이 기사에 적힌 신규 건 없음(바이낸스 해킹은 국외 사건·연합 본문 빈 페이지)"
     }
   }
 }

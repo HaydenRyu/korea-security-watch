@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-19T14:57:25.477205+00:00",
+ "fetched_at": "2026-12-19T19:05:12.695861+00:00",
  "note": "제목·링크·날짜만. 본문·이미지 전재 금지(각 사이트 이용 조건)",
  "sources": {
   "38north": {
    "name": "38 North",
    "feed": "https://www.38north.org/tag/satellite-imagery/feed/",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   "beyondparallel": {
    "name": "CSIS Beyond Parallel",

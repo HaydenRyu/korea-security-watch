@@ -1,51 +1,50 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup"
+      "북한 병력 이동 전방 증강 North Korea troop buildup"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri"
+      "북한 핵 영변 풍계리 North Korea nuclear Yongbyon"
     ],
     "logistics": [
-      "북한 탄약 군수 수송"
+      "북한 병력 이동 전방 증강 North Korea troop buildup"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 미사일 발사 합참"
+      "북한 합참 발표 오늘",
+      "news_kr 수집기 접경 묶음"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 공격",
+      "북한 GPS 교란 해킹 개인정보 유출 공격 12월",
       "바이낸스 해킹 북한 위장회사 블록체인 스타트업"
     ],
     "foreign_forces": [
-      "Kim Jong Un China Russia visit",
+      "North Korea Kim Jong Un China Russia visit",
       "주한미군 철수"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 병력 이동 전방 증강 North Korea troop buildup"
     ],
     "nk_internal": [
-      "북한 준전시 노농적위군 등화관제"
+      "북한 준전시 노농적위군 진돗개 데프콘 남북 대화 제안 국가보안법 구속 간첩"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "북한 준전시 노농적위군 진돗개 데프콘 남북 대화 제안 국가보안법 구속 간첩"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 준전시 노농적위군 진돗개 데프콘 남북 대화 제안 국가보안법 구속 간첩"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "북한 준전시 노농적위군 진돗개 데프콘 남북 대화 제안 국가보안법 구속 간첩"
     ]
   },
   "opened": [
+    "https://www.yna.co.kr/view/AKR20261219017200091",
     "https://www.segye.com/newsView/20261219504622",
-    "https://www.segye.com/newsView/20261219503057",
-    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do"
+    "https://www.yna.co.kr/view/AKR20261217177300057",
+    "https://kookbang.dema.mil.kr/newsWeb/20261217/20/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261219503057"
   ],
-  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다. 12/16 서해 탄도미사일 발사는 24시간이 지나 배경이며 새 군사 징후는 확인되지 않았다.",
+  "overall_summary": "12/18 한미정상회담의 주한미군 철수 거론은 공식 정책 발표 없는 협상 압박으로 배경 수준이다. 바이낸스 해킹이 북한 정찰총국 소속 조직 소행(FBI 확인)이라는 상세 보도가 나왔으나 수사 결과 성격이고 새 군사 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,9 +57,18 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "12/16 서해 미상·탄도 발사체는 24시간 경과 배경이며 이번 회차 신규 접경 사건은 없다."
+      "summary": "12/16 서해 발사체·12/17 울산 목선(대공용의점 낮아 상황종료)은 24시간 경과 배경이며 신규 접경 사건은 없다."
     },
-    "electronic_cyber": {
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "foreign_forces": {
@@ -90,20 +98,29 @@
         "방위비·대미 투자 압박용이라는 분석"
       ]
     },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "nk",
+      "region": "미국·싱가포르(가상자산)",
+      "summary": "북한 정찰총국 소속 트레이더트레이터가 가짜 블록체인 스타트업 시타랩으로 바이낸스 엔지니어에 접근해 63억 달러를 탈취했다고 블룸버그 인용 보도, FBI가 위장업체로 확인했다.",
+      "meaning": "가상자산 탈취 수사 결과 성격으로 군사 징후는 아니다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "FBI IC3가 시타랩을 트레이더트레이터 위장업체로 확인",
+        "탈취일 10/29"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-19T06:11:54+00:00",
+  "checked_at": "2026-12-19T07:12:21+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

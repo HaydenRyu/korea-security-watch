@@ -1,8 +1,8 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops deployment"
+      "북한 병력 이동 전방",
+      "North Korea troops border"
     ],
     "nuclear": [
       "북한 핵 풍계리 영변",
@@ -10,44 +10,51 @@
     ],
     "logistics": [
       "북한 군수 탄약 수송",
-      "North Korea ammunition logistics"
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea DMZ NLL"
+      "지뢰 발견",
+      "DMZ 귀순",
+      "North Korea DMZ"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 서북도서",
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea hackers FBI"
     ],
     "foreign_forces": [
+      "김정은 방중",
       "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 열병식 전원회의",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "북한 준전시 등화관제",
+      "North Korea wartime"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 19일",
-      "North Korea Reuters December 19 2026"
+      "진돗개 발령",
+      "합참 북한 발표 12월 19일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "북한 해킹 귀속 FBI North Korea attributed"
+      "국가보안법 구속",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261219505423",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+    "https://www.segye.com/newsView/20261219504622",
+    "https://www.nknews.org",
+    "https://www.koreaherald.com/"
   ],
-  "overall_summary": "주한미군 철수 거론 발언과 국내 해킹(귀속 미확인) 외에 새 군사 징후는 확인되지 않았다. 직전 회차와 같은 낮은 수준이다.",
+  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자를 이유로 주한미군 철수를 거론했으나 청와대는 과도한 해석을 경계했고 북한발 군사 징후는 확인되지 않았다. 직전 회차와 큰 변동 없음(접경 열점 후보 0건).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -76,46 +83,39 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "summary": "귀속 미확인 — 교보문고 학술논문 서비스 해킹으로 학회 회원 개인정보가 유출됐다(12/19 공지).",
-      "meaning": "북한 소행 근거가 없는 국내 개인정보 유출 사고로 군사적 의미는 낮다.",
+      "attribution": "nk",
+      "summary": "NK News가 12/18 FBI 발표를 인용해 북한 해커가 가짜 회사로 개발자 암호화폐를 노렸다고 전했다(귀속 미확인 국내 교보문고 해킹은 이번에 원문 재확인 못함).",
+      "meaning": "가상자산 탈취 수사 발표로 정례 범주다.",
       "sources": [
         {
-          "name": "데일리시큐",
+          "name": "NK News",
           "tier": "C",
-          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+          "url": "https://www.nknews.org"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "12/9 비인가 접근 탐지, 12/16 유출 확인, 12/19 공지",
-        "공격 주체 미공개"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "foreign_forces": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
-      "region": "서울",
-      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석 자제를 요청했고 공식 정책 발표는 없다.",
-      "meaning": "공식 감축·재배치 발표가 아닌 협상 발언이다.",
+      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했고 청와대는 과도한 해석 자제를 요청했으며 공식 정책 발표는 없다.",
+      "meaning": "공식 태세 변화 발표가 아닌 협상 압박 발언이다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219505423"
+        },
+        {
+          "name": "Korea Herald",
+          "tier": "B",
+          "url": "https://www.koreaherald.com/"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "청와대가 무역적자 문제 제기 과정의 발언이라며 과도한 해석 삼가 요청",
-        "공식 정책 발표 없음"
-      ],
-      "speculation": []
+      "confidence": "중간"
     }
   },
-  "checked_at": "2026-12-19T16:12:30+00:00",
+  "checked_at": "2026-12-19T17:11:46+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,72 +1,120 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방",
-      "North Korea troops border"
+      "북한 합참 발표 12월 19일",
+      "북한군 전방 병력 이동 증강"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea nuclear Yongbyon"
+      "North Korea nuclear plenary December 2026 38 North Yongbyon",
+      "North Korea Reuters missile launch plenary December 19 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 탄약 군수 물자 수송 러시아"
     ],
     "border_clash": [
-      "지뢰 발견",
-      "DMZ 귀순",
-      "North Korea DMZ"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격",
-      "North Korea hackers FBI"
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격",
+      "North Korea attributed FBI hackers indictment December 2026"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "Kim Jong Un China Russia visit",
-      "주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 북한 등화관제 준전시"
     ],
     "parade_massing": [
-      "북한 열병식 전원회의",
-      "North Korea parade"
+      "북한 열병식 준비 병력 집결 위성사진"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea wartime"
+      "서해 구조물 주한미군 감축 북한 등화관제 준전시"
     ],
     "gov_warning": [
-      "진돗개 발령",
-      "합참 북한 발표 12월 19일"
+      "진돗개 발령 데프콘 상향 12월"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 12월",
+      "North Korea attributed FBI hackers indictment December 2026"
     ],
     "calm": [
-      "남북 대화 제안",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.newspim.com/news/view/20261219000034",
     "https://www.segye.com/newsView/20261219505423",
-    "https://www.segye.com/newsView/20261219504622",
-    "https://www.nknews.org",
-    "https://www.koreaherald.com/"
+    "https://kor.theasian.asia/archives/426437",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008874641",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630"
   ],
-  "overall_summary": "12/18 한미정상회담에서 트럼프가 무역적자를 이유로 주한미군 철수를 거론했으나 청와대는 과도한 해석을 경계했고 북한발 군사 징후는 확인되지 않았다. 직전 회차와 큰 변동 없음(접경 열점 후보 0건).",
+  "overall_summary": "북한이 12/18 노동당 제9기 제3차 전원회의 확대회의를 열었으나 첫 보도에는 구체적 핵·군사 결정이 없고, 트럼프의 주한미군 철수 거론은 협상 압박 발언이다. 새 군사 충돌·경고 보도는 없고 접경 열점 후보 대조는 하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "region": "평양",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "조선중앙통신이 12/19 노동당 전원회의 확대회의가 12/18 평양에서 열렸다고 전했으나 핵무력 관련 구체 결정은 아직 공개되지 않았다.",
+      "meaning": "핵 태세 강화 조치가 이번 회의에서 제안될 수 있다고 앞서 예고됐으나 첫 보도에는 결정 내용이 없다.",
+      "sources": [
+        {
+          "name": "뉴스핌",
+          "tier": "B",
+          "url": "https://www.newspim.com/news/view/20261219000034"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "전원회의 확대회의 12/18 개최, 김정은 주재",
+        "결과는 신년사 대신 발표 예정"
+      ],
+      "speculation": [
+        "핵무력 추가 조치 채택 가능성"
+      ]
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "nk",
+      "summary": "SBS가 FBI 확인을 인용해 북한 정찰총국 산하 조직이 가짜 블록체인 업체로 가상자산 엔지니어를 노렸다고 12/19 전했다(바이낸스 연계는 블룸버그 단독 보도).",
+      "meaning": "가상자산 탈취 수사 발표로 정례 범주다.",
+      "sources": [
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630"
+        }
+      ],
+      "confidence": "중간"
+    },
+    "foreign_forces": {
+      "status": "corroborated",
+      "routine": true,
+      "summary": "트럼프가 12/18 한미정상회담 전 무역적자 미해결 시 주한미군 철수를 거론했고 청와대는 과도한 해석 자제를 요청했으며 공식 정책 발표는 없다.",
+      "meaning": "공식 태세 변화 발표가 아닌 협상 압박 발언이다.",
+      "region": "서울",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261219505423"
+        },
+        {
+          "name": "아시아엔",
+          "tier": "B",
+          "url": "https://kor.theasian.asia/archives/426437"
+        }
+      ],
+      "confidence": "중간"
     },
     "parade_massing": {
       "status": "none"
@@ -79,43 +127,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "nk",
-      "summary": "NK News가 12/18 FBI 발표를 인용해 북한 해커가 가짜 회사로 개발자 암호화폐를 노렸다고 전했다(귀속 미확인 국내 교보문고 해킹은 이번에 원문 재확인 못함).",
-      "meaning": "가상자산 탈취 수사 발표로 정례 범주다.",
-      "sources": [
-        {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
-        }
-      ],
-      "confidence": "중간"
-    },
-    "foreign_forces": {
-      "status": "corroborated",
-      "routine": true,
-      "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했고 청와대는 과도한 해석 자제를 요청했으며 공식 정책 발표는 없다.",
-      "meaning": "공식 태세 변화 발표가 아닌 협상 압박 발언이다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219505423"
-        },
-        {
-          "name": "Korea Herald",
-          "tier": "B",
-          "url": "https://www.koreaherald.com/"
-        }
-      ],
-      "confidence": "중간"
     }
   },
-  "checked_at": "2026-12-19T17:11:46+00:00",
+  "checked_at": "2026-12-19T18:11:46+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

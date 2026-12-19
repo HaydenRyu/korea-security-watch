@@ -6,15 +6,14 @@
     ],
     "nuclear": [
       "북한 핵 풍계리 영변 동향",
-      "North Korea nuclear test site"
+      "North Korea nuclear plenary Reuters"
     ],
     "logistics": [
       "북한 탄약 군수 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한",
-      "북한 미사일 발사 합참 12월 19일",
+      "지뢰 발견 DMZ 귀순 북한 12월 19일",
       "목함지뢰 해안"
     ],
     "electronic_cyber": [
@@ -22,17 +21,17 @@
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방러 서해 구조물",
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결",
       "North Korea parade"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군",
-      "North Korea plenary meeting"
+      "북한 전원회의 준전시 등화관제",
+      "North Korea Kim Jong Un Reuters plenary meeting"
     ],
     "gov_warning": [
       "진돗개 데프콘 상향",
@@ -50,11 +49,11 @@
   "opened": [
     "https://www.segye.com/newsView/20261219505423",
     "https://www.segye.com/newsView/20261219504622",
-    "https://www.nhk.or.jp/rss/news/cat6.xml",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008900545",
     "https://www.nhk.or.jp/rss/news/cat4.xml",
-    "https://www.yna.co.kr/view/AKR20261219017200091"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210366"
   ],
-  "overall_summary": "12/16 이후 신규 발사·접경 사건은 확인되지 않았고, 주한미군 철수 발언과 바이낸스 귀속 재보도는 직전과 같은 정례·배경 수준이다. 북한 당 전원회의(12/18 개막, NHK)는 기존 임박 신호로 이미 기록돼 있다.",
+  "overall_summary": "12/16 서해 발사 이후 신규 발사·접경 사건은 확인되지 않았고, 북한 당 전원회의(12/18 개막)는 기존 임박 신호로 기록돼 있다. 주한미군 철수 발언과 국내 해킹 사고는 직전과 같은 정례·배경 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -83,19 +82,19 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "nk",
-      "summary": "바이낸스 63억 달러 탈취는 FBI가 북한 TraderTraitor 소행으로 귀속(11/1)했고, 12/19 연합이 블룸버그 인용으로 북한의 위장 회사 수법을 재보도했다(배경 성격).",
-      "meaning": "북한 가상자산 탈취 수법 보도로 새 공격이 아닌 배경이다.",
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 교보문고 학술논문 서비스 해킹으로 학회 회원 개인정보가 유출됐다(12/19 공지).",
+      "meaning": "북한 소행 근거가 없는 국내 개인정보 유출 사고로 군사적 의미는 낮다.",
       "sources": [
         {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
+          "name": "데일리시큐",
+          "tier": "C",
+          "url": "https://www.dailysecu.com/news/articleView.html?idxno=210366"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "FBI가 바이낸스 탈취를 TraderTraitor로 지목(11/1)"
+        "12/9 비인가 접근 탐지, 12/16 유출 확인, 12/19 공지"
       ],
       "speculation": []
     },
@@ -103,29 +102,22 @@
       "status": "single",
       "routine": true,
       "summary": "트럼프가 12/18 한미정상회담에서 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석 자제를 요청했고 공식 정책 발표는 없다.",
-      "meaning": "공식 감축 발표가 아닌 협상 발언이라 정례 수준이다.",
+      "meaning": "공식 감축·재배치 발표가 아닌 협상 발언이다.",
       "sources": [
         {
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219505423"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219504622"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "공식 정책 발표 없음"
+        "청와대가 무역적자 문제 제기 과정의 발언이라며 과도한 해석 삼가 요청"
       ],
-      "speculation": [
-        "무역 협상 전술이라는 외신 해석"
-      ]
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-19T14:11:58+00:00",
+  "checked_at": "2026-12-19T15:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

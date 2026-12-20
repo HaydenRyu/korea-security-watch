@@ -1,51 +1,49 @@
 {
   "coverage": {
+    "troop_movement": [
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters"
+    ],
     "nuclear": [
-      "북한 노동당 전원회의 확대회의 핵 결정",
-      "North Korea Kim Jong Un plenary meeting Reuters",
-      "노동당 전원회의 확대회의 12월 개막 뉴스핌 김정은"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters"
+    ],
+    "logistics": [
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순 NLL"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea news December 20 2026"
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준비 병력 집결 전방"
+      "북한 합참 발표 12월 20일"
+    ],
+    "nk_internal": [
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "북한 합참 발표 12월 20일"
+    ],
+    "calm": [
+      "남북 대화 제안 North Korea talks offer"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원"
-    ],
-    "troop_movement": [
-      "북한 전방 병력 이동 증강 합참"
-    ],
-    "logistics": [
-      "북한 군수 물자 탄약 수송 러시아 컨테이너"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261219000034",
     "https://www.segye.com/newsView/20261219505423",
-    "https://www.boannews.com/news/articleView.html?idxno=148112",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.koreajoongangdaily.com/korea/pyongyang-fires-missiles-as-trump-offers-talks-seoul-seeks-beijings-help-to-revive-north-korea-diplomacy/12834681",
-    "https://nknews.org/category/news/page/5/?page=51"
+    "https://www.yna.co.kr/view/AKR20261219017200091",
+    "https://www.yna.co.kr/view/AKR20261217177300057",
+    "https://www.newspim.com/news/view/20261219000034"
   ],
-  "overall_summary": "직전 회차와 같이 전원회의 확대회의(12/18 개막)와 트럼프의 주한미군 철수 발언은 발언·일정 단계이며 신규 군사 징후는 확인되지 않았다. 접경 열점 후보 0건. 영문 검색은 일부 항목에서만 수행했고 signals·ladder 는 확인하지 못했다.",
+  "overall_summary": "직전 회차와 같이 전원회의 확대회의(12/18 개막)와 트럼프의 주한미군 철수 발언은 발언·일정 단계이며 신규 군사 징후는 확인되지 않았다. 검색 결과에서 최근 24시간 내 신규 접경·병력 사건은 없었고, 영문 검색은 일부 항목에서만 수행했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,8 +51,8 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "뉴스핌에 따르면 노동당 전원회의 확대회의가 12/18 개막했고 12/15 김정식 담화는 핵 추가 조치를 예고했으나 핵 관련 구체 결정은 아직 공개되지 않았다.",
-      "meaning": "연말 전원회의에서 핵전략이 정해질 수 있으나 현재는 발언·일정 단계다.",
+      "summary": "뉴스핌에 따르면 노동당 전원회의 확대회의가 12/18 개막했고 핵 관련 구체 결정은 아직 공개되지 않았다.",
+      "meaning": "연말 전원회의에서 핵무력 강화 방침이 나올 수 있으나 현재는 일정 단계다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -64,11 +62,10 @@
       ],
       "confidence": "중간",
       "facts": [
-        "전원회의 12/18 개막, 김정은 사회",
-        "핵 구체 결정 미공개"
+        "전원회의 확대회의 12/18 개막"
       ],
       "speculation": [
-        "결과는 신년 초 공개될 가능성"
+        "핵 추가 조치 결정 가능성"
       ]
     },
     "logistics": {
@@ -81,26 +78,22 @@
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 한컴위드가 외부 해킹으로 개인정보 약 2.6만 건이 유출됐다고 밝혔다(북한 연계 발표 없음).",
-      "meaning": "기업 침해사고이며 정부·기반시설 마비는 아니다.",
+      "summary": "귀속 미확인 — 바이낸스 해킹 배후에 북한 위장회사가 있다는 연합뉴스 보도가 있으나 정부 공식 귀속 발표는 확인되지 않았다.",
+      "meaning": "가상자산 탈취 관련 보도로 즉각 군사적 의미는 낮다.",
       "sources": [
         {
-          "name": "보안뉴스",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=148112"
+          "url": "https://www.yna.co.kr/view/AKR20261219017200091"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "12/10 유출 인지, 유출 25,903건"
-      ],
-      "speculation": []
+      "confidence": "낮음"
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
       "summary": "트럼프가 12/18 한미정상회담 전 무역적자 미해결 시 주한미군 철수를 거론했으나 청와대는 과도한 해석 자제를 요청했고 공식 정책 발표는 없다.",
-      "meaning": "공식 감축 발표가 아닌 발언 단계다.",
+      "meaning": "공식 감축 발표가 아닌 발언 수준이다.",
       "sources": [
         {
           "name": "세계일보",
@@ -108,11 +101,7 @@
           "url": "https://www.segye.com/newsView/20261219505423"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "청와대 「과도한 해석 삼가」"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "parade_massing": {
       "status": "none"
@@ -127,7 +116,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T02:12:15+00:00",
+  "checked_at": "2026-12-20T03:10:56+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

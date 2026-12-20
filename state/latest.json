@@ -1,105 +1,112 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement Reuters"
+      "북한 합참 발표 오늘",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 우라늄 농축",
-      "North Korea nuclear 38 North satellite imagery"
+      "김정은 전원회의 핵 일본 2027 연합뉴스",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 합참 발표 오늘",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 미사일 발사 합참"
+      "지뢰 발견 목함지뢰 해안 12월",
+      "GPS 교란 DMZ NLL 귀순 북한군 12월 20일",
+      "Japan Defense Ministry North Korea missile launch OR NHK 北朝鮮 12月20日"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격",
-      "북한 GPS 교란 서해 구조물 주한미군 감축"
+      "GPS 교란 DMZ NLL 귀순 북한군 12월 20일",
+      "해킹 개인정보 유출 사이버 공격 12월 20일"
     ],
     "foreign_forces": [
-      "김정은 방러 방중",
-      "North Korea Kim Jong Un China Russia visit",
-      "북한 GPS 교란 서해 구조물 주한미군 감축"
+      "김정은 방중 방러 OR Kim Jong Un China Russia visit December",
+      "서해 구조물 주한미군 감축 발표"
     ],
     "parade_massing": [
-      "북한 열병식 준비 전원회의 준전시 등화관제"
+      "북한 합참 발표 오늘",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "nk_internal": [
-      "북한 열병식 준비 전원회의 준전시 등화관제"
+      "김정은 전원회의 핵 일본 2027 연합뉴스",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 한미일 경고",
-      "North Korea alert warning Japan Kyodo NHK"
+      "북한 합참 발표 오늘",
+      "Japan Defense Ministry North Korea missile launch OR NHK 北朝鮮 12月20日"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의 12월",
+      "North Korea attributed FBI hackers December 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786",
-    "https://www.newscj.com/news/articleView.html?idxno=3458145",
-    "https://www.ngonews.kr/news/articleView.html?idxno=246264",
-    "https://todaykorea.co.kr/news/articleView.html?idxno=410709",
-    "https://www.nknews.org/"
+    "https://m.news.nate.com/view/20261220n13495",
+    "http://www.thestandard.com.hk/world/article/351835/North-Korean-leader-chairs-key-party-meeting-to-set-2027-agenda",
+    "https://www.manilatimes.net/2026/12/21/world/asia-oceania/kim-outlines-direction-for-2027-at-party-meeting/2494949",
+    "https://www.news1.kr/nk/politics-diplomacy/6386695"
   ],
-  "overall_summary": "신규 미사일·접경·병력 징후는 확인되지 않았다(12/16 서해 CRBM 발사는 24시간 경과 배경). NCS 누리집 해킹은 귀속 미확인이며 직전과 같다. 접경 열점 후보 0건.",
+  "overall_summary": "신규 미사일·접경·병력 징후는 없고(12/16 서해 단거리 발사는 24시간 경과 배경), 노동당 전원회의(12/18~)에서 핵전력 강화 조치가 안건으로 예고됐으나 결과 발표 전이다. 한수원(1.7만 명)·산업인력공단 해킹은 귀속 미확인이다. 12/18~19 한미 정상회담에서 트럼프의 주한미군 철수 발언은 공식 감축 발표가 아니라 배경이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "전원회의에서 핵전력 강화 조치를 제안할 것이라고 북한이 예고했으나 구체 조치는 아직 발표되지 않았다(배경)."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "신규 접경 사건 검색에서 확인되지 않음; 12/16 서해 CRBM 발사는 24시간 경과 배경."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "region": "전국",
-      "summary": "귀속 미확인 — 한국산업인력공단 NCS 누리집이 해킹돼 8만839명 개인정보가 유출됐다고 공단이 12/20 밝혔다.",
-      "meaning": "북한 연계는 확인되지 않았으며 정부·금융 기반시설 마비는 아니다.",
+      "region": "대전",
+      "summary": "귀속 미확인 — 한수원 임직원 약 1.7만 명의 개인정보가 해킹으로 유출됐다고 12/20 보도됐고(산업인력공단 NCS 8만 건 유출과 함께), 원전 제어망 피해는 없다고 한다.",
+      "meaning": "북한 소행으로 밝혀지지 않은 국내 공공기관 해킹으로 등급 근거로 쓰지 않는다.",
       "sources": [
         {
-          "name": "SBS",
+          "name": "아이뉴스24(네이트)",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786"
+          "url": "https://m.news.nate.com/view/20261220n13495"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "침입 시도 12/18 오전 9시 42분경, 12/20 공단 발표"
+        "한수원 임직원 약 1만7000명 개인정보 유출 가능성",
+        "공격자 IP 차단 후 조사 중, 귀속 언급 없음"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "트럼프의 주한미군 철수 언급은 공식 발표가 아닌 발언이며 12/20 현재 한·미 정부의 감축 발표는 없다(배경)."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none"
+      "status": "none",
+      "summary": "당 전원회의는 정례 정치 일정이다(배경)."
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/17 미 FBI의 TraderTraitor 귀속 발표는 검색 결과로만 확인했고 원문을 열지 못해 징후로 적지 않는다."
     }
   },
-  "checked_at": "2026-12-20T20:11:52+00:00",
+  "checked_at": "2026-12-20T21:11:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

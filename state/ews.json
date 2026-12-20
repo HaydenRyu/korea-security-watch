@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-19T23:10:42+00:00",
+  "computed_at": "2026-12-20T00:11:15+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 29,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-19T11:40:20+00:00",
-    "latest_updated_at": "2026-12-19T23:10:42+00:00"
+    "linkage_judged_at": "2026-12-19T23:39:45+00:00",
+    "latest_updated_at": "2026-12-20T00:11:15+00:00"
   },
   "theaters": [
     {
@@ -33,7 +33,7 @@
           "published_at": "2026-12-19T12:35:00+08:00"
         }
       ],
-      "judged_at": "2026-12-19T11:40:20+00:00"
+      "judged_at": "2026-12-19T23:39:45+00:00"
     },
     {
       "key": "ukraine",
@@ -41,16 +41,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 러시아 발표를 인용해 우크라이나가 크림대교를 공격했고 열차 운행이 일시 중단됐다고 전했다.",
+      "summary": "BBC는 루마니아 대통령이 흑해 서부 화물선 3척 드론 공격이 크림반도에서 발진했다고 밝혔고 러시아는 부인한다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-          "published_at": "2026-12-19T05:13:33+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+          "published_at": "2026-12-19T14:42:32+00:00"
         }
       ],
-      "judged_at": "2026-12-19T11:40:20+00:00"
+      "judged_at": "2026-12-19T23:39:45+00:00"
     },
     {
       "key": "scs_ecs",
@@ -69,7 +69,7 @@
           "published_at": "2026-12-19T03:10:23+00:00"
         }
       ],
-      "judged_at": "2026-12-19T11:40:20+00:00"
+      "judged_at": "2026-12-19T23:39:45+00:00"
     },
     {
       "key": "mideast",
@@ -86,7 +86,7 @@
           "published_at": "2026-12-17T04:43:02+00:00"
         }
       ],
-      "judged_at": "2026-12-19T11:40:20+00:00"
+      "judged_at": "2026-12-19T23:39:45+00:00"
     },
     {
       "key": "us_posture",
@@ -102,10 +102,10 @@
           "name": "세계일보",
           "tier": "B",
           "url": "https://www.segye.com/newsView/20261219505423",
-          "published_at": "2026-12-19T06:53:45+00:00"
+          "published_at": "2026-12-19T15:53:45+09:00"
         }
       ],
-      "judged_at": "2026-12-19T11:40:20+00:00"
+      "judged_at": "2026-12-19T23:39:45+00:00"
     }
   ],
   "channels": [
@@ -138,6 +138,6 @@
   "last_good": {
     "ews": 29,
     "band": "관찰",
-    "computed_at": "2026-12-19T23:10:42+00:00"
+    "computed_at": "2026-12-20T00:11:15+00:00"
   }
 }

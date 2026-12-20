@@ -1,17 +1,24 @@
 {
- "at": "2026-12-20T04:56:09+00:00",
- "south": 77,
+ "at": "2026-12-20T05:02:58+00:00",
+ "south": 83,
  "area": 112,
- "baseline": 77.5,
- "ratio": 0.99,
- "samples": 4,
+ "baseline": 80,
+ "ratio": 1.04,
+ "samples": 3,
  "mil": [
   {
    "type": "B350",
    "name": null,
    "call": "TORII11",
-   "lat": 35.13,
-   "lon": 129.0
+   "lat": 34.78,
+   "lon": 129.2
+  },
+  {
+   "type": "C560",
+   "name": null,
+   "call": "MAGIC29",
+   "lat": 35.72,
+   "lon": 132.2
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

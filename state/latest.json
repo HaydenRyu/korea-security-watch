@@ -1,56 +1,71 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 지뢰 발견 NLL 귀순 12월 20일",
-      "Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 20일",
+      "North Korea troops Reuters"
     ],
     "nuclear": [
-      "NK News 최근 글"
+      "북한 핵 전원회의 추가 조치",
+      "North Korea nuclear Reuters"
     ],
     "logistics": [
-      "Kim Jong Un China Russia visit"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 NLL 귀순 12월 20일"
+      "북한 지뢰 발견 DMZ 귀순 12월 20일",
+      "목함지뢰 해안",
+      "DMZ NLL North Korea clash"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 공격 랜섬웨어 공격 12월",
-      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 북한 서북도서",
+      "해킹 개인정보 유출",
+      "사이버 공격",
+      "랜섬웨어 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물",
+      "주한미군 감축"
     ],
     "parade_massing": [
-      "NK News 최근 글"
+      "북한 열병식 집결 12월"
     ],
     "nk_internal": [
-      "NK News 최근 글"
+      "노동당 전원회의 12월 20일 김정은 결정서",
+      "North Korea plenary meeting"
     ],
     "gov_warning": [
-      "서해 구조물 주한미군 감축"
+      "진돗개 발령 데프콘 상향",
+      "North Korea warning State Department"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안",
+      "통신선 복원",
+      "North Korea talks offer",
+      "확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261220508423",
-    "https://kookbang.dema.mil.kr/newsWeb/20261221/12/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/",
-    "https://m.news.nate.com/view/20261220n01342"
+    "https://www.segye.com/newsView/20261220504914",
+    "https://www.koreatimes.com/article/11635638",
+    "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-tianjin-china-state-visit-rcna612563",
+    "https://www.mt.co.kr/politics/2026/12/20/2026122009535664794"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없다. 주한미군 철수 언급은 무역 맥락이고 접경·핵·정부 경고 신규 사건이 없다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없다. 노동당 9기 3차 전원회의 2일차(12/19) 진행 중이며 트럼프의 주한미군 철수 언급은 무역 압박 맥락이고 공식 태세 변경 발표는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "전원회의에서 핵태세 강화 「추가 조치」가 거론됐으나 구체 내용이 공개되지 않아 징후로 보지 않는다."
     },
     "logistics": {
       "status": "none"
@@ -60,17 +75,18 @@
     },
     "electronic_cyber": {
       "status": "none",
-      "summary": "12월 1~15일 대기업 침해신고 급증(LG엔솔 12/6 랜섬웨어 추정, 가동 재개, 귀속 미확인)은 집계 보도라 새 사건이 아닌 배경이다."
+      "summary": "국내 해킹(NHN페이코·LG에너지솔루션 등)은 12월 초~중순 사건이며 귀속 미확인이고 24시간 안 새 사건이 없다."
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프의 주한미군 철수 언급은 무역 압박 발언이며 미 정부의 공식 태세 변경 발표가 없어 배경이다."
+      "summary": "트럼프 주한미군 철수 언급은 무역 압박 발언이며 공식 태세 변경 발표가 없어 배경이다."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none"
+      "status": "none",
+      "summary": "당 전원회의는 정례 정치 일정이다."
     },
     "gov_warning": {
       "status": "none"
@@ -79,7 +95,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T15:11:03+00:00",
+  "checked_at": "2026-12-20T15:12:42+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

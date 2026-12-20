@@ -1,50 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 도발 합참 12월 20일",
-      "North Korea missile launch OR GPS jamming OR border December 2026"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters December 20 2026"
     ],
     "nuclear": [
-      "North Korea missile launch OR GPS jamming OR border December 2026",
-      "북한 도발 합참 12월 20일"
+      "North Korea Reuters December 20 2026",
+      "북한 합참 발표 12월 20일"
     ],
     "logistics": [
-      "북한 도발 합참 12월 20일",
-      "North Korea missile launch OR GPS jamming OR border December 2026"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters December 20 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 12월 20일"
     ],
     "electronic_cyber": [
-      "North Korea missile launch OR GPS jamming OR border December 2026",
-      "국내 해킹 뉴스 수집(news_kr)"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "주한미군 감축(news_kr usfk)"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물"
     ],
     "parade_massing": [
-      "북한 도발 합참 12월 20일"
+      "북한 합참 발표 12월 20일"
     ],
     "nk_internal": [
-      "북한 도발 합참 12월 20일"
+      "North Korea Reuters December 20 2026"
     ],
     "gov_warning": [
-      "북한 도발 합참 12월 20일"
+      "북한 합참 발표 12월 20일"
     ],
     "hybrid_ops": [
-      "지뢰 발견 DMZ 귀순"
+      "North Korea Reuters December 20 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "North Korea Reuters December 20 2026"
     ]
   },
   "opened": [
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://www.segye.com/newsView/20261220508423",
-    "https://www.segye.com/newsView/20261220508434",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "직전 회차와 같이 24시간 내 새 군사 징후는 확인되지 않았다. 주한미군 철수 발언은 통상 압박 맥락의 언급으로 공식 태세 변화 발표가 아니다.",
+  "overall_summary": "12/19~20 노동당 전원회의 진행 외에 미사일·접경·병력 징후는 확인되지 않았다. 한미 정상회담에서 트럼프의 조건부 주한미군 철수 언급이 있었으나 공식 결정은 없다. 접경 열점은 보도 대조 대상 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,12 +58,11 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "신규 GPS 교란·국내 해킹 보도 없음. 바이낸스 해킹 北위장회사 보도(12/19 연합)는 배경."
+      "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프가 한미정상회담 뒤 무역적자 미해결 시 주한미군 철수를 언급했으나 공식 발표가 아닌 발언이고 청와대는 과잉해석 경계 — 배경. 김정은 12/1 방중은 24시간 경과."
+      "summary": "트럼프의 조건부 주한미군 철수 언급(12/18~19)은 공식 감축·재배치 발표가 아니고 24시간도 경과해 배경으로만 기록."
     },
     "parade_massing": {
       "status": "none"
@@ -79,7 +77,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T16:10:49+00:00",
+  "checked_at": "2026-12-20T17:10:59+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

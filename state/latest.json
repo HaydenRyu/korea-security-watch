@@ -2,62 +2,55 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 20일",
-      "North Korea Kim Jong Un news December 20 2026"
+      "North Korea Reuters December 20 2026"
     ],
     "nuclear": [
-      "북한 전원회의 김정은 12월 핵무력 조선중앙통신",
-      "North Korea Kim Jong Un news December 20 2026"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters December 20 2026"
     ],
     "logistics": [
       "북한 합참 발표 12월 20일",
-      "North Korea Kim Jong Un news December 20 2026"
+      "North Korea Reuters December 20 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL 12월",
-      "North Korea Kim Jong Un news December 20 2026"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 공격",
-      "북한 GPS 교란"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Kim Jong Un news December 20 2026"
+      "김정은 방러 방중 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 20일",
-      "North Korea Kim Jong Un news December 20 2026"
+      "북한 합참 발표 12월 20일"
     ],
     "nk_internal": [
-      "북한 전원회의 김정은 12월 핵무력 조선중앙통신",
-      "North Korea Kim Jong Un news December 20 2026"
+      "North Korea Reuters December 20 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 20일",
-      "North Korea Kim Jong Un news December 20 2026"
+      "북한 합참 발표 12월 20일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
-      "North Korea attributed FBI"
+      "North Korea Reuters December 20 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "North Korea Reuters December 20 2026"
     ]
   },
   "opened": [
-    "https://www.yahoo.com/news/world/articles/north-korean-leader-kim-makes-213133818.html",
-    "https://upi.com/Top_News/US/2026/12/19/trump-north-korea-kim-jong-un/7751797697644",
-    "https://www.nknews.org/",
-    "https://www.khan.co.kr/article/202612201001001"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "노동당 9기 3차 전원회의(12/18~)가 진행 중이나 연설 내용은 비공개이고 군사 징후는 없다. 트럼프의 주한미군 철수 거론은 공식 정책 발표가 없는 발언으로 정례 범주를 유지한다.",
+  "overall_summary": "24시간 안에 새로 확인된 군사 도발 징후는 없다. 노동당 전원회의가 12/19부터 진행 중이며 군사·대외정책 언급은 아직 없고, 접경 열점 후보·국내 해킹 신규 보도도 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "전원회의에서 핵전력 강화 추가 조치가 예고됐으나 2일차까지 구체 내용은 공개되지 않았다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -66,33 +59,17 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 내 신규 국내 공격·북한 귀속 발표는 확인되지 않았다(바이낸스 건은 배경)."
+      "status": "none"
     },
     "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "summary": "트럼프가 12/19 주한미군 철수 가능성을 거론하고 내년 김정은과 회동을 언급했으나 공식 감축 발표는 없다.",
-      "meaning": "공식 감축 발표 없는 발언으로 정례 범주다.",
-      "sources": [
-        {
-          "name": "UPI",
-          "tier": "B",
-          "url": "https://upi.com/Top_News/US/2026/12/19/trump-north-korea-kim-jong-un/7751797697644"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "트럼프 12/19 주한미군 철수 가능성 및 내년 김정은 회동 언급"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과 — 트럼프 주한미군 철수 거론 첫 보도 12/18~19, 공식 감축 발표 없음"
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "none",
-      "summary": "전원회의 2일차 연설은 비공개이며 전시태세성 조치는 확인되지 않았다."
+      "status": "none"
     },
     "gov_warning": {
       "status": "none"
@@ -101,14 +78,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T09:11:21+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-20T09:11:44+00:00",
-    "summary": "24시간 안에 새로 확인된 군사 도발 징후는 없다. 직전 회차의 주한미군 철수 발언(정례)은 첫 보도 24시간이 지나 배경으로 내렸다."
-  }
+  "checked_at": "2026-12-20T10:10:51+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

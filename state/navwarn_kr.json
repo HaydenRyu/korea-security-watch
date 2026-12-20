@@ -4,9 +4,9 @@
   "https://www.data.go.kr/data/15057792/openapi.do",
   "https://www.data.go.kr/data/15058193/openapi.do"
  ],
- "fetched_at": "2026-12-20T19:47:55.594904+00:00",
+ "fetched_at": "2026-12-20T20:58:53.047691+00:00",
  "status": "error",
- "status_detail": "getNavigationalWarningDetailInfo(doc_num=26-439,pageNo=1): RemoteDisconnected: Remote end closed connection without response",
+ "status_detail": "getNavigationalWarningInfo(date=20261221,pageNo=1): URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-20T11:54:53.613740+00:00",
  "warnings": [
   {

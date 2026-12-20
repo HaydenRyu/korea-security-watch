@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T19:48:14+00:00",
+ "fetched_at": "2026-12-20T21:02:23+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-20T18:17:54+00:00",
@@ -8,10 +8,10 @@
   "feeds": 15,
   "feeds_failed": 1,
   "fetched": 1063,
-  "hits": 26,
-  "clusters": 23,
+  "hits": 27,
+  "clusters": 24,
   "by_group": {
-   "usfk": 18,
+   "usfk": 19,
    "drone_balloon": 2,
    "border": 1,
    "defect": 1,
@@ -29,7 +29,7 @@
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 1
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
@@ -59,9 +59,9 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "usfk": {
-   "clusters": 18,
+   "clusters": 19,
    "max_independent": 1,
-   "latest": "2026-12-20T19:48:14+00:00"
+   "latest": "2026-12-20T21:02:23+00:00"
   },
   "drone_balloon": {
    "clusters": 2,
@@ -147,7 +147,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "동아일보",

@@ -1,56 +1,62 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참 12월 20일"
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "nuclear": [
-      "북한 전원회의 핵 노동당 12월 19일",
-      "North Korea Yongbyon Punggye-ri nuclear 38 North December 2026"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월",
-      "GPS 교란 서해 구조물 주한미군 감축 김정은 방러"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "GPS 교란 서해 구조물 주한미군 감축 김정은 방러"
-    ],
-    "hybrid_ops": [
-      "국가보안법 간첩 혐의 구속 North Korea attributed FBI hackers"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "North Korea Kim Jong Un news December 20 2026",
+      "북한 합참 발표 12월 20일"
     ],
     "logistics": [
-      "북한 미사일 발사 합참 12월 20일"
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 NLL",
+      "North Korea Kim Jong Un news December 20 2026"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란 서해 구조물 주한미군 감축",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+    ],
+    "foreign_forces": [
+      "북한 GPS 교란 서해 구조물 주한미군 감축",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "parade_massing": [
-      "북한 전원회의 핵 노동당 12월 19일"
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "nk_internal": [
-      "North Korea Yongbyon Punggye-ri nuclear 38 North December 2026"
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
     ],
     "gov_warning": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
+    ],
+    "hybrid_ops": [
+      "북한 합참 발표 12월 20일",
+      "North Korea Kim Jong Un news December 20 2026"
+    ],
+    "calm": [
+      "북한 합참 발표 12월 20일"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261219505423",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.wikitree.co.kr/articles/1184193",
-    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+    "https://www.segye.com/newsView/20261218510658",
+    "https://www.yna.co.kr/view/AKR20261219014400071",
+    "https://www.yna.co.kr/view/AKR20261219017200091",
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "24시간 안에 새로 확인된 군사 도발 징후는 없고, 주한미군 철수 발언(정례)만 유지된다. 접경 열점 후보는 0건이며 12/16 서해 근거리탄도미사일 발사는 24시간이 지나 배경이다.",
+  "overall_summary": "24시간 안에 새로 확인된 군사 도발 징후는 없고 주한미군 철수 발언(정례)만 유지된다. 국내 수집기·검색에서 접경 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "24시간 경과 — 이번 회차 원문 재확인에서 24시간 안의 새 핵 관련 공식 발표를 확인하지 못했고(12/15 알자지라: 12/14 핵기지 시찰·연말 당회의 예고), 직전 전원회의 보도도 직접 열람 확인은 못 했다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -59,29 +65,26 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "북한 연계 가상자산 해킹 배경 보도(바이낸스 건)만 있고 24시간 내 신규 국내 공격은 확인되지 않았다."
     },
     "foreign_forces": {
       "status": "single",
       "routine": true,
-      "region": "서울·워싱턴",
-      "summary": "트럼프가 12/18 한미정상회담 전 무역적자 미해결 시 주한미군 철수를 거론했고 청와대는 과도한 해석 자제를 요청했으나 공식 정책 발표는 없다.",
-      "meaning": "공식 태세 변화 발표가 아니라 협상 발언이라 정례로 본다.",
+      "summary": "트럼프가 12/18 한미정상회담 전 무역적자 미해결 시 주한미군 철수를 거론했으나 공식 정책 발표는 없다.",
+      "meaning": "공식 감축 발표 없는 발언으로 정례 범주다.",
       "sources": [
         {
-          "name": "세계일보",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.segye.com/newsView/20261219505423"
+          "url": "https://www.yna.co.kr/view/AKR20261219014400071"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "청와대 고위관계자 「과도한 해석 삼가」",
-        "트럼프, 내년쯤 김정은 만날 수 있다고 언급"
+        "트럼프 주한미군 철수 거론(12/19 보도)"
       ],
-      "speculation": [
-        "비용 분담 협상 카드 해석"
-      ]
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -96,7 +99,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T07:11:29+00:00",
+  "checked_at": "2026-12-20T08:10:38+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

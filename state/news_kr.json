@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T07:33:57+00:00",
+ "fetched_at": "2026-12-20T08:48:08+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-20T06:14:51+00:00",
@@ -9,10 +9,10 @@
   "feeds_failed": 1,
   "fetched": 1062,
   "hits": 25,
-  "clusters": 18,
+  "clusters": 19,
   "by_group": {
    "mine": 1,
-   "usfk": 12,
+   "usfk": 13,
    "border": 1,
    "defect": 2,
    "drone_balloon": 1,
@@ -42,13 +42,13 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 8
+   "hits": 9
   },
   "세계일보": {
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 2
+   "hits": 1
   },
   "국방일보": {
    "feeds": 1,
@@ -65,8 +65,8 @@
    "latest": "2026-12-20T03:08:18+00:00"
   },
   "usfk": {
-   "clusters": 12,
-   "max_independent": 5,
+   "clusters": 13,
+   "max_independent": 4,
    "latest": "2026-12-20T01:43:00+00:00"
   },
   "border": {
@@ -177,7 +177,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 6
+   "hits": 7
   },
   {
    "outlet": "국민일보",
@@ -193,7 +193,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "세계일보",

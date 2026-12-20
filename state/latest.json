@@ -1,56 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 20일 속보",
-      "North Korea troop movement"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 노동당 전원회의 결과 보도",
-      "North Korea nuclear Yongbyon"
+      "북한 합참 발표 12월 20일",
+      "북한 미사일 발사 방위성 12月20日 北朝鮮"
     ],
     "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment"
+      "북한 합참 발표 12월 20일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 군 당국",
-      "North Korea DMZ NLL"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 12월",
-      "해킹 개인정보 유출 공격 12월 20일"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 발표"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 준비",
-      "North Korea parade"
+      "북한 합참 발표 12월 20일"
     ],
     "nk_internal": [
-      "북한 노동당 전원회의 결과 보도",
-      "North Korea plenary"
+      "북한 합참 발표 12월 20일"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘",
-      "US State Department Korea travel advisory"
+      "북한 미사일 발사 방위성 12月20日 北朝鮮"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 서해 구조물 주한미군 감축"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261220508423",
-    "https://www.segye.com/newsView/20261220504914",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786",
-    "https://www.news1.kr/nk/politics-diplomacy/6392818"
+    "https://www.newspim.com/news/view/20261219000034",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901786"
   ],
-  "overall_summary": "노동당 9기 3차 전원회의(12/18~) 진행 외에 미사일·접경·병력 징후는 새로 확인되지 않았다. 산업인력공단 NCS 해킹(귀속 미확인)만 신규이며, 접경 열점 후보 0건, 트럼프의 주한미군 철수 언급은 정부 공식 발표가 아니라 배경이다.",
+  "overall_summary": "노동당 9기 3차 전원회의(12/18~)가 진행 중이나 미사일·접경·병력 신규 징후는 확인되지 않았다. NCS 누리집 해킹(귀속 미확인)은 직전과 같고, 트럼프의 주한미군 철수 언급은 정부 공식 발표가 아닌 배경이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -67,10 +60,9 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "unknown",
-      "region": "대한민국",
+      "region": "전국",
       "summary": "귀속 미확인 — 한국산업인력공단 NCS 누리집이 해킹돼 8만839명 개인정보가 유출됐다고 공단이 12/20 밝혔다.",
-      "meaning": "공공기관 대상 사이버 침해이나 북한 등 귀속 발표가 없어 등급 근거가 아니다.",
+      "meaning": "북한 연계는 확인되지 않았으며 정부·금융 기반시설 마비는 아니다.",
       "sources": [
         {
           "name": "SBS",
@@ -80,14 +72,13 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 외부 접근 시도 확인, 12/20 공단 발표",
-        "주민번호 등 고유식별정보 미유출"
+        "침입 시도 12/18 오전 9시 42분경, 12/20 공단 발표",
+        "주민번호 등 민감정보 미유출"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "트럼프의 조건부 주한미군 철수 언급(12/18)은 정부 공식 감축·재배치 발표가 아니며 청와대도 과잉 해석 자제를 밝혀 배경으로만 기록."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -102,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T18:11:43+00:00",
+  "checked_at": "2026-12-20T19:11:05+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

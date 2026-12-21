@@ -1,49 +1,58 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 전원회의 결과 12월 21일",
-      "North Korea Reuters Kim Jong Un plenary meeting"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup border"
     ],
     "nuclear": [
-      "North Korea Reuters Kim Jong Un plenary meeting",
-      "북한 전원회의 결과 12월 21일"
+      "북한 핵 전원회의 핵전력 강화",
+      "North Korea adopts new measures to bolster nuclear forces plenary"
     ],
     "logistics": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "북한 군수 탄약 수송 러시아",
+      "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순 합참"
+      "지뢰 발견 DMZ 귀순 북한",
+      "북한 미사일 발사 합참 12월 21일"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "트럼프 무역적자 주한미군 철수 국방부 논의된 바 없어"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 전원회의 결과 12월 21일"
+      "북한 열병식 병력 집결",
+      "North Korea parade massing"
     ],
     "nk_internal": [
-      "북한 전원회의 결과 12월 21일",
-      "North Korea Reuters Kim Jong Un plenary meeting"
+      "North Korea Kim Jong Un plenary meeting December 2026",
+      "북한 전원회의 준전시"
     ],
     "gov_warning": [
-      "트럼프 무역적자 주한미군 철수 국방부 논의된 바 없어"
+      "진돗개 데프콘 상향",
+      "South Korea Japan emergency warning North Korea"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "North Korea talks offer"
     ]
   },
   "opened": [
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261221515180",
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.segye.com/newsView/20261221515180"
+    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883",
+    "https://tass.com/world/2235165"
   ],
-  "overall_summary": "전원회의(12/18 개막) 진행 중이며 결과는 미발표이고, 접경 신규 사건·발사·공식 경고는 확인되지 않아 직전 대비 변화 없다. 트럼프의 주한미군 철수 거론은 압박성 발언으로 배경 처리했고 접경 열점 후보는 없었다.",
+  "overall_summary": "노동당 전원회의(12/18 개막) 진행 중이며 결과는 아직 미발표이고, 접경 신규 사건·발사·공식 경고는 확인되지 않아 직전 대비 변화 없다. 접경 열점 후보는 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,8 +70,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "트럼프 12/18 한미 정상회담 발언(무역적자 해소 안 되면 주한미군 철수 거론)은 공식 감축·재배치 발표가 아닌 압박성 발언이라 배경으로만 기록하며, 김정은 12/1 방중은 24시간 경과."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -71,23 +79,30 @@
       "status": "single",
       "routine": true,
       "region": "평양",
-      "lat": 39.02,
+      "lat": 39.03,
       "lon": 125.75,
       "summary": "노동당 9기 3차 확대 전원회의(12/18 개막)가 2026년 총화·2027년 과업과 핵전력 강화 추가 조치를 논의 중이며 결과는 아직 미발표다.",
-      "meaning": "연말 정례 당 회의로, 결과 발표 시 대외 노선과 핵전력 조치가 드러날 수 있다.",
+      "meaning": "정례 연말 전원회의이나 핵전력 강화 조치 발표 가능성이 있어 결과 공개를 지켜볼 필요가 있다.",
       "sources": [
         {
           "name": "Reuters(The Star 전재)",
           "tier": "B",
           "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+        },
+        {
+          "name": "TASS",
+          "tier": "B",
+          "url": "https://tass.com/world/2235165"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 개막, 12/19 KCNA 보도",
-        "핵전력 강화 추가 조치 제안 예정(KCNA 인용)"
+        "KCNA 12/19 보도: 12/18 평양에서 개막",
+        "결과는 미발표"
       ],
-      "speculation": []
+      "speculation": [
+        "핵전력 확대 추가 조치 채택 예상"
+      ]
     },
     "gov_warning": {
       "status": "none"
@@ -96,7 +111,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T22:14:53+00:00",
+  "checked_at": "2026-12-21T23:12:05+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

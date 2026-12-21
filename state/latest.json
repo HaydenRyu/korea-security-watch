@@ -1,56 +1,58 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 21일",
-      "North Korea ammunition logistics troops border buildup"
+      "북한 미사일 발사 합참 12월 21일",
+      "North Korea party plenary military"
     ],
     "nuclear": [
-      "North Korea party plenary meeting Kim Jong Un nuclear December 2026"
+      "북한 노동당 전원회의 군사 동향 최신"
     ],
     "logistics": [
-      "North Korea ammunition logistics troops border buildup"
+      "북한 노동당 전원회의 군사 동향 최신"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "지뢰 발견 DMZ 귀순 합참",
+      "북한 오늘 합참 NLL 군사분계선 경고사격 12월 21일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "Binance hack North Korea FBI attributed December 2026"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 공격"
     ],
     "foreign_forces": [
+      "김정은 방러 방중 12월",
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 북한 노동당 전원회의 병력 동원 등화관제"
+      "서해 구조물 주한미군 감축 합참 국방부 발표"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 12월"
+      "북한 노동당 전원회의 군사 동향 최신"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 동원"
+      "북한 노동당 전원회의 군사 동향 최신"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령 북한 군 경계태세"
+      "서해 구조물 주한미군 감축 합참 국방부 발표"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.newspim.com/news/view/20261220000045",
-    "https://biz.heraldcorp.com/article/10921557",
-    "https://www.yna.co.kr/view/AKR20261221065300504"
+    "https://news.nate.com/view/20261217n03793",
+    "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008584",
+    "https://www.news1.kr/diplomacy/unikorea/6392218",
+    "https://biz.heraldcorp.com/article/10971887"
   ],
-  "overall_summary": "24시간 안의 새 군사 징후는 확인하지 못했다(검색 결과 다수가 과거 기사, 일부 원문은 제목·머리말만 확인). 노동당 전원회의·주한미군 철수 논란은 배경이다.",
+  "overall_summary": "24시간 안의 새 군사 징후는 확인하지 못했다(12/16~17 단거리 탄도미사일 발사는 정례 시험·경과 기사). 노동당 전원회의·주한미군 논란은 배경이며 국내 사고 해킹은 귀속·신규 확인 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/18 개막 노동당 전원회의 핵무력 강화 논의는 24시간 경과 배경(결과 발표 미확인)."
     },
     "logistics": {
       "status": "none"
@@ -71,13 +73,14 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/21 국방부 「주한미군 철수·감축 논의 없었다」 브리핑은 정부 경고가 아니라 한미 동맹 배경이다."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T04:11:43+00:00",
+  "checked_at": "2026-12-21T05:10:59+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

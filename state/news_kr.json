@@ -1,28 +1,31 @@
 {
- "fetched_at": "2026-12-21T06:59:21+00:00",
+ "fetched_at": "2026-12-21T08:32:25+00:00",
  "status": "partial",
- "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out; 국방일보/국방: URLError: <urlopen error timed out>",
+ "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-21T05:45:11+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 3,
-  "fetched": 961,
-  "hits": 16,
-  "clusters": 14,
+  "feeds_failed": 1,
+  "fetched": 1060,
+  "hits": 21,
+  "clusters": 18,
   "by_group": {
    "usfk": 10,
-   "summit": 1,
-   "alert": 1,
-   "gps": 2
+   "drone_balloon": 3,
+   "border": 1,
+   "gps": 2,
+   "hybrid": 2,
+   "spy": 1,
+   "alert": 1
   }
  },
  "outlets": {
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 562,
-   "hits": 14
+   "count": 561,
+   "hits": 18
   },
   "SBS": {
    "feeds": 3,
@@ -32,9 +35,9 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 4
   },
   "국민일보": {
    "feeds": 2,
@@ -60,22 +63,37 @@
   "usfk": {
    "clusters": 10,
    "max_independent": 2,
-   "latest": "2026-12-21T06:59:21+00:00"
+   "latest": "2026-12-21T08:32:25+00:00"
   },
-  "summit": {
+  "drone_balloon": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-21T08:08:48+00:00"
+  },
+  "border": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-21T06:17:37+00:00"
+   "latest": "2026-12-21T07:39:25+00:00"
+  },
+  "gps": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-21T07:39:25+00:00"
+  },
+  "hybrid": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-21T07:12:31+00:00"
+  },
+  "spy": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-21T07:12:31+00:00"
   },
   "alert": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-21T06:08:07+00:00"
-  },
-  "gps": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-18T22:45:11+00:00"
   }
  },
  "feeds": [
@@ -84,7 +102,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 82,
+   "count": 81,
    "hits": 9
   },
   {
@@ -93,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 5
   },
   {
    "outlet": "연합뉴스",
@@ -117,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 4
   },
   {
    "outlet": "SBS",
@@ -147,15 +165,17 @@
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 2
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 2
   },
   {
    "outlet": "국민일보",

@@ -1,48 +1,52 @@
 {
   "coverage": {
-    "nuclear": [
-      "북한 전원회의 핵무력 12월 21일",
-      "North Korea Kim Jong Un plenary meeting missile"
-    ],
-    "border_clash": [
-      "목함지뢰 발견 DMZ 귀순"
-    ],
-    "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
-    ],
-    "nk_internal": [
-      "북한 전원회의 핵무력 12월 21일"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 열병식 진돗개",
-      "North Korea troops logistics parade DEFCON espionage arrested"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
+    ],
+    "nuclear": [
+      "북한 전원회의 핵무력",
+      "North Korea plenary meeting Kim Jong Un December 2026"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 열병식 진돗개",
-      "North Korea troops logistics parade DEFCON espionage arrested"
+      "북한 탄약 군수 수송",
+      "North Korea ammunition shipment"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 합참",
+      "North Korea border Joint Chiefs of Staff December 21 2026"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 병력 이동 전방 증강 군수 탄약 열병식 진돗개",
-      "North Korea troops logistics parade DEFCON espionage arrested"
+      "북한 열병식 집결"
+    ],
+    "nk_internal": [
+      "북한 전원회의 12월 21일 조선중앙통신"
     ],
     "gov_warning": [
-      "북한 병력 이동 전방 증강 군수 탄약 열병식 진돗개",
-      "North Korea troops logistics parade DEFCON espionage arrested"
+      "합참 진돗개 데프콘 한미일 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea troops logistics parade DEFCON espionage arrested"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.newspim.com/news/view/20261219000034",
-    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883"
+    "https://www.koreatimes.co.kr/southkorea/defense/20261204/south-korea-us-closely-monitor-north-korea-china-russia-security-cooperation",
+    "https://www.segye.com/newsView/20261221515180",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws"
   ],
-  "overall_summary": "북한 노동당 9기 3차 전원회의(12/18 개막)가 계속 중이며 핵무력 강화 추가 조치가 예상되나 구체 내용은 미공개다. 국내 수집 묶음(합참의장 임명·주한미군 정치 보도)과 접경 열점에서 새 군사 징후는 없었다.",
+  "overall_summary": "북한 노동당 9기 3차 전원회의(12/18 개막)가 이어지며 핵무력 강화 추가 조치가 예고됐으나 결과는 미공개다. 트럼프의 주한미군 철수 시사 발언은 국방부가 감축 논의 없음을 밝혀 배경으로 두며, 접경 열점·국내 수집 묶음에서 새 군사 징후는 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,46 +64,48 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "트럼프의 주한미군 철수 시사(12/18)는 정상회담 통상 압박 맥락이며 국방부가 감축·철수 논의 없다고 밝혀 공식 태세 변화가 아니라 배경이다."
     },
     "parade_massing": {
       "status": "none"
+    },
+    "nk_internal": {
+      "status": "corroborated",
+      "routine": true,
+      "region": "평양",
+      "lat": 39.02,
+      "lon": 125.75,
+      "summary": "북한 노동당 제9기 3차 전원회의가 18일 개막해 이어지고 있다(2027년 사업 논의, 핵무력 강화 조치 예고, 결과 미공개).",
+      "meaning": "정례 연말 정치 일정이나 핵무력 강화 결정 내용이 후속 도발 지표다.",
+      "sources": [
+        {
+          "name": "Reuters(The Star)",
+          "tier": "B",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+        },
+        {
+          "name": "The Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws"
+        }
+      ],
+      "confidence": "높음",
+      "facts": [
+        "KCNA: 12/18 평양에서 개막, 김정은 주재"
+      ],
+      "speculation": [
+        "핵무력 확대 조치 결정 가능"
+      ]
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nk_internal": {
-      "status": "corroborated",
-      "routine": true,
-      "summary": "북한 노동당 제9기 3차 전원회의가 18일 개막해 이어지고 있다(2027년 사업·예산 논의, 핵무력 강화 조치 예상).",
-      "region": "평양",
-      "lat": 39.02,
-      "lon": 125.75,
-      "sources": [
-        {
-          "name": "The Star(Reuters)",
-          "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
-        },
-        {
-          "name": "뉴스핌",
-          "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261219000034"
-        }
-      ],
-      "confidence": "높음",
-      "facts": [
-        "12/18 개막, KCNA 12/19 보도"
-      ],
-      "speculation": [
-        "핵 추가 조치는 결과 발표 때 구체화될 가능성"
-      ]
     }
   },
-  "checked_at": "2026-12-21T17:11:03+00:00",
+  "checked_at": "2026-12-21T18:11:15+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

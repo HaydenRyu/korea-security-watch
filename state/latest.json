@@ -1,50 +1,50 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 군수 열병식",
-      "North Korea troop movement parade"
+      "북한 합참 발표 12월 21일",
+      "North Korea Reuters December 21 2026"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향",
-      "nuclear North Korea Yongbyon"
+      "North Korea Reuters December 21 2026",
+      "북한 합참 발표 12월 21일"
     ],
     "logistics": [
-      "북한 병력 이동 군수 열병식"
+      "북한 합참 발표 12월 21일",
+      "North Korea Reuters December 21 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 합참"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 북한 GPS 교란"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물",
-      "주한미군 감축 철수 국방부 12월 21일"
+      "김정은 방러 방중 12월",
+      "Kim Jong Un China Russia visit plenary meeting",
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea troop movement parade"
+      "북한 합참 발표 12월 21일"
     ],
     "nk_internal": [
-      "북한 전원회의 12월 21일",
-      "North Korea Reuters Kim Jong Un plenary meeting"
+      "Kim Jong Un China Russia visit plenary meeting"
     ],
     "gov_warning": [
-      "진돗개 데프콘 합참 경고 North Korea missile launch Japan Ministry of Defense"
+      "북한 합참 발표 12월 21일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261221515180",
-    "https://www.yna.co.kr/view/AKR20261221065300504",
-    "https://nknews.org/"
+    "https://www.nknews.org"
   ],
-  "overall_summary": "북한 당 전원회의가 사흘째 이어지는 정례 정치 일정 외에 새 군사 징후는 없다. 접경 열점 대조 결과 신규 보도 없음, 주한미군 철수설은 정부 부인 상태의 배경이다.",
+  "overall_summary": "북한 당 연말 전원회의 개막이 이어지는 정례 정치 일정 외에 새 군사 징후는 없다. 국내 언론 감지 묶음(alert)은 합참의장 후보자 청문보고서 채택으로 징후가 아니며, 주한미군 철수 논란은 정부 부인 상태의 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,7 +63,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프의 주한미군 철수 압박 발언(12/18경)과 국방부의 「철수·감축 논의 없음」 부인은 공식 발표가 아닌 언급·배경이다."
+      "summary": "주한미군 철수·감축은 정부가 논의된 바 없다고 부인한 상태로 배경이며 공식 발표가 없다."
     },
     "parade_massing": {
       "status": "none"
@@ -71,23 +71,21 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "summary": "북한 노동당 9기 3차 확대 전원회의가 12/18 개막해 2027년 정책 결정서를 심의 중이며, 핵무력 강화 조치가 제안될 것이라고 로이터가 전했다.",
-      "meaning": "연말 정례 정치 일정으로 비정상 전시 동원 근거는 없다.",
+      "region": "평양",
+      "summary": "김정은이 연말 전원회의 개막에서 복종과 법집행을 강조했다고 NK News가 전했다.",
+      "meaning": "정례 연말 정치 일정으로 군사 동원 징후는 아니다.",
       "sources": [
         {
-          "name": "Reuters(The Star 전재)",
-          "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "조선중앙통신 보도를 로이터가 12/19 전함"
+        "NK News 12/21 헤드라인: 연말 전원회의 시작"
       ],
-      "speculation": [],
-      "region": "평양",
-      "lat": 39.02,
-      "lon": 125.75
+      "speculation": []
     },
     "gov_warning": {
       "status": "none"
@@ -96,7 +94,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T12:11:08+00:00",
+  "checked_at": "2026-12-21T12:26:33+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

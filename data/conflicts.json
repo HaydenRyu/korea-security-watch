@@ -1,9 +1,9 @@
 {
- "version": "v26_0_10",
- "month": "2026-10",
- "prev_month": null,
- "fetched_at": "2026-11-21T10:54:30+00:00",
- "source_url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_10.csv",
+ "version": "v26_0_11",
+ "month": "2026-11",
+ "prev_month": "2026-10",
+ "fetched_at": "2026-12-21T10:25:09+00:00",
+ "source_url": "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v26_0_11.csv",
  "page": "https://ucdp.uu.se/downloads/",
  "license": "CC BY 4.0 — UCDP Candidate Events Dataset (Uppsala Conflict Data Program)",
  "basis": "국가별 사건의 best 사망 추정 합(잠정치) · 사건 시작일 기준 월 · 우크라이나·러시아 영토 사건은 한 행",
@@ -13,135 +13,135 @@
    "name": "러-우 전쟁",
    "name_en": "Ukraine + Russia",
    "region": "유럽",
-   "best": 6236,
-   "events": 268,
-   "prev_best": null
+   "best": 4731,
+   "events": 237,
+   "prev_best": 6236
   },
   {
    "key": "Yemen (North Yemen)",
    "name": "예멘",
    "name_en": "Yemen (North Yemen)",
    "region": "중동",
-   "best": 1573,
-   "events": 259,
-   "prev_best": null
-  },
-  {
-   "key": "Nigeria",
-   "name": "나이지리아",
-   "name_en": "Nigeria",
-   "region": "아프리카",
-   "best": 970,
-   "events": 141,
-   "prev_best": null
-  },
-  {
-   "key": "Sudan",
-   "name": "수단",
-   "name_en": "Sudan",
-   "region": "아프리카",
-   "best": 730,
-   "events": 65,
-   "prev_best": null
-  },
-  {
-   "key": "Ethiopia",
-   "name": "에티오피아",
-   "name_en": "Ethiopia",
-   "region": "아프리카",
-   "best": 612,
-   "events": 222,
-   "prev_best": null
+   "best": 838,
+   "events": 215,
+   "prev_best": 1573
   },
   {
    "key": "Pakistan",
    "name": "파키스탄",
    "name_en": "Pakistan",
    "region": "아시아",
-   "best": 545,
-   "events": 170,
-   "prev_best": null
+   "best": 681,
+   "events": 176,
+   "prev_best": 545
+  },
+  {
+   "key": "Nigeria",
+   "name": "나이지리아",
+   "name_en": "Nigeria",
+   "region": "아프리카",
+   "best": 613,
+   "events": 127,
+   "prev_best": 970
+  },
+  {
+   "key": "Sudan",
+   "name": "수단",
+   "name_en": "Sudan",
+   "region": "아프리카",
+   "best": 443,
+   "events": 76,
+   "prev_best": 730
   },
   {
    "key": "DR Congo (Zaire)",
    "name": "콩고민주공화국",
    "name_en": "DR Congo (Zaire)",
    "region": "아프리카",
-   "best": 345,
-   "events": 70,
-   "prev_best": null
-  },
-  {
-   "key": "Colombia",
-   "name": "콜롬비아",
-   "name_en": "Colombia",
-   "region": "아메리카",
-   "best": 309,
-   "events": 255,
-   "prev_best": null
-  },
-  {
-   "key": "Mexico",
-   "name": "멕시코",
-   "name_en": "Mexico",
-   "region": "아메리카",
-   "best": 267,
-   "events": 242,
-   "prev_best": null
-  },
-  {
-   "key": "Burkina Faso",
-   "name": "부르키나파소",
-   "name_en": "Burkina Faso",
-   "region": "아프리카",
-   "best": 174,
-   "events": 35,
-   "prev_best": null
-  },
-  {
-   "key": "Mali",
-   "name": "말리",
-   "name_en": "Mali",
-   "region": "아프리카",
-   "best": 168,
-   "events": 85,
-   "prev_best": null
+   "best": 428,
+   "events": 109,
+   "prev_best": 345
   },
   {
    "key": "Somalia",
    "name": "소말리아",
    "name_en": "Somalia",
    "region": "아프리카",
-   "best": 158,
-   "events": 20,
-   "prev_best": null
+   "best": 380,
+   "events": 30,
+   "prev_best": 158
   },
   {
-   "key": "Israel",
-   "name": "이스라엘·가자",
-   "name_en": "Israel",
-   "region": "중동",
-   "best": 147,
-   "events": 107,
-   "prev_best": null
+   "key": "Colombia",
+   "name": "콜롬비아",
+   "name_en": "Colombia",
+   "region": "아메리카",
+   "best": 315,
+   "events": 272,
+   "prev_best": 309
+  },
+  {
+   "key": "Ethiopia",
+   "name": "에티오피아",
+   "name_en": "Ethiopia",
+   "region": "아프리카",
+   "best": 208,
+   "events": 114,
+   "prev_best": 612
   },
   {
    "key": "Myanmar (Burma)",
    "name": "미얀마",
    "name_en": "Myanmar (Burma)",
    "region": "아시아",
-   "best": 132,
-   "events": 48,
-   "prev_best": null
+   "best": 196,
+   "events": 53,
+   "prev_best": 132
   },
   {
-   "key": "Syria",
-   "name": "시리아",
-   "name_en": "Syria",
+   "key": "Mexico",
+   "name": "멕시코",
+   "name_en": "Mexico",
+   "region": "아메리카",
+   "best": 187,
+   "events": 195,
+   "prev_best": 267
+  },
+  {
+   "key": "Haiti",
+   "name": "아이티",
+   "name_en": "Haiti",
+   "region": "아메리카",
+   "best": 183,
+   "events": 15,
+   "prev_best": 51
+  },
+  {
+   "key": "Mali",
+   "name": "말리",
+   "name_en": "Mali",
+   "region": "아프리카",
+   "best": 172,
+   "events": 102,
+   "prev_best": 168
+  },
+  {
+   "key": "Israel",
+   "name": "이스라엘·가자",
+   "name_en": "Israel",
    "region": "중동",
-   "best": 121,
+   "best": 163,
    "events": 95,
-   "prev_best": null
+   "prev_best": 147
+  },
+  {
+   "key": "Niger",
+   "name": "니제르",
+   "name_en": "Niger",
+   "region": "아프리카",
+   "best": 155,
+   "events": 14,
+   "prev_best": 21
   }
  ]
 }

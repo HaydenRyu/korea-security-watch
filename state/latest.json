@@ -1,60 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement Reuters"
+      "북한 합참 발표 12월 21일",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변",
-      "North Korea Yongbyon Punggye-ri 38 North"
+      "북한 핵 풍계리 영변 North Korea nuclear December 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition logistics"
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한",
-      "목함지뢰 해안",
-      "합참 북한 미사일 발사"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "랜섬웨어 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물",
-      "주한미군 감축"
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 합참 발표 12월 21일"
     ],
     "nk_internal": [
-      "북한 노농적위군 준전시"
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령",
-      "North Korea warning Reuters"
+      "북한 합참 발표 12월 21일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속",
-      "간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안",
-      "통신선 복원",
-      "North Korea talks offer"
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261220508434",
-    "https://kbmaeil.com/article/20261216500836",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media",
+    "https://kookbang.dema.mil.kr/newsWeb/20261221/12/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreaherald.com/list/NorthKorea"
   ],
-  "overall_summary": "수집기·검색에서 24시간 안의 새 군사 징후는 없었다. 12/16 서해 탄도미사일 발사, 12/2~4 김정은 방중, 트럼프의 주한미군 철수 언급은 배경이다. 접경 남측 열점 0건, news_kr 3개 피드 타임아웃(부분 수집).",
+  "overall_summary": "24시간 안의 새 군사 징후는 확인되지 않았다. 12/19~22 노동당 확대전원회의는 정례 정치 일정이고 군사·대남 언급이 없으며, 12/15 핵태세 재설정 발표·12/2~4 방중·주한미군 철수 언급은 배경이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,8 +60,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "트럼프의 주한미군 철수 언급(12/18~19)은 공식 감축·재배치 발표가 아닌 언론 보도·발언이라 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -88,7 +75,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T01:11:12+00:00",
+  "checked_at": "2026-12-21T02:11:09+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

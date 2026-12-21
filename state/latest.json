@@ -1,71 +1,73 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement border DMZ NLL December 2026"
+      "북한 전원회의 합참 12월 21일",
+      "North Korea plenary meeting Reuters"
     ],
     "nuclear": [
-      "북한 전원회의 핵무력 12월 21일",
-      "North Korea party plenary meeting Kim Jong Un December 2026"
+      "북한 전원회의 사흘째 정치국회의 2027 핵무력",
+      "North Korea plenary meeting Reuters"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 러시아",
-      "North Korea ammunition shipment Russia December 2026"
+      "북한 전원회의 합참 12월 21일",
+      "North Korea plenary meeting Reuters"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 합참",
-      "North Korea troop movement border DMZ NLL December 2026"
+      "지뢰 발견 DMZ 귀순",
+      "North Korea plenary meeting Reuters"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 발표"
+      "김정은 방중 방러",
+      "서해 구조물 주한미군 감축 국방부",
+      "North Korea plenary meeting Reuters"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 전원회의 합참 12월 21일"
     ],
     "nk_internal": [
-      "북한 전원회의 핵무력 12월 21일",
-      "North Korea party plenary meeting Kim Jong Un December 2026"
+      "북한 전원회의 사흘째 정치국회의 2027 핵무력",
+      "North Korea plenary meeting Reuters"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령 합참 긴급"
+      "서해 구조물 주한미군 감축 국방부",
+      "North Korea plenary meeting Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hack"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions",
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/north-korea-says-it-convened-key-party-plenary-meeting",
+    "https://www.koreaherald.com/article/10785395"
   ],
-  "overall_summary": "북한 연말 전원회의가 사흘째 이어지며 12/22 확대 정치국회의를 앞두고 핵무력 강화 조치가 예고됐으나 신규 군사 행동은 확인되지 않았다. 직전 회차와 같은 수준이다.",
+  "overall_summary": "북한 연말 확대 전원회의가 진행 중이며 핵전력 강화 조치가 예고됐으나 정례 일정 범위다. 접경 열점 후보·군사 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "핵무력 강화 예고는 발언 단계이며 배치·사용 준비 보도는 없다(배경)."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "신규 지뢰·월선·귀순 보도 없음(검색 결과는 9월 DMZ 지뢰 건 배경뿐)."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "주한미군 철수 논의 없다는 국방부 12/21 발표(연합 보도 제목)와 트럼프 압박 보도는 공식 감축 발표가 아니라 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -76,21 +78,26 @@
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "북한 노동당 연말 전원회의가 사흘째 이어지며 12/22 확대 정치국회의에서 2027 정책 결정서를 심의할 예정이고 핵무력 강화가 주요 의제로 예고됐다.",
-      "meaning": "정례 정치 일정이나 핵태세 강화 조치 발표 가능성이 있다.",
+      "summary": "북한 노동당 9기 3차 확대 전원회의가 12/18 평양에서 열려 2026년 총화·2027년 과업과 핵전력 강화 추가 조치를 다루고 있다(KCNA 인용, Reuters).",
+      "meaning": "연말 정례 당 회의로 핵태세 강화 결정이 나올 수 있으나 시험·발언 수준의 정례 일정이다.",
       "sources": [
         {
-          "name": "Korea Times(연합)",
+          "name": "Reuters(The Star)",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions"
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+        },
+        {
+          "name": "Reuters(Internazionale)",
+          "tier": "B",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/18/north-korea-says-it-convened-key-party-plenary-meeting"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 확대 전원회의 개막, 12/22 확대 정치국회의 예정"
+        "KCNA 12/19 보도: 12/18 전원회의 개최, 핵전력 강화 추가 조치 제안 예정"
       ],
       "speculation": [
-        "핵 관련 추가 조치 채택 가능"
+        "2027 핵·미사일 증강 로드맵 공식화 가능성"
       ]
     },
     "gov_warning": {
@@ -100,7 +107,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T07:11:19+00:00",
+  "checked_at": "2026-12-21T08:11:21+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

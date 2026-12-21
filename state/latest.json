@@ -1,56 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 열병식 군수 탄약 수송 병력 이동 등화관제",
-      "North Korea Reuters"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement border DMZ NLL December 2026"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리 동향",
-      "North Korea Reuters"
+      "북한 전원회의 핵무력 12월 21일",
+      "North Korea party plenary meeting Kim Jong Un December 2026"
     ],
     "logistics": [
-      "북한 열병식 군수 탄약 수송 병력 이동 등화관제"
+      "북한 군수 탄약 수송 러시아",
+      "North Korea ammunition shipment Russia December 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 미사일 발사 합참"
+      "북한 지뢰 발견 DMZ 귀순 합참",
+      "North Korea troop movement border DMZ NLL December 2026"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격(한 줄 결합 검색 — 국내 단독 해킹 검색 미흡)"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "서해 구조물 주한미군 감축 발표"
     ],
     "parade_massing": [
-      "북한 열병식 군수 탄약 수송 병력 이동 등화관제"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 열병식 군수 탄약 수송 병력 이동 등화관제"
+      "북한 전원회의 핵무력 12월 21일",
+      "North Korea party plenary meeting Kim Jong Un December 2026"
     ],
     "gov_warning": [
-      "북한 미사일 발사 합참"
+      "진돗개 데프콘 발령 합참 긴급"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea hackers attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI hack"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.nknews.org",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions",
+    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
+    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
   ],
-  "overall_summary": "새 군사 징후 없음. 노동당 전원회의가 진행 중(12/22 확대 정치국회의 심의 예정)이고, 주한미군 감축 관련 트럼프 발언에 국방부는 논의된 바 없다고 밝혔다(배경, 원문 미열람).",
+  "overall_summary": "북한 연말 전원회의가 사흘째 이어지며 12/22 확대 정치국회의를 앞두고 핵무력 강화 조치가 예고됐으나 신규 군사 행동은 확인되지 않았다. 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "핵무력 강화 예고는 발언 단계이며 배치·사용 준비 보도는 없다(배경)."
     },
     "logistics": {
       "status": "none"
@@ -71,8 +74,10 @@
       "status": "single",
       "routine": true,
       "region": "평양",
+      "lat": 39.02,
+      "lon": 125.75,
       "summary": "북한 노동당 연말 전원회의가 사흘째 이어지며 12/22 확대 정치국회의에서 2027 정책 결정서를 심의할 예정이고 핵무력 강화가 주요 의제로 예고됐다.",
-      "meaning": "예고된 정례 당 일정으로 즉각적 군사행동 징후는 아니다.",
+      "meaning": "정례 정치 일정이나 핵태세 강화 조치 발표 가능성이 있다.",
       "sources": [
         {
           "name": "Korea Times(연합)",
@@ -82,9 +87,11 @@
       ],
       "confidence": "중간",
       "facts": [
-        "전원회의 사흘째, 확대 정치국회의 월요일 심의 예정"
+        "12/18 확대 전원회의 개막, 12/22 확대 정치국회의 예정"
       ],
-      "speculation": []
+      "speculation": [
+        "핵 관련 추가 조치 채택 가능"
+      ]
     },
     "gov_warning": {
       "status": "none"
@@ -93,7 +100,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T06:11:08+00:00",
+  "checked_at": "2026-12-21T07:11:19+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

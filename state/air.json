@@ -1,24 +1,24 @@
 {
- "at": "2026-12-21T16:16:37+00:00",
- "south": 14,
- "area": 18,
- "baseline": 8,
- "ratio": 1.75,
+ "at": "2026-12-21T17:29:59+00:00",
+ "south": 10,
+ "area": 14,
+ "baseline": 12,
+ "ratio": 0.83,
  "samples": 5,
  "mil": [
-  {
-   "type": "P8",
-   "name": "P-8 초계기",
-   "call": "",
-   "lat": 37.27,
-   "lon": 125.95
-  },
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.32,
-   "lon": 126.24
+   "lat": 37.33,
+   "lon": 126.3
+  },
+  {
+   "type": "P8",
+   "name": "P-8 초계기",
+   "call": "",
+   "lat": 37.15,
+   "lon": 126.79
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

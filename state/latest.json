@@ -1,59 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
+      "북한 미사일 발사 합참 12월 21일"
     ],
     "nuclear": [
-      "북한 전원회의 12월 21일",
-      "North Korea Reuters plenary meeting"
+      "North Korea Reuters Kim Jong Un plenary meeting December 2026"
     ],
     "logistics": [
-      "북한 탄약 수송",
-      "North Korea ammunition shipment"
+      "북한 미사일 발사 합참 12월 21일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 합참 북한 12월",
-      "DMZ NLL 귀순"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "주한미군 감축 서해 구조물 김정은 방중 방러"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "North Korea Reuters Kim Jong Un plenary meeting December 2026"
     ],
     "nk_internal": [
-      "북한 전원회의 12월 21일"
+      "North Korea Reuters Kim Jong Un plenary meeting December 2026"
     ],
     "gov_warning": [
-      "합참 국방부 발표 진돗개 데프콘"
+      "북한 미사일 발사 합참 12월 21일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "북한 해킹 귀속 North Korea attributed FBI"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261221515180",
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws",
+    "https://www.segye.com/newsView/20261013513547"
   ],
-  "overall_summary": "북한 노동당 제9기 3차 확대 전원회의(12/18 개막)가 진행 중이며 핵전력 강화 추가 조치가 예고됐으나 결과는 미공개다. 접경·핵·병력 등 새 징후는 확인되지 않았고 트럼프 주한미군 철수 발언(12/18)은 24시간이 지난 배경이다. 접경 열점 후보 0건.",
+  "overall_summary": "12/18 개막한 노동당 확대 전원회의 외에 새 군사 징후는 없고 등급 변화 요인은 보이지 않는다. 접경 열점 후보 0건, 트럼프 주한미군 발언은 정부 공식 발표가 아닌 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "전원회의 핵전력 강화 논의 예고는 nk_internal 배경으로만 기록, 실물 배치·실험 보도 없음."
     },
     "logistics": {
       "status": "none"
@@ -66,7 +59,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프 주한미군 철수 시사(12/18 정상회담)는 24시간 경과한 배경이며 국방부는 한미 간 철수·감축 논의가 없다고 밝혔다."
+      "summary": "트럼프 주한미군 철수 시사 발언에 국방부가 감축 논의 없다고 밝혔으나 공식 발표 아님 — 배경."
     },
     "parade_massing": {
       "status": "none"
@@ -77,23 +70,26 @@
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "북한 노동당 제9기 3차 확대 전원회의가 12/18 개막해 2027년 사업과 핵전력 강화 추가 조치를 논의한다고 조선중앙통신이 전했다.",
-      "meaning": "연말 정례 당 회의이며 결과 공개 전까지 대남·핵 노선 변화 여부는 불명이다.",
+      "summary": "노동당 9기 3차 확대 전원회의가 12/18 개막해 2027년 사업과 핵전력 강화 추가 조치를 논의한다고 조선중앙통신이 전했다(결과 미발표).",
+      "meaning": "연말 정례 정치 일정으로, 핵전력 확대 방침 공표 가능성에 유의.",
       "sources": [
         {
           "name": "Reuters(The Star 전재)",
           "tier": "B",
           "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+        },
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 평양에서 개막",
-        "핵전력 강화 추가 조치 제안 예정"
+        "12/18 개막, 12/19 KCNA 보도",
+        "SPA 12월 하순 소집 예정"
       ],
-      "speculation": [
-        "폐막 보도에서 대남·대미 노선 표명 가능"
-      ]
+      "speculation": []
     },
     "gov_warning": {
       "status": "none"
@@ -102,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T19:11:45+00:00",
+  "checked_at": "2026-12-21T20:10:56+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,19 +1,19 @@
 {
- "fetched_at": "2026-12-21T10:04:30+00:00",
+ "fetched_at": "2026-12-21T11:19:48+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-21T10:04:30+00:00",
+ "last_ok_at": "2026-12-21T11:19:48+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1121,
   "hits": 27,
-  "clusters": 23,
+  "clusters": 22,
   "by_group": {
    "alert": 1,
    "drone_balloon": 5,
-   "usfk": 13,
+   "usfk": 12,
    "spy": 1,
    "border": 1,
    "gps": 2,
@@ -31,13 +31,13 @@
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 5
+   "hits": 4
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 3
+   "hits": 2
   },
   "국민일보": {
    "feeds": 2,
@@ -63,22 +63,22 @@
   "alert": {
    "clusters": 1,
    "max_independent": 2,
-   "latest": "2026-12-21T10:04:30+00:00"
+   "latest": "2026-12-21T11:19:48+00:00"
   },
   "drone_balloon": {
    "clusters": 5,
    "max_independent": 1,
-   "latest": "2026-12-21T10:04:30+00:00"
+   "latest": "2026-12-21T11:19:48+00:00"
   },
   "usfk": {
-   "clusters": 13,
+   "clusters": 12,
    "max_independent": 2,
-   "latest": "2026-12-21T10:04:30+00:00"
+   "latest": "2026-12-21T11:19:48+00:00"
   },
   "spy": {
    "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-21T09:38:36+00:00"
+   "max_independent": 2,
+   "latest": "2026-12-21T10:34:55+00:00"
   },
   "border": {
    "clusters": 1,
@@ -143,7 +143,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -151,7 +151,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=03&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "SBS",
@@ -159,7 +159,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "동아일보",
@@ -175,7 +175,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "국민일보",

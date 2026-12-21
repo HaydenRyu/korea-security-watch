@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T19:54:16+00:00",
+ "fetched_at": "2026-12-21T21:22:44+00:00",
  "status": "partial",
  "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out; 국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-21T16:17:43+00:00",
@@ -7,8 +7,8 @@
  "counts": {
   "feeds": 15,
   "feeds_failed": 3,
-  "fetched": 961,
-  "hits": 21,
+  "fetched": 964,
+  "hits": 20,
   "clusters": 16,
   "by_group": {
    "usfk": 11,
@@ -22,8 +22,8 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 561,
-   "hits": 18
+   "count": 564,
+   "hits": 17
   },
   "SBS": {
    "feeds": 3,
@@ -61,7 +61,7 @@
   "usfk": {
    "clusters": 11,
    "max_independent": 1,
-   "latest": "2026-12-21T19:54:16+00:00"
+   "latest": "2026-12-21T21:22:44+00:00"
   },
   "alert": {
    "clusters": 2,
@@ -70,7 +70,7 @@
   },
   "spy": {
    "clusters": 1,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-21T10:34:55+00:00"
   },
   "border": {
@@ -90,7 +90,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 81,
+   "count": 84,
    "hits": 9
   },
   {
@@ -123,7 +123,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 2
   },
   {
    "outlet": "SBS",

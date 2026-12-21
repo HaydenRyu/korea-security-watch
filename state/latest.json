@@ -1,16 +1,16 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 전원회의 결정서 12월 21일",
-      "North Korea Reuters party plenary meeting Kim Jong Un"
+      "북한 전원회의 김정은 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "nuclear": [
-      "북한 전원회의 결정서 12월 21일",
-      "North Korea Reuters party plenary meeting Kim Jong Un"
+      "북한 전원회의 김정은 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "logistics": [
-      "북한 전원회의 결정서 12월 21일",
-      "North Korea Reuters party plenary meeting Kim Jong Un"
+      "북한 전원회의 김정은 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 합참"
@@ -20,20 +20,19 @@
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 전원회의 결정서 12월 21일"
+      "북한 전원회의 김정은 12월 21일"
     ],
     "nk_internal": [
-      "North Korea Reuters party plenary meeting Kim Jong Un"
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "gov_warning": [
       "지뢰 발견 DMZ 귀순 합참"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
@@ -42,9 +41,9 @@
   "opened": [
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
     "https://www.newspim.com/news/view/20261220000045",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "북한 당 전원회의가 이어지는 정례 연말 정치 일정이며 새 군사 징후는 없다. 국내 언론 수집 묶음은 합참의장 임명·주한미군 관련 정치 보도로 징후가 아니다.",
+  "overall_summary": "북한 당 제9기 3차 전원회의가 18일부터 이어지는 정례 연말 정치 일정이며 새 군사 징후는 없다. 국내 수집 묶음은 합참의장 임명·주한미군 관련 정치 보도(국방부는 철수·감축 논의 없다고 부인)로 징후가 아니다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,7 +63,7 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "김정은 12월 초 방중과 주한미군 논의는 배경이다."
+      "summary": "주한미군 철수 관련 트럼프 발언은 국방부가 논의 없다고 밝힌 배경이며 공식 발표가 아니다."
     },
     "parade_massing": {
       "status": "none"
@@ -75,7 +74,7 @@
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "북한 노동당 제9기 3차 전원회의가 18일 개막해 이어지고 있다.",
+      "summary": "북한 노동당 제9기 3차 전원회의가 18일 개막해 사흘째 이어지고 있다.",
       "meaning": "정례 연말 정치 일정이며 군사 동원 징후는 아니다.",
       "sources": [
         {
@@ -89,13 +88,13 @@
           "url": "https://www.newspim.com/news/view/20261220000045"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "전원회의 18일 개막",
-        "결정서 초안 연구 중"
+        "12/18 개막, 12/19 2일차 회의 진행(KCNA 인용)",
+        "핵무력 강화 추가 조치 제안 예고"
       ],
       "speculation": [
-        "핵전력 강화 조치가 포함될 가능성"
+        "결정서 공개 후 인사·조직 개편 가능"
       ]
     },
     "gov_warning": {
@@ -105,7 +104,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T14:10:47+00:00",
+  "checked_at": "2026-12-21T15:10:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

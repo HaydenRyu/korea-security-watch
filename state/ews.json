@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-20T23:10:50+00:00",
+  "computed_at": "2026-12-21T00:11:12+00:00",
   "weights_version": 1,
   "status": "ok",
-  "ews": 26,
-  "band": "관찰",
-  "d": 2,
+  "ews": 0,
+  "band": "안정",
+  "d": 0,
   "e": 11,
   "alpha": 1.0,
-  "grade": 1,
-  "grade_label": "주의",
+  "grade": 0,
+  "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-20T11:40:07+00:00",
-    "latest_updated_at": "2026-12-20T22:12:21+00:00"
+    "linkage_judged_at": "2026-12-20T23:39:29+00:00",
+    "latest_updated_at": "2026-12-21T00:11:12+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "CNA는 국방안전연구원 학자가 올해 대만 주변 중국 군용기 일일 총량은 줄었으나 특정일에 압박이 집중되고 동부 공역 활동이 늘었다고 분석했다고 전했다.",
+      "summary": "Focus Taiwan은 주인도 대만 대표가 대만해협 안정이 인도 안보 이익과 직결된다며 인도의 지지를 촉구했다고 전했다.",
       "sources": [
         {
-          "name": "중앙社 CNA",
+          "name": "Focus Taiwan",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202612190166.aspx",
-          "published_at": "2026-12-19T19:45:53+08:00"
+          "url": "https://focustaiwan.tw/politics/202612200011",
+          "published_at": "2026-12-20T20:01:00+08:00"
         }
       ],
-      "judged_at": "2026-12-20T11:40:07+00:00"
+      "judged_at": "2026-12-20T23:39:29+00:00"
     },
     {
       "key": "ukraine",
@@ -39,16 +39,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 루마니아가 흑해 서부 자국 수역의 화물선 3척이 러시아에 공격받았다고 비난했고 러시아는 부인했다고 전했다.",
+      "summary": "BBC는 우크라이나의 크림대교 추가 타격으로 철도 운행이 전면 중단됐다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-          "published_at": "2026-12-19T17:22:40+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+          "published_at": "2026-12-20T22:19:15+00:00"
         }
       ],
-      "judged_at": "2026-12-20T11:40:07+00:00"
+      "judged_at": "2026-12-20T23:39:29+00:00"
     },
     {
       "key": "scs_ecs",
@@ -67,7 +67,7 @@
           "published_at": "2026-12-19T03:10:23+00:00"
         }
       ],
-      "judged_at": "2026-12-20T11:40:07+00:00"
+      "judged_at": "2026-12-20T23:39:29+00:00"
     },
     {
       "key": "mideast",
@@ -77,16 +77,16 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "BBC는 지부티 앞바다에서 사우디 연계 유조선에 불이 나 7명이 실종됐고 인도는 공격을 받았다고 밝힌 반면 지부티는 원인을 모른다고 했다고 전했다.",
+      "summary": "BBC는 헤즈볼라 지지자 수만 명이 베이루트에서 시위했으며 레바논 정부와 약 20년 만에 가장 심한 대치라고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
-          "published_at": "2026-12-17T14:42:20+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+          "published_at": "2026-12-20T17:57:08+00:00"
         }
       ],
-      "judged_at": "2026-12-20T11:40:07+00:00"
+      "judged_at": "2026-12-20T23:39:29+00:00"
     },
     {
       "key": "us_posture",
@@ -136,8 +136,8 @@
     }
   ],
   "last_good": {
-    "ews": 26,
-    "band": "관찰",
-    "computed_at": "2026-12-20T23:10:50+00:00"
+    "ews": 0,
+    "band": "안정",
+    "computed_at": "2026-12-21T00:11:12+00:00"
   }
 }

@@ -1,46 +1,47 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란 서북도서",
-      "해킹 개인정보 유출 공격 12월 20일"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "주한미군 감축"
+      "지뢰 발견 DMZ 귀순 북한",
+      "DMZ NLL 귀순"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향"
+      "북한 미사일 발사 합참 12월 21일",
+      "North Korea nuclear test Punggye-ri"
     ],
+    "foreign_forces": [
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "한수원 해킹 개인정보 유출 임직원"
+    ],
+    "calm": [],
     "troop_movement": [
-      "North Korea troop movement military buildup logistics"
+      "북한 병력 이동 전방 증강 예비군",
+      "North Korea troops mobilization"
     ],
     "logistics": [
-      "North Korea troop movement military buildup logistics"
+      "북한 병력 이동 전방 증강 예비군"
     ],
     "parade_massing": [
-      "북한 열병식 노농적위군 준전시 진돗개 간첩 국가보안법 구속"
+      "북한 병력 이동 전방 증강 예비군"
     ],
     "nk_internal": [
-      "북한 열병식 노농적위군 준전시 진돗개 간첩 국가보안법 구속"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "북한 열병식 노농적위군 준전시 진돗개 간첩 국가보안법 구속"
+      "북한 미사일 발사 합참 12월 21일"
     ],
     "hybrid_ops": [
-      "북한 열병식 노농적위군 준전시 진돗개 간첩 국가보안법 구속"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261220508423",
     "https://www.segye.com/newsView/20261220508434",
-    "https://www.yna.co.kr/view/AKR20261221000700071",
-    "https://rfa.org/english/korea/2026/11/30/north-korea-kim-jong-un-china-visit/",
-    "https://m.news.nate.com/view/20261220n13495"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.wikitree.co.kr/articles/1184193"
   ],
-  "overall_summary": "접경 도발·핵·병력 징후는 이번 회차 수집기와 검색에서 새로 확인되지 않았고, 한미정상회담 후 트럼프의 주한미군 철수 거론은 무역 압박 발언으로 청와대가 과도한 해석을 경계해 배경으로만 둔다. 한수원 개인정보 유출은 귀속 미확인으로 직전과 같다.",
+  "overall_summary": "국내 수집기와 검색에서 24시간 안의 새 군사 징후는 확인되지 않았다. 12/16 서해 탄도미사일 발사와 트럼프의 주한미군 철수 언급은 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,35 +56,12 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "대전",
-      "summary": "귀속 미확인 — 한수원 임직원 약 1.7만 명의 개인정보가 해킹으로 유출됐다고 12/20 보도됐고 원전 제어망 피해는 없다고 한다.",
-      "meaning": "북한 소행으로 밝혀지지 않은 국내 공공기관 해킹으로 등급 근거로 쓰지 않는다.",
-      "sources": [
-        {
-          "name": "아이뉴스24(네이트)",
-          "tier": "B",
-          "url": "https://m.news.nate.com/view/20261220n13495"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "한수원 임직원 약 1만7000명 개인정보 유출 가능성"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "직전 회차의 한수원 개인정보 유출 보도(12/20)를 이번 회차 검색에서 원문으로 재확인하지 못해 출처 없이 유지할 수 없다."
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프의 주한미군 철수 거론(12/19)은 무역적자 압박 발언이고 한미 정부의 공식 감축 발표가 아니라 배경으로만 둔다.",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261220508423"
-        }
-      ]
+      "summary": "트럼프의 주한미군 철수 언급은 공식 감축 발표가 아닌 발언이고, 김정은 방중(12/1)은 24시간 경과 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -98,14 +76,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-20T22:12:21+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-20T23:10:50+00:00",
-    "summary": "신규 징후 없음: 12/16 서해 근거리 탄도미사일 발사(정례 시험) 이후 접경 사건이나 군사 이동 보도는 확인되지 않았다. 접경 열점 후보 0건이며 한미정상회담의 주한미군 철수 언급은 정부 공식 발표가 아니라 배경이다."
-  }
+  "checked_at": "2026-12-21T00:11:12+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

@@ -1,31 +1,38 @@
 {
- "at": "2026-12-21T01:29:12+00:00",
- "south": 82,
- "area": 99,
- "baseline": 74.5,
- "ratio": 1.1,
- "samples": 8,
+ "at": "2026-12-21T02:03:18+00:00",
+ "south": 85,
+ "area": 103,
+ "baseline": 86,
+ "ratio": 0.99,
+ "samples": 7,
  "mil": [
+  {
+   "type": "H64",
+   "name": null,
+   "call": "TALON92",
+   "lat": 36.8,
+   "lon": 127.04
+  },
   {
    "type": "Q4",
    "name": "RQ-4 무인정찰기",
    "call": "MALUS20",
-   "lat": 37.8,
-   "lon": 127.08
+   "lat": 37.92,
+   "lon": 127.38
   },
   {
-   "type": "?",
-   "name": null,
-   "call": "AAAAAAA",
-   "lat": 35.31,
-   "lon": 128.82
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 37.88,
+   "lon": 128.74
   },
   {
-   "type": "?",
+   "type": "BE20",
    "name": null,
-   "call": "IY32",
-   "lat": 35.2,
-   "lon": 128.97
+   "call": "MAGIC17",
+   "lat": 33.05,
+   "lon": 131.71
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

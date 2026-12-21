@@ -1,51 +1,44 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un December 21"
+      "북한 합참 지뢰 발견 DMZ 귀순 NLL",
+      "North Korea Reuters Kim Jong Un plenary meeting December 21"
     ],
     "nuclear": [
-      "North Korea Reuters Kim Jong Un December 21",
-      "북한 핵 전원회의"
+      "North Korea Reuters Kim Jong Un plenary meeting December 21"
     ],
     "logistics": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "North Korea Reuters Kim Jong Un December 21"
+      "North Korea Reuters Kim Jong Un plenary meeting December 21"
     ],
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순"
+      "북한 합참 지뢰 발견 DMZ 귀순 NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 방러 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea Reuters Kim Jong Un December 21"
+      "North Korea Reuters Kim Jong Un plenary meeting December 21"
     ],
     "nk_internal": [
-      "North Korea Reuters Kim Jong Un December 21"
+      "North Korea Reuters Kim Jong Un plenary meeting December 21"
     ],
     "gov_warning": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순"
+      "북한 합참 지뢰 발견 DMZ 귀순 NLL"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ]
   },
   "opened": [
     "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
+    "https://www.segye.com/newsView/20261221515180",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.segye.com/newsView/20261221515180"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "24시간 내 새 군사 도발·전쟁 징후는 없고 북한 연말 전원회의(정례)가 12/21 사흘째 이어진다. 국내 보도는 트럼프 주한미군 철수 언급 정치 공방 위주이며 국방부는 한미 간 철수·감축 논의가 없다고 밝혔고(연합, 미개봉 제목), 접경 열점 후보는 0건이다.",
+  "overall_summary": "24시간 내 새 군사 도발·전쟁 징후는 없고 북한 연말 전원회의(정례)가 12/21 사흘째 이어진다(연합 보도, 코리아타임스 목록 확인). 국내 보도는 트럼프 주한미군 철수 언급 정치 공방과 합참의장 청문보고서 채택 위주이며 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,10 +56,15 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "주한미군 철수 언급은 트럼프 발언 보도와 국방부 부인뿐이며 공식 감축·재배치 발표는 없어 배경으로만 둔다."
+      "status": "none"
     },
     "parade_massing": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nk_internal": {
@@ -75,7 +73,7 @@
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "북한 노동당 연말 전원회의가 12/21 사흘째 이어지며 2027년 국가·당 정책 결정서를 확정 중이다.",
+      "summary": "북한 노동당 연말 전원회의가 12/21 사흘째 이어지며 2027년 정책 결정서를 심의 중이다.",
       "meaning": "연말 정례 회의로 정책 방향 신호이며 즉각적 군사행동 징후는 아니다.",
       "sources": [
         {
@@ -86,21 +84,13 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 개최, 김정은 주재",
-        "군사·대외정책은 아직 언급되지 않음(Korea Times)"
+        "12/18 제9기 중앙위 제3차 확대 전원회의 개막",
+        "핵무력 강화 추가 조치 제안 예정"
       ],
-      "speculation": [
-        "핵전력 강화 조치 제안 가능성"
-      ]
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-21T10:11:19+00:00",
+  "checked_at": "2026-12-21T11:10:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

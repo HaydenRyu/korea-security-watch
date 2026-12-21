@@ -1,50 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 21일",
-      "North Korea Reuters December 21 2026"
+      "북한 전원회의 합참 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "nuclear": [
-      "North Korea Reuters December 21 2026",
-      "북한 합참 발표 12월 21일"
+      "북한 전원회의 합참 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "logistics": [
-      "북한 합참 발표 12월 21일",
-      "North Korea Reuters December 21 2026"
+      "북한 전원회의 합참 12월 21일",
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 12월",
-      "Kim Jong Un China Russia visit plenary meeting",
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 21일"
+      "북한 전원회의 합참 12월 21일"
     ],
     "nk_internal": [
-      "Kim Jong Un China Russia visit plenary meeting"
+      "North Korea Kim Jong Un plenary meeting Reuters"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 21일"
+      "북한 전원회의 합참 12월 21일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 서해 구조물 주한미군 감축"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261221515180",
-    "https://www.nknews.org"
+    "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01272646645680816",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3788328",
+    "https://www.nknews.org",
+    "https://www.segye.com/newsView/20261221515180"
   ],
-  "overall_summary": "북한 당 연말 전원회의 개막이 이어지는 정례 정치 일정 외에 새 군사 징후는 없다. 국내 언론 감지 묶음(alert)은 합참의장 후보자 청문보고서 채택으로 징후가 아니며, 주한미군 철수 논란은 정부 부인 상태의 배경이다.",
+  "overall_summary": "북한 당 전원회의 사흘째로 21일 정치국 확대회의에서 결정서 초안을 최종 심의하는 정례 정치 일정 외에 새 군사 징후는 없다. 국내 언론 묶음은 합참의장 임명 재가·주한미군 철수 논란(정부 부인)으로 징후가 아니며 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,29 +64,39 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "주한미군 철수·감축은 정부가 논의된 바 없다고 부인한 상태로 배경이며 공식 발표가 없다."
+      "summary": "주한미군 철수·감축은 정부가 논의된 바 없다고 부인한 상태로 배경이다."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "single",
+      "status": "corroborated",
       "routine": true,
       "region": "평양",
-      "summary": "김정은이 연말 전원회의 개막에서 복종과 법집행을 강조했다고 NK News가 전했다.",
-      "meaning": "정례 연말 정치 일정으로 군사 동원 징후는 아니다.",
+      "lat": 39.02,
+      "lon": 125.75,
+      "summary": "북한 노동당 전원회의가 사흘째 이어지며 21일 정치국 확대회의에서 결정서 초안을 최종 심의한다고 보도됐다.",
+      "meaning": "정례 연말 정치 일정이며 군사 동원 징후는 아니다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
+          "name": "이데일리",
+          "tier": "B",
+          "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01272646645680816"
+        },
+        {
+          "name": "국제뉴스",
+          "tier": "B",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788328"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "NK News 12/21 헤드라인: 연말 전원회의 시작"
+        "전원회의 18일 개막, 3일차 분과별 협의",
+        "21일 결정서 초안 최종 심의 예정"
       ],
-      "speculation": []
+      "speculation": [
+        "핵태세 추가 조치가 결정서에 담길지 주목"
+      ]
     },
     "gov_warning": {
       "status": "none"
@@ -94,7 +105,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T12:26:33+00:00",
+  "checked_at": "2026-12-21T13:10:59+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

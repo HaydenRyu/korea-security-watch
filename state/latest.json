@@ -5,48 +5,49 @@
       "North Korea troop movement"
     ],
     "nuclear": [
-      "북한 전원회의 핵무력",
-      "North Korea plenary meeting Kim Jong Un December 2026"
+      "북한 전원회의 12월 21일",
+      "North Korea Reuters plenary meeting"
     ],
     "logistics": [
-      "북한 탄약 군수 수송",
+      "북한 탄약 수송",
       "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참",
-      "North Korea border Joint Chiefs of Staff December 21 2026"
+      "지뢰 발견 DMZ 합참 북한 12월",
+      "DMZ NLL 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
+      "GPS 교란",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 전원회의 12월 21일 조선중앙통신"
+      "북한 전원회의 12월 21일"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘 한미일 경고"
+      "합참 국방부 발표 진돗개 데프콘"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.koreatimes.co.kr/southkorea/defense/20261204/south-korea-us-closely-monitor-north-korea-china-russia-security-cooperation",
     "https://www.segye.com/newsView/20261221515180",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws"
+    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "북한 노동당 9기 3차 전원회의(12/18 개막)가 이어지며 핵무력 강화 추가 조치가 예고됐으나 결과는 미공개다. 트럼프의 주한미군 철수 시사 발언은 국방부가 감축 논의 없음을 밝혀 배경으로 두며, 접경 열점·국내 수집 묶음에서 새 군사 징후는 없었다.",
+  "overall_summary": "북한 노동당 제9기 3차 확대 전원회의(12/18 개막)가 진행 중이며 핵전력 강화 추가 조치가 예고됐으나 결과는 미공개다. 접경·핵·병력 등 새 징후는 확인되지 않았고 트럼프 주한미군 철수 발언(12/18)은 24시간이 지난 배경이다. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,37 +66,33 @@
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "트럼프의 주한미군 철수 시사(12/18)는 정상회담 통상 압박 맥락이며 국방부가 감축·철수 논의 없다고 밝혀 공식 태세 변화가 아니라 배경이다."
+      "summary": "트럼프 주한미군 철수 시사(12/18 정상회담)는 24시간 경과한 배경이며 국방부는 한미 간 철수·감축 논의가 없다고 밝혔다."
     },
     "parade_massing": {
       "status": "none"
     },
     "nk_internal": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "북한 노동당 제9기 3차 전원회의가 18일 개막해 이어지고 있다(2027년 사업 논의, 핵무력 강화 조치 예고, 결과 미공개).",
-      "meaning": "정례 연말 정치 일정이나 핵무력 강화 결정 내용이 후속 도발 지표다.",
+      "summary": "북한 노동당 제9기 3차 확대 전원회의가 12/18 개막해 2027년 사업과 핵전력 강화 추가 조치를 논의한다고 조선중앙통신이 전했다.",
+      "meaning": "연말 정례 당 회의이며 결과 공개 전까지 대남·핵 노선 변화 여부는 불명이다.",
       "sources": [
         {
-          "name": "Reuters(The Star)",
+          "name": "Reuters(The Star 전재)",
           "tier": "B",
           "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
-        },
-        {
-          "name": "The Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261130/n-korea-to-convene-parliamentary-session-in-late-december-to-discuss-budget-laws"
         }
       ],
-      "confidence": "높음",
+      "confidence": "중간",
       "facts": [
-        "KCNA: 12/18 평양에서 개막, 김정은 주재"
+        "12/18 평양에서 개막",
+        "핵전력 강화 추가 조치 제안 예정"
       ],
       "speculation": [
-        "핵무력 확대 조치 결정 가능"
+        "폐막 보도에서 대남·대미 노선 표명 가능"
       ]
     },
     "gov_warning": {
@@ -105,7 +102,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T18:11:15+00:00",
+  "checked_at": "2026-12-21T19:11:45+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

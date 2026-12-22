@@ -1,38 +1,24 @@
 {
- "at": "2026-12-22T08:43:45+00:00",
- "south": 87,
- "area": 111,
- "baseline": 81.0,
- "ratio": 1.07,
- "samples": 8,
+ "at": "2026-12-22T09:59:25+00:00",
+ "south": 81,
+ "area": 109,
+ "baseline": 71.0,
+ "ratio": 1.14,
+ "samples": 4,
  "mil": [
   {
    "type": "H64",
    "name": null,
-   "call": "MERCS16",
-   "lat": 37.32,
-   "lon": 127.1
+   "call": "MERCS20",
+   "lat": 36.82,
+   "lon": 127.02
   },
   {
    "type": "?",
    "name": null,
    "call": "PS401",
-   "lat": 34.41,
-   "lon": 128.52
-  },
-  {
-   "type": "?",
-   "name": null,
-   "call": "0000001",
-   "lat": 35.36,
-   "lon": 129.17
-  },
-  {
-   "type": "V22",
-   "name": null,
-   "call": "RUDY73",
-   "lat": 33.66,
-   "lon": 131.93
+   "lat": 35.16,
+   "lon": 128.94
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

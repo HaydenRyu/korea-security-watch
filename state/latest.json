@@ -1,39 +1,38 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 전원회의 핵태세 12월 22일",
-      "North Korea Kim Jong Un plenary meeting nuclear December 2026"
+      "북한 전원회의 병력 동향",
+      "North Korea news December 22 2026"
     ],
     "nuclear": [
-      "전원회의 결과 김정은 핵 무력 강화 조치 채택 총참모장 교체",
-      "북한 전원회의 폐막 핵무력 강화 추가 조치 세계일보 12월 22일"
+      "북한 전원회의 핵태세 추가 조치",
+      "North Korea news December 22 2026"
     ],
     "logistics": [
-      "North Korea Kim Jong Un plenary meeting nuclear December 2026"
+      "북한 군수 수송 동향",
+      "North Korea news December 22 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "북한 합참 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 서북도서",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 북러 군사협력",
-      "서해 구조물 중국 주한미군 감축 전략적 유연성",
-      "주한미군 감축 철수 트럼프 무역적자"
+      "Kim Jong Un China Russia visit North Korea"
     ],
     "parade_massing": [
-      "북한 전원회의 핵태세 12월 22일"
+      "북한 전원회의 병력 집결"
     ],
     "nk_internal": [
-      "북한 전원회의 핵태세 12월 22일",
-      "전원회의 결과 김정은 핵 무력 강화 조치 채택 총참모장 교체"
+      "북한 전원회의 총참모장 인사"
     ],
     "gov_warning": [
-      "주한미군 감축 철수 트럼프 무역적자"
+      "합참의장 취임 대북 경계태세"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 12월"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
@@ -41,14 +40,34 @@
   },
   "opened": [
     "https://www.segye.com/newsView/20261222515881",
-    "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
     "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296321",
     "https://www.khan.co.kr/article/202612221622011/"
   ],
-  "overall_summary": "전원회의(12/18~21) 결과가 12/22 공개돼 핵태세 강화 추가 조치와 군 수뇌 인사가 확인됐으나 내용은 비공개이고 한·미 직접 겨냥 메시지는 없어 직전 회차와 같은 수준이다. 접경 열점 후보는 없고 접경·사이버·한반도 군사 신규 징후는 확인되지 않았다.",
+  "overall_summary": "전원회의(12/18~21) 결과 핵태세 강화 추가 조치가 확인됐으나 내용은 비공개이고 직전 회차와 같은 수준이다. 신규 접경·사이버·군사 징후는 없고 합참의장 취임식(12/22)에서 대북 경계태세만 강조됐다.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "트럼프 주한미군 철수 시사(12/18)는 배경이며 공식 감축 발표 없음."
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -62,6 +81,11 @@
           "name": "오마이뉴스",
           "tier": "B",
           "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296321"
+        },
+        {
+          "name": "경향신문",
+          "tier": "B",
+          "url": "https://www.khan.co.kr/article/202612221622011/"
         }
       ],
       "confidence": "중간",
@@ -72,22 +96,6 @@
       "speculation": [
         "한미 NCG 회의에 대한 대응이라는 해석(경향)"
       ]
-    },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "트럼프의 주한미군 철수 시사 발언(12/18)은 24시간이 지난 배경이며 청와대는 12/22 에피소드 수준으로 설명했고 공식 감축 발표는 없다."
-    },
-    "parade_massing": {
-      "status": "none"
     },
     "nk_internal": {
       "status": "single",
@@ -113,15 +121,9 @@
         "새 부대 준비태세 언급"
       ],
       "speculation": []
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-22T11:11:15+00:00",
+  "checked_at": "2026-12-22T12:11:16+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

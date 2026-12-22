@@ -1,47 +1,74 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송",
-      "North Korea troops movement logistics ammunition parade December"
+      "북한 병력 이동 전방 증강 예비군 동원",
+      "North Korea troop movement frontline buildup"
     ],
     "nuclear": [
-      "North Korea Reuters December 22 2026"
+      "북한 핵무기 풍계리 영변 핵시설 동향",
+      "North Korea nuclear Yongbyon Punggye-ri satellite imagery"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "북한 탄약 연료 군수 수송 비축",
+      "North Korea munitions logistics shipments Russia"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 북한 합참"
+      "지뢰 발견 귀순 DMZ NLL 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea troops movement logistics ammunition parade December"
+      "북한 열병식 병력 집결 평양 미림",
+      "North Korea parade massing Pyongyang"
     ],
     "nk_internal": [
-      "진돗개 데프콘 상향 북한 전시태세 등화관제"
+      "북한 등화관제 준전시 노농적위군 동원",
+      "North Korea blackout wartime mobilization embassy"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 북한 전시태세 등화관제"
+      "진돗개 데프콘 상향 경고 대피 권고 한미일",
+      "북한 합참 발표 12월 22일",
+      "North Korea Reuters December 22 2026"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.segye.com/newsView/20261222515881",
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://kookbang.dema.mil.kr/newsWeb/20261221/12/ATCE_CTGR_0010010000/view.do",
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
     "https://www.ajunews.com/view/20261222130920101"
   ],
-  "overall_summary": "전원회의 폐막 후 핵태세 강화 발언 외 새로운 군사 징후는 없다. 접경 열점 신규 후보 대조 결과 보도 없음.",
+  "overall_summary": "전원회의 폐막 후 핵태세 강화 추가 조치 언급(내용 미공개) 외에 새로운 군사 징후는 없다. 접경 열점 신규 후보 0건, 24시간 내 합참 발표·접경 사건·FBI 신규 귀속 보도 없음.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "logistics": {
+      "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "nuclear": {
@@ -58,38 +85,10 @@
       ],
       "confidence": "중간"
     },
-    "logistics": {
-      "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 현대카드 가맹점주 개인정보 유출 해킹 사고에 부회장이 12/22 공식 사과했다.",
-      "meaning": "북한 연계 미확인 국내 사고.",
-      "sources": [
-        {
-          "name": "아주경제",
-          "tier": "B",
-          "url": "https://www.ajunews.com/view/20261222130920101"
-        }
-      ],
-      "confidence": "중간"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "12월 초 김정은 방중은 24시간 경과한 배경."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "summary": "노동당 전원회의가 12/21 폐막했고 군 편제 개편·적대 세력 경계 언급이 있었으나 구체적 대남 메시지는 없었다.",
+      "summary": "노동당 전원회의가 12/21 폐막했고 군 편제 개편·적대 세력 경계 언급이 있었으나 한·미 직접 겨냥 메시지는 없었다.",
       "meaning": "정례 정치 일정.",
       "sources": [
         {
@@ -100,14 +99,23 @@
       ],
       "confidence": "중간"
     },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 현대카드 가맹점주 약 80만 건 개인정보 유출 해킹 사고에 부회장이 12/22 공식 사과했다(최초 신고 12/8).",
+      "meaning": "북한 연계 미확인 국내 사고.",
+      "sources": [
+        {
+          "name": "아주경제",
+          "tier": "B",
+          "url": "https://www.ajunews.com/view/20261222130920101"
+        }
+      ],
+      "confidence": "중간"
     }
   },
-  "checked_at": "2026-12-22T08:11:09+00:00",
+  "checked_at": "2026-12-22T09:11:22+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

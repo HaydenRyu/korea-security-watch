@@ -1,60 +1,50 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "북한 합참 속보 12월 22일",
+      "North Korea Reuters Kim Jong Un"
     ],
     "nuclear": [
-      "북한 합참 12월 22일",
-      "N. Korea's Kim vows no change in military policy more nuclear expansion"
+      "North Korea party plenary meeting concludes Kim Jong Un KCNA December 2026",
+      "North Korea Reuters Kim Jong Un"
     ],
     "logistics": [
-      "북한 합참 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "북한 합참 속보 12월 22일",
+      "North Korea Reuters Kim Jong Un"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 DMZ 귀순",
-      "North Korea Reuters December 22 2026"
+      "목함지뢰 발견 DMZ 귀순",
+      "북한 합참 속보 12월 22일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격",
-      "North Korea Reuters December 22 2026"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
       "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un"
     ],
     "parade_massing": [
-      "북한 합참 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "북한 합참 속보 12월 22일"
     ],
     "nk_internal": [
-      "북한 노동당 전원회의",
-      "N. Korea party meeting plenary"
+      "North Korea party plenary meeting concludes Kim Jong Un KCNA December 2026"
     ],
     "gov_warning": [
-      "북한 합참 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "북한 합참 속보 12월 22일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261220000045",
-    "https://www.segye.com/newsView/20261221515180",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports",
+    "https://www.koreajoongangdaily.com/korea/pyongyang-fires-missiles-as-trump-offers-talks-seoul-seeks-beijings-help-to-revive-north-korea-diplomacy/12834681"
   ],
-  "overall_summary": "노동당 9기 3차 전원회의가 12/21 폐막했고 김정은은 핵 고도화 지속과 군 편제 재조정을 밝혔으나 구체적 도발·병력 이동 징후는 없다. 국내 언론 감지 묶음 border 는 이란·쿠웨이트 관련 해외 기사로 한반도와 무관하며, 접경 열점 후보도 없다.",
+  "overall_summary": "전원회의 외에 새 군사 징후나 도발 보도는 확인되지 않았다. 접경 열점 후보 대조 결과 특이 보도 없음, 수집기 국내 묶음에도 북한발 군사 사건은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -72,8 +62,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "트럼프의 주한미군 철수 거론은 정상회담 발언이며 한·미 정부의 공식 발표가 아니라 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -84,26 +73,22 @@
       "region": "평양",
       "lat": 39.02,
       "lon": 125.75,
-      "summary": "노동당 9기 3차 전원회의가 12/21 폐막했고 김정은이 군사·대외 정책 유지와 핵 고도화·추가 조치를 밝혔다고 조선중앙통신 발표를 매체가 전했다.",
-      "meaning": "새 전시태세 조치 없이 연말 정례 당 회의에서 2027년 핵전력 강화 기조를 확인한 것이다.",
+      "summary": "노동당 9기 3차 확대 전원회의가 12/18 개막해 12/19 김정은이 중요 연설을 했다고 조선중앙통신이 전했고, 핵전력 강화 추가 조치가 제안될 예정이라고 로이터가 보도했다.",
+      "meaning": "2027년 방향을 정하는 정례 연말 당 회의로 새 군사행동 징후는 없다.",
       "sources": [
         {
-          "name": "Korea Times",
+          "name": "The Star(Reuters)",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
-        },
-        {
-          "name": "뉴스핌",
-          "tier": "B",
-          "url": "https://www.newspim.com/news/view/20261220000045"
+          "url": "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "전원회의 12/18~21, 4일 진행",
-        "추가 핵 조치 구체 내용은 미공개"
+        "12/19 김정은 연설, 세부 내용 미공개"
       ],
-      "speculation": []
+      "speculation": [
+        "2027 북미 정상회담 단서 가능성(분석가)"
+      ]
     },
     "gov_warning": {
       "status": "none"
@@ -112,7 +97,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T01:18:12+00:00",
+  "checked_at": "2026-12-22T02:10:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

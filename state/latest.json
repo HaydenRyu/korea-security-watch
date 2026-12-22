@@ -1,51 +1,48 @@
 {
   "coverage": {
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement ammunition shipment"
     ],
-    "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+    "nuclear": [
+      "북한 미사일 발사 합참"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송",
+      "North Korea troop movement ammunition shipment"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
     ],
-    "nuclear": [
-      "North Korea nuclear plenary meeting Reuters",
-      "북한 전원회의 폐막 핵태세 결정적 추가 조치 12월 21일"
+    "electronic_cyber": [
+      "GPS 교란 서북도서",
+      "해킹 개인정보 유출 공격"
     ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
-    ],
-    "gov_warning": [
-      "합참 북한 탄도미사일 발사 12월 22일"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops border Reuters December 2026"
-    ],
-    "logistics": [
-      "북한 탄약 군수 수송 러시아",
-      "North Korea troops border Reuters December 2026"
+    "foreign_forces": [
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
     ],
     "nk_internal": [
       "북한 준전시 등화관제 노농적위군"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 격상 North Korea alert"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.thestandard.com.hk/world/article/351835/North-Korean-leader-chairs-key-party-meeting-to-set-2027-agenda"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
+    "https://www.nknews.org",
+    "https://www.nknews.org/2026/12/at-g20-chinas-xi-offered-to-facilitate-trump-kim-jong-un-summit-sources/"
   ],
-  "overall_summary": "전원회의 핵태세 강화 발언 외에 신규 징후는 확인되지 않았다. 직전 회차와 같은 수준이다.",
+  "overall_summary": "신규 징후 없음: 김규하 합참의장 취임 절차와 전원회의 핵 발언(북한 주장)만 확인됐고, 접경 열점 후보는 0건이다. 시진핑의 미북 정상회담 중재 제안 보도(소식통)는 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,30 +50,20 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "region": "평양",
-      "lat": 39.03,
-      "lon": 125.75,
-      "summary": "북한이 12/18 노동당 9기 3차 확대 전원회의를 열고 핵태세 강화 추가 조치를 다룬다고 밝혔다(북한 주장, 내용 비공개, 통신 보도).",
-      "meaning": "핵태세 강화 선언이나 실제 배치·시험 징후는 확인되지 않은 발언·회의 수준이다.",
+      "summary": "북한이 노동당 전원회의(연말)에서 핵 증강 의지를 밝혔다는 NK News 보도(12/22 제목)이며 북한 주장·내용 비공개로 직전 판정을 유지한다.",
+      "meaning": "핵태세 강화 발언 수준으로 실전 배치 징후는 아니다.",
       "sources": [
         {
-          "name": "The Star(Reuters)",
-          "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
-        },
-        {
-          "name": "The Standard(AFP)",
-          "tier": "B",
-          "url": "https://www.thestandard.com.hk/world/article/351835/North-Korean-leader-chairs-key-party-meeting-to-set-2027-agenda"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org"
         }
       ],
-      "confidence": "중간",
+      "confidence": "낮음",
       "facts": [
-        "전원회의 12/18 개최, KCNA 12/19 보도"
+        "NK News 12/22 제목: North Korea vows to build more nukes"
       ],
-      "speculation": [
-        "추가 조치 내용은 미공개"
-      ]
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -88,8 +75,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 방중(12/1~3)은 24시간 경과한 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -104,14 +90,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T20:11:17+00:00",
+  "checked_at": "2026-12-22T23:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-22T21:10:45+00:00",
-    "summary": "신규 징후 없음: 김규하 합참의장 취임(대비태세 점검)과 청와대의 주한미군 철수 언급 해명(배경)만 확인됐다. 접경 열점 대조는 하지 않았고 미사일 발사·지뢰 신규 발견 보도는 검색에서 확인되지 않았다."
-  }
+  "active": []
 }

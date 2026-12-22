@@ -1,59 +1,45 @@
 {
- "at": "2026-12-22T04:37:32+00:00",
- "south": 94,
- "area": 115,
- "baseline": 78,
- "ratio": 1.21,
- "samples": 5,
+ "at": "2026-12-22T05:48:50+00:00",
+ "south": 90,
+ "area": 106,
+ "baseline": 82.0,
+ "ratio": 1.1,
+ "samples": 4,
  "mil": [
   {
-   "type": "H60",
+   "type": "H64",
    "name": null,
-   "call": "STARS01",
-   "lat": 37.53,
-   "lon": 126.99
+   "call": "MERCS96",
+   "lat": 36.98,
+   "lon": 126.95
   },
   {
-   "type": "H60",
+   "type": "H64",
    "name": null,
-   "call": "STARS01",
-   "lat": 37.53,
-   "lon": 126.99
+   "call": "MERCS62",
+   "lat": 37.67,
+   "lon": 127.14
   },
   {
-   "type": "H60",
+   "type": "?",
    "name": null,
-   "call": "HOIST12",
-   "lat": 37.05,
-   "lon": 127.15
+   "call": "OD62",
+   "lat": 35.73,
+   "lon": 128.64
   },
   {
    "type": "?",
    "name": null,
    "call": "AAAAAAA",
-   "lat": 35.39,
-   "lon": 128.51
+   "lat": 35.11,
+   "lon": 128.79
   },
   {
-   "type": "BE20",
+   "type": "?",
    "name": null,
-   "call": "",
-   "lat": 33.76,
-   "lon": 132.16
-  },
-  {
-   "type": "B77W",
-   "name": null,
-   "call": "JPANG05",
-   "lat": 35.1,
-   "lon": 132.41
-  },
-  {
-   "type": "BE20",
-   "name": null,
-   "call": "CNV7112",
-   "lat": 34.18,
-   "lon": 132.47
+   "call": "IY32",
+   "lat": 35.33,
+   "lon": 128.97
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

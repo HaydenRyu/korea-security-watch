@@ -1,41 +1,41 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 동향",
-      "North Korea news December 22 2026"
+      "북한 합참 발표 12월 22일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "North Korea news December 22 2026"
+      "북한 합참 발표 12월 22일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "North Korea news December 22 2026"
+      "북한 합참 발표 12월 22일",
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란 서북도서",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 랜섬웨어 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방중 방러 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "North Korea news December 22 2026"
+      "북한 합참 발표 12월 22일"
     ],
     "nk_internal": [
-      "North Korea news December 22 2026"
+      "북한 합참 발표 12월 22일"
     ],
     "gov_warning": [
-      "합참의장 취임 대북 경계태세"
+      "북한 합참 발표 12월 22일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hack"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "북한 합참 발표 12월 22일"
     ]
   },
   "opened": [
@@ -43,7 +43,7 @@
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
     "https://www.khan.co.kr/article/202612221622011/"
   ],
-  "overall_summary": "전원회의(12/18~21) 핵태세 강화 추가 조치는 내용 비공개로 직전 회차와 같은 수준이며, 신규 접경·사이버·군사 징후는 없다. 합참의장 취임(12/22)에서 대북 대비태세가 강조됐고 접경 열점 보도 대조 대상도 없다.",
+  "overall_summary": "전원회의(12/18~21) 핵태세 강화 추가 조치는 내용 비공개로 직전 회차와 같은 수준이며 신규 접경·사이버·군사 징후는 없다. 합참의장 취임(12/22)에서 대북 대비태세가 강조됐고 접경 열점 보도 대조 대상은 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -76,6 +76,8 @@
       "status": "single",
       "routine": true,
       "region": "평양",
+      "lat": 39.02,
+      "lon": 125.75,
       "summary": "김정은이 12/18~21 전원회의에서 핵태세 강화 '결정적 추가 조치'를 취했다고 북한이 밝혔으나 내용은 비공개다(북한 주장, 경향 보도).",
       "meaning": "핵보유 노선 재확인이며 구체적 배치·사용 준비 징후는 확인되지 않았다.",
       "sources": [
@@ -90,11 +92,11 @@
         "추가 조치 내용 비공개"
       ],
       "speculation": [
-        "6월 NCG 회의에 대한 대응이라는 해석"
+        "NCG 회의에 대한 대응이라는 해석"
       ]
     }
   },
-  "checked_at": "2026-12-22T14:10:56+00:00",
+  "checked_at": "2026-12-22T15:10:27+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

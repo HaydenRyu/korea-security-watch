@@ -1,17 +1,24 @@
 {
- "at": "2026-12-22T22:09:27+00:00",
- "south": 57,
- "area": 62,
- "baseline": 60.5,
- "ratio": 0.94,
- "samples": 6,
+ "at": "2026-12-22T23:22:43+00:00",
+ "south": 71,
+ "area": 91,
+ "baseline": 69,
+ "ratio": 1.03,
+ "samples": 7,
  "mil": [
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.36,
-   "lon": 126.59
+   "lat": 37.25,
+   "lon": 127.24
+  },
+  {
+   "type": "B762",
+   "name": null,
+   "call": "TRSTY61",
+   "lat": 34.18,
+   "lon": 132.47
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

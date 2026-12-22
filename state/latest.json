@@ -1,58 +1,78 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22"
+      "북한 병력 이동 전방 증강 동원",
+      "North Korea troop buildup front line ammunition shipment"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22"
+      "북한 전원회의 폐막 김정은 핵",
+      "North Korea party plenary meeting concludes Kim Jong Un",
+      "NK News 38 North North Korea satellite imagery December 2026"
     ],
     "logistics": [
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22"
+      "North Korea troop buildup front line ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 발표 12월 22일"
+      "지뢰 발견 목함지뢰 해안 NLL 귀순 DMZ",
+      "합참 북한 발사 경고사격 월선 12월 22일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "North Korea GPS jamming",
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 12월 22일",
+      "랜섬웨어 공격 해킹 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
+      "김정은 방중 김정은 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit North Korea troops"
     ],
     "parade_massing": [
-      "North Korea Reuters December 22"
+      "북한 열병식 준비 병력 집결"
     ],
     "nk_internal": [
-      "North Korea Reuters December 22",
-      "북한 합참 발표 12월 22일"
+      "북한 전원회의 폐막 김정은 핵",
+      "North Korea party plenary meeting concludes Kim Jong Un"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 22일"
+      "진돗개 데프콘 상향 북한",
+      "North Korea missile launch Japan Ministry of Defense 北朝鮮 弾道ミサイル 12月",
+      "합참 북한 발사 경고사격 월선 12월 22일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 12월",
+      "North Korea attributed FBI hack crypto theft December 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/rss/northkorea.xml",
-    "https://www.nknews.org/category/news/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
+    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+    "https://www.spnews.co.kr/news/articleView.html?idxno=113748",
+    "https://www.ajunews.com/view/20261222130920101"
   ],
-  "overall_summary": "노동당 연말 전원회의 폐막 후 새 군사 도발·접경 사건 보도는 없고 국내 수집 결과에도 접경 징후가 없다. 접경 열점 후보 0건으로 직전 회차와 같은 수준이다.",
+  "overall_summary": "노동당 전원회의가 12/21 폐막했고 김정은이 핵태세 강화 추가 조치를 언급했으나 내용·대남 위협은 없었다. 국내 언론 감지 묶음(alert 1건)은 합참의장 취임 기사로 군사 징후가 아니었고(제목 확인, 원문 미열람), 접경·군사 이상 보도는 검색에서 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 전원회의 결론에서 핵태세 강화 추가 조치를 채택했다고 밝혔으나 내용은 공개되지 않았다(북한 관영 주장).",
+      "meaning": "핵 노선 재확인 성격의 발언으로 실제 배치·사용 준비 근거는 없다.",
+      "sources": [
+        {
+          "name": "코리아타임스",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "전원회의 12/18~21, 조선중앙통신 12/22 보도"
+      ],
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -61,11 +81,25 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "summary": "현대카드 가맹점주 약 80만 건 개인정보 유출이 공개됐으나 공격 주체는 밝혀지지 않았다.",
+      "meaning": "귀속 미확인 사고로 군사 징후와 연결할 근거가 없다.",
+      "sources": [
+        {
+          "name": "아주경제",
+          "tier": "B",
+          "url": "https://www.ajunews.com/view/20261222130920101"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/8 금감원 보고, 12/22 사과문"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "김정은 12/1 방중 등은 24시간 경과 배경이며 새 파병·협정 보도 없음."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -73,27 +107,23 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "region": "평양",
-      "lat": 39.02,
-      "lon": 125.75,
-      "summary": "노동당 연말 전원회의가 12/22 폐막했고 김정은이 적대 세력을 경계하며 핵 증강 방침을 밝혔다.",
-      "meaning": "정례 연말 전원회의의 정책 발언으로 병력·군사행동 징후는 없다.",
+      "summary": "노동당 전원회의가 12/21 폐막했고 김정은이 적대 세력을 경계하며 핵 증강 방침을 밝혔다.",
+      "meaning": "연말 정례 회의로 전시태세 조치는 없다.",
       "sources": [
         {
-          "name": "NK News",
+          "name": "SPN 서울평양뉴스",
           "tier": "C",
-          "url": "https://www.nknews.org/category/news/"
+          "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113748"
         },
         {
-          "name": "연합뉴스",
+          "name": "알자지라",
           "tier": "B",
-          "url": "https://www.yna.co.kr/rss/northkorea.xml"
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
         }
       ],
-      "confidence": "중간",
+      "confidence": "높음",
       "facts": [
-        "전원회의 4일 일정 폐막",
-        "특정 대미·대남 메시지 없음"
+        "미국·한국 직접 겨냥 언급 없음(통일부 평가)"
       ],
       "speculation": []
     },
@@ -101,10 +131,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "FBI 북한 귀속 발표는 12/16~18 보도로 24시간 경과, 배경만."
     }
   },
-  "checked_at": "2026-12-22T05:10:25+00:00",
+  "checked_at": "2026-12-22T05:34:38+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,57 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 동원",
-      "North Korea troop buildup front line ammunition shipment"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop buildup"
     ],
     "nuclear": [
-      "북한 전원회의 폐막 김정은 핵",
-      "North Korea party plenary meeting concludes Kim Jong Un",
-      "NK News 38 North North Korea satellite imagery December 2026"
+      "북한 전원회의 핵",
+      "North Korea nuclear plenary Kim"
     ],
     "logistics": [
-      "North Korea troop buildup front line ammunition shipment"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 NLL 귀순 DMZ",
-      "합참 북한 발사 경고사격 월선 12월 22일"
+      "북한 합참 지뢰 발견 NLL 귀순 DMZ 12월 22일"
     ],
     "electronic_cyber": [
-      "North Korea GPS jamming",
-      "GPS 교란 해킹 개인정보 유출 사이버 공격 12월 22일",
-      "랜섬웨어 공격 해킹 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란 12월 22일",
+      "North Korea GPS jamming"
     ],
     "foreign_forces": [
-      "김정은 방중 김정은 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit North Korea troops"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준비 병력 집결"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 전원회의 폐막 김정은 핵",
-      "North Korea party plenary meeting concludes Kim Jong Un"
+      "북한 전원회의 폐막"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 북한",
-      "North Korea missile launch Japan Ministry of Defense 北朝鮮 弾道ミサイル 12月",
-      "합참 북한 발사 경고사격 월선 12월 22일"
+      "北朝鮮 ミサイル 防衛省 12月",
+      "진돗개 데프콘 북한"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 12월",
-      "North Korea attributed FBI hack crypto theft December 2026"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
     "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
-    "https://www.spnews.co.kr/news/articleView.html?idxno=113748",
+    "https://theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
     "https://www.ajunews.com/view/20261222130920101"
   ],
-  "overall_summary": "노동당 전원회의가 12/21 폐막했고 김정은이 핵태세 강화 추가 조치를 언급했으나 내용·대남 위협은 없었다. 국내 언론 감지 묶음(alert 1건)은 합참의장 취임 기사로 군사 징후가 아니었고(제목 확인, 원문 미열람), 접경·군사 이상 보도는 검색에서 확인되지 않았다.",
+  "overall_summary": "노동당 전원회의가 12/21 폐막했고 김정은이 핵태세 강화 추가 조치를 언급했으나 내용·대남 위협은 없었다. 접경·군사 이상 보도는 검색에서 확인되지 않았고 국내 언론 묶음은 합참의장 취임 등 비군사 징후였다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -66,13 +62,14 @@
           "name": "코리아타임스",
           "tier": "B",
           "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
+        },
+        {
+          "name": "알자지라",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "전원회의 12/18~21, 조선중앙통신 12/22 보도"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "logistics": {
       "status": "none"
@@ -107,35 +104,25 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "summary": "노동당 전원회의가 12/21 폐막했고 김정은이 적대 세력을 경계하며 핵 증강 방침을 밝혔다.",
-      "meaning": "연말 정례 회의로 전시태세 조치는 없다.",
+      "summary": "노동당 전원회의가 12/21 폐막했고 김정은이 군 편제 개편·적대 세력 경계를 언급했으나 구체적 대남 메시지는 없었다.",
+      "meaning": "연말 정례 회의로 전시태세 전환 근거는 없다.",
       "sources": [
         {
-          "name": "SPN 서울평양뉴스",
-          "tier": "C",
-          "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113748"
-        },
-        {
-          "name": "알자지라",
+          "name": "코리아타임스",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
         }
       ],
-      "confidence": "높음",
-      "facts": [
-        "미국·한국 직접 겨냥 언급 없음(통일부 평가)"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none",
-      "summary": "FBI 북한 귀속 발표는 12/16~18 보도로 24시간 경과, 배경만."
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-22T05:34:38+00:00",
+  "checked_at": "2026-12-22T06:10:58+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

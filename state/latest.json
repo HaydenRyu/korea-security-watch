@@ -2,33 +2,33 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "North Korea Reuters December 22"
     ],
     "nuclear": [
       "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "North Korea Reuters December 22"
     ],
     "logistics": [
       "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "North Korea Reuters December 22"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "지뢰 발견 DMZ 귀순",
       "북한 합참 발표 12월 22일"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러 서해 구조물 주한미군 감축",
       "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "North Korea Reuters December 22 2026"
+      "North Korea Reuters December 22"
     ],
     "nk_internal": [
-      "North Korea Reuters December 22 2026",
+      "North Korea Reuters December 22",
       "북한 합참 발표 12월 22일"
     ],
     "gov_warning": [
@@ -42,11 +42,11 @@
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.yna.co.kr/rss/northkorea.xml",
     "https://www.nknews.org/category/news/",
-    "https://www.yna.co.kr/rss/northkorea.xml"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "노동당 연말 전원회의가 12/22 폐막했고 김정은이 핵 증강 방침을 밝혔으나 새 군사 도발·접경 사건 보도는 없다. 접경 열점 후보 0건으로 직전 회차와 같은 수준이다.",
+  "overall_summary": "노동당 연말 전원회의 폐막 후 새 군사 도발·접경 사건 보도는 없고 국내 수집 결과에도 접경 징후가 없다. 접경 열점 후보 0건으로 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -83,6 +83,11 @@
           "name": "NK News",
           "tier": "C",
           "url": "https://www.nknews.org/category/news/"
+        },
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/rss/northkorea.xml"
         }
       ],
       "confidence": "중간",
@@ -99,7 +104,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T04:10:49+00:00",
+  "checked_at": "2026-12-22T05:10:25+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

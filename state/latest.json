@@ -1,44 +1,50 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ NLL 귀순",
-      "지뢰 발견 DMZ NLL 귀순"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit December 2026"
-    ],
-    "nk_internal": [
-      "북한 전원회의 결과 김정은 12월 22일"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition shipment parade"
     ],
     "nuclear": [
-      "북한 핵 영변 풍계리 활동 동향"
+      "북한 전원회의 결과 12월",
+      "North Korea missile launch OR troops OR nuclear news December 22 2026"
     ],
     "logistics": [
-      "North Korea military parade massing logistics ammunition shipment"
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition shipment parade"
+    ],
+    "border_clash": [
+      "목함지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
-      "North Korea military parade massing logistics ammunition shipment"
+      "North Korea troop movement ammunition shipment parade"
+    ],
+    "nk_internal": [
+      "북한 전원회의 결과 12월"
     ],
     "gov_warning": [
-      "진돗개 데프콘 합참 긴급 경고"
+      "North Korea missile launch OR troops OR nuclear news December 22 2026"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261219000034",
     "https://www.segye.com/newsView/20261221515180",
-    "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
+    "https://euronews.com/2026/12/16/north-korea-fires-at-least-one-unidentified-projectile-into-sea-seouls-military-says",
+    "https://www.newspim.com/news/view/20261219000034",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "노동당 전원회의(12/18 개막) 결과는 아직 미발표이고 접경 신규 사건·공식 경고는 확인되지 않아 직전과 변화 없다. 국내 수집기에서 한미 무역·주한미군 논의 보도는 있으나 북한 군사 징후는 없다.",
+  "overall_summary": "노동당 9기 3차 전원회의가 12/18부터 진행 중이며 결과는 미발표고, 24시간 안에 새로 확인된 도발·군사 징후는 없다. 접경 열점 후보도 없고 12/16 서해 발사체는 24시간이 지나 배경으로 둔다. 일부 검색은 결과가 오래된 기사 위주였다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,8 +70,11 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "summary": "노동당 9기 3차 확대 전원회의(12/18 개막)가 2026년 총화·2027년 과업과 핵전력 강화 추가 조치를 논의 중이며 결과는 아직 미발표다.",
-      "meaning": "정례 연말 전원회의로 결과 발표 전까지 대외 메시지 주시 대상이다.",
+      "region": "평양",
+      "lat": 39.02,
+      "lon": 125.75,
+      "summary": "노동당 9기 3차 확대 전원회의(12/18 개막)가 2027년 과업과 핵전력 강화 추가 조치를 논의 중이며 결과는 아직 미발표다.",
+      "meaning": "결과 발표(통상 신년 초) 전까지 핵태세 관련 메시지 가능성을 지켜볼 대상이다.",
       "sources": [
         {
           "name": "뉴스핌",
@@ -75,9 +84,12 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/18 개막, 핵 분야 추가 조치 논의 예고"
+        "12/18 개막, 조선중앙통신 12/19 보도",
+        "결과 미발표"
       ],
-      "speculation": []
+      "speculation": [
+        "핵전력 추가 조치 채택 가능성"
+      ]
     },
     "gov_warning": {
       "status": "none"
@@ -86,7 +98,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T00:11:12+00:00",
+  "checked_at": "2026-12-22T01:11:25+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

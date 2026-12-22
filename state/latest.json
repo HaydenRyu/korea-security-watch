@@ -2,25 +2,27 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 22일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea news December 22 2026"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea news December 22 2026",
+      "북한 전원회의 핵태세"
     ],
     "logistics": [
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea news December 22 2026",
+      "북한 합참 발표 12월 22일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "북한 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 랜섬웨어 공격 GPS 교란"
+      "해킹 개인정보 유출 사이버 공격",
+      "GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit",
+      "김정은 방중",
+      "주한미군 감축"
     ],
     "parade_massing": [
       "북한 합참 발표 12월 22일"
@@ -32,10 +34,12 @@
       "북한 합참 발표 12월 22일"
     ],
     "hybrid_ops": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "국가보안법 구속",
+      "간첩 혐의",
+      "북한 해킹 귀속"
     ],
     "calm": [
-      "북한 합참 발표 12월 22일"
+      "남북 대화 제안 통신선"
     ]
   },
   "opened": [
@@ -43,7 +47,7 @@
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
     "https://www.khan.co.kr/article/202612221622011/"
   ],
-  "overall_summary": "전원회의(12/18~21) 핵태세 강화 추가 조치는 내용 비공개로 직전 회차와 같은 수준이며 신규 접경·사이버·군사 징후는 없다. 합참의장 취임(12/22)에서 대북 대비태세가 강조됐고 접경 열점 보도 대조 대상은 없다.",
+  "overall_summary": "전원회의(12/18~21) 핵태세 강화 추가 조치는 내용 비공개로 직전 회차와 같고 신규 접경·사이버·군사 징후는 없다. 김규하 합참의장 취임(12/22)에서 대비태세가 강조됐고 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -96,14 +100,8 @@
       ]
     }
   },
-  "checked_at": "2026-12-22T15:10:27+00:00",
+  "checked_at": "2026-12-22T17:10:51+00:00",
   "grade": 1,
   "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-22T16:10:53+00:00",
-    "summary": "신규 징후는 확인되지 않았다. 12/18 전원회의 개최와 핵태세 강화 예고만 확인했고, 접경 열점 후보·국내 언론 수집에서도 별다른 사건이 없었다."
-  }
+  "active": []
 }

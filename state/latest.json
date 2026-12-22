@@ -1,57 +1,69 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 예비군 동원",
-      "North Korea troop movement frontline buildup"
-    ],
-    "nuclear": [
-      "북한 핵무기 풍계리 영변 핵시설 동향",
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery"
-    ],
-    "logistics": [
-      "북한 탄약 연료 군수 수송 비축",
-      "North Korea munitions logistics shipments Russia"
-    ],
     "border_clash": [
-      "지뢰 발견 귀순 DMZ NLL 북한"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "GPS 교란 해킹 공격 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+      "주한미군 철수 언급 청와대 에피소드",
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "북한 핵 전원회의 핵태세"
+    ],
+    "logistics": [
+      "북한 탄약 수송 군수"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 평양 미림",
-      "North Korea parade massing Pyongyang"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 등화관제 준전시 노농적위군 동원",
-      "North Korea blackout wartime mobilization embassy"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 경고 대피 권고 한미일",
-      "북한 합참 발표 12월 22일",
-      "North Korea Reuters December 22 2026"
+      "합참 진돗개 데프콘 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
+    "https://www.newspim.com/news/view/20261222001058",
     "https://www.segye.com/newsView/20261222515881",
+    "https://www.nknews.org",
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
-    "https://www.ajunews.com/view/20261222130920101"
+    "https://www.segye.com/newsView/20261222509960"
   ],
-  "overall_summary": "전원회의 폐막 후 핵태세 강화 추가 조치 언급(내용 미공개) 외에 새로운 군사 징후는 없다. 접경 열점 신규 후보 0건, 24시간 내 합참 발표·접경 사건·FBI 신규 귀속 보도 없음.",
+  "overall_summary": "주한미군 철수 언급(12/18 트럼프 발언)은 청와대가 12/22 「에피소드」로 해명한 사안으로 한·미 정부의 공식 태세 변경 발표가 없어 배경으로만 둔다. 북한은 전원회의에서 핵태세 강화 추가 조치를 밝혔으나 내용이 비공개이며 정례 범위로 본다.",
   "items": {
     "troop_movement": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 12/18~21 전원회의에서 핵태세 강화 추가 조치를 당 결정으로 채택했다고 12/22 북한 관영이 밝혔으나 내용은 공개되지 않았다(북한 주장, 세계일보 인용 보도).",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261222509960"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "조선중앙통신·로동신문 12/22 보도",
+        "세부 조치·증강 규모 비공개"
+      ],
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -59,63 +71,38 @@
     "border_clash": {
       "status": "none"
     },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "24시간 경과 — 현대카드 개인정보 유출 최초 신고 12/8, 이번 회차 신규 보도 없음."
+    },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "주한미군 철수 언급은 청와대 해명(12/22)뿐 한·미 공식 감축·재배치 발표가 없어 배경으로 둔다."
     },
     "parade_massing": {
       "status": "none"
+    },
+    "nk_internal": {
+      "status": "single",
+      "routine": true,
+      "summary": "전원회의(12/18~21)에서 군 핵심 인사를 당 지도부에 배치하고 군 총참모장 등을 교체했으며 한·미 직접 겨냥 메시지는 없었다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261222509960"
+        }
+      ],
+      "confidence": "중간"
     },
     "gov_warning": {
       "status": "none"
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "김정은이 전원회의에서 핵태세 강화 추가 조치를 채택했다고 밝혔으나 내용은 공개되지 않았다(북한 관영 주장).",
-      "meaning": "구체 조치 미공개로 위협 발언 성격.",
-      "sources": [
-        {
-          "name": "코리아타임스",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
-        }
-      ],
-      "confidence": "중간"
-    },
-    "nk_internal": {
-      "status": "single",
-      "routine": true,
-      "summary": "노동당 전원회의가 12/21 폐막했고 군 편제 개편·적대 세력 경계 언급이 있었으나 한·미 직접 겨냥 메시지는 없었다.",
-      "meaning": "정례 정치 일정.",
-      "sources": [
-        {
-          "name": "코리아타임스",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
-        }
-      ],
-      "confidence": "중간"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 현대카드 가맹점주 약 80만 건 개인정보 유출 해킹 사고에 부회장이 12/22 공식 사과했다(최초 신고 12/8).",
-      "meaning": "북한 연계 미확인 국내 사고.",
-      "sources": [
-        {
-          "name": "아주경제",
-          "tier": "B",
-          "url": "https://www.ajunews.com/view/20261222130920101"
-        }
-      ],
-      "confidence": "중간"
     }
   },
-  "checked_at": "2026-12-22T09:11:22+00:00",
+  "checked_at": "2026-12-22T09:50:20+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

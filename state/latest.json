@@ -1,58 +1,44 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop buildup border"
-    ],
-    "nuclear": [
-      "북한 핵 전원회의 핵전력 강화",
-      "North Korea adopts new measures to bolster nuclear forces plenary"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송 러시아",
-      "North Korea ammunition shipment Russia"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한",
-      "북한 미사일 발사 합참 12월 21일"
-    ],
-    "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 사이버 공격"
+      "북한 합참 발표 지뢰 발견 DMZ NLL 귀순",
+      "지뢰 발견 DMZ NLL 귀순"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade massing"
+      "North Korea Kim Jong Un China Russia visit December 2026"
     ],
     "nk_internal": [
-      "North Korea Kim Jong Un plenary meeting December 2026",
-      "북한 전원회의 준전시"
+      "북한 전원회의 결과 김정은 12월 22일"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "북한 핵 영변 풍계리 활동 동향"
+    ],
+    "logistics": [
+      "North Korea military parade massing logistics ammunition shipment"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "parade_massing": [
+      "North Korea military parade massing logistics ammunition shipment"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향",
-      "South Korea Japan emergency warning North Korea"
+      "진돗개 데프콘 합참 긴급 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI",
-      "North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단",
-      "North Korea talks offer"
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
+    "https://www.newspim.com/news/view/20261219000034",
     "https://www.segye.com/newsView/20261221515180",
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting",
-    "https://www.koreajoongangdaily.com/korea/north-korea-cites-south-koreaus-nuclear-talks-as-impetus-for-weapons-buildup/13022883",
-    "https://tass.com/world/2235165"
+    "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/"
   ],
-  "overall_summary": "노동당 전원회의(12/18 개막) 진행 중이며 결과는 아직 미발표이고, 접경 신규 사건·발사·공식 경고는 확인되지 않아 직전 대비 변화 없다. 접경 열점 후보는 없었다.",
+  "overall_summary": "노동당 전원회의(12/18 개막) 결과는 아직 미발표이고 접경 신규 사건·공식 경고는 확인되지 않아 직전과 변화 없다. 국내 수집기에서 한미 무역·주한미군 논의 보도는 있으나 북한 군사 징후는 없다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -78,31 +64,20 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
-      "region": "평양",
-      "lat": 39.03,
-      "lon": 125.75,
       "summary": "노동당 9기 3차 확대 전원회의(12/18 개막)가 2026년 총화·2027년 과업과 핵전력 강화 추가 조치를 논의 중이며 결과는 아직 미발표다.",
-      "meaning": "정례 연말 전원회의이나 핵전력 강화 조치 발표 가능성이 있어 결과 공개를 지켜볼 필요가 있다.",
+      "meaning": "정례 연말 전원회의로 결과 발표 전까지 대외 메시지 주시 대상이다.",
       "sources": [
         {
-          "name": "Reuters(The Star 전재)",
+          "name": "뉴스핌",
           "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
-        },
-        {
-          "name": "TASS",
-          "tier": "B",
-          "url": "https://tass.com/world/2235165"
+          "url": "https://www.newspim.com/news/view/20261219000034"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 12/19 보도: 12/18 평양에서 개막",
-        "결과는 미발표"
+        "12/18 개막, 핵 분야 추가 조치 논의 예고"
       ],
-      "speculation": [
-        "핵전력 확대 추가 조치 채택 예상"
-      ]
+      "speculation": []
     },
     "gov_warning": {
       "status": "none"
@@ -111,7 +86,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-21T23:12:05+00:00",
+  "checked_at": "2026-12-22T00:11:12+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

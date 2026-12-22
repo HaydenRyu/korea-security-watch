@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-21T23:12:05+00:00",
+  "computed_at": "2026-12-22T00:11:12+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
   "band": "관찰",
   "d": 2,
-  "e": 0,
+  "e": 8,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-21T11:39:40+00:00",
-    "latest_updated_at": "2026-12-21T23:12:05+00:00"
+    "linkage_judged_at": "2026-12-21T23:39:45+00:00",
+    "latest_updated_at": "2026-12-22T00:11:12+00:00"
   },
   "theaters": [
     {
@@ -31,7 +31,7 @@
           "published_at": "2026-12-21T16:52:22+08:00"
         }
       ],
-      "judged_at": "2026-12-21T11:39:40+00:00"
+      "judged_at": "2026-12-21T23:39:45+00:00"
     },
     {
       "key": "ukraine",
@@ -39,7 +39,7 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 우크라이나가 크림대교 타격으로 철도 운행이 중단됐다고 밝혔다고 전했고, 루마니아는 러시아가 자국 해역에서 화물선 3척을 공격했다고 비난했다.",
+      "summary": "BBC는 우크라이나가 크림대교를 200발 넘는 드론·미사일로 타격했다는 러시아 측 발표와 철도 운행 중단을 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -48,7 +48,7 @@
           "published_at": "2026-12-21T09:41:29+00:00"
         }
       ],
-      "judged_at": "2026-12-21T11:39:40+00:00"
+      "judged_at": "2026-12-21T23:39:45+00:00"
     },
     {
       "key": "scs_ecs",
@@ -56,7 +56,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 일본이 강한 위기감을 이유로 방위비 대폭 증액을 승인했다고 전했다.",
+      "summary": "BBC는 일본이 중국을 최대 전략 과제로 규정하며 방위비 대폭 증액을 승인했고 중국이 반발했다고 전했다.",
       "sources": [
         {
           "name": "BBC",
@@ -65,24 +65,26 @@
           "published_at": "2026-12-19T03:10:23+00:00"
         }
       ],
-      "judged_at": "2026-12-21T11:39:40+00:00"
+      "judged_at": "2026-12-21T23:39:45+00:00"
     },
     {
       "key": "mideast",
       "observed": true,
       "state": 3,
-      "contribution": 0,
-      "channels": [],
-      "summary": "BBC는 헤즈볼라 지지자 수만 명이 베이루트 중심가에서 시위했고 레바논 정부와 대치 중이라고 전했다.",
+      "contribution": 8,
+      "channels": [
+        "c4_sea_energy"
+      ],
+      "summary": "BBC Verify는 12월 14~20일 호르무즈 일대에서 최소 13척이 공격받아 주간 최다이며 미국의 이란 항구 봉쇄가 계속 중이라고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-          "published_at": "2026-12-21T03:20:39+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o",
+          "published_at": "2026-12-21T14:02:10+00:00"
         }
       ],
-      "judged_at": "2026-12-21T11:39:40+00:00"
+      "judged_at": "2026-12-21T23:39:45+00:00"
     },
     {
       "key": "us_posture",
@@ -99,7 +101,7 @@
           "published_at": "2026-12-21T02:21:54+00:00"
         }
       ],
-      "judged_at": "2026-12-21T11:39:40+00:00"
+      "judged_at": "2026-12-21T23:39:45+00:00"
     }
   ],
   "channels": [
@@ -120,8 +122,8 @@
     },
     {
       "key": "c4_sea_energy",
-      "observed": false,
-      "value": 0
+      "observed": true,
+      "value": 8
     },
     {
       "key": "c5_diplomacy",
@@ -132,6 +134,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-21T23:12:05+00:00"
+    "computed_at": "2026-12-22T00:11:12+00:00"
   }
 }

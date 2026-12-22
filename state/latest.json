@@ -1,48 +1,51 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 해킹 공격 사이버 공격 랜섬웨어"
-    ],
-    "foreign_forces": [
-      "주한미군 철수 언급 청와대 에피소드",
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 전방 병력 증강 열병식 집결",
+      "North Korea troop buildup ammunition shipment December 2026"
     ],
     "nuclear": [
-      "북한 핵 전원회의 핵태세"
+      "북한 핵 전원회의 핵태세 강화",
+      "North Korea Reuters"
     ],
     "logistics": [
-      "북한 탄약 수송 군수"
+      "North Korea troop buildup ammunition shipment December 2026"
+    ],
+    "border_clash": [
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순 월선",
+      "북한 미사일 발사 합참"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한",
+      "해킹 개인정보 유출"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 전방 병력 증강 열병식 집결"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "진돗개 데프콘 발령 북한 등화관제 준전시"
     ],
     "gov_warning": [
-      "합참 진돗개 데프콘 경고"
+      "진돗개 데프콘 발령 북한 등화관제 준전시"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261222001058",
+    "https://www.segye.com/newsView/20261222509960",
     "https://www.segye.com/newsView/20261222515881",
-    "https://www.nknews.org",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261222509960"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "주한미군 철수 언급(12/18 트럼프 발언)은 청와대가 12/22 「에피소드」로 해명한 사안으로 한·미 정부의 공식 태세 변경 발표가 없어 배경으로만 둔다. 북한은 전원회의에서 핵태세 강화 추가 조치를 밝혔으나 내용이 비공개이며 정례 범위로 본다.",
+  "overall_summary": "북한 전원회의(12/18~21) 핵태세 강화·군 인사 결과가 공개됐으나 내용은 비공개이고 한·미 직접 겨냥은 없어 정례 범위로 본다. 접경 열점 후보는 0건이며 군사 충돌·귀속 사건은 확인되지 않았다(검색 일부는 최신 기사를 못 찾음).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,7 +53,9 @@
     "nuclear": {
       "status": "single",
       "routine": true,
+      "region": "평양",
       "summary": "김정은이 12/18~21 전원회의에서 핵태세 강화 추가 조치를 당 결정으로 채택했다고 12/22 북한 관영이 밝혔으나 내용은 공개되지 않았다(북한 주장, 세계일보 인용 보도).",
+      "meaning": "핵무력 강화 노선 재확인이나 구체적 배치·사용 준비 정황은 없다.",
       "sources": [
         {
           "name": "세계일보",
@@ -60,10 +65,11 @@
       ],
       "confidence": "중간",
       "facts": [
-        "조선중앙통신·로동신문 12/22 보도",
-        "세부 조치·증강 규모 비공개"
+        "조선중앙통신 12/22 보도: 전원회의 확대회의 18~21일, 핵태세 강화 추가 조치"
       ],
-      "speculation": []
+      "speculation": [
+        "조치 내용 비공개"
+      ]
     },
     "logistics": {
       "status": "none"
@@ -72,12 +78,10 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 경과 — 현대카드 개인정보 유출 최초 신고 12/8, 이번 회차 신규 보도 없음."
+      "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "주한미군 철수 언급은 청와대 해명(12/22)뿐 한·미 공식 감축·재배치 발표가 없어 배경으로 둔다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -85,7 +89,9 @@
     "nk_internal": {
       "status": "single",
       "routine": true,
+      "region": "평양",
       "summary": "전원회의(12/18~21)에서 군 핵심 인사를 당 지도부에 배치하고 군 총참모장 등을 교체했으며 한·미 직접 겨냥 메시지는 없었다.",
+      "meaning": "당의 군 통제 강화 인사이며 전시태세 전환 징후는 아니다.",
       "sources": [
         {
           "name": "세계일보",
@@ -93,7 +99,11 @@
           "url": "https://www.segye.com/newsView/20261222509960"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "박정천 당 비서·군정지도부장, 총참모장 림광일 임명"
+      ],
+      "speculation": []
     },
     "gov_warning": {
       "status": "none"
@@ -102,7 +112,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T09:50:20+00:00",
+  "checked_at": "2026-12-22T10:11:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

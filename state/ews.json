@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "computed_at": "2026-12-23T11:11:13+00:00",
+  "computed_at": "2026-12-23T12:11:15+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 27,
   "band": "관찰",
   "d": 4,
-  "e": 11,
+  "e": 17,
   "alpha": 1.0,
   "grade": 1,
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-23T05:40:13+00:00",
+    "linkage_judged_at": "2026-12-23T11:40:42+00:00",
     "latest_updated_at": "2026-12-23T11:11:13+00:00"
   },
   "theaters": [
@@ -22,7 +22,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "Stars and Stripes는 중국 랴오닝 항모전단이 기록적 장기 원양 훈련 배치를 마치고 칭다오 모항에 귀환했다고 전했다.",
+      "summary": "Stars and Stripes는 중국 랴오닝 항모전단이 장기 원양 훈련 배치를 마쳤고 중국 측이 외국 함정·항공기의 접근에 대응했다고 밝혔다고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
@@ -31,24 +31,26 @@
           "published_at": "2026-12-22T00:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-23T05:40:13+00:00"
+      "judged_at": "2026-12-23T11:40:42+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 0,
-      "channels": [],
-      "summary": "BBC는 러시아 공습으로 키이우·자포리자에서 최소 7명이 숨졌다고 우크라이나 당국이 밝혔다고 전했다.",
+      "contribution": 8,
+      "channels": [
+        "c2_nk_ru_cn"
+      ],
+      "summary": "BBC는 러시아 공습으로 키이우·자포리자·드니프로에서 최소 10명이 숨졌다고 우크라이나 당국이 밝혔다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "published_at": "2026-12-23T03:54:52+00:00"
+          "published_at": "2026-12-23T10:15:38+00:00"
         }
       ],
-      "judged_at": "2026-12-23T05:40:13+00:00"
+      "judged_at": "2026-12-23T11:40:42+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,25 +77,29 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "미 중부사령부는 대이란 해상 봉쇄 위반을 시도한 상선을 12월 22일 오만만에서 정밀 타격으로 무력화했다고 발표했다.",
+      "summary": "BBC는 12월 14~20일 호르무즈 일대에서 최소 13척이 공격받아 주간 최다였고, 이란이 이라크 드론 공습의 배후로 미국을 지목했다고 전했다.",
       "sources": [
         {
-          "name": "DVIDS(미 중부사령부)",
-          "tier": "A",
-          "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
-          "published_at": "2026-12-22T15:49:26-05:00"
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o",
+          "published_at": "2026-12-21T14:02:10+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+          "published_at": "2026-12-22T12:47:13+00:00"
         }
       ],
-      "judged_at": "2026-12-23T05:40:13+00:00"
+      "judged_at": "2026-12-23T11:40:42+00:00"
     },
     {
       "key": "us_posture",
       "observed": true,
       "state": 1,
-      "contribution": 3,
-      "channels": [
-        "c1_us_gap"
-      ],
+      "contribution": 0,
+      "channels": [],
       "summary": "Stars and Stripes는 트럼프가 무역적자가 해소되지 않으면 주한미군을 철수할 수 있다고 말했다고 전했다.",
       "sources": [
         {
@@ -103,19 +109,19 @@
           "published_at": "2026-12-21T00:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-23T05:40:13+00:00"
+      "judged_at": "2026-12-23T11:40:42+00:00"
     }
   ],
   "channels": [
     {
       "key": "c1_us_gap",
-      "observed": true,
-      "value": 3
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": false,
-      "value": 0
+      "observed": true,
+      "value": 8
     },
     {
       "key": "c3_simul",
@@ -136,6 +142,6 @@
   "last_good": {
     "ews": 27,
     "band": "관찰",
-    "computed_at": "2026-12-23T11:11:13+00:00"
+    "computed_at": "2026-12-23T12:11:15+00:00"
   }
 }

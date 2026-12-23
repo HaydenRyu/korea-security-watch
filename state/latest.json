@@ -1,53 +1,56 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 도발 합참 12월 23일",
-      "북한 군수 물자 수송 탄약 병력 이동 전방"
+      "북한 합참 12월 23일",
+      "North Korea Reuters December 23 2026"
     ],
     "nuclear": [
-      "당 전원회의 북한 12월 노동당 전원회의"
+      "북한 합참 12월 23일",
+      "North Korea Reuters December 23 2026"
     ],
     "logistics": [
-      "북한 군수 물자 수송 탄약 병력 이동 전방"
+      "북한 합참 12월 23일",
+      "North Korea Reuters December 23 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 목함지뢰 해안",
+      "DMZ NLL 귀순 북한군"
     ],
     "electronic_cyber": [
       "북한 GPS 교란",
       "해킹 개인정보 유출 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
+      "김정은 방러 방중 Kim Jong Un China Russia visit",
       "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 전시태세 진돗개 데프콘"
-    ],
-    "nk_internal": [
-      "북한 열병식 전시태세 진돗개 데프콘"
-    ],
-    "gov_warning": [
-      "북한 열병식 전시태세 진돗개 데프콘"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "general": [
+      "북한 합참 12월 23일",
       "North Korea Reuters December 23 2026"
     ],
+    "nk_internal": [
+      "북한 합참 12월 23일",
+      "North Korea Reuters December 23 2026"
+    ],
+    "gov_warning": [
+      "북한 합참 12월 23일",
+      "North Korea Reuters December 23 2026"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+    ],
     "calm": [
-      "남북 대화 제안 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.nknews.org/category/news/",
+    "https://www.koreatimes.co.kr/southkorea/defense",
+    "https://www.koreatimes.co.kr/southkorea/defense/20261221/us-troop-drawdown-never-on-agenda-at-recent-talks-with-washington-seoul",
     "https://www.nknews.org/2026/12/north-korea-vows-to-build-more-nukes-alter-policy-for-people-with-disabilities/",
-    "https://www.nknews.org/2026/12/over-20-north-korean-landmines-discovered-near-inter-korean-border-since-july/",
-    "https://www.nknews.org/2026/12/at-g20-chinas-xi-offered-to-facilitate-trump-kim-jong-un-summit-sources/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.koreatimes.co.kr/southkorea/defense"
+    "https://www.nknews.org/2026/12/over-20-north-korean-landmines-discovered-near-inter-korean-border-since-july/"
   ],
-  "overall_summary": "전원회의 폐막 후 핵 개발 가속 공언 외에 새 군사 징후는 없다. 접경 지뢰는 누적 보도뿐이며 직전 대비 변화 없다.",
+  "overall_summary": "전원회의 폐막(12/21)에서 핵 개발 가속을 공언한 외에 새 군사 징후는 없다. 접경 지뢰는 누적 보도뿐이고 접경 남측 열점 대조 대상은 없었다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,8 +58,8 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/22 연말 당 전원회의 폐막에서 핵무기 개발 가속을 공언했다고 관영매체를 인용해 보도했다(발언·성명).",
-      "meaning": "실제 배치·시험 징후 없는 정치적 선언이다.",
+      "summary": "김정은이 연말 당 전원회의(12/18~21) 폐막에서 핵무기 개발 가속을 공언했다고 NK News가 관영매체를 인용해 보도했다(발언·성명, 구체적 행동·시한 없음).",
+      "meaning": "위협 발언 수준으로 새 배치·실험 징후는 아니다.",
       "sources": [
         {
           "name": "NK News",
@@ -66,7 +69,8 @@
       ],
       "confidence": "중간",
       "facts": [
-        "전원회의 12/22 폐막, 핵 개발 가속 공언(관영매체 인용)"
+        "전원회의 폐막에서 핵 개발 가속·적대세력 경고",
+        "특정 군사행동·시한 언급 없음"
       ],
       "speculation": []
     },
@@ -75,14 +79,14 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "접경 북한 지뢰 7월 이후 20여 발 누적 보도(12/23)는 새 발견 없는 누적 배경이다."
+      "summary": "강화 지뢰 20여 발 누적 보도(NK News)는 새 발견 없는 배경이다."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "러 쿠르스크 북한군 기념물·시진핑 북미 중재 제안은 기존 협력의 반복 보도로 배경이다."
+      "summary": "러 쿠르스크 북한군 기념물·미군 철수 언급 관련 한국 국방부 부인은 배경·반복 보도다."
     },
     "parade_massing": {
       "status": "none"
@@ -97,7 +101,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T14:11:22+00:00",
+  "checked_at": "2026-12-23T15:11:05+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

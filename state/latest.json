@@ -1,25 +1,28 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement ammunition shipment"
-    ],
-    "nuclear": [
-      "북한 미사일 발사 합참"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea troop movement ammunition shipment"
-    ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "북한 합참 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 서북도서",
-      "해킹 개인정보 유출 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "nuclear": [
+      "NK News North Korea missile nuclear December 2026"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 남북 대화 제안 서해 구조물 주한미군 감축"
+    ],
+    "calm": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 남북 대화 제안 서해 구조물 주한미군 감축"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "logistics": [
+      "북한 군수 물자 수송 탄약"
     ],
     "parade_massing": [
       "북한 열병식 병력 집결"
@@ -28,21 +31,16 @@
       "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "진돗개 데프콘 격상 North Korea alert"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원"
+      "진돗개 데프콘 발령 경고"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org",
-    "https://www.nknews.org/2026/12/at-g20-chinas-xi-offered-to-facilitate-trump-kim-jong-un-summit-sources/"
+    "https://www.yna.co.kr/view/AKR20261222145700504",
+    "https://www.yna.co.kr/view/AKR20261222146600001",
+    "https://www.yna.co.kr/view/AKR20261222118300504",
+    "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
   ],
-  "overall_summary": "신규 징후 없음: 김규하 합참의장 취임 절차와 전원회의 핵 발언(북한 주장)만 확인됐고, 접경 열점 후보는 0건이다. 시진핑의 미북 정상회담 중재 제안 보도(소식통)는 배경이다.",
+  "overall_summary": "신규 징후 없음: 합참의장 취임, 주한미군 협의 보도, 핵 증강 방침(북한 주장)만 확인됐다. 접경 열점 신규 후보는 확인하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,18 +48,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 노동당 전원회의(연말)에서 핵 증강 의지를 밝혔다는 NK News 보도(12/22 제목)이며 북한 주장·내용 비공개로 직전 판정을 유지한다.",
-      "meaning": "핵태세 강화 발언 수준으로 실전 배치 징후는 아니다.",
+      "summary": "북한이 연말 전원회의에서 핵 증강 방침을 제시할 예정이고 12/15 국방 핵 부문 점검 후 핵태세 재설정을 밝힌 것(북한 주장)이 알자지라에 보도됐으며 직전 판정을 유지한다.",
+      "meaning": "핵 태세 관련 발언·계획 공표로 실제 배치·사용 준비 근거는 없다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org"
+          "name": "Al Jazeera",
+          "tier": "B",
+          "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
         }
       ],
-      "confidence": "낮음",
+      "confidence": "중간",
       "facts": [
-        "NK News 12/22 제목: North Korea vows to build more nukes"
+        "북한 관영매체 발표를 인용한 보도"
       ],
       "speculation": []
     },
@@ -90,7 +88,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-22T23:11:07+00:00",
+  "checked_at": "2026-12-23T01:11:10+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

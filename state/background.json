@@ -1,38 +1,39 @@
 {
   "version": 1,
-  "at": "2026-12-23T05:40:13+00:00",
-  "opened": 17,
+  "at": "2026-12-23T11:40:42+00:00",
+  "opened": 21,
   "blocks": {
     "world": {
       "status": "checked",
-      "last_ok": "2026-12-23T05:40:13+00:00",
+      "last_ok": "2026-12-23T11:40:42+00:00",
       "raw": 4,
       "kept": 4
     },
     "factors": {
       "status": "checked",
-      "last_ok": "2026-12-23T05:40:13+00:00",
+      "last_ok": "2026-12-23T11:40:42+00:00",
       "raw": 4,
       "kept": 4
     },
     "linkage": {
-      "status": "no_findings",
-      "last_ok": "2026-12-23T05:40:13+00:00",
-      "raw": 0,
-      "kept": 0
+      "status": "checked",
+      "last_ok": "2026-12-23T11:40:42+00:00",
+      "raw": 1,
+      "kept": 1
     },
     "theaters": {
       "status": "checked",
-      "last_ok": "2026-12-23T05:40:13+00:00",
-      "raw": 5,
-      "kept": 4
+      "last_ok": "2026-12-23T11:40:42+00:00",
+      "raw": 4,
+      "kept": 4,
+      "note": "scs_ecs: 정본 피드 3곳에 72시간 안 관련 기사 없음, 직전 값(12/19 BBC, 1)이 아직 유효해 평온 확인으로 낮출 수 없어 생략"
     },
     "incidents": {
       "status": "no_findings",
-      "last_ok": "2026-12-23T05:40:13+00:00",
+      "last_ok": "2026-12-23T11:40:42+00:00",
       "raw": 0,
       "kept": 0,
-      "note": "news_kr 묶음에 국내 안보 연계 사건 없음(동아일보 피드 타임아웃)"
+      "note": "news_kr 묶음에 국내 안보 연계 사건 없음(동아일보·국방일보 피드 실패)"
     }
   }
 }

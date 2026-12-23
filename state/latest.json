@@ -1,48 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 23일",
-      "북한 병력 이동 전방 증강"
+      "북한 병력 이동 전방 증강 12월"
     ],
     "nuclear": [
-      "North Korea plenary meeting December nuclear Kim Jong Un KCNA"
+      "(별도 검색 없음 — NK News 메인 헤드라인 열람으로 확인)"
     ],
     "logistics": [
-      "North Korea ammunition shipments Russia December 2026"
+      "North Korea ammunition shipment Russia logistics December 2026"
     ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순"
+      "북한 합참 발표 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 / 해킹 개인정보 유출"
+      "북한 GPS 교란 해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "North Korea Reuters Kim Jong Un China Russia visit",
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
+      "주한미군 감축 서해 구조물"
     ],
     "parade_massing": [
-      "North Korea parade preparations satellite imagery Mirim"
+      "북한 열병식 준비 동향"
     ],
     "nk_internal": [
-      "북한 전시 동원 등화관제 준전시"
+      "북한 준전시 등화관제 노농적위군 동원"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "진돗개 데프콘 발령 합참"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.aljazeera.com/amp/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+    "https://www.nknews.org",
+    "https://www.yna.co.kr/view/AKR20261222145700504"
   ],
-  "overall_summary": "신규 징후 없음: 전원회의(12/18~)의 핵전력 강화 방침(북한 주장)만 확인됐고 접경 열점 후보는 0건이다. 일부 항목은 검색 결과가 과거 기사 위주였고 38 North 는 접속이 막혔다.",
+  "overall_summary": "접경 열점 후보 0건이며 새 군사 징후는 확인되지 않았다. 검색 결과 대부분이 과거 기사라 최신성은 제한적이고, 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,23 +48,20 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "region": "평양",
-      "summary": "북한 노동당 9기 3차 확대전원회의(12/18~)가 열려 핵전력 강화 추가 조치를 제시할 예정이라고 KCNA 발표를 인용해 보도됐다(북한 주장).",
-      "meaning": "연말 전원회의의 핵 증강 방침은 정례 정치 일정의 일부로 즉각적 사용 준비 징후는 아니다.",
+      "summary": "NK News가 12/22 「북한, 핵 증강 천명」 기사를 실었다(전원회의 관련, 북한 주장 — 메인 페이지 헤드라인만 확인).",
+      "meaning": "핵전력 강화 의지 표명으로 정례 발언 성격이다.",
       "sources": [
         {
-          "name": "The Star(통신 전재)",
-          "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
+          "name": "NK News",
+          "tier": "C",
+          "url": "https://www.nknews.org"
         }
       ],
-      "confidence": "중간",
+      "confidence": "낮음",
       "facts": [
-        "12/18 전원회의 개최, 핵전력 강화 추가 조치 제안 예정(KCNA 인용)"
+        "NK News 12/22 헤드라인 확인"
       ],
-      "speculation": [
-        "최종 결과 미발표"
-      ]
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -93,7 +88,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T03:11:15+00:00",
+  "checked_at": "2026-12-23T04:11:00+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

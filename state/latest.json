@@ -1,65 +1,87 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troops border mobilization"
+      "북한 미사일 합참 발표",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 동향"
+      "북한 핵 영변 풍계리 nuclear North Korea December 2026"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강"
+      "북한 미사일 합참 발표",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ",
-      "North Korea troops border mobilization"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "North Korea Reuters missile launch",
-      "김정은 방중 방러"
+      "김정은 방러 방중 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 병력 이동 전방 증강"
+      "North Korea Reuters"
     ],
     "nk_internal": [
-      "North Korea troops border mobilization"
+      "북한 미사일 합참 발표"
     ],
     "gov_warning": [
-      "진돗개 데프콘 합참 경고 북한"
+      "북한 미사일 합참 발표",
+      "North Korea Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
-    "calm": []
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261223516014",
-    "https://www.nknews.org/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/",
+    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
   ],
-  "overall_summary": "국내 언론 수집(news_kr)과 검색에서 최근 24시간 새 군사 징후는 확인되지 않았다. 검색 범위가 일부 항목에 제한적이어서 검색 제한 회차로 본다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고, 노동당 연말 전원회의에서 김정은의 핵태세 강화 언급(12/22)과 북 외무성의 일본 위협 담화(12/23)만 확인됐다. 접경 남측 열점 후보 0건, 접경 지뢰·북러 협력은 반복 보도라 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 연말 당 전원회의에서 핵태세 강화를 위한 '추가 결정적 조치'를 취했다고 언급했으나 구체 내용은 없다(위협 발언 수준).",
+      "meaning": "발언만 있고 배치·사용 준비 근거는 없다.",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/22 전원회의에서 핵태세 강화 언급, 세부 미공개"
+      ],
+      "speculation": [
+        "7차 핵실험 가능성은 IAEA 사무총장 발언 수준의 배경"
+      ]
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "7월 이후 접경 북한 지뢰 20여 발 누적 보도는 새 발견이 아닌 배경이다."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "러시아 쿠르스크 북한군 참전 기념물(12/23)과 KN-30 우크라이나 사용 보도는 기존 협력의 반복 보도라 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -74,8 +96,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T21:10:39+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-23T22:10:32+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

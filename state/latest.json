@@ -1,51 +1,42 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement"
-    ],
     "nuclear": [
-      "North Korea Reuters December 23"
-    ],
-    "logistics": [
-      "북한 군수 수송 탄약",
-      "North Korea ammunition shipment"
+      "North Korea plenary meeting nuclear Kim Jong Un December 2026"
     ],
     "border_clash": [
-      "북한 DMZ 지뢰 발견 귀순 NLL 합참"
+      "목함지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월"
+      "해킹 개인정보 유출 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 합참"
+      "북한 속보 합참 12월 23일"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 물자"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 물자"
+    ],
+    "parade_massing": [
+      "North Korea troops mobilization civil defense blackout parade"
+    ],
+    "nk_internal": [
+      "North Korea troops mobilization civil defense blackout parade"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hack"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "간첩 혐의 국가보안법 구속 북한 해킹 귀속 FBI"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.segye.com/newsView/20261223509477",
-    "https://www.thestar.com.my/news/world/2026/12/22/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting",
+    "https://www.thestar.com.my/news/world/2026/12/20/north-korean-leader-kim-makes-039important-speech039-at-plenary-meeting-kcna-reports",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "새 군사 징후는 없고 접경 열점 후보도 없다. 직전부터 이어진 북한 당 전원회의의 핵 증강 천명(로이터·KCNA, 발언 수준)만 정례로 남으며, 트럼프 주한미군 철수 언급·러 쿠르스크 북한군 기념물은 배경이다.",
+  "overall_summary": "12/21 전원회의 폐막에서 김정은이 핵 태세 강화 추가 조치와 신규 부대 전투태세를 주장했으나 구체 내용은 없다(북한 주장, 직전 회차와 동일). 접경 열점 0건, 국내 언론 수집에서 새 군사 징후 묶음 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,19 +44,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "로이터가 12/22 북한 당 전원회의에서 김정은이 핵 태세 강화 새 조치와 신규 부대 창설을 밝혔다고 KCNA를 인용해 보도했다(구체적 대상·행동 없음, 북한 주장).",
-      "meaning": "핵무력 확대 의지 천명은 발언 수준으로 즉각적 실행 징후는 없다.",
+      "summary": "12/21 전원회의 폐막 연설에서 김정은이 핵 태세 강화 추가 조치와 신규 무기체계 부대의 전투태세를 밝혔다고 KCNA 인용 보도(구체 대상·행동 없음, 북한 주장).",
+      "meaning": "핵 태세 강화 선언이나 구체적 배치·사용 준비 근거는 없다.",
       "sources": [
         {
-          "name": "Reuters(The Star 전재)",
+          "name": "Korea Times",
           "tier": "B",
-          "url": "https://www.thestar.com.my/news/world/2026/12/22/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/n-koreas-kim-vows-no-change-in-military-policy-more-nuclear-expansion-in-key-party-meeting"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "김정은, 연말 당 전원회의에서 핵 태세 강화 조치 채택·신규 부대 창설 언급",
-        "미국·한국 구체적 언급 없음"
+        "조치 내용·부대 명칭·위치 미공개"
       ],
       "speculation": []
     },
@@ -73,14 +63,14 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "NK News 12/23 「7월 이후 접경에서 북한 지뢰 20발 이상 발견」은 누적 보도로 새 발견이 아니어서 배경이다."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/1 김정은 방중과 12/2 김덕훈 대표단 방러 이후 새로 확인된 군사협정·파병 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -95,7 +85,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T10:11:07+00:00",
+  "checked_at": "2026-12-23T11:11:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

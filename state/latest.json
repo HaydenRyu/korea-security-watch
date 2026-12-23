@@ -1,47 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 23일"
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement"
     ],
     "nuclear": [
-      "North Korea Reuters"
+      "North Korea Reuters December 23"
     ],
     "logistics": [
-      "North Korea Reuters"
+      "북한 군수 수송 탄약",
+      "North Korea ammunition shipment"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL 북한"
+      "북한 DMZ 지뢰 발견 귀순 NLL 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출 공격"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters",
-      "China offered to facilitate US-North Korea summit NK News"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 23일"
+      "북한 열병식 병력 집결"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 23일"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 23일"
+      "진돗개 데프콘 상향 합참"
     ],
     "hybrid_ops": [
-      "North Korea Reuters"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hack"
     ],
     "calm": [
-      "China offered to facilitate US-North Korea summit NK News"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.nknews.org/",
     "https://www.segye.com/newsView/20261223509477",
+    "https://www.thestar.com.my/news/world/2026/12/22/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says",
     "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "국내 언론 수집(24시간 내 묶음)과 항목별 검색에서 새 군사 징후는 없고 접경 열점 후보 0건이다. 직전 회차의 북한 핵 증강 천명(발언 수준)만 이어지며, 러 쿠르스크 북한군 기념물·중국의 북미 정상회담 중재 제안 보도는 배경이다.",
+  "overall_summary": "새 군사 징후는 없고 접경 열점 후보도 없다. 직전부터 이어진 북한 당 전원회의의 핵 증강 천명(로이터·KCNA, 발언 수준)만 정례로 남으며, 트럼프 주한미군 철수 언급·러 쿠르스크 북한군 기념물은 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -49,18 +53,19 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "NK News가 12/22 「북한, 핵 증강 천명」 기사를 실었다(북한 주장, 헤드라인만 확인).",
-      "meaning": "핵 증강 의지 천명은 발언 수준이며 실행 징후는 없다.",
+      "summary": "로이터가 12/22 북한 당 전원회의에서 김정은이 핵 태세 강화 새 조치와 신규 부대 창설을 밝혔다고 KCNA를 인용해 보도했다(구체적 대상·행동 없음, 북한 주장).",
+      "meaning": "핵무력 확대 의지 천명은 발언 수준으로 즉각적 실행 징후는 없다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/"
+          "name": "Reuters(The Star 전재)",
+          "tier": "B",
+          "url": "https://www.thestar.com.my/news/world/2026/12/22/north-korea-adopts-new-measures-to-bolster-nuclear-forces-kim-says"
         }
       ],
-      "confidence": "낮음",
+      "confidence": "중간",
       "facts": [
-        "NK News 12/22 헤드라인: North Korea vows to build more nukes"
+        "김정은, 연말 당 전원회의에서 핵 태세 강화 조치 채택·신규 부대 창설 언급",
+        "미국·한국 구체적 언급 없음"
       ],
       "speculation": []
     },
@@ -68,7 +73,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "NK News 12/23 「7월 이후 접경에서 북한 지뢰 20발 이상 발견」은 누적 보도로 새 발견이 아니어서 배경이다."
     },
     "electronic_cyber": {
       "status": "none"
@@ -89,7 +95,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T09:10:32+00:00",
+  "checked_at": "2026-12-23T10:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

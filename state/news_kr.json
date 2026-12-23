@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T06:22:25+00:00",
+ "fetched_at": "2026-12-23T07:14:45+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-23T04:50:41+00:00",
@@ -8,17 +8,15 @@
   "feeds": 15,
   "feeds_failed": 1,
   "fetched": 1073,
-  "hits": 24,
-  "clusters": 22,
+  "hits": 21,
+  "clusters": 20,
   "by_group": {
    "usfk": 8,
-   "sanction": 2,
+   "defect": 4,
    "hybrid": 2,
+   "sanction": 1,
    "border": 3,
-   "defect": 3,
-   "drone_balloon": 1,
-   "summit": 2,
-   "fire": 1,
+   "summit": 1,
    "alert": 1
   }
  },
@@ -27,7 +25,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 574,
-   "hits": 17
+   "hits": 14
   },
   "SBS": {
    "feeds": 3,
@@ -39,13 +37,13 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 3
+   "hits": 2
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 13
+   "hits": 12
   },
   "세계일보": {
    "feeds": 2,
@@ -64,43 +62,33 @@
  "groups": {
   "usfk": {
    "clusters": 8,
-   "max_independent": 2,
-   "latest": "2026-12-23T06:22:25+00:00"
+   "max_independent": 1,
+   "latest": "2026-12-23T07:14:45+00:00"
   },
-  "sanction": {
-   "clusters": 2,
-   "max_independent": 2,
-   "latest": "2026-12-23T06:15:19+00:00"
+  "defect": {
+   "clusters": 4,
+   "max_independent": 1,
+   "latest": "2026-12-23T07:14:19+00:00"
   },
   "hybrid": {
    "clusters": 2,
+   "max_independent": 2,
+   "latest": "2026-12-23T06:38:13+00:00"
+  },
+  "sanction": {
+   "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-23T05:59:02+00:00"
+   "latest": "2026-12-23T06:15:19+00:00"
   },
   "border": {
    "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-23T05:55:49+00:00"
   },
-  "defect": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-23T05:52:56+00:00"
-  },
-  "drone_balloon": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-23T00:25:54+00:00"
-  },
   "summit": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-22T07:44:17+00:00"
-  },
-  "fire": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-22T06:51:00+00:00"
+   "latest": "2026-12-22T02:17:19+00:00"
   },
   "alert": {
    "clusters": 1,
@@ -123,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -147,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -179,7 +167,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 3
+   "hits": 1
   },
   {
    "outlet": "동아일보",
@@ -187,7 +175,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "국민일보",
@@ -203,7 +191,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "세계일보",

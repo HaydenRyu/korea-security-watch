@@ -1,10 +1,39 @@
 {
- "at": "2026-12-23T03:36:12+00:00",
- "south": 79,
- "area": 104,
- "baseline": 80,
- "ratio": 0.99,
- "samples": 7,
- "mil": [],
+ "at": "2026-12-23T04:50:31+00:00",
+ "south": 78,
+ "area": 101,
+ "baseline": 83,
+ "ratio": 0.94,
+ "samples": 5,
+ "mil": [
+  {
+   "type": "?",
+   "name": null,
+   "call": "PS36",
+   "lat": 34.44,
+   "lon": 124.94
+  },
+  {
+   "type": "?",
+   "name": null,
+   "call": "PS401",
+   "lat": 34.52,
+   "lon": 128.55
+  },
+  {
+   "type": "?",
+   "name": null,
+   "call": "AAAAAAA",
+   "lat": 35.19,
+   "lon": 128.92
+  },
+  {
+   "type": "?",
+   "name": null,
+   "call": "0000001",
+   "lat": 35.97,
+   "lon": 129.34
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

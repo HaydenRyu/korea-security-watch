@@ -1,19 +1,20 @@
 {
- "fetched_at": "2026-12-23T17:26:08+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-23T18:39:12+00:00",
+ "status": "partial",
+ "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-23T17:26:08+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1130,
-  "hits": 25,
+  "feeds_failed": 1,
+  "fetched": 1070,
+  "hits": 24,
   "clusters": 23,
   "by_group": {
+   "mine": 1,
    "fire": 1,
    "border": 5,
-   "drone_balloon": 2,
+   "drone_balloon": 1,
    "defect": 3,
    "alert": 2,
    "usfk": 8,
@@ -26,7 +27,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 570,
-   "hits": 14
+   "hits": 15
   },
   "SBS": {
    "feeds": 3,
@@ -54,13 +55,18 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 0,
-   "count": 60,
-   "hits": 7
+   "failed": 1,
+   "count": 0,
+   "hits": 0
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "mine": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-23T17:43:57+00:00"
+  },
   "fire": {
    "clusters": 1,
    "max_independent": 1,
@@ -72,7 +78,7 @@
    "latest": "2026-12-23T16:47:59+00:00"
   },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-23T16:47:59+00:00"
   },
@@ -83,7 +89,7 @@
   },
   "alert": {
    "clusters": 2,
-   "max_independent": 2,
+   "max_independent": 1,
    "latest": "2026-12-23T10:40:36+00:00"
   },
   "usfk": {
@@ -141,7 +147,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 4
+   "hits": 5
   },
   {
    "outlet": "SBS",
@@ -219,9 +225,8 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": true,
-   "count": 60,
-   "hits": 7
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   }
  ]
 }

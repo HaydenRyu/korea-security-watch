@@ -1,46 +1,48 @@
 {
   "coverage": {
-    "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "nuclear": [
-      "NK News North Korea missile nuclear December 2026"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 남북 대화 제안 서해 구조물 주한미군 감축"
-    ],
-    "calm": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 남북 대화 제안 서해 구조물 주한미군 감축"
-    ],
     "troop_movement": [
+      "북한 합참 발표 12월 23일",
       "북한 병력 이동 전방 증강"
     ],
+    "nuclear": [
+      "North Korea plenary meeting December nuclear Kim Jong Un KCNA"
+    ],
     "logistics": [
-      "북한 군수 물자 수송 탄약"
+      "North Korea ammunition shipments Russia December 2026"
+    ],
+    "border_clash": [
+      "목함지뢰 발견 DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한 / 해킹 개인정보 유출"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "김정은 방중 방러 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "North Korea parade preparations satellite imagery Mirim"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 전시 동원 등화관제 준전시"
     ],
     "gov_warning": [
-      "진돗개 데프콘 발령 경고"
+      "진돗개 데프콘 상향 합참"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261222145700504",
-    "https://www.yna.co.kr/view/AKR20261222146600001",
-    "https://www.yna.co.kr/view/AKR20261222118300504",
-    "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.aljazeera.com/amp/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
+    "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
   ],
-  "overall_summary": "신규 징후 없음: 합참의장 취임, 주한미군 협의 보도, 핵 증강 방침(북한 주장)만 확인됐다. 접경 열점 신규 후보는 확인하지 않았다.",
+  "overall_summary": "신규 징후 없음: 전원회의(12/18~)의 핵전력 강화 방침(북한 주장)만 확인됐고 접경 열점 후보는 0건이다. 일부 항목은 검색 결과가 과거 기사 위주였고 38 North 는 접속이 막혔다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -48,20 +50,23 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 연말 전원회의에서 핵 증강 방침을 제시할 예정이고 12/15 국방 핵 부문 점검 후 핵태세 재설정을 밝힌 것(북한 주장)이 알자지라에 보도됐으며 직전 판정을 유지한다.",
-      "meaning": "핵 태세 관련 발언·계획 공표로 실제 배치·사용 준비 근거는 없다.",
+      "region": "평양",
+      "summary": "북한 노동당 9기 3차 확대전원회의(12/18~)가 열려 핵전력 강화 추가 조치를 제시할 예정이라고 KCNA 발표를 인용해 보도됐다(북한 주장).",
+      "meaning": "연말 전원회의의 핵 증강 방침은 정례 정치 일정의 일부로 즉각적 사용 준비 징후는 아니다.",
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "The Star(통신 전재)",
           "tier": "B",
-          "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/north-korea-says-it-convened-key-party-plenary-meeting"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "북한 관영매체 발표를 인용한 보도"
+        "12/18 전원회의 개최, 핵전력 강화 추가 조치 제안 예정(KCNA 인용)"
       ],
-      "speculation": []
+      "speculation": [
+        "최종 결과 미발표"
+      ]
     },
     "logistics": {
       "status": "none"
@@ -88,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T01:11:10+00:00",
+  "checked_at": "2026-12-23T03:11:15+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,50 +1,56 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 미사일 합참 발표",
-      "North Korea Reuters"
-    ],
-    "nuclear": [
-      "북한 핵 영변 풍계리 nuclear North Korea December 2026"
-    ],
-    "logistics": [
-      "북한 미사일 합참 발표",
-      "North Korea Reuters"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순"
-    ],
     "electronic_cyber": [
-      "GPS 교란 북한",
+      "북한 GPS 교란 12월 23일",
       "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit North Korea"
     ],
-    "parade_massing": [
-      "North Korea Reuters"
-    ],
-    "nk_internal": [
-      "북한 미사일 합참 발표"
-    ],
-    "gov_warning": [
-      "북한 미사일 합참 발표",
-      "North Korea Reuters"
+    "border_clash": [
+      "북한 지뢰 발견 DMZ 귀순 NLL 합참"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+    ],
+    "nuclear": [
+      "북한 핵 풍계리 영변 핵시설",
+      "North Korea nuclear test site Punggye-ri 38 North"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단",
+      "North Korea talks offer"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement border December 2026"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약 러시아",
+      "North Korea ammunition shipment Russia"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결",
+      "North Korea parade preparations satellite"
+    ],
+    "nk_internal": [
+      "북한 등화관제 준전시 노농적위군",
+      "North Korea wartime mobilization civil defense drill"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향",
+      "DEFCON South Korea alert US forces Korea"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/",
-    "https://aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise"
+    "https://www.segye.com/newsView/20261223516014",
+    "https://www.yna.co.kr/view/AKR20261224013500009",
+    "https://www.yna.co.kr/view/AKR20261223152600704",
+    "https://www.yna.co.kr/view/AKR20261222145700504",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고, 노동당 연말 전원회의에서 김정은의 핵태세 강화 언급(12/22)과 북 외무성의 일본 위협 담화(12/23)만 확인됐다. 접경 남측 열점 후보 0건, 접경 지뢰·북러 협력은 반복 보도라 배경이다.",
+  "overall_summary": "신규 징후 없음. 감지 묶음(drone_balloon)은 우크라이나 스타링크 기사로 한반도와 무관하며, 12/22 전원회의 핵태세 발언만 정례 위협 발언으로 이어 간다. 12/17 남측 국경 차단 선언·12/15 영변 확장 보도는 24시간이 지난 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -52,6 +58,7 @@
     "nuclear": {
       "status": "single",
       "routine": true,
+      "region": "평양",
       "summary": "김정은이 연말 당 전원회의에서 핵태세 강화를 위한 '추가 결정적 조치'를 취했다고 언급했으나 구체 내용은 없다(위협 발언 수준).",
       "meaning": "발언만 있고 배치·사용 준비 근거는 없다.",
       "sources": [
@@ -63,25 +70,23 @@
       ],
       "confidence": "중간",
       "facts": [
-        "12/22 전원회의에서 핵태세 강화 언급, 세부 미공개"
+        "12/22 연합 보도: 전원회의에서 핵태세 강화 언급, 세부 미공개"
       ],
-      "speculation": [
-        "7차 핵실험 가능성은 IAEA 사무총장 발언 수준의 배경"
-      ]
+      "speculation": []
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none",
-      "summary": "7월 이후 접경 북한 지뢰 20여 발 누적 보도는 새 발견이 아닌 배경이다."
+      "summary": "감지된 drone_balloon 묶음은 우크라이나 스타링크 기사로 한반도와 무관하다. 12/22 통일연 MDL 우발충돌 관리 보고는 분석 배경이다."
     },
     "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "러시아 쿠르스크 북한군 참전 기념물(12/23)과 KN-30 우크라이나 사용 보도는 기존 협력의 반복 보도라 배경이다."
+      "summary": "러가 쿠르스크에 북한군 참전 기념물을 세운 보도(12/23)는 이미 알려진 북러 협력의 반복이라 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -96,7 +101,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T22:10:32+00:00",
+  "checked_at": "2026-12-23T22:57:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

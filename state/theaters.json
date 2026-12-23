@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-12-22T23:40:35+00:00",
+  "judged_at": "2026-12-23T05:40:13+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -9,12 +9,12 @@
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-          "published_at": "2026-12-22T21:32:03+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+          "published_at": "2026-12-23T03:54:52+00:00"
         }
       ],
-      "summary": "BBC는 러·우크라이나가 성탄 휴전 직전 교량 공격을 강화했고 드론 10기가 크림 연결 교량을 타격했다고 현지 러 점령 당국이 밝혔다고 전했다.",
-      "judged_at": "2026-12-22T23:40:35+00:00"
+      "summary": "BBC는 러시아 공습으로 키이우·자포리자에서 최소 7명이 숨졌다고 우크라이나 당국이 밝혔다고 전했다.",
+      "judged_at": "2026-12-23T05:40:13+00:00"
     },
     "mideast": {
       "state": 3,
@@ -30,7 +30,7 @@
         }
       ],
       "summary": "미 중부사령부는 대이란 해상 봉쇄 위반을 시도한 상선을 12월 22일 오만만에서 정밀 타격으로 무력화했다고 발표했다.",
-      "judged_at": "2026-12-22T23:40:35+00:00"
+      "judged_at": "2026-12-23T05:40:13+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -43,8 +43,8 @@
           "published_at": "2026-12-22T00:00:00+00:00"
         }
       ],
-      "summary": "Stars and Stripes는 중국 랴오닝 항모전단이 2개월 넘는 기록적 원양 배치를 마쳤다고 전했다.",
-      "judged_at": "2026-12-22T23:40:35+00:00"
+      "summary": "Stars and Stripes는 중국 랴오닝 항모전단이 기록적 장기 원양 훈련 배치를 마치고 칭다오 모항에 귀환했다고 전했다.",
+      "judged_at": "2026-12-23T05:40:13+00:00"
     },
     "scs_ecs": {
       "state": 1,
@@ -62,17 +62,19 @@
     },
     "us_posture": {
       "state": 1,
-      "channels": [],
+      "channels": [
+        "c1_us_gap"
+      ],
       "sources": [
         {
-          "name": "DVIDS",
-          "tier": "A",
-          "url": "https://www.dvidshub.net/news/581891/boxer-amphibious-ready-group-arrives-thailand",
-          "published_at": "2026-12-21T02:21:54+00:00"
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-21/trump-kim-us-forces-korea-pullout-deficit-23820972.html",
+          "published_at": "2026-12-21T00:00:00+00:00"
         }
       ],
-      "summary": "DVIDS는 박서 상륙준비전단이 태국에 도착했다고 전했다.",
-      "judged_at": "2026-12-21T23:39:45+00:00"
+      "summary": "Stars and Stripes는 트럼프가 무역적자가 해소되지 않으면 주한미군을 철수할 수 있다고 말했다고 전했다.",
+      "judged_at": "2026-12-23T05:40:13+00:00"
     }
   }
 }

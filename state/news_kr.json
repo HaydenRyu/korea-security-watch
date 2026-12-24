@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-24T22:40:10+00:00",
- "status": "partial",
- "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out",
- "last_ok_at": "2026-12-24T20:16:39+00:00",
+ "fetched_at": "2026-12-24T23:54:26+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-24T23:54:26+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 2,
-  "fetched": 1015,
-  "hits": 19,
-  "clusters": 16,
+  "feeds_failed": 0,
+  "fetched": 1115,
+  "hits": 23,
+  "clusters": 17,
   "by_group": {
    "alert": 3,
    "hybrid": 2,
    "spy": 1,
    "usfk": 3,
-   "drone_balloon": 1,
-   "fire": 3,
+   "drone_balloon": 2,
+   "fire": 4,
    "border": 2,
    "summit": 2,
    "defect": 1
@@ -37,9 +37,9 @@
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 2,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 100,
+   "hits": 5
   },
   "국민일보": {
    "feeds": 2,
@@ -64,18 +64,18 @@
  "groups": {
   "alert": {
    "clusters": 3,
-   "max_independent": 2,
-   "latest": "2026-12-24T22:40:10+00:00"
+   "max_independent": 3,
+   "latest": "2026-12-24T23:54:26+00:00"
   },
   "hybrid": {
    "clusters": 2,
    "max_independent": 2,
-   "latest": "2026-12-24T22:40:10+00:00"
+   "latest": "2026-12-24T23:54:26+00:00"
   },
   "spy": {
    "clusters": 1,
    "max_independent": 2,
-   "latest": "2026-12-24T22:40:10+00:00"
+   "latest": "2026-12-24T23:54:26+00:00"
   },
   "usfk": {
    "clusters": 3,
@@ -83,12 +83,12 @@
    "latest": "2026-12-24T09:21:12+00:00"
   },
   "drone_balloon": {
-   "clusters": 1,
+   "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-24T08:08:47+00:00"
   },
   "fire": {
-   "clusters": 3,
+   "clusters": 4,
    "max_independent": 1,
    "latest": "2026-12-24T07:34:35+00:00"
   },
@@ -177,15 +177,17 @@
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 4
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "count": 50,
+   "hits": 1
   },
   {
    "outlet": "국민일보",

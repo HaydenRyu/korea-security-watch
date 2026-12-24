@@ -1,22 +1,22 @@
 {
- "fetched_at": "2026-12-24T21:30:27+00:00",
+ "fetched_at": "2026-12-24T22:40:10+00:00",
  "status": "partial",
- "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
+ "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out",
  "last_ok_at": "2026-12-24T20:16:39+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 1,
-  "fetched": 1057,
-  "hits": 26,
-  "clusters": 18,
+  "feeds_failed": 2,
+  "fetched": 1015,
+  "hits": 19,
+  "clusters": 16,
   "by_group": {
    "alert": 3,
    "hybrid": 2,
    "spy": 1,
    "usfk": 3,
-   "drone_balloon": 2,
-   "fire": 5,
+   "drone_balloon": 1,
+   "fire": 3,
    "border": 2,
    "summit": 2,
    "defect": 1
@@ -26,20 +26,20 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 557,
-   "hits": 11
+   "count": 555,
+   "hits": 10
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 1
+   "hits": 0
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 0,
-   "count": 100,
-   "hits": 5
+   "failed": 2,
+   "count": 0,
+   "hits": 0
   },
   "국민일보": {
    "feeds": 2,
@@ -55,27 +55,27 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 1,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 60,
+   "hits": 7
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "alert": {
    "clusters": 3,
-   "max_independent": 5,
-   "latest": "2026-12-24T21:30:27+00:00"
+   "max_independent": 2,
+   "latest": "2026-12-24T22:40:10+00:00"
   },
   "hybrid": {
    "clusters": 2,
    "max_independent": 2,
-   "latest": "2026-12-24T21:30:27+00:00"
+   "latest": "2026-12-24T22:40:10+00:00"
   },
   "spy": {
    "clusters": 1,
    "max_independent": 2,
-   "latest": "2026-12-24T21:30:27+00:00"
+   "latest": "2026-12-24T22:40:10+00:00"
   },
   "usfk": {
    "clusters": 3,
@@ -83,12 +83,12 @@
    "latest": "2026-12-24T09:21:12+00:00"
   },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-24T08:08:47+00:00"
   },
   "fire": {
-   "clusters": 5,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-24T07:34:35+00:00"
   },
@@ -114,7 +114,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 77,
+   "count": 75,
    "hits": 6
   },
   {
@@ -131,7 +131,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -171,23 +171,21 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 4
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 1
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "국민일보",
@@ -225,8 +223,9 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 60,
+   "hits": 7
   }
  ]
 }

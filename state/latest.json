@@ -1,43 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 도발 합참 발표"
+      "북한 합참 도발 12월 24일",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "North Korea Kim Jong Un news"
+      "북한 합참 도발 12월 24일",
+      "North Korea Reuters"
     ],
     "logistics": [
-      "북한 도발 합참 발표"
+      "북한 합참 도발 12월 24일",
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "북한 도발 합참 발표",
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 북한",
+      "북한 합참 도발 12월 24일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un news"
+      "김정은 방중 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 도발 합참 발표"
+      "북한 합참 도발 12월 24일"
     ],
     "nk_internal": [
-      "North Korea Kim Jong Un news"
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "북한 도발 합참 발표"
+      "북한 합참 도발 12월 24일"
     ],
     "hybrid_ops": [
-      "해킹 개인정보 유출 공격"
+      "North Korea Reuters"
+    ],
+    "calm": [
+      "North Korea Reuters"
     ]
   },
   "opened": [
-    "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/over-20-north-korean-landmines-discovered-near-inter-korean-border-since-july/",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.nknews.org/category/news/",
     "https://www.segye.com/newsView/20261224512471"
   ],
-  "overall_summary": "최근 24시간 새 군사 도발·전시태세 징후는 확인되지 않았다. 강화 일대 북한 유실 지뢰 누적 보도(12/23)와 주한미군 관련 한미 외교 발언만 배경으로 기록한다.",
+  "overall_summary": "최근 24시간 새 군사 도발·전시태세 징후는 확인되지 않았다. 북한 외무성의 일본 안보문서 개정 비난·대응조치 경고(위협 발언)만 있고 접경 열점 후보 신규 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -49,8 +55,7 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "강화 일대 유실 지뢰 누적 보도(NK News 12/23)는 새 발견 첫 보도가 아닌 의원실 자료 인용 누적 배경이다."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "none"
@@ -71,7 +76,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-24T14:11:01+00:00",
+  "checked_at": "2026-12-24T15:10:34+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

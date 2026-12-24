@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-24T11:11:10+00:00",
+  "computed_at": "2026-12-24T13:10:39+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 8,
+  "e": 0,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-24T05:40:39+00:00",
-    "latest_updated_at": "2026-12-24T11:11:10+00:00"
+    "linkage_judged_at": "2026-12-24T11:40:10+00:00",
+    "latest_updated_at": "2026-12-24T13:10:39+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "Stars and Stripes는 중국 랴오닝 항모전단이 두 달 넘는 기록적 원양 훈련을 마쳤다고 전했다.",
+      "summary": "CNA는 중국군이 이틀 연속 대만 주변 연합 전비 순찰을 했고 대만 국방부장이 압박 완화 기미가 없다고 말했다고 전했다.",
       "sources": [
         {
-          "name": "Stars and Stripes",
+          "name": "Focus Taiwan",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-22/liaoning-china-carrier-miyako-taiwan-23830300.html",
-          "published_at": "2026-12-22T08:27:08+00:00"
+          "url": "https://focustaiwan.tw/politics/202612240015",
+          "published_at": "2026-12-24T18:04:02+08:00"
+        },
+        {
+          "name": "Focus Taiwan",
+          "tier": "B",
+          "url": "https://focustaiwan.tw/politics/202612240009",
+          "published_at": "2026-12-24T15:18:46+08:00"
         }
       ],
-      "judged_at": "2026-12-24T05:40:39+00:00"
+      "judged_at": "2026-12-24T11:40:10+00:00"
     },
     {
       "key": "ukraine",
@@ -39,16 +45,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 러시아 공습으로 키이우·자포리자·드니프로에서 최소 14명이 숨졌다고 우크라이나 당국이 밝혔다고 전했다.",
+      "summary": "BBC는 러시아 공습으로 최소 16명이 숨진 뒤 2일 성탄 휴전이 시작돼 지켜지는 것으로 보인다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-          "published_at": "2026-12-23T18:43:15+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+          "published_at": "2026-12-24T08:44:03+00:00"
         }
       ],
-      "judged_at": "2026-12-24T05:40:39+00:00"
+      "judged_at": "2026-12-24T11:40:10+00:00"
     },
     {
       "key": "scs_ecs",
@@ -64,18 +70,10 @@
       "key": "mideast",
       "observed": true,
       "state": 3,
-      "contribution": 8,
-      "channels": [
-        "c4_sea_energy"
-      ],
-      "summary": "BBC는 12월 14~20일 호르무즈 일대에서 최소 13척이 공격받아 주간 최다였고 미국의 이란 항구 봉쇄가 7월 중순부터 이어진다고 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "BBC는 트럼프가 이란에 대한 추가 군사행동의 즉각적 계획은 없다고 말했다고 전했다.",
       "sources": [
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o",
-          "published_at": "2026-12-21T14:02:10+00:00"
-        },
         {
           "name": "BBC",
           "tier": "B",
@@ -83,7 +81,7 @@
           "published_at": "2026-12-23T15:26:37+00:00"
         }
       ],
-      "judged_at": "2026-12-24T05:40:39+00:00"
+      "judged_at": "2026-12-24T11:40:10+00:00"
     },
     {
       "key": "us_posture",
@@ -121,8 +119,8 @@
     },
     {
       "key": "c4_sea_energy",
-      "observed": true,
-      "value": 8
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c5_diplomacy",
@@ -133,6 +131,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-24T11:11:10+00:00"
+    "computed_at": "2026-12-24T13:10:39+00:00"
   }
 }

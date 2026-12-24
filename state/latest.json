@@ -1,45 +1,49 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 군사 동향 합참 12월 24일",
+      "North Korea Reuters December 24 2026"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri satellite imagery"
+      "북한 군사 동향 합참 12월 24일",
+      "North Korea Reuters December 24 2026"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강"
+      "북한 군사 동향 합참 12월 24일",
+      "North Korea Reuters December 24 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출"
+      "GPS 교란 해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters December 24 2026",
-      "김정은 방러 방중 서해 구조물 주한미군 감축"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 병력 이동 전방 증강"
+      "북한 군사 동향 합참 12월 24일"
     ],
     "nk_internal": [
-      "북한 합참 발표 오늘"
+      "North Korea Reuters December 24 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 오늘"
+      "북한 군사 동향 합참 12월 24일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간적 혐의 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
+    "https://www.koreatimes.co.kr/southkorea/defense/20261204/south-korea-us-closely-monitor-north-korea-china-russia-security-cooperation",
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
     "https://www.segye.com/newsView/20261223516014",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
-    "https://www.yna.co.kr/view/AKR20261224081351009",
-    "https://www.yna.co.kr/view/AKR20261224109700004"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "국내 언론 감지 '알림' 묶음은 김명수 前합참의장 내란 재판 1심 무죄 보도로 군사 징후가 아니다. 24시간 안의 새 도발·병력·경고 징후는 확인되지 않았다(검색 결과 대부분 과거 기사, 접경 열점 대조 생략).",
+  "overall_summary": "최근 24시간 안에 새로 보도된 군사 징후는 확인되지 않았다. 수집기 후보(합참의장 청문, 북러 무기공급 보도 등)는 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,8 +61,7 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "블룸버그발 북 대러 무기 공급 중단 보도는 배경이며 새 파병·협정 아님"
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -73,7 +76,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-24T06:25:56+00:00",
+  "checked_at": "2026-12-24T07:10:21+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

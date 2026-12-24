@@ -1,46 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon 38 North"
-    ],
-    "logistics": [
-      "North Korea ammunition shipment Russia"
-    ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향",
+      "North Korea Reuters Kim Jong Un",
       "북한 합참 발표 12월 24일"
     ],
+    "logistics": [
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀속 북한군 월선",
+      "North Korea Reuters Kim Jong Un"
+    ],
+    "electronic_cyber": [
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방러 방중 서해 구조물 주한미군 감축",
+      "North Korea Reuters Kim Jong Un"
+    ],
+    "parade_massing": [
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
+    ],
+    "nk_internal": [
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
+    ],
+    "gov_warning": [
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
+    ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "북한 합참 발표 12월 24일",
+      "North Korea Reuters Kim Jong Un"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "North Korea Reuters Kim Jong Un"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261223516014",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.yna.co.kr/view/AKR20261224075400062"
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "신규 징후 없음. 감지된 alert 묶음(동해해경청 어선 대피 명령)은 동해 먼바다 기상 악화(최대파고 10m 예상) 대비 조치라 안보 징후가 아니다. 검색 결과는 모두 24시간 이전 배경이고, 합참·Reuters·38 North 원문은 열지 못해 검색 요약 수준이며 서해 구조물·주한미군 감축 검색과 접경 열점 대조는 하지 않았다.",
+  "overall_summary": "신규 징후 없음. 수집기 묶음(동해 어선 대피=기상, 탈북민 실태조사, 국방드론 실증, 우크라 기사)은 안보 징후가 아니며 24시간 안 신규 북한 도발·군사 보도는 확인되지 않았다. 합참·38 North 원문은 열지 못했고 접경 열점 대조는 하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -73,7 +82,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-24T02:59:16+00:00",
+  "checked_at": "2026-12-24T03:10:11+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

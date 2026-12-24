@@ -1,10 +1,25 @@
 {
- "at": "2026-12-24T03:10:03+00:00",
- "south": 70,
+ "at": "2026-12-24T04:20:34+00:00",
+ "south": 82,
  "area": 105,
- "baseline": 80,
- "ratio": 0.88,
- "samples": 7,
- "mil": [],
+ "baseline": 83,
+ "ratio": 0.99,
+ "samples": 5,
+ "mil": [
+  {
+   "type": "?",
+   "name": null,
+   "call": "IY32",
+   "lat": 34.26,
+   "lon": 128.39
+  },
+  {
+   "type": "?",
+   "name": null,
+   "call": "AAAAAAA",
+   "lat": 35.21,
+   "lon": 128.88
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

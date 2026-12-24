@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-24T14:06:43+00:00",
+ "fetched_at": "2026-12-24T14:39:20+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-24T14:06:43+00:00",
+ "last_ok_at": "2026-12-24T14:39:20+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1116,
-  "hits": 26,
-  "clusters": 20,
+  "hits": 25,
+  "clusters": 19,
   "by_group": {
    "alert": 3,
-   "usfk": 4,
+   "usfk": 3,
    "hybrid": 2,
    "drone_balloon": 3,
    "fire": 5,
@@ -44,7 +44,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 8
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
@@ -64,10 +64,10 @@
   "alert": {
    "clusters": 3,
    "max_independent": 4,
-   "latest": "2026-12-24T14:06:43+00:00"
+   "latest": "2026-12-24T14:39:20+00:00"
   },
   "usfk": {
-   "clusters": 4,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-24T09:21:12+00:00"
   },
@@ -189,7 +189,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 5
+   "hits": 4
   },
   {
    "outlet": "국민일보",

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-24T05:10:41+00:00",
+  "computed_at": "2026-12-24T06:25:57+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 17,
+  "e": 8,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-23T23:40:43+00:00",
-    "latest_updated_at": "2026-12-24T05:10:41+00:00"
+    "linkage_judged_at": "2026-12-24T05:40:39+00:00",
+    "latest_updated_at": "2026-12-24T06:25:56+00:00"
   },
   "theaters": [
     {
@@ -31,16 +31,14 @@
           "published_at": "2026-12-22T08:27:08+00:00"
         }
       ],
-      "judged_at": "2026-12-23T23:40:43+00:00"
+      "judged_at": "2026-12-24T05:40:39+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 8,
-      "channels": [
-        "c2_nk_ru_cn"
-      ],
+      "contribution": 0,
+      "channels": [],
       "summary": "BBC는 러시아 공습으로 키이우·자포리자·드니프로에서 최소 14명이 숨졌다고 우크라이나 당국이 밝혔다고 전했다.",
       "sources": [
         {
@@ -50,7 +48,7 @@
           "published_at": "2026-12-23T18:43:15+00:00"
         }
       ],
-      "judged_at": "2026-12-23T23:40:43+00:00"
+      "judged_at": "2026-12-24T05:40:39+00:00"
     },
     {
       "key": "scs_ecs",
@@ -70,22 +68,22 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "이란 혁명수비대는 호르무즈에서 유조선 4척이 기뢰와 충돌했다고 주장했고 이란은 이라크 드론 공습의 배후로 미국을 지목했다.",
+      "summary": "BBC는 12월 14~20일 호르무즈 일대에서 최소 13척이 공격받아 주간 최다였고 미국의 이란 항구 봉쇄가 7월 중순부터 이어진다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-          "published_at": "2026-12-22T12:47:13+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o",
+          "published_at": "2026-12-21T14:02:10+00:00"
         },
         {
-          "name": "연합뉴스",
+          "name": "BBC",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261224002600079",
-          "published_at": "2026-12-23T17:43:57+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+          "published_at": "2026-12-23T15:26:37+00:00"
         }
       ],
-      "judged_at": "2026-12-23T23:40:43+00:00"
+      "judged_at": "2026-12-24T05:40:39+00:00"
     },
     {
       "key": "us_posture",
@@ -113,8 +111,8 @@
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": true,
-      "value": 8
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c3_simul",
@@ -135,6 +133,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-24T05:10:41+00:00"
+    "computed_at": "2026-12-24T06:25:57+00:00"
   }
 }

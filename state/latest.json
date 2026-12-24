@@ -1,52 +1,45 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea nuclear Yongbyon Punggye-ri satellite imagery"
     ],
     "logistics": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 12월 24일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "hybrid_ops": [
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의 남북 대화 제안"
+      "북한 병력 이동 전방 증강"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의 남북 대화 제안"
+      "North Korea Reuters December 24 2026",
+      "김정은 방러 방중 서해 구조물 주한미군 감축"
     ],
-    "calm": [
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의 남북 대화 제안"
+    "parade_massing": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nk_internal": [
+      "북한 합참 발표 오늘"
+    ],
+    "gov_warning": [
+      "북한 합참 발표 오늘"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://kookbang.dema.mil.kr/newsWeb/20261222/2/ATCE_CTGR_0010010000/view.do"
+    "https://www.segye.com/newsView/20261223516014",
+    "https://kookbang.dema.mil.kr/newsWeb/20261222/7/ATCE_CTGR_0010010000/view.do",
+    "https://www.yna.co.kr/view/AKR20261224081351009",
+    "https://www.yna.co.kr/view/AKR20261224109700004"
   ],
-  "overall_summary": "신규 징후 없음. 12/23~24 북한 외무성의 일본 안보문서 비난·대응조치 경고는 위협 발언이고, 접경 사건·발사·경보 보도는 없었다. 수집기 묶음은 안보 징후가 아니며 합참·38 North 원문은 열지 못했고 접경 열점 대조는 하지 않았다.",
+  "overall_summary": "국내 언론 감지 '알림' 묶음은 김명수 前합참의장 내란 재판 1심 무죄 보도로 군사 징후가 아니다. 24시간 안의 새 도발·병력·경고 징후는 확인되지 않았다(검색 결과 대부분 과거 기사, 접경 열점 대조 생략).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -56,6 +49,16 @@
     },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "블룸버그발 북 대러 무기 공급 중단 보도는 배경이며 새 파병·협정 아님"
     },
     "parade_massing": {
       "status": "none"
@@ -68,18 +71,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-24T05:10:41+00:00",
+  "checked_at": "2026-12-24T06:25:56+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

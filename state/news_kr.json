@@ -1,25 +1,27 @@
 {
- "fetched_at": "2026-12-24T00:42:24+00:00",
- "status": "partial",
- "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
- "last_ok_at": "2026-12-23T22:53:40+00:00",
+ "fetched_at": "2026-12-24T01:55:34+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-24T01:55:34+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 1,
-  "fetched": 1065,
-  "hits": 25,
-  "clusters": 25,
+  "feeds_failed": 0,
+  "fetched": 1124,
+  "hits": 24,
+  "clusters": 23,
   "by_group": {
-   "drone_balloon": 2,
+   "gps": 1,
+   "spy": 1,
+   "drone_balloon": 3,
    "border": 6,
    "fire": 1,
    "mine": 2,
-   "alert": 3,
    "defect": 3,
-   "usfk": 7,
+   "usfk": 5,
    "summit": 2,
-   "hybrid": 1
+   "hybrid": 1,
+   "alert": 1
   }
  },
  "outlets": {
@@ -27,25 +29,25 @@
    "feeds": 5,
    "failed": 0,
    "count": 565,
-   "hits": 9
+   "hits": 7
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
-   "count": 160,
-   "hits": 3
+   "count": 159,
+   "hits": 4
   },
   "동아일보": {
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 8
+   "hits": 6
   },
   "국민일보": {
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 9
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
@@ -55,15 +57,25 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 1,
-   "count": 0,
-   "hits": 0
+   "failed": 0,
+   "count": 60,
+   "hits": 7
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "gps": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-24T01:31:47+00:00"
+  },
+  "spy": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-24T01:31:47+00:00"
+  },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-23T22:48:37+00:00"
   },
@@ -82,18 +94,13 @@
    "max_independent": 1,
    "latest": "2026-12-23T20:09:44+00:00"
   },
-  "alert": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-23T20:00:00+00:00"
-  },
   "defect": {
    "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-23T19:30:00+00:00"
   },
   "usfk": {
-   "clusters": 7,
+   "clusters": 5,
    "max_independent": 1,
    "latest": "2026-12-23T09:43:42+00:00"
   },
@@ -106,6 +113,11 @@
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-22T08:55:59+00:00"
+  },
+  "alert": {
+   "clusters": 1,
+   "max_independent": 2,
+   "latest": "2026-12-21T15:00:00+00:00"
   }
  },
  "feeds": [
@@ -131,7 +143,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -139,7 +151,7 @@
    "url": "https://www.yna.co.kr/rss/local.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -170,8 +182,8 @@
    "section": "속보",
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
-   "count": 102,
-   "hits": 2
+   "count": 101,
+   "hits": 3
   },
   {
    "outlet": "동아일보",
@@ -187,7 +199,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 4
+   "hits": 2
   },
   {
    "outlet": "국민일보",
@@ -195,7 +207,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 8
+   "hits": 6
   },
   {
    "outlet": "국민일보",
@@ -225,8 +237,9 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "count": 60,
+   "hits": 7
   }
  ]
 }

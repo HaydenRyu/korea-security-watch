@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-24T11:40:33+00:00",
+ "fetched_at": "2026-12-24T12:52:29+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-24T11:40:33+00:00",
+ "last_ok_at": "2026-12-24T12:52:29+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1115,
-  "hits": 27,
+  "hits": 26,
   "clusters": 20,
   "by_group": {
    "alert": 3,
@@ -32,7 +32,7 @@
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 3
+   "hits": 2
   },
   "동아일보": {
    "feeds": 2,
@@ -44,7 +44,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 9
+   "hits": 8
   },
   "세계일보": {
    "feeds": 2,
@@ -64,7 +64,7 @@
   "alert": {
    "clusters": 3,
    "max_independent": 4,
-   "latest": "2026-12-24T11:40:33+00:00"
+   "latest": "2026-12-24T12:52:29+00:00"
   },
   "usfk": {
    "clusters": 4,
@@ -165,7 +165,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "동아일보",
@@ -189,7 +189,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibPolRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 6
+   "hits": 5
   },
   {
    "outlet": "국민일보",

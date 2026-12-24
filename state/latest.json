@@ -1,37 +1,40 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 24일 도발",
+      "북한 도발 합참 12월 24일",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 합참 12월 24일 도발",
+      "북한 도발 합참 12월 24일",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 합참 12월 24일 도발",
+      "북한 도발 합참 12월 24일",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "border_clash": [
       "목함지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 랜섬웨어 공격"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
       "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 12월 24일 도발"
+      "북한 도발 합참 12월 24일"
     ],
     "nk_internal": [
-      "북한 합참 12월 24일 도발"
+      "북한 도발 합참 12월 24일"
     ],
     "gov_warning": [
-      "북한 합참 12월 24일 도발"
+      "북한 도발 합참 12월 24일"
     ],
     "hybrid_ops": [
-      "수집기 묶음 hybrid(세계일보 윤이상 재심 — 과거사 재심, 귀속 발표 아님)"
+      "수집기 묶음 hybrid(윤이상 재심 — 귀속 발표 아님)"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
@@ -39,14 +42,13 @@
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://www.yna.co.kr/view/AKR20261224138500504"
   ],
-  "overall_summary": "접경 사건·발사·병력 이동 보도 없이 대일 위협 발언과 합참의장 현장점검 결의 발언만 확인돼 직전과 같은 평온 수준이다. 접경 열점 보조 근거는 사용하지 않았다.",
+  "overall_summary": "접경 사건·발사·병력 이동 보도 없이 북한 외무성의 대일 비난과 합참의장 현장점검 발언만 확인돼 직전과 같은 평온 수준이다. 접경 열점 보조 근거는 쓰지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "12/22 전원회의 김정은의 '추가 결정적 조치' 언급은 구체성 없는 발언으로 배경이다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -58,7 +60,8 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "북한 외무성의 대일 군비증강 비난은 위협 발언이고 새 파병·이전·협정 보도는 없다."
     },
     "parade_massing": {
       "status": "none"
@@ -74,7 +77,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-24T10:10:39+00:00",
+  "checked_at": "2026-12-24T11:11:10+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

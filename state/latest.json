@@ -1,70 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 미사일 발사 합참",
-      "North Korea Reuters December 23 2026"
+      "북한 합참 발표 12월 24일",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 미사일 발사 합참",
-      "North Korea Reuters December 23 2026"
+      "북한 합참 발표 12월 24일"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 비축"
+      "북한 합참 발표 12월 24일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 남북 대화 제안 확성기 방송 중단"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결"
+      "북한 합참 발표 12월 24일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 동원"
+      "북한 합참 발표 12월 24일"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 North Korea warning evacuation"
+      "북한 합참 발표 12월 24일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "calm": [
-      "North Korea talks offer 남북 대화 제안 통신선 복원",
-      "서해 구조물 주한미군 감축 남북 대화 제안 확성기 방송 중단"
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
     "https://www.nknews.org/",
-    "https://theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+    "https://www.yna.co.kr/view/AKR20261222145700504"
   ],
-  "overall_summary": "신규 징후 없음. 12/22 전원회의 핵태세 발언과 12/23 외무성 대일 위협 발언은 정례 위협으로 이어 가고, 접경 지뢰 누적·FBI 12/17 귀속은 24시간이 지난 배경이다. 일부 항목은 한·영 검색을 각 1개씩만 수행했다.",
+  "overall_summary": "신규 징후 없음. 12/24 외무성 대일 비난 메모랜덤은 위협 발언 수준이고, 쿠르스크 북한군 기념물·접경 지뢰 누적은 배경이다. 일부 항목은 검색을 한 번씩만 수행했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "김정은이 연말 당 전원회의에서 핵태세 강화를 위한 '추가 결정적 조치'를 취했다고 언급했으나 구체 내용은 없다(위협 발언 수준).",
-      "meaning": "위협 발언만 있고 실제 배치·시험 근거는 없다.",
-      "sources": [
-        {
-          "name": "Korea Times",
-          "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "12/22 김정은 전원회의 발언 보도"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "24시간 경과 — 12/22 전원회의 핵태세 발언은 구체 조치 없는 위협 발언이라 배경으로 내림."
     },
     "logistics": {
       "status": "none"
@@ -91,14 +74,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-23T23:11:38+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-24T00:11:14+00:00",
-    "summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없다. 국내 수집 묶음은 해외 분쟁·정치 기사 위주였고 접경 보도 대조 대상은 없었다."
-  }
+  "checked_at": "2026-12-24T01:11:13+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

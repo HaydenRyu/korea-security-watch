@@ -1,52 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 DMZ 지뢰 귀순 NLL",
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일",
       "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
       "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 합참 DMZ 지뢰 귀순 NLL"
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일"
     ],
     "border_clash": [
-      "북한 합참 DMZ 지뢰 귀순 NLL",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출"
+      "해킹 개인정보 유출 사이버 공격",
+      "GPS 교란"
     ],
     "foreign_forces": [
-      "서해 구조물 주한미군 감축",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "김정은 방중"
     ],
     "parade_massing": [
-      "북한 합참 DMZ 지뢰 귀순 NLL"
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일"
     ],
     "nk_internal": [
-      "북한 합참 DMZ 지뢰 귀순 NLL"
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일"
     ],
     "gov_warning": [
-      "북한 합참 DMZ 지뢰 귀순 NLL",
-      "서해 구조물 주한미군 감축"
+      "북한 합참 NLL DMZ 지뢰 귀순 12월 25일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea Kim Jong Un China Russia visit"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.newspim.com/news/view/20261225000025",
     "https://www.segye.com/newsView/20261225504029",
-    "https://nknews.org/category/news/",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고 신임 합참의장 NLL 현장점검 발언, 리창호 강등 정황, 관세청 해킹(귀속 미확인)만 있었다. 직전 회차와 같은 평시 수준이다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고 합참의장 NLL 현장점검 발언, 리창호 강등 정황, 관세청 해킹(귀속 미확인)만 있었다. 직전 회차와 같은 평시 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,6 +54,21 @@
       "status": "none"
     },
     "border_clash": {
+      "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
       "status": "none"
     },
     "electronic_cyber": {
@@ -79,25 +90,9 @@
         "관세청 25일 보도자료: 22일 비정상 접근 확인, 긴급 차단"
       ],
       "speculation": []
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "리창호 강등 정황(세계일보)은 군사 징후로 단정 불가, 배경으로만 기록"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
-      "status": "none"
     }
   },
-  "checked_at": "2026-12-25T08:10:29+00:00",
+  "checked_at": "2026-12-25T09:11:25+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

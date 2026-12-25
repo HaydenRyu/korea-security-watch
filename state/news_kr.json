@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-25T15:58:50+00:00",
+ "fetched_at": "2026-12-25T17:11:27+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-25T15:58:50+00:00",
+ "last_ok_at": "2026-12-25T17:11:27+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1115,
-  "hits": 26,
-  "clusters": 18,
+  "hits": 27,
+  "clusters": 19,
   "by_group": {
+   "usfk": 5,
    "mine": 1,
    "summit": 5,
-   "usfk": 3,
    "hybrid": 1,
    "spy": 2,
    "alert": 2,
    "defect": 1,
-   "fire": 5,
-   "drone_balloon": 2
+   "fire": 4,
+   "drone_balloon": 1
   }
  },
  "outlets": {
@@ -39,7 +39,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 8
+   "hits": 11
   },
   "국민일보": {
    "feeds": 2,
@@ -62,6 +62,11 @@
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
+  "usfk": {
+   "clusters": 5,
+   "max_independent": 1,
+   "latest": "2026-12-25T16:40:00+00:00"
+  },
   "mine": {
    "clusters": 1,
    "max_independent": 2,
@@ -71,11 +76,6 @@
    "clusters": 5,
    "max_independent": 2,
    "latest": "2026-12-25T14:59:42+00:00"
-  },
-  "usfk": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-25T10:58:00+00:00"
   },
   "hybrid": {
    "clusters": 1,
@@ -98,12 +98,12 @@
    "latest": "2026-12-25T09:13:06+00:00"
   },
   "fire": {
-   "clusters": 5,
+   "clusters": 4,
    "max_independent": 1,
    "latest": "2026-12-25T01:54:53+00:00"
   },
   "drone_balloon": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-24T08:08:47+00:00"
   }
@@ -179,7 +179,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 6
+   "hits": 7
   },
   {
    "outlet": "동아일보",
@@ -187,7 +187,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 2
+   "hits": 4
   },
   {
    "outlet": "국민일보",

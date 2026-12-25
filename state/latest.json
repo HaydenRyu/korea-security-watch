@@ -1,74 +1,55 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 25일"
-    ],
-    "nuclear": [
-      "North Korea Reuters December 25 2026"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 25일"
-    ],
-    "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순 12월 25일"
-    ],
-    "electronic_cyber": [
-      "GPS 교란 서해 구조물 주한미군 감축 해킹 공격"
+    "nk_internal": [
+      "북한 전원회의 12월 2026 김정은"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "border_clash": [
+      "북한 지뢰 발견 DMZ 귀순 합참"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "북한 핵 전략무기 풍계리 영변 동향"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 러시아"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 25일"
-    ],
-    "nk_internal": [
-      "북한 합참 발표 12월 25일"
+      "북한 열병식 준비 위성사진"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 25일"
+      "진돗개 데프콘 상향 북한 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원"
+      "국가보안법 구속 간첩 혐의 북한"
     ]
   },
   "opened": [
+    "https://www.yna.co.kr/view/AKR20261225029000504",
+    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457523",
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.nknews.org",
-    "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784294",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "신규 군사 징후는 없고 관세청 해킹(귀속 미확인)만 유지된다. 합참의장 현장점검 발언·리창호 강등설은 배경이며 검색은 일부 항목이 얕았다.",
+  "overall_summary": "확인한 범위(검색 10건 내외, 국내 언론 수집기 1회)에서 새 군사 징후는 없고 12/18~21 전원회의는 핵무력 강화 노선 유지만 밝혔다. 임박 신호·긴장 국면·완화 지표 블록은 이번 회차에 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "24시간 경과 — 전원회의 핵무력 강화 보도는 12/22 첫 보도."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none",
-      "summary": "리창호 총국장 강등설·쿠르스크 기념비는 기존 협력의 배경 보도."
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "electronic_cyber": {
@@ -85,9 +66,24 @@
         }
       ],
       "confidence": "중간"
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-25T18:10:47+00:00",
+  "checked_at": "2026-12-25T19:11:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

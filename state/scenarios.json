@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T14:11:34+00:00",
+  "updated_at": "2026-12-25T15:41:35+00:00",
   "tilt": "hold",
   "scenarios": [
     {
@@ -187,15 +187,6 @@
   "calm": {},
   "calm_judged_at": "2026-12-25T14:11:34+00:00",
   "history": [
-    {
-      "date": "2026-10-27",
-      "tilt": "hold",
-      "on": {
-        "calm": 1,
-        "hold": 4,
-        "esc": 0
-      }
-    },
     {
       "date": "2026-10-28",
       "tilt": "hold",
@@ -720,6 +711,15 @@
     },
     {
       "date": "2026-12-25",
+      "tilt": "hold",
+      "on": {
+        "calm": 0,
+        "hold": 4,
+        "esc": 0
+      }
+    },
+    {
+      "date": "2026-12-26",
       "tilt": "hold",
       "on": {
         "calm": 0,

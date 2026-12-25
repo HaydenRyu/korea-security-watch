@@ -1,56 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL"
     ],
     "border_clash": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "랜섬웨어 공격 사이버 공격 12월 25일",
-      "North Korea attributed FBI hacking"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Reuters December 25 2026"
+      "서해 구조물 주한미군 감축",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL"
     ],
     "nk_internal": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL"
     ],
     "gov_warning": [
-      "북한 합참 발표 지뢰 DMZ 귀순 NLL",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 DMZ 지뢰 귀순 NLL",
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hacking"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.newspim.com/news/view/20261225000025",
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://nknews.org/category/news/"
+    "https://nknews.org/category/news/",
+    "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고 북한의 대일 비난, 신임 합참의장 현장점검 발언, 리창호 강등 정황 보도만 있었다. 직전 회차와 같은 평시 수준이다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고 신임 합참의장 NLL 현장점검 발언, 리창호 강등 정황, 관세청 해킹(귀속 미확인)만 있었다. 직전 회차와 같은 평시 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -65,11 +61,28 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "summary": "귀속 미확인 — 관세청이 22일 여행자 휴대품 세관신고 웹에서 AI 활용 추정 해킹으로 약 86만 명 개인정보가 노출됐다고 25일 밝혔다.",
+      "meaning": "국내 공공기관 대상 사이버 사고이나 북한·중국 소행 발표가 없어 등급에 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "비즈니스포스트",
+          "tier": "B",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "관세청 25일 보도자료: 22일 비정상 접근 확인, 긴급 차단"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "리창호 강등 정황 보도(세계일보 단독)는 군사 징후로 단정 불가, 배경으로만 기록"
+      "summary": "리창호 강등 정황(세계일보)은 군사 징후로 단정 불가, 배경으로만 기록"
     },
     "parade_massing": {
       "status": "none"
@@ -84,8 +97,8 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-25T07:11:20+00:00",
-  "grade": 0,
-  "grade_label": "평시",
+  "checked_at": "2026-12-25T08:10:29+00:00",
+  "grade": 1,
+  "grade_label": "주의",
   "active": []
 }

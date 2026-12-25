@@ -1,74 +1,59 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 동원"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "nuclear": [
-      "북한 전원회의 12월 김정은"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "logistics": [
-      "North Korea troop movement ammunition shipment Russia"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 12월"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "North Korea Reuters December 25 2026"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 공격 사이버 공격 북한",
-      "관세청 여행자 휴대품 신고 해킹 개인정보 86만 명"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 서해 구조물 주한미군 감축"
     ],
     "foreign_forces": [
-      "북한 미사일 발사 합참 12월 25일",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 간첩 혐의 국가보안법 구속"
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 열병식 집결"
+      "북한 합참 발표 12월 25일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 열병식 집결"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 북한 경고",
-      "North Korea parade blackout Japan U.S. warning December 2026"
-    ],
-    "hybrid_ops": [
-      "서해 구조물 주한미군 감축 간첩 혐의 국가보안법 구속"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "북한 합참 발표 12월 25일"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.newsis.com/view/NISX20261222_0003918450",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.yna.co.kr/view/AKR20261224138500504",
+    "https://nknews.org",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "전원회의의 핵무력 강화 재확인과 관세청 해킹(귀속 미확인)만 있고 군사 징후는 평소 범위다. 접경 열점 후보 0건이며 검색은 영문·일부 항목이 얕았다(필수 검색 일부 미수행).",
+  "overall_summary": "신규 군사 징후는 없고 관세청 해킹(귀속 미확인)만 유지된다. 전원회의 보도는 24시간이 지나 배경으로 내렸으며 검색은 일부 항목이 얕았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "평양",
-      "summary": "북한이 12/18~21 당 전원회의 확대회의에서 핵무력 강화노선 견지와 국가핵태세 강화 추가 조치 채택을 밝혔다고 22일 보도됐다(구체 조치 비공개).",
-      "meaning": "핵태세 강화 선언이나 구체적 배치·사용 준비 정황은 없어 위협 발언 수준이다.",
-      "sources": [
-        {
-          "name": "뉴시스",
-          "tier": "B",
-          "url": "https://www.newsis.com/view/NISX20261222_0003918450"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "전원회의 12/18~21 개최, 대남·대미 언급 없음"
-      ],
-      "speculation": [
-        "추가 조치 내용은 미공개"
-      ]
+      "status": "none",
+      "summary": "24시간 경과 — 전원회의 핵무력 강화 보도는 12/22 첫 보도."
     },
     "logistics": {
       "status": "none"
@@ -92,8 +77,7 @@
       "confidence": "중간"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "12/1 김정은 방중과 쿠르스크 북한군 기념물 보도는 24시간이 지났거나 이미 알려진 협력의 반복이라 배경으로만 둔다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -108,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-25T16:11:35+00:00",
+  "checked_at": "2026-12-25T17:11:14+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

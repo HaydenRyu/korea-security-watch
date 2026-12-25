@@ -1,47 +1,53 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 지뢰 발견 DMZ 귀순 NLL",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "nuclear": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "logistics": [
-      "북한 지뢰 발견 DMZ 귀순 NLL"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 NLL"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 12월 25일"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
+      "해킹 개인정보 유출 사이버 공격",
+      "North Korea Reuters December 25 2026"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "parade_massing": [
-      "북한 지뢰 발견 DMZ 귀순 NLL"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "nk_internal": [
-      "북한 지뢰 발견 DMZ 귀순 NLL"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "gov_warning": [
-      "북한 지뢰 발견 DMZ 귀순 NLL"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ],
     "hybrid_ops": [
-      "news_kr 수집 묶음(spy·hybrid) 확인"
-    ],
-    "calm": [
-      "news_kr 수집 묶음 확인"
+      "북한 합참 발표 12월 25일",
+      "North Korea Reuters December 25 2026"
     ]
   },
   "opened": [
-    "https://www.newspim.com/news/view/20261225000025",
     "https://www.segye.com/newsView/20261225504029",
+    "https://www.yna.co.kr/view/AKR20261225029000504",
+    "https://www.nknews.org/category/news/",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고 합참의장 NLL 현장점검 발언, 리창호 강등 정황, 관세청 해킹(귀속 미확인)만 있었다. 직전 회차와 같은 평시 수준이다.",
+  "overall_summary": "새 군사 징후 없음: 국내 수집 묶음은 리창호 정찰총국장 계급 보도·러 쿠르스크 기념물 등 배경뿐이고 NK News 당일 기사는 김규하 합참의장 「도발 시 단호 대응」 발언이다. 접경 열점 후보 0건, 관세청 해킹은 귀속 미확인으로 유지.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,21 +59,6 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
-    },
-    "foreign_forces": {
-      "status": "none"
-    },
-    "parade_massing": {
-      "status": "none"
-    },
-    "nk_internal": {
-      "status": "none"
-    },
-    "gov_warning": {
-      "status": "none"
-    },
-    "hybrid_ops": {
       "status": "none"
     },
     "electronic_cyber": {
@@ -89,9 +80,24 @@
         "관세청 25일 보도자료: 22일 비정상 접근 확인, 긴급 차단"
       ],
       "speculation": []
+    },
+    "foreign_forces": {
+      "status": "none"
+    },
+    "parade_massing": {
+      "status": "none"
+    },
+    "nk_internal": {
+      "status": "none"
+    },
+    "gov_warning": {
+      "status": "none"
+    },
+    "hybrid_ops": {
+      "status": "none"
     }
   },
-  "checked_at": "2026-12-25T10:10:48+00:00",
+  "checked_at": "2026-12-25T12:11:07+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

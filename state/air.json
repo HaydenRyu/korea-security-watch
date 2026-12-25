@@ -1,10 +1,18 @@
 {
- "at": "2026-12-25T05:36:30+00:00",
- "south": 80,
- "area": 103,
- "baseline": 86.0,
- "ratio": 0.93,
- "samples": 4,
- "mil": [],
+ "at": "2026-12-25T06:47:32+00:00",
+ "south": 78,
+ "area": 101,
+ "baseline": 78.5,
+ "ratio": 0.99,
+ "samples": 6,
+ "mil": [
+  {
+   "type": "KC2",
+   "name": null,
+   "call": "JFS91",
+   "lat": 33.62,
+   "lon": 130.43
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

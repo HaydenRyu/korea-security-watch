@@ -1,44 +1,45 @@
 {
   "coverage": {
-    "nk_internal": [
-      "북한 전원회의 12월 2026 김정은"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
-    ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 DMZ 귀순",
+      "북한군 병사 군사분계선 귀순 가족 8명 선박 12월 25일"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강"
-    ],
-    "nuclear": [
-      "북한 핵 전략무기 풍계리 영변 동향"
-    ],
-    "logistics": [
-      "북한 군수 탄약 수송 러시아"
-    ],
-    "parade_massing": [
-      "북한 열병식 준비 위성사진"
+    "foreign_forces": [
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "진돗개 데프콘 상향 북한 경고"
+      "북한 합참 발표 12월 25일"
+    ],
+    "nuclear": [
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 수송"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 수송"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 병력 집결 평양 위성사진"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 대피 훈련 노농적위군"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261225029000504",
-    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457523",
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261225/n-koreans-risking-all-on-the-perilous-journey-to-reach-s-korea",
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "확인한 범위(검색 10건 내외, 국내 언론 수집기 1회)에서 새 군사 징후는 없고 12/18~21 전원회의는 핵무력 강화 노선 유지만 밝혔다. 임박 신호·긴장 국면·완화 지표 블록은 이번 회차에 확인하지 못했다.",
+  "overall_summary": "국내 언론 수집기와 검색 결과에서 새 군사 징후는 없고, 12/23~24 북한 외무성의 일본 안보문서 개정 비난은 위협 발언이라 배경이다. 접경 열점 대조·임박 신호·긴장 국면·완화 지표 블록은 이번 회차에 충분히 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,7 +51,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "새 지뢰 발견·월선·귀순 보도 없음(12/25 코리아타임스 귀순 기사는 2023·2024년 과거 사례 회고)."
     },
     "electronic_cyber": {
       "status": "single",
@@ -68,7 +70,8 @@
       "confidence": "중간"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "리창호 정찰총국장 계급 표기 변화 보도(세계일보 12/25)는 인사 동향이라 배경이며, 쿠르스크 기념물 등 기존 북러 협력의 반복 보도도 배경이다."
     },
     "parade_massing": {
       "status": "none"
@@ -83,7 +86,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-25T19:11:44+00:00",
+  "checked_at": "2026-12-25T20:11:32+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,45 +1,53 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한군 병사 군사분계선 귀순 가족 8명 선박 12월 25일"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
-    ],
-    "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "gov_warning": [
-      "북한 합참 발표 12월 25일"
+    "troop_movement": [
+      "북한 합참 발표 오늘",
+      "North Korea Reuters December 25"
     ],
     "nuclear": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 수송"
+      "North Korea Reuters December 25",
+      "북한 합참 발표 오늘"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 수송"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters December 25"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "GPS 교란",
+      "해킹 개인정보 유출",
+      "사이버 공격"
+    ],
+    "foreign_forces": [
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준비 병력 집결 평양 위성사진"
+      "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 대피 훈련 노농적위군"
+      "North Korea Reuters December 25"
+    ],
+    "gov_warning": [
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원",
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261225504029",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261225/n-koreans-risking-all-on-the-perilous-journey-to-reach-s-korea",
-    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261223/n-korea-calls-japans-security-revisions-reinvasion-bid-threatens-to-target-all-of-japan",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "국내 언론 수집기와 검색 결과에서 새 군사 징후는 없고, 12/23~24 북한 외무성의 일본 안보문서 개정 비난은 위협 발언이라 배경이다. 접경 열점 대조·임박 신호·긴장 국면·완화 지표 블록은 이번 회차에 충분히 확인하지 못했다.",
+  "overall_summary": "국내 언론 수집기·검색에서 새 군사 징후는 없고, 12/23 북한 외무성의 일본 안보문서 개정 비난·표적 경고는 시한 없는 위협 발언이라 배경이다. 관세청 휴대품 신고 웹 해킹(86만 명 유출)은 귀속 미확인 국내 사고로 직전 판정을 유지한다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,14 +59,13 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "새 지뢰 발견·월선·귀순 보도 없음(12/25 코리아타임스 귀순 기사는 2023·2024년 과거 사례 회고)."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 관세청 휴대품 세관신고 웹 해킹으로 약 86만 명 개인정보가 유출됐다고 25일 보도됐다.",
+      "summary": "귀속 미확인 — 관세청이 25일 보도자료로 22일 여행자 휴대품 세관신고 웹의 AI 활용 추정 해킹으로 약 86만 명 개인정보가 유출됐다고 밝혔다.",
       "meaning": "북한 연계 미확인 국내 공공기관 해킹.",
       "sources": [
         {
@@ -70,8 +77,7 @@
       "confidence": "중간"
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "리창호 정찰총국장 계급 표기 변화 보도(세계일보 12/25)는 인사 동향이라 배경이며, 쿠르스크 기념물 등 기존 북러 협력의 반복 보도도 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -86,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-25T20:11:32+00:00",
+  "checked_at": "2026-12-25T22:10:57+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,10 +1,18 @@
 {
- "at": "2026-12-25T02:59:24+00:00",
- "south": 86,
- "area": 112,
- "baseline": 86,
- "ratio": 1.0,
- "samples": 5,
- "mil": [],
+ "at": "2026-12-25T04:17:00+00:00",
+ "south": 78,
+ "area": 105,
+ "baseline": 82.5,
+ "ratio": 0.95,
+ "samples": 6,
+ "mil": [
+  {
+   "type": "B748",
+   "name": null,
+   "call": "MRS0118",
+   "lat": 34.84,
+   "lon": 126.6
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

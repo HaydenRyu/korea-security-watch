@@ -1,52 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 25일",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 발표 12월 25일"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 25일",
       "North Korea Reuters December 25 2026"
     ],
     "logistics": [
-      "북한 합참 발표 12월 25일",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 발표 12월 25일"
     ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 지뢰 발견 DMZ 귀순 12월 25일"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격 서해 구조물 주한미군 감축"
+      "GPS 교란 서해 구조물 주한미군 감축 해킹 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
       "북한 합참 발표 12월 25일"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 25일",
-      "North Korea Reuters December 25 2026"
+      "북한 합참 발표 12월 25일"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 25일",
-      "North Korea Reuters December 25 2026"
-    ],
-    "calm": [
       "북한 합참 발표 12월 25일"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.yna.co.kr/view/AKR20261224138500504",
-    "https://nknews.org",
+    "https://www.nknews.org",
+    "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156784294",
     "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
   ],
-  "overall_summary": "신규 군사 징후는 없고 관세청 해킹(귀속 미확인)만 유지된다. 전원회의 보도는 24시간이 지나 배경으로 내렸으며 검색은 일부 항목이 얕았다.",
+  "overall_summary": "신규 군사 징후는 없고 관세청 해킹(귀속 미확인)만 유지된다. 합참의장 현장점검 발언·리창호 강등설은 배경이며 검색은 일부 항목이 얕았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -61,23 +55,9 @@
     "border_clash": {
       "status": "none"
     },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 관세청이 22일 여행자 휴대품 세관신고 웹에서 AI 활용 추정 해킹으로 약 86만 명 개인정보가 노출됐다고 25일 밝혔다.",
-      "meaning": "북한 연계 미확인 국내 공공기관 해킹.",
-      "sources": [
-        {
-          "name": "비즈니스포스트",
-          "tier": "B",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
-        }
-      ],
-      "confidence": "중간"
-    },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "리창호 총국장 강등설·쿠르스크 기념비는 기존 협력의 배경 보도."
     },
     "parade_massing": {
       "status": "none"
@@ -90,9 +70,24 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 관세청 휴대품 세관신고 웹 해킹으로 약 86만 명 개인정보가 유출됐다고 25일 보도됐다.",
+      "meaning": "북한 연계 미확인 국내 공공기관 해킹.",
+      "sources": [
+        {
+          "name": "비즈니스포스트",
+          "tier": "B",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
+        }
+      ],
+      "confidence": "중간"
     }
   },
-  "checked_at": "2026-12-25T17:11:14+00:00",
+  "checked_at": "2026-12-25T18:10:47+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

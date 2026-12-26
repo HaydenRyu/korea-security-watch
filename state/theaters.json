@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "judged_at": "2026-12-25T23:40:11+00:00",
+  "judged_at": "2026-12-26T05:40:57+00:00",
   "theaters": {
     "ukraine": {
       "state": 3,
@@ -10,11 +10,11 @@
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "published_at": "2026-12-25T23:21:36+00:00"
+          "published_at": "2026-12-26T04:59:12+00:00"
         }
       ],
-      "summary": "BBC는 성탄 휴전 만료 직후 키이우에 탄도미사일 공격이 있었고 양측이 휴전 중 상호 위반을 주장했다고 전했다.",
-      "judged_at": "2026-12-25T23:40:11+00:00"
+      "summary": "BBC는 성탄 휴전 종료 직후 키이우에 탄도미사일 공격이 있어 최소 11명이 다쳤고 양측이 휴전 중 상호 위반을 주장했다고 전했다.",
+      "judged_at": "2026-12-26T05:40:57+00:00"
     },
     "mideast": {
       "state": 3,
@@ -34,7 +34,7 @@
         }
       ],
       "summary": "트럼프는 이란에 대한 추가 군사작전 계획이 당장은 없다고 말했고, 베이루트 공항 접근이 헤즈볼라 지지자 시위로 막혔다.",
-      "judged_at": "2026-12-25T23:40:11+00:00"
+      "judged_at": "2026-12-26T05:40:57+00:00"
     },
     "taiwan": {
       "state": 1,
@@ -47,8 +47,8 @@
           "published_at": "2026-12-25T18:22:55+08:00"
         }
       ],
-      "summary": "오자오셰 외교부장이 중국의 대만 동부 해역 법집행을 확장주의라고 비판했다.",
-      "judged_at": "2026-12-25T23:40:11+00:00"
+      "summary": "오자오셰 국가안전회의 비서장이 중국의 대만 동부 해역 해상 교통 법집행 행동을 확장주의라고 비판했다.",
+      "judged_at": "2026-12-26T05:40:57+00:00"
     },
     "scs_ecs": {
       "state": 0,
@@ -57,18 +57,24 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-25T23:00:00+00:00",
+          "published_at": "2026-12-26T00:00:00+08:00",
           "kind": "feed"
         },
         {
           "name": "Rappler",
           "url": "https://www.rappler.com/feed/",
-          "published_at": "2026-12-25T21:52:26+00:00",
+          "published_at": "2026-12-26T13:37:53+08:00",
+          "kind": "feed"
+        },
+        {
+          "name": "BBC 아시아",
+          "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
+          "published_at": "2026-12-24T03:20:17+00:00",
           "kind": "feed"
         }
       ],
-      "summary": "Philstar·Rappler 피드에 72시간 안 남중국해 관련 기사 없음",
-      "judged_at": "2026-12-25T23:40:11+00:00"
+      "summary": "Philstar·Rappler·BBC 아시아 피드에 72시간 안 남·동중국해 관련 긴장 기사 없음",
+      "judged_at": "2026-12-26T05:40:57+00:00"
     },
     "us_posture": {
       "state": 1,

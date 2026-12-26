@@ -1,48 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
-    ],
-    "nuclear": [
-      "North Korea Reuters December 26 2026"
+      "북한 병력 이동 전방 증강 군수 탄약"
     ],
     "logistics": [
-      "North Korea troops mobilization ammunition logistics parade"
+      "북한 병력 이동 전방 증강 군수 탄약"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon December 2026"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한 NLL"
+      "지뢰 발견 DMZ 귀순",
+      "북한 미사일 발사 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출 GPS 교란 북한"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 준전시 등화관제 노농적위군 열병식 집결"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "남북 대화 제안 서해 구조물 주한미군 감축"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 열병식 집결"
+      "북한 준전시 등화관제 노농적위군 동원"
     ],
     "gov_warning": [
-      "북한 합참 12월 26일"
+      "진돗개 데프콘 발령 북한"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 서해 구조물 주한미군 감축"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결 평양 미림"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261225504029",
-    "https://www.nknews.org/",
+    "https://www.yna.co.kr/view/AKR20261224138500504",
+    "https://www.yna.co.kr/view/AKR20261225029000504",
+    "https://www.nhk.or.jp/rss/news/cat6.xml",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았다(김정은 삼지연 스키장 개장, 리창호 계급 변동 정황 등 비군사·배경 보도뿐). 검색 범위가 제한적이어서 판정은 보수적이다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았다(김규하 합참의장 현장점검 발언, 리창호 계급 변동 등 배경 보도뿐). 검색 결과 대부분이 과거 기사이고 영문·한글 검색이 일부 항목에만 이뤄져 판정은 보수적이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "영변 농축시설 확장(IAEA 11월)·12/15 김정은 핵 발언은 24시간 이전 배경 보도다."
     },
     "logistics": {
       "status": "none"
@@ -60,7 +67,8 @@
       "status": "none"
     },
     "nk_internal": {
-      "status": "none"
+      "status": "none",
+      "summary": "리창호 정찰총국장 상장→중장 계급 변동(연합 12/25)은 인사 배경이며 전시태세 징후가 아니다."
     },
     "gov_warning": {
       "status": "none"
@@ -69,7 +77,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-26T07:10:57+00:00",
+  "checked_at": "2026-12-26T08:11:23+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

@@ -4,10 +4,10 @@
   "https://www.data.go.kr/data/15057792/openapi.do",
   "https://www.data.go.kr/data/15058193/openapi.do"
  ],
- "fetched_at": "2026-12-26T14:24:42.721770+00:00",
- "status": "error",
- "status_detail": "getNavigationalWarningInfo(date=20261226,pageNo=1): URLError: <urlopen error timed out>",
- "last_ok_at": "2026-12-26T11:56:50.105440+00:00",
+ "fetched_at": "2026-12-26T15:35:08.224583+00:00",
+ "status": "ok",
+ "status_detail": "",
+ "last_ok_at": "2026-12-26T15:35:08.224583+00:00",
  "warnings": [
   {
    "doc_num": "26-420",
@@ -4513,7 +4513,7 @@
   }
  ],
  "counts": {
-  "listed_docs": 15,
+  "listed_docs": 12,
   "new_details": 0,
   "valid": 7,
   "active_now": 3,

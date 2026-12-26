@@ -1,53 +1,45 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 25"
+      "북한 합참 발표 12월 26일"
     ],
     "nuclear": [
-      "North Korea Reuters December 25",
-      "북한 합참 발표 오늘"
+      "North Korea Reuters December 26 2026"
     ],
     "logistics": [
-      "북한 합참 발표 오늘",
-      "North Korea Reuters December 25"
+      "북한 합참 발표 12월 26일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순 NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
       "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 오늘"
+      "북한 합참 발표 12월 26일"
     ],
     "nk_internal": [
-      "North Korea Reuters December 25"
+      "North Korea Reuters December 26 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 오늘"
+      "북한 합참 발표 12월 26일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "North Korea Reuters December 26 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원",
-      "North Korea talks offer"
+      "남북 대화 제안"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261223/n-korea-calls-japans-security-revisions-reinvasion-bid-threatens-to-target-all-of-japan",
-    "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
+    "https://www.yna.co.kr/view/AKR20261224138500504",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "국내 언론 수집기·검색에서 새 군사 징후는 없고, 12/23 북한 외무성의 일본 안보문서 개정 비난·표적 경고는 시한 없는 위협 발언이라 배경이다. 관세청 휴대품 신고 웹 해킹(86만 명 유출)은 귀속 미확인 국내 사고로 직전 판정을 유지한다.",
+  "overall_summary": "합참의장 현장점검(적 도발 시 응징 원론)과 리창호 강등설 외 새 군사 징후는 없다. 접경 열점 후보 신규 없음, 직전 회차와 같은 평시 수준.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,21 +52,6 @@
     },
     "border_clash": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 관세청이 25일 보도자료로 22일 여행자 휴대품 세관신고 웹의 AI 활용 추정 해킹으로 약 86만 명 개인정보가 유출됐다고 밝혔다.",
-      "meaning": "북한 연계 미확인 국내 공공기관 해킹.",
-      "sources": [
-        {
-          "name": "비즈니스포스트",
-          "tier": "B",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455344"
-        }
-      ],
-      "confidence": "중간"
     },
     "foreign_forces": {
       "status": "none"
@@ -90,16 +67,14 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "관세청 해킹 건은 첫 보도 25일 이후 이번 회차에 원문을 재확인하지 못했고 귀속 미확인 — 새 보도 없음으로 배경 처리."
     }
   },
-  "checked_at": "2026-12-25T22:10:57+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-25T23:10:59+00:00",
-    "summary": "12/18~21 당 전원회의 결과(핵무력 강화 노선 유지, 구체 미공개 추가 조치, 대남·대미 메시지 없음) 외 새 군사 징후는 없다. 이전 회차의 관세청 해킹 건은 이번 회차에 원문을 재확인하지 못했다. 접경 열점 후보 0건."
-  }
+  "checked_at": "2026-12-26T00:10:47+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-26T11:11:02+00:00",
+  "computed_at": "2026-12-26T12:11:05+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 0,
+  "e": 8,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-26T05:40:57+00:00",
-    "latest_updated_at": "2026-12-26T11:11:01+00:00"
+    "linkage_judged_at": "2026-12-26T11:40:09+00:00",
+    "latest_updated_at": "2026-12-26T12:11:05+00:00"
   },
   "theaters": [
     {
@@ -22,7 +22,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "오자오셰 국가안전회의 비서장이 중국의 대만 동부 해역 해상 교통 법집행 행동을 확장주의라고 비판했다.",
+      "summary": "오자오셰 국가안전회의 비서장이 중국의 대만 동부 해역 해상 법집행 행동을 확장주의라고 비판했다.",
       "sources": [
         {
           "name": "CNA(중앙통신사)",
@@ -31,24 +31,26 @@
           "published_at": "2026-12-25T18:22:55+08:00"
         }
       ],
-      "judged_at": "2026-12-26T05:40:57+00:00"
+      "judged_at": "2026-12-26T11:40:09+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 0,
-      "channels": [],
-      "summary": "BBC는 성탄 휴전 종료 직후 키이우에 탄도미사일 공격이 있어 최소 11명이 다쳤고 양측이 휴전 중 상호 위반을 주장했다고 전했다.",
+      "contribution": 8,
+      "channels": [
+        "c2_nk_ru_cn"
+      ],
+      "summary": "BBC는 성탄 휴전이 끝난 직후 러시아가 키이우 등 우크라이나 전역에 공습을 재개해 키이우에서 최소 1명이 숨지고 14명이 다쳤다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "published_at": "2026-12-26T04:59:12+00:00"
+          "published_at": "2026-12-26T09:35:19+00:00"
         }
       ],
-      "judged_at": "2026-12-26T05:40:57+00:00"
+      "judged_at": "2026-12-26T11:40:09+00:00"
     },
     {
       "key": "scs_ecs",
@@ -61,23 +63,23 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-26T00:00:00+08:00",
+          "published_at": "2026-12-26T18:14:00+08:00",
           "kind": "feed"
         },
         {
           "name": "Rappler",
           "url": "https://www.rappler.com/feed/",
-          "published_at": "2026-12-26T13:37:53+08:00",
+          "published_at": "2026-12-26T17:25:02+08:00",
           "kind": "feed"
         },
         {
           "name": "BBC 아시아",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-24T03:20:17+00:00",
+          "published_at": "2026-12-26T05:10:00+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-26T05:40:57+00:00"
+      "judged_at": "2026-12-26T11:40:09+00:00"
     },
     {
       "key": "mideast",
@@ -100,7 +102,7 @@
           "published_at": "2026-12-23T16:56:28+00:00"
         }
       ],
-      "judged_at": "2026-12-26T05:40:57+00:00"
+      "judged_at": "2026-12-26T11:40:09+00:00"
     },
     {
       "key": "us_posture",
@@ -121,8 +123,8 @@
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": false,
-      "value": 0
+      "observed": true,
+      "value": 8
     },
     {
       "key": "c3_simul",
@@ -143,6 +145,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-26T11:11:02+00:00"
+    "computed_at": "2026-12-26T12:11:05+00:00"
   }
 }

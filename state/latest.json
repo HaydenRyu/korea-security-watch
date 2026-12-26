@@ -1,16 +1,18 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 26일"
+      "북한 합참 도발 12월 26일",
+      "North Korea Reuters missile"
     ],
     "nuclear": [
-      "North Korea Reuters December 26 2026"
+      "North Korea Reuters missile"
     ],
     "logistics": [
-      "북한 합참 발표 12월 26일"
+      "북한 합참 도발 12월 26일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 도발 12월 26일"
     ],
     "electronic_cyber": [
       "해킹 개인정보 유출 사이버 공격 GPS 교란"
@@ -19,27 +21,25 @@
       "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 26일"
+      "북한 합참 도발 12월 26일"
     ],
     "nk_internal": [
-      "North Korea Reuters December 26 2026"
+      "북한 합참 도발 12월 26일"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 26일"
+      "북한 합참 도발 12월 26일"
     ],
     "hybrid_ops": [
-      "North Korea Reuters December 26 2026"
-    ],
-    "calm": [
-      "남북 대화 제안"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261225504029",
-    "https://www.yna.co.kr/view/AKR20261224138500504",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.koreatimes.co.kr/southkorea/20260929/s-korean-military-finds-1-n-korean-mine-near-site-of-dmz-blast",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.yna.co.kr/rss/northkorea.xml"
   ],
-  "overall_summary": "합참의장 현장점검(적 도발 시 응징 원론)과 리창호 강등설 외 새 군사 징후는 없다. 접경 열점 후보 신규 없음, 직전 회차와 같은 평시 수준.",
+  "overall_summary": "최근 24시간 내 새 군사 도발·전쟁 징후는 확인되지 않았다. 쿠르스크 북한군 기념비 제막(12/22)과 리창호 강등 보도는 알려진 북러 협력의 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,8 +53,12 @@
     "border_clash": {
       "status": "none"
     },
-    "foreign_forces": {
+    "electronic_cyber": {
       "status": "none"
+    },
+    "foreign_forces": {
+      "status": "none",
+      "summary": "쿠르스크 북한군 참전 기념물 제막은 알려진 북러 협력의 반복 보도라 배경으로만 둔다."
     },
     "parade_massing": {
       "status": "none"
@@ -67,13 +71,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "관세청 해킹 건은 첫 보도 25일 이후 이번 회차에 원문을 재확인하지 못했고 귀속 미확인 — 새 보도 없음으로 배경 처리."
     }
   },
-  "checked_at": "2026-12-26T00:10:47+00:00",
+  "checked_at": "2026-12-26T02:10:38+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

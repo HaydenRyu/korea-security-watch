@@ -1595,10 +1595,16 @@
   }
  },
  "tempo": {
-  "last30": 2,
+  "last30": 3,
   "avg30": 1.4,
-  "ratio": 1.4,
+  "ratio": 2.2,
   "recent": [
+   {
+    "date": "2026-12-26",
+    "event": "Short-range Ballistic Missile Launch",
+    "event_ko": "단거리 탄도미사일 발사",
+    "src": "https://en.yna.co.kr/view/AEN20261209009151315"
+   },
    {
     "date": "2026-12-10",
     "event": "Short-range Ballistic Missile Launch",
@@ -1743,7 +1749,7 @@
   "basis": "CSIS 미사일·핵 도발 날짜, 평소 = 2016~2025 평균"
  },
  "data": {
-  "updated_at": "2026-12-26T09:47:39+00:00",
+  "updated_at": "2026-12-26T19:23:18+00:00",
   "csis_rows": 530,
   "csis_last": "2026-12-26",
   "cns_days": 153,
@@ -2004,7 +2010,7 @@
    }
   },
   "last": "2026-12-26",
-  "since": 0,
+  "since": 1,
   "basis": "발사한 날 228일(2006~2025) 각각의 다음 발사까지 간격"
  },
  "signal_check": {

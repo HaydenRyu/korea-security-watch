@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T02:32:46+00:00",
+ "fetched_at": "2026-12-26T03:43:22+00:00",
  "status": "partial",
  "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out; 국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-26T01:13:49+00:00",
@@ -8,7 +8,7 @@
   "feeds": 15,
   "feeds_failed": 3,
   "fetched": 949,
-  "hits": 17,
+  "hits": 18,
   "clusters": 15,
   "by_group": {
    "mine": 1,
@@ -27,13 +27,13 @@
    "feeds": 5,
    "failed": 0,
    "count": 549,
-   "hits": 13
+   "hits": 12
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 4
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
@@ -65,7 +65,7 @@
   "mine": {
    "clusters": 1,
    "max_independent": 2,
-   "latest": "2026-12-25T23:49:27+00:00"
+   "latest": "2026-12-26T03:28:59+00:00"
   },
   "drone_balloon": {
    "clusters": 2,
@@ -131,7 +131,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -171,7 +171,7 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 102,
-   "hits": 4
+   "hits": 5
   },
   {
    "outlet": "동아일보",

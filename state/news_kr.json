@@ -1,23 +1,23 @@
 {
- "fetched_at": "2026-12-26T06:50:30+00:00",
+ "fetched_at": "2026-12-26T08:07:51+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-26T06:50:30+00:00",
+ "last_ok_at": "2026-12-26T08:07:51+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1107,
-  "hits": 22,
-  "clusters": 19,
+  "fetched": 1108,
+  "hits": 21,
+  "clusters": 18,
   "by_group": {
    "mine": 1,
    "fire": 4,
    "drone_balloon": 2,
    "usfk": 5,
-   "summit": 4,
+   "summit": 3,
    "hybrid": 1,
-   "spy": 2,
+   "spy": 1,
    "alert": 2,
    "defect": 1
   }
@@ -26,7 +26,7 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 547,
+   "count": 548,
    "hits": 11
   },
   "SBS": {
@@ -51,7 +51,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 1
+   "hits": 0
   },
   "국방일보": {
    "feeds": 1,
@@ -83,7 +83,7 @@
    "latest": "2026-12-25T16:40:00+00:00"
   },
   "summit": {
-   "clusters": 4,
+   "clusters": 3,
    "max_independent": 1,
    "latest": "2026-12-25T14:59:42+00:00"
   },
@@ -93,7 +93,7 @@
    "latest": "2026-12-25T10:05:13+00:00"
   },
   "spy": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-25T10:05:13+00:00"
   },
@@ -114,7 +114,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 67,
+   "count": 68,
    "hits": 6
   },
   {
@@ -211,7 +211,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",

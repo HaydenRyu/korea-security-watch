@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-26T22:10:37+00:00",
+  "computed_at": "2026-12-26T23:52:00+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
   "band": "안정",
   "d": 0,
-  "e": 8,
+  "e": 0,
   "alpha": 1.0,
   "grade": 0,
   "grade_label": "평시",
   "coverage": {
-    "observed_theaters": 4,
-    "linkage_judged_at": "2026-12-26T11:40:09+00:00",
-    "latest_updated_at": "2026-12-26T22:10:37+00:00"
+    "observed_theaters": 5,
+    "linkage_judged_at": "2026-12-26T23:40:29+00:00",
+    "latest_updated_at": "2026-12-26T23:52:00+00:00"
   },
   "theaters": [
     {
@@ -22,35 +22,39 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "오자오셰 국가안전회의 비서장이 중국의 대만 동부 해역 해상 법집행 행동을 확장주의라고 비판했다.",
+      "summary": "중국이 23~26일 대만 동쪽 해역 해상교통 전문 법집행을 벌였고 대만 해순서가 공무선 3척을 전 과정 감시하며 상선 호출 방송에 반박 방송을 했다고 CNA가 전했다.",
       "sources": [
         {
-          "name": "CNA(중앙통신사)",
+          "name": "CNA",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202612250204.aspx",
-          "published_at": "2026-12-25T18:22:55+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612260162.aspx",
+          "published_at": "2026-12-26T20:46:00+08:00"
+        },
+        {
+          "name": "CNA",
+          "tier": "B",
+          "url": "https://www.cna.com.tw/news/aipl/202612260169.aspx",
+          "published_at": "2026-12-26T21:18:00+08:00"
         }
       ],
-      "judged_at": "2026-12-26T11:40:09+00:00"
+      "judged_at": "2026-12-26T23:40:29+00:00"
     },
     {
       "key": "ukraine",
       "observed": true,
       "state": 3,
-      "contribution": 8,
-      "channels": [
-        "c2_nk_ru_cn"
-      ],
-      "summary": "BBC는 성탄 휴전이 끝난 직후 러시아가 키이우 등 우크라이나 전역에 공습을 재개해 키이우에서 최소 1명이 숨지고 14명이 다쳤다고 전했다.",
+      "contribution": 0,
+      "channels": [],
+      "summary": "BBC는 성탄 휴전 종료 직후 러시아가 키이우에 탄도미사일 공습을 재개해 최소 1명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-          "published_at": "2026-12-26T09:35:19+00:00"
+          "published_at": "2026-12-26T13:05:14+00:00"
         }
       ],
-      "judged_at": "2026-12-26T11:40:09+00:00"
+      "judged_at": "2026-12-26T23:40:29+00:00"
     },
     {
       "key": "scs_ecs",
@@ -63,23 +67,23 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-26T18:14:00+08:00",
+          "published_at": "2026-12-27T00:00:00+08:00",
           "kind": "feed"
         },
         {
           "name": "Rappler",
           "url": "https://www.rappler.com/feed/",
-          "published_at": "2026-12-26T17:25:02+08:00",
+          "published_at": "2026-12-26T20:36:48+08:00",
           "kind": "feed"
         },
         {
-          "name": "BBC 아시아",
+          "name": "BBC",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-26T05:10:00+00:00",
+          "published_at": "2026-12-26T23:05:52+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-26T11:40:09+00:00"
+      "judged_at": "2026-12-26T23:40:29+00:00"
     },
     {
       "key": "mideast",
@@ -87,32 +91,33 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "트럼프는 이란에 대한 추가 군사작전 계획이 당장은 없다고 말했고, 베이루트 공항 접근이 헤즈볼라 지지자 시위로 막혔다.",
+      "summary": "이스라엘군은 베이루트 남쪽에서 헤즈볼라 군사 총책을 겨냥한 공습을 했다고 밝혔다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-          "published_at": "2026-12-23T15:26:37+00:00"
-        },
-        {
-          "name": "BBC",
-          "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-          "published_at": "2026-12-23T16:56:28+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "published_at": "2026-12-26T21:38:10+00:00"
         }
       ],
-      "judged_at": "2026-12-26T11:40:09+00:00"
+      "judged_at": "2026-12-26T23:40:29+00:00"
     },
     {
       "key": "us_posture",
-      "observed": false,
-      "state": null,
+      "observed": true,
+      "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "",
-      "sources": [],
-      "judged_at": null
+      "summary": "Stars and Stripes는 일본이 주일미군 신사령부 건설비 14억 달러를 부담하기로 했다고 전했다.",
+      "sources": [
+        {
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-25/japan-us-forces-japan-special-measures-23857767.html",
+          "published_at": "2026-12-25T08:15:43+00:00"
+        }
+      ],
+      "judged_at": "2026-12-26T23:40:29+00:00"
     }
   ],
   "channels": [
@@ -123,8 +128,8 @@
     },
     {
       "key": "c2_nk_ru_cn",
-      "observed": true,
-      "value": 8
+      "observed": false,
+      "value": 0
     },
     {
       "key": "c3_simul",
@@ -145,6 +150,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-26T22:10:37+00:00"
+    "computed_at": "2026-12-26T23:52:00+00:00"
   }
 }

@@ -1,53 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 도발 12월 26일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 오늘",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 노동당 전원회의 12월 김정은",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Reuters"
     ],
     "logistics": [
-      "북한 합참 발표 도발 12월 26일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Reuters"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL",
-      "북한 합참 발표 도발 12월 26일"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 오늘"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "GPS 교란 해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 진돗개 데프콘 North Korea missile launch Japan Ministry of Defense"
+      "김정은 방중 Kim Jong Un China Russia visit 서해 구조물"
     ],
     "parade_massing": [
-      "북한 노동당 전원회의 12월 김정은",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "북한 노동당 전원회의 12월 김정은",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Reuters"
     ],
     "gov_warning": [
-      "서해 구조물 주한미군 감축 진돗개 데프콘 North Korea missile launch Japan Ministry of Defense"
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "North Korea Reuters"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
-    ]
+    "calm": []
   },
   "opened": [
-    "https://www.newsis.com/view/NISX20261222_0003918450",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.koreajoongangdaily.com/korea/noth-koreas-kim-sets-2027-priorities-with-nuclear-plans-unclear/13031519"
+    "https://www.nknews.org/",
+    "https://www.yna.co.kr/view/AKR20261227008300009",
+    "https://www.yna.co.kr/view/AKR20261224138500504",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "최근 24시간 내 북한발 신규 군사 징후는 확인되지 않았다(12/18~21 전원회의 결과는 12/22 보도로 24시간 경과, 대남·대미 직접 메시지 없음). 국내 수집기 후보(이란·핀란드·재심 판결 등)는 모두 한반도 징후와 무관하고 접경 열점 후보도 없다.",
+  "overall_summary": "새 군사 징후 없음; 국내 감지 묶음(drone_balloon)은 나토 상공 러 드론 기사로 한반도와 무관. 접경 열점·훈련 이상 보도 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,7 +52,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "국내 언론 묶음 drone_balloon(연합·SBS)은 나토 상공 러 드론 보도로 한반도 무관 — 배경 아님·징후 아님."
     },
     "electronic_cyber": {
       "status": "none"
@@ -80,7 +74,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-26T22:10:37+00:00",
+  "checked_at": "2026-12-26T23:52:00+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

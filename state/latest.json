@@ -1,69 +1,75 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 도발 12월 26일",
-      "North Korea Reuters December 26 2026"
+      "북한 합참 발표 12월 26일",
+      "North Korea missile launch nuclear Reuters"
     ],
     "nuclear": [
-      "North Korea Reuters December 26 2026",
-      "북한 합참 도발 12월 26일"
+      "North Korea missile launch nuclear Reuters",
+      "북한 합참 발표 12월 26일"
     ],
     "logistics": [
-      "북한 합참 도발 12월 26일",
-      "North Korea Reuters December 26 2026"
+      "북한 합참 발표 12월 26일",
+      "North Korea missile launch nuclear Reuters"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순",
-      "North Korea Reuters December 26 2026"
+      "귀순 북한군 병사 軍 MDL 월선 민간인 선박 귀순",
+      "North Korean soldier crosses border defects boat eight relatives AP"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월",
+      "관세청 사이버 공격 개인정보 86만 유출"
     ],
     "foreign_forces": [
-      "김정은 방러 방중 Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ],
     "parade_massing": [
-      "북한 합참 도발 12월 26일",
-      "North Korea Reuters December 26 2026"
+      "북한 합참 발표 12월 26일",
+      "North Korea missile launch nuclear Reuters"
     ],
     "nk_internal": [
-      "북한 합참 도발 12월 26일",
-      "North Korea Reuters December 26 2026"
+      "북한 합참 발표 12월 26일",
+      "North Korea missile launch nuclear Reuters"
     ],
     "gov_warning": [
-      "북한 합참 도발 12월 26일",
-      "North Korea Reuters December 26 2026"
+      "북한 합참 발표 12월 26일",
+      "North Korea missile launch nuclear Reuters"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "서해 구조물 주한미군 감축 남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://news.tf.co.kr/read/ptoday/2326418.htm",
-    "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://www.nknews.org/",
-    "https://www.koreatimes.co.kr/southkorea/northkorea",
-    "https://www.jcs.mil.kr"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting",
+    "https://www.koreaherald.com/",
+    "https://www.newsis.com/"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았다(김규하 합참의장 현장점검, 이재명 대통령 핵잠수함 발언 등 배경 보도뿐). 검색에 잡힌 「37일 만의 CRBM·방사포 발사」는 2026-05-26 사건 기사로 확인돼 배경으로 제외했고, 직전 회차와 같은 평온 상태다.",
+  "overall_summary": "최근 24시간 새 군사 도발·접경 사건·전략무기 징후는 확인되지 않았다. 북한은 12/22 전원회의 핵태세 강화 발언과 12/26 삼지연 스키장 개장, 대일 비난 담화 수준이며 접경 열점 0건으로 평소 범위다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/22 전원회의 결어에서 김정은이 '추가적 결정적 조치'를 언급했으나 구체 내용·실험 정황 없음(배경)."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "24시간 안 새 접경 사건·귀순 보도 없음(12/25 AP 귀순 기획기사는 회고성 배경)."
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "관세청 사이버 공격 86만 건 노출 가능성 헤드라인(코리아헤럴드)·北 해커 AI 악용 가상자산 탈취 속보(뉴시스) — 원문 미확인·귀속 미확정, 배경."
     },
     "foreign_forces": {
       "status": "none"
@@ -81,7 +87,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-26T12:11:05+00:00",
+  "checked_at": "2026-12-26T13:11:52+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

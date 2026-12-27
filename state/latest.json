@@ -1,46 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 27일"
+      "북한 합참 발표 12월 27일",
+      "North Korea Reuters"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 27일"
+      "North Korea Reuters"
     ],
     "logistics": [
       "북한 합참 발표 12월 27일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 발표 12월 27일"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 27일"
+      "North Korea Reuters"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 27일"
+      "North Korea Reuters"
     ],
     "gov_warning": [
       "북한 합참 발표 12월 27일"
     ],
     "hybrid_ops": [
-      "북한 합참 발표 12월 27일"
+      "국가보안법 구속 간첩 혐의"
     ],
     "calm": [
-      "North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261225502556",
-    "https://www.koreatimes.co.kr/foreignaffairs/north-korea",
     "https://www.nknews.org/",
-    "https://www.nknews.org/2026/12/south-korea-will-respond-decisively-to-norths-provocations-jcs-chief-says/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261225502556"
   ],
-  "overall_summary": "24시간 내 새 군사 징후는 확인되지 않았다(수집기 후보는 모두 무관, 접경 열점 후보 0건). 신임 합참의장의 대비태세 강조 등은 배경이다.",
+  "overall_summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없고, 국내 언론 수집 묶음도 모두 해외·국내 정치 기사였다. 직전 회차(평시 0)와 같은 평온 상태이며 접경 열점 후보는 대조하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,7 +60,8 @@
       "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "12월 초 김정은 방중은 24시간 지난 배경이며 새 확인 사건 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -73,7 +76,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T02:10:43+00:00",
+  "checked_at": "2026-12-27T04:10:51+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

@@ -1,48 +1,47 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 합참 발표 12월 27일",
-      "North Korea Kim Jong Un news"
-    ],
-    "nuclear": [
-      "North Korea Kim Jong Un news"
-    ],
-    "logistics": [
-      "북한 합참 발표 12월 27일"
-    ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 2026년 12월",
-      "북한 합참 발표 12월 27일"
+      "지뢰 발견 DMZ 북한 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격 12월 27일"
+      "해킹 개인정보 유출 사이버 공격 12월",
+      "North Korea hackers attributed FBI"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un news",
-      "North Korea missile launch Japan Ministry of Defense December 2026"
-    ],
-    "parade_massing": [
-      "North Korea Kim Jong Un news"
-    ],
-    "nk_internal": [
-      "North Korea Kim Jong Un news"
+      "North Korea Reuters Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "North Korea missile launch Japan Ministry of Defense December 2026"
+      "북한 합참 발표 12월 27일"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강"
+    ],
+    "nuclear": [
+      "North Korea nuclear Yongbyon Punggye-ri activity"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 비축",
+      "North Korea ammunition logistics shipment"
+    ],
+    "parade_massing": [
+      "북한 열병식 집결",
+      "North Korea parade massing"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제",
+      "North Korea wartime state mobilization"
     ],
     "hybrid_ops": [
-      "GPS 교란 북한 해킹 개인정보 유출 사이버 공격 12월 27일"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ]
   },
   "opened": [
     "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://thedefensepost.com/2026/12/09/north-korea-ballistic-missile-sea/"
+    "https://www.nknews.org/"
   ],
-  "overall_summary": "최근 24시간 새 군사 도발·핵·병력 징후는 확인되지 않았고, 세계일보의 북한 해킹조직 AI 가짜 영상통화 가상자산 탈취 보도(WSJ 인용)만 정례 사이버 동향으로 이어진다. 12/9~10 발사 이후 추가 발사 보도는 없다. 접경 남측 열점 후보 0건.",
+  "overall_summary": "최근 24시간 새 군사 도발·핵·병력 징후는 확인되지 않았고, 세계일보의 북한 해킹조직 AI 가짜 영상통화 가상자산 탈취 보도(WSJ 인용)만 정례 사이버 동향으로 이어진다. 접경 남측 열점 후보 0건, 국방일보는 합참의장 현장점검(12/24)만 보도했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +59,7 @@
       "status": "single",
       "routine": true,
       "summary": "세계일보가 WSJ 보도를 인용해 북한 해킹조직의 AI 가짜 영상통화 가상자산 탈취(FBI 「FaceStealer」, 4억 달러 이상)를 보도했다(가상자산 탈취 수사·동향 보도).",
-      "meaning": "사이버 금전 탈취 동향으로 군사 긴장과는 직접 연관이 낮다.",
+      "meaning": "사이버 탈취 동향 보도로 군사 위협 직결은 아니다.",
       "sources": [
         {
           "name": "세계일보",
@@ -68,7 +67,11 @@
           "url": "https://www.segye.com/newsView/20261227507836"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "FBI가 작전명 FaceStealer로 명명, 4억 달러 이상 탈취 파악"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none"
@@ -86,7 +89,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T13:10:43+00:00",
+  "checked_at": "2026-12-27T15:10:49+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

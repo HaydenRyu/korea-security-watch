@@ -1,45 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 27일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 도발 12월 27일",
+      "North Korea Reuters December 27 2026"
     ],
     "nuclear": [
-      "북한 합참 12월 27일",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Reuters December 27 2026",
+      "북한 합참 도발 12월 27일"
     ],
     "logistics": [
-      "북한 합참 12월 27일",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Reuters December 27 2026",
+      "북한 합참 도발 12월 27일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 도발 12월 27일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격"
+      "GPS 교란 해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
+      "김정은 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 12월 27일"
+      "북한 합참 도발 12월 27일"
     ],
     "nk_internal": [
-      "북한 합참 12월 27일"
+      "North Korea Reuters December 27 2026"
     ],
     "gov_warning": [
-      "북한 합참 12월 27일"
+      "북한 합참 도발 12월 27일"
     ],
     "hybrid_ops": [
-      "북한 합참 12월 27일"
+      "지뢰 발견 DMZ 귀순"
     ]
   },
   "opened": [
-    "https://www.nknews.org/category/news/",
-    "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
+    "https://www.segye.com/newsView/20261225502556",
+    "https://www.nknews.org/category/news/"
   ],
-  "overall_summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없다(NK News·코리아타임스 12/25~27 기사에 발사·접경 사건 없음, 삼지연 스키장 개장·북러 관광·의료 교류만). 접경 열점 후보 0건, 국내 수집 묶음은 해외·정치 기사로 직전 회차와 같은 평시다.",
+  "overall_summary": "최근 24시간 안에 새로 확인된 북한발 군사 징후는 없다. 합참의장 신임 현장점검(12/24) 등 배경 보도만 있으며 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,7 +52,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "신규 충돌·지뢰 발견 보도 없음; 합참의장 현장점검과 12/23 유실지뢰 누적 보도는 배경."
     },
     "electronic_cyber": {
       "status": "none"
@@ -72,7 +74,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T08:10:14+00:00",
+  "checked_at": "2026-12-27T10:11:01+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

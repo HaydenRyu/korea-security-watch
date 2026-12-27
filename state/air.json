@@ -1,10 +1,18 @@
 {
- "at": "2026-12-27T13:24:40+00:00",
- "south": 65,
- "area": 78,
- "baseline": 56.0,
- "ratio": 1.16,
- "samples": 6,
- "mil": [],
+ "at": "2026-12-27T14:14:40+00:00",
+ "south": 36,
+ "area": 47,
+ "baseline": 23,
+ "ratio": 1.57,
+ "samples": 9,
+ "mil": [
+  {
+   "type": "GLEX",
+   "name": "정찰용 비즈니스젯 가능",
+   "call": "",
+   "lat": 36.64,
+   "lon": 126.83
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

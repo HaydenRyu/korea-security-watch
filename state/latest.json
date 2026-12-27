@@ -2,55 +2,55 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 27일",
-      "North Korea Reuters December 27 2026"
+      "North Korea news December 27 2026"
     ],
     "nuclear": [
-      "북한 노동당 전원회의 12월",
-      "North Korea Reuters December 27 2026"
+      "북한 합참 발표 12월 27일",
+      "North Korea news December 27 2026"
     ],
     "logistics": [
       "북한 합참 발표 12월 27일",
-      "North Korea Reuters December 27 2026"
+      "North Korea news December 27 2026"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란 12월 26일"
+      "GPS 교란 해킹 공격 랜섬웨어 공격",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 OR 서해 구조물 OR 주한미군 감축 12월",
-      "North Korea Reuters December 27 2026"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 노동당 전원회의 12월"
+      "North Korea news December 27 2026"
     ],
     "nk_internal": [
-      "북한 노동당 전원회의 12월"
+      "North Korea news December 27 2026"
     ],
     "gov_warning": [
       "북한 합참 발표 12월 27일"
     ],
     "hybrid_ops": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 간첩 혐의 국가보안법 구속"
+      "간첩 혐의 국가보안법 구속"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안"
     ]
   },
   "opened": [
-    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1457544",
     "https://www.koreatimes.co.kr/southkorea/defense",
-    "https://zdnet.co.kr/view/?no=20261223184614"
+    "https://www.segye.com/newsView/20261225502556",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "최근 24시간 새 도발·군사 징후는 확인되지 않았다. 12/18~21 전원회의의 핵태세 강화 발언은 배경이며 접경 열점·국내 보도 후보에서도 새 사건이 없다.",
+  "overall_summary": "최근 24시간 새 도발·군사 징후는 확인되지 않았다. 국내 수집 묶음은 모두 해외 사건·논평이고 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "12/18~21 전원회의 확대회의에서 김정은이 핵태세 강화 「결정적 추가조치」를 밝혔으나 내용 비공개이고 첫 보도(12/22 KST)가 24시간을 넘어 배경으로만 둔다."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -59,11 +59,11 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "국내 금융·공공 해킹 연쇄(국정원 공공 사이버 경보 12/15 「주의」)는 귀속 미확인이며 이번 24시간 새 사건 없음."
+      "status": "none"
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/2 김정은 방중과 12/23 주한미군 역할 조정 보도(동아 단독, 미확인)는 24시간 밖·미확인이라 배경으로만 둔다."
     },
     "parade_massing": {
       "status": "none"
@@ -78,7 +78,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T00:11:10+00:00",
+  "checked_at": "2026-12-27T01:10:33+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

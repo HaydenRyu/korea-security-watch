@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T05:47:33+00:00",
+ "fetched_at": "2026-12-27T06:55:29+00:00",
  "status": "partial",
  "status_detail": "국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-27T04:35:46+00:00",
@@ -8,8 +8,8 @@
   "feeds": 15,
   "feeds_failed": 1,
   "fetched": 1049,
-  "hits": 17,
-  "clusters": 16,
+  "hits": 15,
+  "clusters": 14,
   "by_group": {
    "summit": 2,
    "usfk": 5,
@@ -17,9 +17,7 @@
    "drone_balloon": 3,
    "mine": 1,
    "fire": 2,
-   "hybrid": 1,
-   "spy": 1,
-   "alert": 2
+   "alert": 1
   }
  },
  "outlets": {
@@ -45,7 +43,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 4
+   "hits": 3
   },
   "세계일보": {
    "feeds": 2,
@@ -92,18 +90,8 @@
    "max_independent": 1,
    "latest": "2026-12-26T02:16:00+00:00"
   },
-  "hybrid": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-25T10:05:13+00:00"
-  },
-  "spy": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-25T10:05:13+00:00"
-  },
   "alert": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-24T07:34:35+00:00"
   }
@@ -203,7 +191,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "세계일보",

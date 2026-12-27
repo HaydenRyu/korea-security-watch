@@ -1,59 +1,52 @@
 {
   "coverage": {
     "border_clash": [
-      "북한 합참 발표 지뢰 발견 DMZ 귀순",
-      "목함지뢰 해안"
+      "북한 합참 지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "사이버 공격"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중",
-      "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "nuclear": [
-      "북한 전원회의 핵"
-    ],
-    "gov_warning": [
-      "진돗개 데프콘 발령"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속",
-      "북한 해킹 귀속 FBI"
-    ],
-    "calm": [
-      "남북 대화 제안",
-      "통신선 복원"
+      "김정은 방중 방러 서해 구조물 주한미군 감축"
     ],
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "North Korea Reuters December 27 2026"
+    ],
+    "nuclear": [
+      "North Korea Reuters December 27 2026"
     ],
     "logistics": [
-      "북한 탄약 군수 수송"
+      "North Korea Reuters December 27 2026"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "North Korea Reuters December 27 2026"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제"
+      "North Korea Reuters December 27 2026"
+    ],
+    "gov_warning": [
+      "North Korea Reuters December 27 2026"
+    ],
+    "hybrid_ops": [
+      "북한 합참 지뢰 발견 DMZ 귀순"
+    ],
+    "calm": [
+      "North Korea Reuters December 27 2026"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting"
+    "https://www.nknews.org/category/news/",
+    "https://www.cfr.org/global-conflict-tracker/conflict/north-korea-crisis/alerts",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "최근 24시간 새 군사 도발·핵·병력 징후는 없고, 세계일보의 북한 해킹조직 AI 가짜 영상통화 코인 탈취 보도만 정례 사이버 동향이다. 접경 열점 후보 0건, 12/18~21 전원회의는 구체 대남·대미 메시지 없이 핵 강화 기조 유지로 24시간 경과 배경이다.",
+  "overall_summary": "최근 24시간 새 군사 도발·핵·병력 징후는 없고, 세계일보의 북한 연계 AI 가짜 영상통화 코인 탈취 보도만 정례 사이버 동향이다. 접경 열점 후보 0건, 국내 언론 수집 묶음 중 한반도 사건 징후 없음(영국 GPS 교란은 러시아발 의심).",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none",
-      "summary": "전원회의(12/18~21) 핵 강화 언급은 24시간 경과한 배경이며 구체 조치 미공개."
+      "status": "none"
     },
     "logistics": {
       "status": "none"
@@ -64,9 +57,9 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "attribution": "unknown",
-      "summary": "세계일보가 북한 해킹조직의 AI 가짜 영상통화 가상자산 탈취(FBI 「페이스 스틸러」, 4억 달러 이상)를 보도했다(수사·동향 보도).",
-      "meaning": "사이버 탈취 동향으로 군사 위협 직결은 아니다.",
+      "attribution": "nk",
+      "summary": "세계일보가 WSJ·FBI 「페이스 스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
+      "meaning": "북한 연계 사이버 자금 조달 동향이며 군사 위협 아님.",
       "sources": [
         {
           "name": "세계일보",
@@ -74,11 +67,7 @@
           "url": "https://www.segye.com/newsView/20261227507836"
         }
       ],
-      "confidence": "중간",
-      "facts": [
-        "FBI가 작전명 페이스 스틸러로 명명, 4억 달러 이상 탈취 파악"
-      ],
-      "speculation": []
+      "confidence": "중간"
     },
     "foreign_forces": {
       "status": "none"
@@ -96,7 +85,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T18:10:44+00:00",
+  "checked_at": "2026-12-27T20:10:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

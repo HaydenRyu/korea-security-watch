@@ -1,80 +1,60 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "North Korea missile Kim Jong Un December 2026",
+      "North Korea news December 28 2026"
     ],
     "logistics": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "North Korea ammunition shipment Russia troops"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 NLL",
-      "North Korea Reuters December 28 2026"
+      "지뢰 발견 DMZ 귀순",
+      "North Korea attributed FBI hackers DMZ NLL"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출",
+      "세계일보 FBI 북한 해커 AI 사칭 가상자산 4억 달러"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Reuters December 28 2026"
+      "김정은 방러 방중 서해 구조물 주한미군 감축",
+      "North Korea ammunition shipment Russia troops"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "북한 준전시 등화관제 민방위 열병식"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "북한 준전시 등화관제 민방위 열병식"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Reuters December 28 2026"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hackers DMZ NLL"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
+    "https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html",
     "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
-    "https://www.segye.com/newsView/20261227507836",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261222/nk-leader-highlights-unspecified-decisive-measures-to-expand-nuclear-capability-at-key-party-meeting"
+    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
   ],
-  "overall_summary": "신규 군사 징후는 확인되지 않았다. 12/18~21 전원회의의 핵전력 강화 언급과 합참의장 현장점검은 배경이며 접경 열점 후보도 없었다.",
+  "overall_summary": "신규 군사 징후는 확인되지 않았다. 12/18~21 전원회의 핵태세 강화(세부 미공개)와 12월 중순 단거리 탄도미사일 발사가 배경이며 12/24 합참의장 전방 점검은 대비태세 강조 수준이다. 접경 열점 후보 0건, 검색 일부는 영어·한국어 중 한쪽만 수행했다.",
   "items": {
     "troop_movement": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "none",
-      "summary": "전원회의(12/21 폐막)의 「추가 결정적 조치」 언급뿐 구체 행동 없음 — 배경."
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
       "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "nk",
-      "summary": "세계일보가 FBI 발표를 인용해 북한 해커가 AI로 지인을 사칭해 4억 달러 이상 가상자산을 탈취했다고 전했다(동향 보도, 정례).",
-      "sources": [
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261227507836"
-        }
-      ],
-      "confidence": "중간"
     },
     "foreign_forces": {
       "status": "none"
@@ -90,16 +70,18 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "none",
+      "summary": "12/21 전원회의 핵태세 강화 발표는 24시간 경과, 세부 조치 미공개로 배경 처리."
+    },
+    "electronic_cyber": {
+      "status": "none",
+      "summary": "24시간 경과 — FBI 발표는 11월 중순 보도, 이번 회차 신규 해킹·GPS 교란 보도 없음."
     }
   },
-  "checked_at": "2026-12-28T18:10:59+00:00",
-  "grade": 1,
-  "grade_label": "주의",
-  "active": [],
-  "held": {
-    "raw_grade": 0,
-    "raw_label": "평시",
-    "at": "2026-12-28T20:11:45+00:00",
-    "summary": "신규 군사 징후는 확인되지 않았다. 12/28 김정은 헌법 기념 행사 등 내부 동정만 있었고 접경 열점 후보는 0건이다. 영어 검색은 일부 항목만 수행했다."
-  }
+  "checked_at": "2026-12-28T21:11:46+00:00",
+  "grade": 0,
+  "grade_label": "평시",
+  "active": []
 }

@@ -1,59 +1,57 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
-    ],
-    "nuclear": [
-      "North Korea missile Kim Jong Un December 2026",
-      "North Korea news December 28 2026"
+      "북한 병력 이동 전방 증강 군수 탄약 비축"
     ],
     "logistics": [
-      "North Korea ammunition shipment Russia troops"
+      "북한 병력 이동 전방 증강 군수 탄약 비축"
     ],
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea attributed FBI hackers DMZ NLL"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출",
-      "세계일보 FBI 북한 해커 AI 사칭 가상자산 4억 달러"
-    ],
-    "foreign_forces": [
-      "김정은 방러 방중 서해 구조물 주한미군 감축",
-      "North Korea ammunition shipment Russia troops"
+    "nuclear": [
+      "North Korea nuclear Yongbyon Punggye-ri troops logistics"
     ],
     "parade_massing": [
-      "북한 준전시 등화관제 민방위 열병식"
+      "북한 준전시 등화관제 열병식 집결 노농적위군"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 민방위 열병식"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "북한 준전시 등화관제 열병식 집결 노농적위군"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI hackers DMZ NLL"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    "border_clash": [
+      "목함지뢰 발견 DMZ 귀순"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+    ],
+    "foreign_forces": [
+      "North Korea Reuters Kim Jong Un China Russia visit"
+    ],
+    "gov_warning": [
+      "북한 미사일 도발 합참 12월 28일"
     ]
   },
   "opened": [
-    "https://www.stripes.com/theaters/asia_pacific/2026-12-23/north-korea-kim-jong-un-missile-ballistic-23839330.html",
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
-    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+    "https://en.yna.co.kr/view/AEN20261229000300315",
+    "https://en.yna.co.kr/view/AEN20261228005100315",
+    "https://en.yna.co.kr/view/AEN20261224006900315",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "신규 군사 징후는 확인되지 않았다. 12/18~21 전원회의 핵태세 강화(세부 미공개)와 12월 중순 단거리 탄도미사일 발사가 배경이며 12/24 합참의장 전방 점검은 대비태세 강조 수준이다. 접경 열점 후보 0건, 검색 일부는 영어·한국어 중 한쪽만 수행했다.",
+  "overall_summary": "신규 군사 징후는 확인되지 않았다. 국내 수집 묶음에 북한 군사 사안이 없고 접경 열점 후보도 없으며, 일부 항목은 검색이 한쪽 언어·1회에 그쳤다.",
   "items": {
     "troop_movement": {
+      "status": "none"
+    },
+    "nuclear": {
       "status": "none"
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
+      "status": "none"
+    },
+    "electronic_cyber": {
       "status": "none"
     },
     "foreign_forces": {
@@ -70,17 +68,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "none",
-      "summary": "12/21 전원회의 핵태세 강화 발표는 24시간 경과, 세부 조치 미공개로 배경 처리."
-    },
-    "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 경과 — FBI 발표는 11월 중순 보도, 이번 회차 신규 해킹·GPS 교란 보도 없음."
     }
   },
-  "checked_at": "2026-12-28T21:11:46+00:00",
+  "checked_at": "2026-12-28T22:11:20+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

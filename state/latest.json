@@ -1,52 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 28일"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Reuters December 28 2026"
     ],
     "logistics": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 28일"
     ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 12월"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 북한 GPS 교란"
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "남북 대화 제안 통신선 복원 주한미군 감축 서해 구조물 간첩 혐의 국가보안법 구속"
+      "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 28일"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "North Korea Reuters December 28 2026"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 28일",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 발표 12월 28일"
     ],
     "hybrid_ops": [
-      "남북 대화 제안 통신선 복원 주한미군 감축 서해 구조물 간첩 혐의 국가보안법 구속"
+      "North Korea Reuters December 28 2026"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 주한미군 감축 서해 구조물 간첩 혐의 국가보안법 구속"
+      "North Korea Reuters December 28 2026"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912268"
+    "https://www.koreatimes.co.kr/southkorea/defense",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
+    "https://www.segye.com/newsView/20261013513547"
   ],
-  "overall_summary": "신규 군사 징후는 확인되지 않았고 합참의장 취임 후 첫 현장점검 등 정례 동향뿐이다. 북한 연계 AI 가짜 영상통화 가상자산 탈취 보도가 이어지나 수사·동향 보도 성격이다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았고 사이버 동향 보도(정례)만 이어진다. 접경 열점 후보 0건, 직전 회차와 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -63,7 +57,7 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "summary": "세계일보가 WSJ·FBI 보도 인용 북한 연계 AI 가짜 영상통화 가상자산 탈취(피해 1,400명 이상)를 보도했다(수사·동향 보도, 정례).",
+      "summary": "세계일보가 WSJ 보도를 인용해 북한 연계 해커가 AI로 얼굴을 위장해 가상자산을 탈취(피해 1,400명 이상)했다고 전했다(동향 보도, 정례).",
       "sources": [
         {
           "name": "세계일보",
@@ -89,7 +83,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-28T08:10:44+00:00",
+  "checked_at": "2026-12-28T09:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

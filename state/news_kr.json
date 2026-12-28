@@ -1,31 +1,30 @@
 {
- "fetched_at": "2026-12-28T22:19:49+00:00",
+ "fetched_at": "2026-12-28T23:33:36+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-28T22:19:49+00:00",
+ "last_ok_at": "2026-12-28T23:33:36+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1103,
-  "hits": 14,
-  "clusters": 10,
+  "fetched": 1100,
+  "hits": 12,
+  "clusters": 9,
   "by_group": {
    "alert": 3,
    "influence": 1,
-   "border": 2,
-   "fire": 3,
-   "summit": 1,
    "drone_balloon": 1,
-   "hybrid": 1
+   "hybrid": 1,
+   "border": 1,
+   "fire": 2
   }
  },
  "outlets": {
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 543,
-   "hits": 13
+   "count": 540,
+   "hits": 11
   },
   "SBS": {
    "feeds": 3,
@@ -63,27 +62,12 @@
   "alert": {
    "clusters": 3,
    "max_independent": 2,
-   "latest": "2026-12-28T22:19:49+00:00"
+   "latest": "2026-12-28T23:33:36+00:00"
   },
   "influence": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-28T22:19:49+00:00"
-  },
-  "border": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-28T16:47:30+00:00"
-  },
-  "fire": {
-   "clusters": 3,
-   "max_independent": 1,
-   "latest": "2026-12-28T16:47:30+00:00"
-  },
-  "summit": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-28T16:47:30+00:00"
+   "latest": "2026-12-28T23:33:36+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -94,6 +78,16 @@
    "clusters": 1,
    "max_independent": 2,
    "latest": "2026-12-28T07:59:16+00:00"
+  },
+  "border": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-28T05:55:00+00:00"
+  },
+  "fire": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-28T02:17:40+00:00"
   }
  },
  "feeds": [
@@ -102,7 +96,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 63,
+   "count": 60,
    "hits": 6
   },
   {
@@ -135,7 +129,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 0
   },
   {
    "outlet": "SBS",

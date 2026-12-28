@@ -1,52 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 28일 속보",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 합참 12월 28일 발표",
+      "North Korea troops DMZ"
     ],
     "nuclear": [
-      "북한 합참 12월 28일 속보",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 전원회의 12월",
+      "North Korea nuclear Kim Jong Un"
     ],
     "logistics": [
-      "북한 합참 12월 28일 속보",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 군수 탄약 수송",
+      "North Korea ammunition shipment Russia"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "북한 합참 12월 28일 속보"
+      "목함지뢰 해안 발견 DMZ 귀순",
+      "North Korea DMZ NLL"
     ],
     "electronic_cyber": [
-      "해킹 공격 개인정보 유출",
-      "얼굴 훔치는 北해커 가짜 영상통화"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
       "North Korea Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
+      "김정은 방중"
     ],
     "parade_massing": [
-      "북한 합참 12월 28일 속보"
+      "북한 열병식 병력 집결",
+      "North Korea parade"
     ],
     "nk_internal": [
-      "북한 합참 12월 28일 속보",
-      "North Korea Kim Jong Un China Russia visit"
+      "북한 준전시 등화관제",
+      "North Korea mobilization"
     ],
     "gov_warning": [
-      "북한 합참 12월 28일 속보"
+      "북한 합참 12월 28일 발표",
+      "진돗개 발령"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원"
+      "North Korea talks offer missile December 2026"
     ]
   },
   "opened": [
+    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://www.newspim.com/news/view/20261225000025",
-    "https://www.nknews.org/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 없고, 북한 해킹 조직의 가상자산 탈취 보도(정례)만 있다. 접경 열점 후보는 없고 직전 회차와 같은 수준이다.",
+  "overall_summary": "24시간 안에 새로 확인된 군사 도발·접경 사건은 없고, 세계일보의 FBI 귀속 북한 AI 가상자산 탈취 보도만 정례 동향으로 이어진다. 접경 열점 후보 0건이며 직전 회차와 같은 평온 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,15 +61,14 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "합참의장 현장점검 발언(12/24, 유실지뢰 제거 당부)뿐 새 접경 사건은 없다."
+      "status": "none"
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "nk",
       "summary": "세계일보가 FBI 「페이스스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
-      "meaning": "북한 해킹 조직의 자금 확보 동향으로 군사 위협과 직접 관련은 낮다.",
+      "meaning": "사이버 탈취 동향 보도로 군사 위협 직결은 아니다.",
       "sources": [
         {
           "name": "세계일보",
@@ -74,7 +76,12 @@
           "url": "https://www.segye.com/newsView/20261227507836"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "WSJ 분석 피해자 1400여 명",
+        "FBI 4억 달러 이상 탈취 파악"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none"
@@ -92,7 +99,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-28T00:11:01+00:00",
+  "checked_at": "2026-12-28T03:10:37+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

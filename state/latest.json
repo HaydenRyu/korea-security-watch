@@ -1,45 +1,47 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강"
+      "북한 합참 발표 12월 28일"
     ],
     "nuclear": [
-      "North Korea nuclear Yongbyon"
-    ],
-    "border_clash": [
-      "북한 합참 12월 28일 발표",
-      "지뢰 발견 DMZ 귀순"
-    ],
-    "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월 2026"
-    ],
-    "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "nk_internal": [
-      "북한 준전시 노농적위군 등화관제"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 북한 경고"
-    ],
-    "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "North Korea Reuters"
     ],
     "logistics": [
-      "북한 군수 탄약 수송 비축"
+      "North Korea Reuters"
+    ],
+    "border_clash": [
+      "목함지뢰 발견 귀순 DMZ"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 GPS 교란",
+      "성탄절 AI 해킹 은행 정부 뚫렸다 금융감독원"
+    ],
+    "foreign_forces": [
+      "김정은 방러 방중 Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
     ],
     "parade_massing": [
-      "North Korea military parade preparations satellite"
+      "북한 합참 발표 12월 28일"
+    ],
+    "nk_internal": [
+      "North Korea Reuters"
+    ],
+    "gov_warning": [
+      "북한 합참 발표 12월 28일"
+    ],
+    "hybrid_ops": [
+      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
+    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://www.mt.co.kr/tech/2026/12/21/2026122108390047168",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.yna.co.kr/view/AKR20261228071700004"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "군사 징후 없이 북한 연계 사이버 가상자산 탈취 보도(정례)만 이어진다. 접경 열점·합참 발표는 확인되지 않았다.",
+  "overall_summary": "새 군사 징후 없음; 북한 연계 AI 사이버 탈취 보도만 정례 수준. 접경 열점 후보 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,13 +53,15 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "국방일보: 합참의장 취임 후 첫 현장점검(12/24), 유실지뢰 탐지작전 당부 — 새 발견·충돌 없음."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
+      "attribution": "nk",
       "summary": "세계일보가 WSJ·FBI 「페이스스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
-      "meaning": "북한 연계 사이버 가상자산 탈취 동향으로 군사 징후는 아니다.",
+      "meaning": "북한 해킹 조직의 AI 악용 자금 확보 동향이며 군사 징후는 아니다.",
       "sources": [
         {
           "name": "세계일보",
@@ -67,12 +71,13 @@
       ],
       "confidence": "중간",
       "facts": [
-        "세계일보 12/27 보도"
+        "WSJ·FBI 보도 인용, 피해 1,400명 이상, 탈취 4억 달러 이상"
       ],
       "speculation": []
     },
     "foreign_forces": {
-      "status": "none"
+      "status": "none",
+      "summary": "김정은 방중(11/30~12/3) 및 북 경제대표단 방러는 이미 알려진 배경이며 24시간 내 새 협력 확인 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -87,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-28T06:11:49+00:00",
+  "checked_at": "2026-12-28T07:10:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

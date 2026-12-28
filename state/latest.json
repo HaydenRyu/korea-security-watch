@@ -1,61 +1,55 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 12월 28일 발표",
-      "North Korea troops DMZ"
+      "북한 합참 발표 12월 28일",
+      "North Korea Reuters missile troops nuclear Kim Jong Un December 2026"
     ],
     "nuclear": [
-      "북한 전원회의 12월",
-      "North Korea nuclear Kim Jong Un"
+      "North Korea Reuters missile troops nuclear Kim Jong Un December 2026"
     ],
     "logistics": [
-      "북한 군수 탄약 수송",
-      "North Korea ammunition shipment Russia"
+      "북한 합참 발표 12월 28일",
+      "North Korea Reuters missile troops nuclear Kim Jong Un December 2026"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순",
-      "North Korea DMZ NLL"
+      "지뢰 발견 목함지뢰 DMZ 귀순 NLL"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 사이버 공격 랜섬웨어"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit",
-      "김정은 방중"
+      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결",
-      "North Korea parade"
+      "북한 합참 발표 12월 28일"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제",
-      "North Korea mobilization"
+      "North Korea Reuters missile troops nuclear Kim Jong Un December 2026"
     ],
     "gov_warning": [
-      "북한 합참 12월 28일 발표",
-      "진돗개 발령"
+      "북한 합참 발표 12월 28일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의",
-      "North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
-      "North Korea talks offer missile December 2026"
+      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://www.upr.org/npr-news/2026-12-22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+    "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
   ],
-  "overall_summary": "24시간 안에 새로 확인된 군사 도발·접경 사건은 없고, 세계일보의 FBI 귀속 북한 AI 가상자산 탈취 보도만 정례 동향으로 이어진다. 접경 열점 후보 0건이며 직전 회차와 같은 평온 수준이다.",
+  "overall_summary": "24시간 안에 새로 확인된 군사 도발·접경 사건은 없다. 세계일보의 FBI 귀속 북한 AI 가상자산 탈취 보도만 정례 동향이고, 12/18~21 전원회의 핵전력 확대 기조(12/22 보도)는 이미 알려진 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/22 보도된 전원회의 핵전력 확대 발언은 24시간 경과한 배경이다."
     },
     "logistics": {
       "status": "none"
@@ -68,7 +62,7 @@
       "routine": true,
       "attribution": "nk",
       "summary": "세계일보가 FBI 「페이스스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
-      "meaning": "사이버 탈취 동향 보도로 군사 위협 직결은 아니다.",
+      "meaning": "사이버 탈취 수법 동향으로 군사 위협 직결은 아니다.",
       "sources": [
         {
           "name": "세계일보",
@@ -78,8 +72,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "WSJ 분석 피해자 1400여 명",
-        "FBI 4억 달러 이상 탈취 파악"
+        "WSJ 분석·FBI 발표 인용, 4억 달러 이상 탈취"
       ],
       "speculation": []
     },
@@ -99,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-28T03:10:37+00:00",
+  "checked_at": "2026-12-28T04:10:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

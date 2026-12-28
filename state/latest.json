@@ -1,46 +1,45 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 28일"
+      "북한 합참 발표 오늘"
     ],
     "nuclear": [
-      "North Korea Reuters December 28 2026"
+      "North Korea Reuters December 28"
     ],
     "logistics": [
-      "북한 합참 발표 12월 28일"
+      "북한 합참 발표 오늘"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월"
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
       "김정은 방중 방러 Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 28일"
+      "북한 합참 발표 오늘"
     ],
     "nk_internal": [
-      "North Korea Reuters December 28 2026"
+      "North Korea Reuters December 28"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 28일"
+      "북한 합참 발표 오늘"
     ],
     "hybrid_ops": [
-      "North Korea Reuters December 28 2026"
+      "North Korea Reuters December 28"
     ],
     "calm": [
-      "North Korea Reuters December 28 2026"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://www.segye.com/newsView/20261227507836",
-    "https://www.koreatimes.co.kr/southkorea/defense",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.segye.com/newsView/20261013513547"
+    "https://www.koreatimes.co.kr/southkorea/defense",
+    "https://www.segye.com/newsView/20261227507836"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았고 사이버 동향 보도(정례)만 이어진다. 접경 열점 후보 0건, 직전 회차와 같다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았고, 북한 연계 해커의 AI 악용 가상자산 탈취 동향 보도(정례)만 이어진다. 국내 언론 수집 묶음은 정치·해외 기사 위주였고 접경 열점 신규 후보 확인 대상 없음, 직전 회차와 같다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -57,7 +56,7 @@
     "electronic_cyber": {
       "status": "single",
       "routine": true,
-      "summary": "세계일보가 WSJ 보도를 인용해 북한 연계 해커가 AI로 얼굴을 위장해 가상자산을 탈취(피해 1,400명 이상)했다고 전했다(동향 보도, 정례).",
+      "summary": "세계일보가 WSJ 보도를 인용해 북한 연계 해커가 AI로 지인을 사칭해 가상자산을 탈취(FBI 집계 4억 달러 이상)했다고 전했다(동향 보도, 정례).",
       "sources": [
         {
           "name": "세계일보",
@@ -83,7 +82,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-28T09:10:48+00:00",
+  "checked_at": "2026-12-28T11:10:42+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

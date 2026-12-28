@@ -1,10 +1,18 @@
 {
- "at": "2026-12-28T07:59:46+00:00",
- "south": 77,
- "area": 100,
- "baseline": 82.5,
- "ratio": 0.93,
- "samples": 4,
- "mil": [],
+ "at": "2026-12-28T09:14:09+00:00",
+ "south": 73,
+ "area": 97,
+ "baseline": 65.5,
+ "ratio": 1.11,
+ "samples": 6,
+ "mil": [
+  {
+   "type": "BE20",
+   "name": null,
+   "call": "HABU11",
+   "lat": 33.47,
+   "lon": 131.99
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

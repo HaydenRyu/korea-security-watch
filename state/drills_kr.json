@@ -1,22 +1,22 @@
 {
  "source": "접경 지자체 공지(철원 RSS · 고성 공지 · 파주 새소식+HWP · 화천 공지+PDF) — 군 사격훈련 주민 안내",
  "note": "참고 자료 · 등급 판정과 무관. 일정은 부대 사정·기상으로 바뀔 수 있다.",
- "fetched_at": "2026-12-28T02:42:07.238731+00:00",
+ "fetched_at": "2026-12-28T09:14:46.201788+00:00",
  "sources": {
   "cheorwon": {
    "name": "철원군",
    "page": "https://www.cwg.go.kr/www/selectBbsNttList.do?bbsNo=24&key=206",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-28T02:42:07.238731+00:00",
-   "count": 10
+   "last_ok_at": "2026-12-28T09:14:46.201788+00:00",
+   "count": 11
   },
   "goseong": {
    "name": "고성군",
    "page": "https://www.gwgs.go.kr/prog/bbsArticle/BBSMSTR_000000000412/list.do",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-28T02:42:07.238731+00:00",
+   "last_ok_at": "2026-12-28T09:14:46.201788+00:00",
    "count": 9
   },
   "paju": {
@@ -24,7 +24,7 @@
    "page": "https://www.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-28T02:42:07.238731+00:00",
+   "last_ok_at": "2026-12-28T09:14:46.201788+00:00",
    "count": 8
   },
   "hwacheon": {
@@ -32,7 +32,7 @@
    "page": "https://www.ihc.go.kr/www/selectBbsNttList.do?bbsNo=11&key=2338",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-28T02:42:07.238731+00:00",
+   "last_ok_at": "2026-12-28T09:14:46.201788+00:00",
    "count": 6
   }
  },
@@ -179,6 +179,24 @@
    "arms": [
     "박격포"
    ],
+   "active_now": false
+  },
+  {
+   "source": "cheorwon",
+   "title": "'27년 1월 승진 과학화훈련장 사격 일정 안내",
+   "url": "https://www.cwg.go.kr/www/selectBbsNttView.do?key=206&bbsNo=24&nttNo=334591",
+   "posted": "2026-12-28",
+   "body": "2027년 1월 승진 과학화훈련장 사격 일정을 붙임과 같이 안내드립니다.\n○ 협조사항\n- 훈련장 1km 이내는 소음과 각종 위험요소가 산재 되었으니, 출입을 금지합니다.\n- 등산도중 길을 잃거나, 훈련장 근처 접근시 안전통제 인원 및 경고간판에 대한 통제를 적극 협조해주시기 바랍니다.\n- 총기·탄약·폭발물·군용물 발견 시 또는 이를 불법 취급하거나 관리 중인 사람을 발견시에는 경찰서 또는 주민 신고망으로 신고 바랍니다.\n(5군단 지휘통제실 주민신고망 : (031) 530-0301 ~ 0304",
+   "unit": "",
+   "first": null,
+   "last": null,
+   "days": [],
+   "places": [
+    "훈련장 1km 이내는 소음과 각종 위험요소가 산재 되었으니, 출입을 금지합니다.",
+    "등산도중 길을 잃거나, 훈련장 근처 접근시 안전통제 인원 및 경고간판에 대한 통제를 적극 협조해주시기 바랍니다.",
+    "총기·탄약·폭발물·군용물 발견 시 또는 이를 불법 취급하거나 관리 중인 사람을 발견시에는 경찰서 또는 주민 신고망으로 신고 바랍니다."
+   ],
+   "arms": [],
    "active_now": false
   },
   {

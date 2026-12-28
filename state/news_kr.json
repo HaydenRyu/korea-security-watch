@@ -1,23 +1,23 @@
 {
- "fetched_at": "2026-12-28T16:12:34+00:00",
+ "fetched_at": "2026-12-28T17:23:37+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-28T16:12:34+00:00",
+ "last_ok_at": "2026-12-28T17:23:37+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1106,
-  "hits": 15,
-  "clusters": 11,
+  "hits": 17,
+  "clusters": 12,
   "by_group": {
    "alert": 3,
    "influence": 1,
-   "summit": 1,
+   "border": 2,
+   "fire": 3,
+   "summit": 2,
    "drone_balloon": 1,
-   "hybrid": 2,
-   "border": 1,
-   "fire": 2
+   "hybrid": 2
   }
  },
  "outlets": {
@@ -25,7 +25,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 546,
-   "hits": 16
+   "hits": 18
   },
   "SBS": {
    "feeds": 3,
@@ -63,17 +63,27 @@
   "alert": {
    "clusters": 3,
    "max_independent": 2,
-   "latest": "2026-12-28T16:12:34+00:00"
+   "latest": "2026-12-28T17:23:37+00:00"
   },
   "influence": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-28T16:12:34+00:00"
+   "latest": "2026-12-28T17:23:37+00:00"
+  },
+  "border": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-28T16:47:30+00:00"
+  },
+  "fire": {
+   "clusters": 3,
+   "max_independent": 1,
+   "latest": "2026-12-28T16:47:30+00:00"
   },
   "summit": {
-   "clusters": 1,
+   "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-28T12:08:48+00:00"
+   "latest": "2026-12-28T16:47:30+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -84,16 +94,6 @@
    "clusters": 2,
    "max_independent": 2,
    "latest": "2026-12-28T07:59:16+00:00"
-  },
-  "border": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-28T05:55:00+00:00"
-  },
-  "fire": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-28T02:17:40+00:00"
   }
  },
  "feeds": [
@@ -135,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 3
+   "hits": 5
   },
   {
    "outlet": "SBS",

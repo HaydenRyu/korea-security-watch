@@ -1,21 +1,23 @@
 {
- "fetched_at": "2026-12-28T06:46:44+00:00",
- "status": "ok",
- "status_detail": "",
+ "fetched_at": "2026-12-28T08:03:19+00:00",
+ "status": "partial",
+ "status_detail": "동아일보/정치: TimeoutError: The read operation timed out; 동아일보/사회: TimeoutError: The read operation timed out; 국방일보/국방: URLError: <urlopen error timed out>",
  "last_ok_at": "2026-12-28T06:46:44+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
-  "feeds_failed": 0,
-  "fetched": 1104,
-  "hits": 7,
-  "clusters": 7,
+  "feeds_failed": 3,
+  "fetched": 944,
+  "hits": 10,
+  "clusters": 9,
   "by_group": {
    "drone_balloon": 1,
    "gps": 2,
+   "hybrid": 2,
+   "alert": 1,
+   "sanction": 1,
    "border": 1,
-   "hybrid": 1,
-   "fire": 2
+   "fire": 1
   }
  },
  "outlets": {
@@ -23,18 +25,18 @@
    "feeds": 5,
    "failed": 0,
    "count": 545,
-   "hits": 8
+   "hits": 13
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 159,
-   "hits": 3
+   "hits": 5
   },
   "동아일보": {
    "feeds": 2,
-   "failed": 0,
-   "count": 100,
+   "failed": 2,
+   "count": 0,
    "hits": 0
   },
   "국민일보": {
@@ -51,9 +53,9 @@
   },
   "국방일보": {
    "feeds": 1,
-   "failed": 0,
-   "count": 60,
-   "hits": 8
+   "failed": 1,
+   "count": 0,
+   "hits": 0
   }
  },
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
@@ -61,25 +63,35 @@
   "drone_balloon": {
    "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-28T06:46:44+00:00"
+   "latest": "2026-12-28T08:03:19+00:00"
   },
   "gps": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-28T06:06:17+00:00"
+   "latest": "2026-12-28T07:52:48+00:00"
+  },
+  "hybrid": {
+   "clusters": 2,
+   "max_independent": 2,
+   "latest": "2026-12-28T07:15:03+00:00"
+  },
+  "alert": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-28T07:09:28+00:00"
+  },
+  "sanction": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-28T07:05:03+00:00"
   },
   "border": {
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-28T05:55:00+00:00"
   },
-  "hybrid": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-28T05:46:03+00:00"
-  },
   "fire": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-28T02:17:40+00:00"
   }
@@ -99,7 +111,7 @@
    "url": "https://www.yna.co.kr/rss/politics.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "연합뉴스",
@@ -107,7 +119,7 @@
    "url": "https://www.yna.co.kr/rss/society.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "연합뉴스",
@@ -115,7 +127,7 @@
    "url": "https://www.yna.co.kr/rss/local.xml",
    "ok": true,
    "count": 120,
-   "hits": 0
+   "hits": 1
   },
   {
    "outlet": "연합뉴스",
@@ -123,7 +135,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 3
   },
   {
    "outlet": "SBS",
@@ -131,7 +143,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 1
+   "hits": 2
   },
   {
    "outlet": "SBS",
@@ -147,23 +159,21 @@
    "url": "https://news.sbs.co.kr/news/newsflashRssFeed.do?plink=RSSREADER",
    "ok": true,
    "count": 101,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "동아일보",
    "section": "정치",
    "url": "https://rss.donga.com/politics.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 0
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "동아일보",
    "section": "사회",
    "url": "https://rss.donga.com/national.xml",
-   "ok": true,
-   "count": 50,
-   "hits": 0
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "outlet": "국민일보",
@@ -201,9 +211,8 @@
    "outlet": "국방일보",
    "section": "국방",
    "url": "https://kookbang.dema.mil.kr/dema_xml/dema0010010000.xml",
-   "ok": true,
-   "count": 60,
-   "hits": 8
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   }
  ]
 }

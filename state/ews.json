@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-27T23:10:33+00:00",
+  "computed_at": "2026-12-28T00:11:01+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-27T05:40:12+00:00",
-    "latest_updated_at": "2026-12-27T23:10:33+00:00"
+    "linkage_judged_at": "2026-12-27T23:40:30+00:00",
+    "latest_updated_at": "2026-12-28T00:11:01+00:00"
   },
   "theaters": [
     {
@@ -22,22 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "중국이 23~26일 대만 동쪽 해역 해상교통 전문 법집행을 벌였고, 공무선 3척이 상선에 호출 방송을 해 대만 해순서가 전 과정 감시·반박 방송을 했으며 대만 외교부가 27일 이를 규탄했다고 CNA가 전했다.",
+      "summary": "대만 외교부가 27일 중국 해경선의 대만 동부 해역 상선 호출 방송을 항행 자유 침해라며 규탄했다고 CNA가 전했다.",
       "sources": [
-        {
-          "name": "CNA",
-          "tier": "B",
-          "url": "https://www.cna.com.tw/news/acn/202612260162.aspx",
-          "published_at": "2026-12-26T20:46:49+08:00"
-        },
         {
           "name": "CNA",
           "tier": "B",
           "url": "https://www.cna.com.tw/news/aipl/202612270072.aspx",
           "published_at": "2026-12-27T12:26:20+08:00"
+        },
+        {
+          "name": "CNA",
+          "tier": "B",
+          "url": "https://focustaiwan.tw/politics/202612270005",
+          "published_at": "2026-12-27T14:56:33+08:00"
         }
       ],
-      "judged_at": "2026-12-27T05:40:12+00:00"
+      "judged_at": "2026-12-27T23:40:30+00:00"
     },
     {
       "key": "ukraine",
@@ -45,8 +45,14 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 젤렌스키가 성탄 휴전 종료 뒤 재개된 러시아 공습에 이어 연말 전 '대규모' 공습 가능성을 경고했다고 전했다.",
+      "summary": "BBC는 젤렌스키가 다음 휴전을 앞두고 러시아의 '대규모' 공습 가능성을 경고했고, 핀란드가 러시아 군용기의 영공 침범을 새로 주장했다고 전했다.",
       "sources": [
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+          "published_at": "2026-12-26T16:48:08+00:00"
+        },
         {
           "name": "BBC",
           "tier": "B",
@@ -54,7 +60,7 @@
           "published_at": "2026-12-26T13:05:14+00:00"
         }
       ],
-      "judged_at": "2026-12-27T05:40:12+00:00"
+      "judged_at": "2026-12-27T23:40:30+00:00"
     },
     {
       "key": "scs_ecs",
@@ -67,23 +73,23 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-27T12:33:00+08:00",
+          "published_at": "2026-12-28T00:00:00+08:00",
           "kind": "feed"
         },
         {
           "name": "Rappler",
           "url": "https://www.rappler.com/feed/",
-          "published_at": "2026-12-27T13:20:23+08:00",
+          "published_at": "2026-12-27T20:30:00+08:00",
           "kind": "feed"
         },
         {
           "name": "BBC 아시아",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-26T23:05:52+00:00",
+          "published_at": "2026-12-27T22:37:54+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-27T05:40:12+00:00"
+      "judged_at": "2026-12-27T23:40:30+00:00"
     },
     {
       "key": "mideast",
@@ -91,16 +97,22 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "이스라엘군이 베이루트 남쪽 공습으로 헤즈볼라 군사 총책을 제거했고 헤즈볼라가 사망을 확인했다고 BBC가 전했다.",
+      "summary": "BBC는 이스라엘이 헤즈볼라 군사 총책을 공습으로 제거했고, 후티 미사일 요격 잔해로 리야드에서 2명이 숨졌다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-          "published_at": "2026-12-27T05:17:18+00:00"
+          "published_at": "2026-12-27T17:51:10+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "published_at": "2026-12-27T12:01:12+00:00"
         }
       ],
-      "judged_at": "2026-12-27T05:40:12+00:00"
+      "judged_at": "2026-12-27T23:40:30+00:00"
     },
     {
       "key": "us_posture",
@@ -108,7 +120,7 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "Stars and Stripes는 미·일이 5년 분담금 협정을 갱신해 일본이 2027~2031년 약 102억 5천만 달러를 지원하고 새 주일미군 사령부 시설에 14억 달러를 쓰기로 했다고 전했다.",
+      "summary": "Stars and Stripes는 일본이 새 주일미군 사령부 시설 건설에 14억 달러를 지원하기로 했다고 전했다.",
       "sources": [
         {
           "name": "Stars and Stripes",
@@ -117,7 +129,7 @@
           "published_at": "2026-12-25T08:15:43+00:00"
         }
       ],
-      "judged_at": "2026-12-27T05:40:12+00:00"
+      "judged_at": "2026-12-27T23:40:30+00:00"
     }
   ],
   "channels": [
@@ -150,6 +162,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2026-12-27T23:10:33+00:00"
+    "computed_at": "2026-12-28T00:11:01+00:00"
   }
 }

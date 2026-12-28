@@ -1,39 +1,38 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 속보 12월 27일",
-      "North Korea Reuters December 27"
+      "북한 합참 12월 28일 속보",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
-      "North Korea Reuters December 27",
-      "북한 합참 속보 12월 27일"
+      "북한 합참 12월 28일 속보",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
-      "북한 합참 속보 12월 27일",
-      "North Korea Reuters December 27"
+      "북한 합참 12월 28일 속보",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "border_clash": [
-      "목함지뢰 해안 발견 DMZ 귀순",
-      "북한 합참 속보 12월 27일"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 12월 28일 속보"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 공격"
+      "해킹 공격 개인정보 유출",
+      "얼굴 훔치는 北해커 가짜 영상통화"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 속보 12월 27일",
-      "North Korea Reuters December 27"
+      "북한 합참 12월 28일 속보"
     ],
     "nk_internal": [
-      "북한 합참 속보 12월 27일",
-      "North Korea Reuters December 27"
+      "북한 합참 12월 28일 속보",
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "gov_warning": [
-      "북한 합참 속보 12월 27일",
-      "North Korea Reuters December 27"
+      "북한 합참 12월 28일 속보"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의"
@@ -43,11 +42,11 @@
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.segye.com/newsView/20261227507836",
+    "https://www.newspim.com/news/view/20261225000025",
     "https://www.nknews.org/"
   ],
-  "overall_summary": "최근 24시간 새 군사 징후는 확인되지 않았고, 합참의장의 대비태세 점검 발언과 북한 해킹 조직의 가상자산 탈취 보도(정례)만 있다. 접경 열점 후보는 없다.",
+  "overall_summary": "최근 24시간 새 군사 징후는 없고, 북한 해킹 조직의 가상자산 탈취 보도(정례)만 있다. 접경 열점 후보는 없고 직전 회차와 같은 수준이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,13 +59,13 @@
     },
     "border_clash": {
       "status": "none",
-      "summary": "합참의장 현장점검 발언(유실지뢰 탐지작전 당부)만 있고 새 접경 사건은 없다."
+      "summary": "합참의장 현장점검 발언(12/24, 유실지뢰 제거 당부)뿐 새 접경 사건은 없다."
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "nk",
-      "summary": "세계일보가 FBI 「페이스 스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
+      "summary": "세계일보가 FBI 「페이스스틸러」 북한 연계 AI 가짜 영상통화 가상자산 탈취(4억 달러 이상)를 보도했다(수사·동향 보도, 정례).",
       "meaning": "북한 해킹 조직의 자금 확보 동향으로 군사 위협과 직접 관련은 낮다.",
       "sources": [
         {
@@ -93,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-27T23:10:33+00:00",
+  "checked_at": "2026-12-28T00:11:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

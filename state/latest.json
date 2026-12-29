@@ -1,47 +1,46 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un plenary meeting Trump South Korea",
+      "North Korea troops mobilization nuclear Reuters this week"
     ],
     "logistics": [
-      "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "북한 탄약 군수 수송 열병식 집결"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 북한"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
+      "GPS 교란",
       "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "Kim Jong Un China Russia visit December 2026"
     ],
     "parade_massing": [
-      "북한 합참 발표 12월 29일"
+      "북한 탄약 군수 수송 열병식 집결"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 29일"
+      "김정은 트럼프 한국 배척 12월 29일",
+      "김정은 전원회의 연설 트럼프 좋은 감정 한국 배척"
     ],
     "gov_warning": [
-      "북한 합참 발표 12월 29일"
+      "진돗개 발령 합참 경고"
     ],
     "hybrid_ops": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "국가보안법 구속 간첩 혐의"
     ]
   },
   "opened": [
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/19/north-korean-leader-chairs-key-party-meeting-to-set-2027-agenda",
     "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/",
-    "https://www.koreaherald.com/list.php?ct=020300",
+    "https://www.sidae.com/article/2026122210325483104",
     "https://www.koreaherald.com/article/10983400"
   ],
-  "overall_summary": "24시간 안에 새로 확인된 군사 징후는 없다. 법무부 발표 출입국 사이트 해킹(귀속 미확인)만 일반 징후로 기록하며, 접경 열점 후보는 0건이다. 이번 회차는 검색 범위가 제한적이었다.",
+  "overall_summary": "24시간 안에 새로 확인된 군사 징후는 없다. 법무부 출입국 사이트 해킹(귀속 미확인)만 일반 징후로 유지하며, 수집기 mine 묶음은 호르무즈 사안이라 한반도 무관, 접경 열점 후보는 0건이다. 임박 신호·긴장 지표·완화 지표는 확인하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,30 +52,8 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "서울",
-      "lat": 37.57,
-      "lon": 126.98,
-      "summary": "귀속 미확인 — 법무부가 12/13~19 출입국 웹사이트(K-ETA·비자포털·하이코리아) 사이버 공격으로 외국인 약 39.8만 건 기록 유출 가능성을 29일 발표했다.",
-      "meaning": "북한·중국 등 소행으로 밝혀지지 않아 등급에는 쓰지 않는다.",
-      "sources": [
-        {
-          "name": "코리아헤럴드",
-          "tier": "B",
-          "url": "https://www.koreaherald.com/article/10983400"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "법무부 발표, 예비 집계 약 398,000건",
-        "공격 주체 미공개"
-      ],
-      "speculation": []
+      "status": "none",
+      "summary": "수집기 mine 묶음(연합·SBS)은 이란 호르무즈 유조선 기뢰 보도로 한반도 무관. 국민일보 속보(김정은 발언)는 열람 차단 매체라 확인 못 했고, 12/18~21 전원회의 연설은 대남·대미 직접 메시지가 없었다."
     },
     "foreign_forces": {
       "status": "none"
@@ -92,9 +69,32 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "region": "서울",
+      "lat": 37.57,
+      "lon": 126.98,
+      "summary": "귀속 미확인 — 법무부가 12/13~19 출입국 웹사이트(K-ETA·비자포털·하이코리아) 해킹으로 외국인 약 39.8만 건 기록 유출 가능성을 발표했다(공격 주체 미공개).",
+      "meaning": "북한·중국 등 소행으로 밝혀지지 않아 등급에는 쓰지 않는다.",
+      "sources": [
+        {
+          "name": "코리아헤럴드",
+          "tier": "B",
+          "url": "https://www.koreaherald.com/article/10983400"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "법무부 발표, 잠정 약 398,000건",
+        "공격 주체 기사에 없음"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-29T22:10:59+00:00",
+  "checked_at": "2026-12-29T22:31:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

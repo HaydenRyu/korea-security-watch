@@ -2,26 +2,26 @@
   "coverage": {
     "troop_movement": [
       "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "nuclear": [
       "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "logistics": [
       "북한 합참 발표 12월 29일",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "border_clash": [
       "목함지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "North Korea Reuters Kim Jong Un China Russia visit"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 합참 발표 12월 29일"
@@ -33,18 +33,19 @@
       "북한 합참 발표 12월 29일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
     "https://www.nknews.org/",
-    "https://www.segye.com/"
+    "https://www.segye.com/",
+    "https://www.etnews.com/20261227000066"
   ],
-  "overall_summary": "최근 24시간 신규 군사 징후 없음 — 국내 수집 묶음(alert 등)은 미국 쿠바 공습 관련 교민 보도·합참 자문위 게시판·합참의장 현장점검(12/24) 등 비징후다. 직전과 동일한 평시 판단.",
+  "overall_summary": "최근 24시간 신규 군사 징후 없음 — NK News·세계일보 첫 화면에 새 북한 군사 사건이 없고, 국내 해킹(12/24~25 보도)은 귀속 발표가 없다. 접경 열점 후보 0건, 직전 회차와 동일한 평시 판단.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -60,7 +61,7 @@
     },
     "electronic_cyber": {
       "status": "none",
-      "summary": "국내 기업 해킹·유출 보도는 있으나 귀속·북한 연계 발표 없음(배경)."
+      "summary": "국내 관세청·은행연합회 등 해킹 보도는 12/24~25 첫 보도(24시간 경과)이고 귀속 발표 없음(배경)."
     },
     "foreign_forces": {
       "status": "none"
@@ -78,7 +79,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-29T06:34:49+00:00",
+  "checked_at": "2026-12-29T08:10:45+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

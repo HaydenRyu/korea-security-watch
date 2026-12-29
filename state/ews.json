@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2026-12-29T11:10:52+00:00",
+  "computed_at": "2026-12-29T12:11:14+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 0,
@@ -12,8 +12,8 @@
   "grade_label": "평시",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-29T05:40:20+00:00",
-    "latest_updated_at": "2026-12-29T11:10:52+00:00"
+    "linkage_judged_at": "2026-12-29T11:40:49+00:00",
+    "latest_updated_at": "2026-12-29T12:11:14+00:00"
   },
   "theaters": [
     {
@@ -28,10 +28,10 @@
           "name": "Focus Taiwan",
           "tier": "B",
           "url": "https://focustaiwan.tw/politics/202612280006",
-          "published_at": "2026-12-28T11:53:00+08:00"
+          "published_at": "2026-12-28T11:53:24+08:00"
         }
       ],
-      "judged_at": "2026-12-29T05:40:20+00:00"
+      "judged_at": "2026-12-29T11:40:49+00:00"
     },
     {
       "key": "ukraine",
@@ -39,16 +39,22 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "BBC는 젤렌스키 대통령이 자국산 탄도·순항미사일만으로 러시아를 타격했다고 밝혔다고 전했다.",
+      "summary": "BBC는 젤렌스키 대통령이 자국산 탄도·순항미사일만으로 러시아를 타격했다고 밝혔고 푸틴이 순항미사일의 핀란드 영공 진입을 인정했다고 전했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
           "published_at": "2026-12-27T23:05:52+00:00"
+        },
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "published_at": "2026-12-28T20:03:17+00:00"
         }
       ],
-      "judged_at": "2026-12-29T05:40:20+00:00"
+      "judged_at": "2026-12-29T11:40:49+00:00"
     },
     {
       "key": "scs_ecs",
@@ -61,23 +67,23 @@
         {
           "name": "Philstar",
           "url": "https://www.philstar.com/rss/nation",
-          "published_at": "2026-12-29T13:30:09+08:00",
+          "published_at": "2026-12-29T17:27:00+08:00",
           "kind": "feed"
         },
         {
           "name": "Rappler",
           "url": "https://www.rappler.com/feed/",
-          "published_at": "2026-12-29T13:17:36+08:00",
+          "published_at": "2026-12-29T19:23:58+08:00",
           "kind": "feed"
         },
         {
           "name": "BBC 아시아",
           "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-          "published_at": "2026-12-28T19:00:14+00:00",
+          "published_at": "2026-12-29T06:36:14+00:00",
           "kind": "feed"
         }
       ],
-      "judged_at": "2026-12-29T05:40:20+00:00"
+      "judged_at": "2026-12-29T11:40:49+00:00"
     },
     {
       "key": "mideast",
@@ -94,7 +100,7 @@
           "published_at": "2026-12-27T17:51:10+00:00"
         }
       ],
-      "judged_at": "2026-12-29T05:40:20+00:00"
+      "judged_at": "2026-12-29T11:40:49+00:00"
     },
     {
       "key": "us_posture",
@@ -111,7 +117,7 @@
           "published_at": "2026-12-27T21:28:43+00:00"
         }
       ],
-      "judged_at": "2026-12-29T05:40:20+00:00"
+      "judged_at": "2026-12-29T11:40:49+00:00"
     }
   ],
   "channels": [
@@ -144,6 +150,6 @@
   "last_good": {
     "ews": 0,
     "band": "안정",
-    "computed_at": "2026-12-29T11:10:52+00:00"
+    "computed_at": "2026-12-29T12:11:14+00:00"
   }
 }

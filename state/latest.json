@@ -1,50 +1,62 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표",
-      "North Korea Reuters December 29 2026"
+      "합참 발표 12월 29일",
+      "North Korea nuclear troops Yonhap latest"
     ],
     "nuclear": [
-      "North Korea Reuters December 29 2026",
-      "북한 합참 발표"
+      "북한 노동당 전원회의 12월 김정은",
+      "North Korea nuclear troops Yonhap latest"
     ],
     "logistics": [
-      "북한 합참 발표"
+      "합참 발표 12월 29일",
+      "North Korea nuclear troops Yonhap latest"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순"
+      "지뢰 발견 DMZ 귀순",
+      "합참 발표 12월 29일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters December 29 2026"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 합참 발표"
+      "북한 노동당 전원회의 12월 김정은",
+      "North Korea nuclear troops Yonhap latest"
     ],
     "nk_internal": [
-      "북한 합참 발표"
+      "북한 노동당 전원회의 12월 김정은",
+      "North Korea nuclear troops Yonhap latest"
     ],
     "gov_warning": [
-      "북한 합참 발표"
+      "북한 진돗개 데프콘 전시 동원 경고 12월",
+      "합참 발표 12월 29일"
     ],
     "hybrid_ops": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea nuclear troops Yonhap latest"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do",
-    "https://www.nknews.org/category/news/",
-    "https://www.segye.com/newsList/0101030700000"
+    "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250076.amp.html",
+    "https://www.koreajoongangdaily.com/korea/noth-koreas-kim-sets-2027-priorities-with-nuclear-plans-unclear/13031519",
+    "https://www.mt.co.kr/tech/2026/12/22/2026122119452293598"
   ],
-  "overall_summary": "최근 24시간 신규 도발·전쟁 징후는 확인되지 않았다(합참의장 서해 현장점검의 경고 발언, 접경 열점 대조 없음). 직전 회차와 같은 평시.",
+  "overall_summary": "최근 24시간 신규 군사 징후 없음(국내 수집 묶음은 해외 사건·정치 기사 위주). 12/18~21 전원회의의 핵태세 추가 조치 언급은 배경으로 유지.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/18~21 전원회의의 「핵태세 결정적 추가 조치」 언급은 24시간 경과 배경(첫 보도 12/22)."
     },
     "logistics": {
       "status": "none"
@@ -53,7 +65,8 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "국내 해킹 개인정보 유출 통계 보도뿐이고 북한 귀속·신규 대형 사고 없음."
     },
     "foreign_forces": {
       "status": "none"
@@ -71,7 +84,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-29T03:10:58+00:00",
+  "checked_at": "2026-12-29T04:10:55+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

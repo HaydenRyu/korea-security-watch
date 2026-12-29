@@ -1,24 +1,22 @@
 {
- "fetched_at": "2026-12-29T04:46:00+00:00",
+ "fetched_at": "2026-12-29T06:08:10+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-29T04:46:00+00:00",
+ "last_ok_at": "2026-12-29T06:08:10+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1100,
-  "hits": 11,
-  "clusters": 11,
+  "hits": 10,
+  "clusters": 10,
   "by_group": {
-   "alert": 2,
+   "alert": 1,
    "influence": 2,
-   "summit": 1,
-   "mine": 1,
-   "border": 1,
+   "fire": 3,
+   "border": 2,
    "drone_balloon": 1,
-   "hybrid": 1,
-   "fire": 2
+   "hybrid": 1
   }
  },
  "outlets": {
@@ -26,7 +24,7 @@
    "feeds": 5,
    "failed": 0,
    "count": 541,
-   "hits": 9
+   "hits": 8
   },
   "SBS": {
    "feeds": 3,
@@ -44,7 +42,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 200,
-   "hits": 6
+   "hits": 7
   },
   "세계일보": {
    "feeds": 2,
@@ -62,29 +60,24 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "alert": {
-   "clusters": 2,
+   "clusters": 1,
    "max_independent": 1,
-   "latest": "2026-12-29T04:46:00+00:00"
+   "latest": "2026-12-29T06:08:10+00:00"
   },
   "influence": {
    "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-29T04:46:00+00:00"
+   "latest": "2026-12-29T06:08:10+00:00"
   },
-  "summit": {
-   "clusters": 1,
+  "fire": {
+   "clusters": 3,
    "max_independent": 1,
-   "latest": "2026-12-29T04:03:39+00:00"
-  },
-  "mine": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-29T03:23:58+00:00"
+   "latest": "2026-12-29T05:57:47+00:00"
   },
   "border": {
-   "clusters": 1,
+   "clusters": 2,
    "max_independent": 1,
-   "latest": "2026-12-29T02:24:00+00:00"
+   "latest": "2026-12-29T05:22:30+00:00"
   },
   "drone_balloon": {
    "clusters": 1,
@@ -95,11 +88,6 @@
    "clusters": 1,
    "max_independent": 1,
    "latest": "2026-12-28T07:59:16+00:00"
-  },
-  "fire": {
-   "clusters": 2,
-   "max_independent": 1,
-   "latest": "2026-12-28T02:17:40+00:00"
   }
  },
  "feeds": [
@@ -141,7 +129,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -197,7 +185,7 @@
    "url": "https://www.kmib.co.kr/rss/data/kmibSocRss.xml",
    "ok": true,
    "count": 100,
-   "hits": 2
+   "hits": 3
   },
   {
    "outlet": "세계일보",

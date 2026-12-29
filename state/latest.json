@@ -4,46 +4,55 @@
       "지뢰 발견 DMZ 귀순 북한"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "gov_warning": [
-      "북한 미사일 발사 합참 12월 29일"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축 김정은 방러"
     ],
     "nuclear": [
-      "북한 미사일 발사 합참 12월 29일"
+      "북한 전원회의 12월 국가핵태세"
     ],
-    "troop_movement": [
-      "북한 미사일 발사 합참 12월 29일"
-    ],
-    "logistics": [
-      "북한 미사일 발사 합참 12월 29일"
-    ],
-    "parade_massing": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
-    ],
-    "nk_internal": [
-      "North Korea Reuters Kim Jong Un China Russia visit"
+    "gov_warning": [
+      "북한 합참 발표 12월 29일"
     ],
     "hybrid_ops": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
-    "calm": []
+    "calm": [
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement munitions stockpile December 2026"
+    ],
+    "logistics": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement munitions stockpile December 2026"
+    ],
+    "parade_massing": [
+      "북한 열병식 준비 등화관제 준전시 노농적위군",
+      "North Korea parade preparations wartime mobilization satellite imagery"
+    ],
+    "nk_internal": [
+      "북한 열병식 준비 등화관제 준전시 노농적위군",
+      "North Korea parade preparations wartime mobilization satellite imagery"
+    ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.aljazeera.com/where/north-korea/",
-    "https://kookbang.dema.mil.kr/newsWeb/20261228/5/ATCE_CTGR_0010010000/view.do"
+    "https://www.etnews.com/20261227000066",
+    "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+    "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "최근 24시간 신규 군사 징후 없음; 12/9~10 단거리 발사 이후 조용하며 12/26 스키장 개장 등 비군사 보도뿐. 뉴스 수집기 후보 묶음은 모두 정례 기사였고 검색 범위가 제한적이었다.",
+  "overall_summary": "최근 24시간 신규 군사 징후는 확인되지 않았다. 12/18~21 전원회의 핵태세 추가 조치와 12/24~25 국내 해킹은 24시간 밖이거나 귀속이 없어 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "24시간 경과 — 12/18~21 전원회의 핵태세 추가 조치(세부 비공개)는 배경이다."
     },
     "logistics": {
       "status": "none"
@@ -52,7 +61,8 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "none"
+      "status": "none",
+      "summary": "12/24~25 국내 공공·민간 연쇄 해킹은 북한 등 귀속이 없고 24시간 밖이라 배경이다."
     },
     "foreign_forces": {
       "status": "none"
@@ -70,7 +80,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-29T09:10:47+00:00",
+  "checked_at": "2026-12-29T10:10:59+00:00",
   "grade": 0,
   "grade_label": "평시",
   "active": []

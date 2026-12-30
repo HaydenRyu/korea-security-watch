@@ -1,55 +1,131 @@
 {
   "coverage": {
-    "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참 12월 30일"
-    ],
-    "foreign_forces": [
-      "Kim Jong Un China Russia visit North Korea Reuters"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 12월 30일"
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 군수 탄약 수송",
+      "North Korea troop movement ammunition parade December 2026"
     ],
     "nuclear": [
-      "news_kr 수집(김정은 시정연설 ICBM)"
-    ],
-    "hybrid_ops": [
-      "news_kr 수집(spy 묶음, 닛케이 IT 공작원)"
-    ],
-    "troop_movement": [
-      "news_kr 수집 묶음 검토"
+      "North Korea nuclear ICBM Kim Jong Un speech Supreme People's Assembly"
     ],
     "logistics": [
-      "news_kr 수집 묶음 검토"
+      "북한 병력 이동 전방 증강 군수 탄약 수송"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 귀순 합참"
+    ],
+    "electronic_cyber": [
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 12월 30일"
+    ],
+    "foreign_forces": [
+      "북한 김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit North Korea December 30"
     ],
     "parade_massing": [
-      "news_kr 수집 묶음 검토"
+      "North Korea troop movement ammunition parade December 2026"
     ],
     "nk_internal": [
-      "news_kr 수집 묶음 검토"
+      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
     ],
     "gov_warning": [
-      "news_kr 수집 묶음 검토"
+      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
+    ],
+    "hybrid_ops": [
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
     ],
     "calm": [
       "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20261230097700504",
-    "https://www.yna.co.kr/view/AKR20261230075000504",
-    "https://www.yna.co.kr/view/AKR20261230131400051",
-    "https://www.yna.co.kr/view/AKR20261230105600504",
     "https://www.segye.com/newsView/20261230515330",
     "https://www.segye.com/newsView/20261230515383",
-    "https://www.segye.com/newsView/20261230514938"
+    "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do",
+    "https://www.yna.co.kr/view/AKR20261230097700504",
+    "https://www.yna.co.kr/view/AKR20261230131400051",
+    "https://www.yna.co.kr/view/AKR20261230105600504"
   ],
-  "overall_summary": "김정은 시정연설(12/29)의 ICBM·대남 적대 발언이 직전 회차와 같은 수준이며 새 군사 징후는 없다. 접경 신규 사건·완화 지표 확인 없음.",
+  "overall_summary": "김정은 시정연설의 대남 적대·ICBM 실전운용 발언이 이어지나 새 충돌·병력 징후는 없어 직전 회차와 같은 정례 수준이다. 접경 열점 후보는 0건이다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 시정연설에서 ICBM 실전운용과 전투태세 진입을 부각했다(관영 발표를 연합이 보도, 독립 확인 없음).",
+      "meaning": "대미 억제 메시지 성격의 발언이다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261230097700504"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "연합뉴스 12/30 헤드라인 확인(본문은 열람 제한)"
+      ],
+      "speculation": []
+    },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 국경선 요새화 방해 시 주저없이 자위권 행동을 하겠다고 위협했다(시한·표적 명시 없음, 새 충돌 보도 없음).",
+      "meaning": "내년 봄 MDL 충돌 우려가 거론되나 이번 24시간 내 충돌은 없다.",
+      "sources": [
+        {
+          "name": "세계일보",
+          "tier": "B",
+          "url": "https://www.segye.com/newsView/20261230515330"
+        }
+      ],
+      "confidence": "중간",
+      "region": "MDL",
+      "facts": [
+        "12/29 시정연설 발언"
+      ],
+      "speculation": [
+        "내년 봄 충돌 위험 증가 우려"
+      ]
+    },
+    "electronic_cyber": {
+      "status": "single",
+      "routine": true,
+      "summary": "귀속 미확인 — 국내 선박이 해외 해커 공격을 받은 것으로 의심돼 해경이 조사 중이다.",
+      "meaning": "북한 연관은 확인되지 않았다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261230131400051"
+        }
+      ],
+      "confidence": "중간",
+      "attribution": "unknown",
+      "facts": [
+        "부산발 연합 12/30"
+      ],
+      "speculation": []
+    },
+    "foreign_forces": {
+      "status": "single",
+      "routine": true,
+      "summary": "푸틴이 김정은에게 새해 편지를 보내 긴밀한 공동사업 지속을 밝혔다(외교 서한, 신규 군사협력 발표 없음).",
+      "meaning": "기존 북러 협력의 재확인이다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261230105600504"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [],
+      "speculation": []
     },
     "parade_massing": {
       "status": "none"
@@ -62,93 +138,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "평양",
-      "summary": "김정은이 시정연설에서 ICBM 3개 방면 전개와 신설 2개 부대 전투직일태세 진입을 밝혔다(관영 발표를 연합이 보도, 독립 확인 없음).",
-      "meaning": "ICBM 실전 운용 태세 과시이며 발언 성격이다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261230097700504"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "김정은 시정연설 ICBM 전개 언급"
-      ],
-      "speculation": []
-    },
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "MDL",
-      "lat": 38.0,
-      "lon": 127.0,
-      "summary": "김정은이 국경요새화 방해 시 자위권 행동을 하겠다고 위협했다(시한·표적 명시 없는 발언, 실제 충돌 보도 없음).",
-      "meaning": "위협 발언만 있고 충돌은 없다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261230075000504"
-        },
-        {
-          "name": "세계일보",
-          "tier": "B",
-          "url": "https://www.segye.com/newsView/20261230515330"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "대남 적대·국경요새화 위협 발언"
-      ],
-      "speculation": []
-    },
-    "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "region": "남해",
-      "summary": "귀속 미확인 — 국내 선박이 해외 해커 공격을 받은 것으로 의심돼 해경이 조사 중이다.",
-      "meaning": "북한 소행 여부는 확인되지 않았다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261230131400051"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "해경 조사 중"
-      ],
-      "speculation": []
-    },
-    "foreign_forces": {
-      "status": "single",
-      "routine": true,
-      "region": "러시아",
-      "summary": "푸틴이 김정은에게 새해 편지를 보내 긴밀한 공동사업 지속을 밝혔다(외교 서한, 신규 군사협력 발표 없음).",
-      "meaning": "북러 관계 유지 확인이다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261230105600504"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "푸틴 새해 서한"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2026-12-30T13:11:18+00:00",
+  "checked_at": "2026-12-30T14:11:24+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,68 +1,56 @@
 {
   "coverage": {
-    "border_clash": [
-      "news_kr 수집기(접경·지뢰 묶음)",
-      "세계일보 휴전선 충돌 우려 원문",
-      "news_kr 수집기 묶음 확인"
-    ],
-    "electronic_cyber": [
-      "news_kr 수집기(gps 묶음)",
-      "Kyodo GMO 사이버공격 원문",
-      "news_kr 수집기 묶음 확인"
-    ],
-    "foreign_forces": [
-      "Yonhap English 북한 섹션",
-      "news_kr 수집기 묶음 확인"
+    "troop_movement": [
+      "news_kr 수집 결과 점검",
+      "North Korea Kim Jong Un Russia China visit Reuters"
     ],
     "nuclear": [
-      "Yonhap English 북한 섹션",
-      "news_kr 수집기 묶음 확인"
-    ],
-    "nk_internal": [
-      "news_kr 수집기(spy 묶음)",
-      "news_kr 수집기 묶음 확인"
-    ],
-    "hybrid_ops": [
-      "세계일보 닛케이 IT 공작원 원문",
-      "news_kr 수집기 묶음 확인"
-    ],
-    "troop_movement": [
-      "news_kr 수집기 묶음 확인"
+      "김정은 방러 방중 푸틴 축전 북러 군사협력"
     ],
     "logistics": [
-      "news_kr 수집기 묶음 확인"
+      "news_kr 수집 결과 점검"
+    ],
+    "border_clash": [
+      "지뢰 발견 DMZ 합참 12월 30일",
+      "news_kr border·mine 묶음"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격 12월 30일"
+    ],
+    "foreign_forces": [
+      "김정은 방러 방중 푸틴 축전 북러 군사협력",
+      "North Korea Kim Jong Un Russia China visit Reuters"
     ],
     "parade_massing": [
-      "news_kr 수집기 묶음 확인"
+      "news_kr 수집 결과 점검"
+    ],
+    "nk_internal": [
+      "news_kr 수집 결과 점검"
     ],
     "gov_warning": [
-      "news_kr 수집기 묶음 확인"
+      "news_kr alert 묶음",
+      "합참 국방일보 발표"
+    ],
+    "hybrid_ops": [
+      "news_kr spy 묶음"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261230515330",
     "https://www.segye.com/newsView/20261230515383",
-    "https://www.segye.com/newsView/20261230514938",
-    "https://english.kyodonews.net/articles/-/95916",
-    "https://en.yna.co.kr/view/AEN20261230001151315"
+    "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은 시정연설의 자위권 경고·ICBM 실전운용 부각이 이어지나 시한·표적 명시 최후통첩이나 새 충돌 보도는 없어 직전 회차와 같은 수준이다. 접경 열점·훈련 외 신규 징후는 확인하지 못했다(WebSearch 미수행, 수집기·원문 열람 중심 회차).",
+  "overall_summary": "김정은 최고인민회의 시정연설(12/29)의 대남 '자위권 행동' 위협이 보도됐으나 시한·표적이 없는 발언이고 새 충돌·병력 이동 보도는 없다. 푸틴과의 새해 서한 교환 등 북러 의례 외에 새로 확인된 파병·협정은 없다. 접경 열점 0건.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "single",
-      "routine": true,
-      "summary": "김정은이 시정연설에서 ICBM 실전운용·전투태세 진입을 부각했다(관영 발표 연합 보도, 독립 확인 없음).",
-      "sources": [
-        {
-          "name": "연합뉴스(영문)",
-          "tier": "B",
-          "url": "https://en.yna.co.kr/view/AEN20261230001151315"
-        }
-      ],
-      "confidence": "중간"
+      "status": "none",
+      "summary": "원문 재확인 불가 — ICBM 실전운용 부각 보도는 연합 원문을 열지 못했고(이용 제한), 새 핵시설·전략무기 이동 보도 없음."
     },
     "logistics": {
       "status": "none"
@@ -70,10 +58,11 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "region": "MDL 일대",
-      "lat": 38.0,
-      "lon": 127.0,
-      "summary": "김정은이 국경선 요새화 방해 시 주저없이 자위권 행동을 하겠다고 위협했다(시한·표적 명시 없음, 새 충돌 보도 없음).",
+      "region": "군사분계선 일대",
+      "lat": 38.3,
+      "lon": 127.2,
+      "summary": "김정은이 시정연설에서 국경선 요새화 방해 시 주저없이 자위권 차원의 행동을 하겠다고 위협했다(시한·표적 명시 없는 발언).",
+      "meaning": "위협 발언 수준이며 국경 요새화 지속에 따른 MDL 충돌 우려가 커졌다.",
       "sources": [
         {
           "name": "세계일보",
@@ -81,25 +70,21 @@
           "url": "https://www.segye.com/newsView/20261230515330"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "12/29 시정연설에서 자위권 차원 행동 언급, 조선중앙통신 보도를 세계일보가 전함"
+      ],
+      "speculation": [
+        "2027년 봄 MDL 활동 증가 전망(기사 분석)"
+      ]
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 일본 GMO 사이버공격에 북한 연계 해커 흔적이 있다고 교도·보안전문가 분석이 밝혔다(정부 귀속 발표 아님).",
-      "sources": [
-        {
-          "name": "교도통신",
-          "tier": "B",
-          "url": "https://english.kyodonews.net/articles/-/95916"
-        }
-      ],
-      "confidence": "낮음"
+      "status": "none",
+      "summary": "원문 재확인 불가 — 직전 GMO 사건은 이번 회차 원문을 열지 못했고, 신규 국내 대형 사고 보도 없음(24시간 경과 가능)."
     },
     "foreign_forces": {
       "status": "none",
-      "summary": "직전 푸틴 새해 서한 건은 24시간 경과 및 신규 군사협력 발표 없음."
+      "summary": "김정은·푸틴 새해 서신 교환은 의례적 보도이며 새 파병·이전·협정 확인 없음."
     },
     "parade_massing": {
       "status": "none"
@@ -111,10 +96,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "닛케이발 북한 IT 인력 일본 거점 보도는 정부 공식 귀속 발표가 없어 배경으로만 둔다."
     }
   },
-  "checked_at": "2026-12-30T19:11:37+00:00",
+  "checked_at": "2026-12-30T21:47:42+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

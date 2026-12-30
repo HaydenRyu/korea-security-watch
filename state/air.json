@@ -1,17 +1,24 @@
 {
- "at": "2026-12-30T07:01:53+00:00",
- "south": 89,
- "area": 119,
- "baseline": 83.5,
- "ratio": 1.07,
- "samples": 4,
+ "at": "2026-12-30T07:19:38+00:00",
+ "south": 90,
+ "area": 116,
+ "baseline": 89,
+ "ratio": 1.01,
+ "samples": 5,
  "mil": [
+  {
+   "type": "CL60",
+   "name": null,
+   "call": "",
+   "lat": 37.01,
+   "lon": 125.7
+  },
   {
    "type": "C30J",
    "name": "C-130J 수송기",
    "call": "170285",
-   "lat": 32.63,
-   "lon": 131.28
+   "lat": 33.86,
+   "lon": 132.19
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

@@ -1,89 +1,113 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강"
-    ],
     "nuclear": [
-      "North Korea Kim Jong Un Reuters",
-      "김정은 방중 방러 Kim Jong Un China Russia visit"
-    ],
-    "logistics": [
-      "North Korea munitions shipment Russia"
+      "김정은 최고인민회의 ICBM 부대 전투직일태세",
+      "North Korea Kim Jong Un Reuters December 30"
     ],
     "border_clash": [
-      "북한 합참 DMZ 지뢰 발견 귀순"
+      "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "GPS 교란 북한",
-      "해킹 개인정보 유출 사이버 공격"
+      "해킹 공격 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축"
-    ],
-    "parade_massing": [
-      "북한 열병식 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
-    ],
-    "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "김정은 방러 방중 서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 12월"
+    ],
+    "logistics": [
+      "북한 군수 수송 탄약 비축"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결 위성사진"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군 동원"
+    ],
+    "gov_warning": [
+      "진돗개 발령 데프콘 상향 한미일 경고 North Korea"
     ]
   },
   "opened": [
+    "https://www.yna.co.kr/view/AKR20261230097700504",
+    "https://www.yna.co.kr/view/AKR20261230075051504",
     "https://www.yna.co.kr/view/AKR20261230131400051",
-    "https://www.yna.co.kr/view/AKR20261230075000504",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/kim-trump-may-talk-in-2027-as-seoul-navigates-alliance-differences"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917059"
   ],
-  "overall_summary": "최고인민회의 시정연설의 ICBM 부대 전투직일태세·대남 적대 발언은 발언 수준이며 새 군사 행동은 없다. 접경 열점·국내 언론 수집에서 24시간 내 새 충돌·이동 징후 없음(푸틴 새해 편지는 의례).",
+  "overall_summary": "김정은 최고인민회의 시정연설(12/30 공개)에서 ICBM 3개 방면 전개와 내년 1월 신설 2개 부대 전투직일태세 진입을 공언하고 MDL 국경요새화 관련 자위권 행동을 위협했으나 시한·표적 있는 최후통첩은 아니다. 병력·군수·열병식·내부·정부경고 검색에서 2026-12 신규 징후는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "corroborated",
+      "status": "single",
       "routine": true,
-      "summary": "김정은이 최고인민회의 시정연설에서 신설 2개 ICBM 부대가 내년 1월 전투직일태세에 들어간다고 밝혔다(연합뉴스 12/30).",
-      "meaning": "실전 운용 태세 과시이며 시험·발언 성격의 대미 억제 메시지다.",
+      "region": "평양",
+      "lat": 39.03,
+      "lon": 125.75,
+      "summary": "김정은이 시정연설에서 ICBM 3개 방면 전개와 2027년 1월 신설 2개 부대 전투직일태세 진입을 밝혔다(조선중앙통신 발표를 연합·SBS가 보도, 독립 확인 없어 KCNA 재인용 1곳 규칙으로 single).",
+      "meaning": "ICBM 실전 운용 태세 과시로 대미 억제·핵보유국 인정 압박 성격의 발언이다.",
       "sources": [
         {
           "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20261230075000504"
+          "url": "https://www.yna.co.kr/view/AKR20261230097700504"
         },
         {
-          "name": "Korea Times",
+          "name": "SBS",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917059"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 보도를 연합이 전함"
+        "시정연설은 최고인민회의 제15기 2차 회의에서 이뤄졌고 12/30 조선중앙통신이 보도",
+        "합참: 예의주시하며 확고한 대비태세 유지"
       ],
-      "speculation": []
+      "speculation": [
+        "북중 접경 지하기지 배치 가능성은 전문가 추정"
+      ]
     },
     "logistics": {
       "status": "none"
     },
     "border_clash": {
-      "status": "none",
-      "summary": "연합이 '국경요새화' 위협에 MDL 충돌 우려를 보도했으나 발언·전망이며 실제 사건은 없다."
+      "status": "single",
+      "routine": true,
+      "region": "MDL",
+      "lat": 38.0,
+      "lon": 126.9,
+      "summary": "김정은이 MDL 국경요새화를 방해하면 주저없이 자위권 차원의 행동을 하겠다고 위협했다(시한·표적 명시 없는 발언).",
+      "meaning": "접경 충돌 우려는 커졌으나 구체적 시한이 없는 위협 발언이다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261230075051504"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "통일부는 평화공존 정책 견지 입장"
+      ],
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "single",
       "routine": true,
       "attribution": "unknown",
-      "summary": "귀속 미확인 — 국내 선사 운반선이 해외 해킹 조직 공격을 받은 것으로 의심돼 남해해경청이 조사 중이다.",
-      "meaning": "귀속·피해 미확인 단계로 등급 근거가 되지 않는다.",
+      "region": "남해",
+      "lat": 34.9,
+      "lon": 128.6,
+      "summary": "귀속 미확인 — 국내 선사 운반선이 해외 해킹 조직 공격을 받은 것으로 의심돼 남해해경청이 승선 조사 중이다(해경은 내용 비공개).",
+      "meaning": "실제 해킹 여부·피해 규모가 확인되지 않았다.",
       "sources": [
         {
           "name": "연합뉴스",
@@ -93,7 +117,7 @@
       ],
       "confidence": "낮음",
       "facts": [
-        "해경 승선 조사 중"
+        "해경이 A호에 승선해 조사"
       ],
       "speculation": []
     },
@@ -113,7 +137,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-30T10:13:31+00:00",
+  "checked_at": "2026-12-30T11:12:10+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

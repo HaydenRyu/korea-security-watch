@@ -1,51 +1,52 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송",
-      "North Korea troop movement ammunition shipment December 2026"
+      "북한 김정은 합참 도발 12월 30일",
+      "North Korea Kim Jong Un Reuters"
     ],
     "nuclear": [
-      "북한 합참 지뢰 발견 DMZ 귀순 (nknews·koreatimes 열람으로 대체)"
+      "Kim Jong Un plenary speech new strategic missile units ICBM January Korea Times",
+      "North Korea Kim Jong Un Reuters"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송",
-      "North Korea troop movement ammunition shipment December 2026"
+      "북한 김정은 합참 도발 12월 30일",
+      "North Korea Kim Jong Un Reuters"
     ],
     "border_clash": [
-      "북한 합참 지뢰 발견 DMZ 귀순"
+      "목함지뢰 발견 DMZ 귀순",
+      "북한 김정은 합참 도발 12월 30일"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란",
-      "법무부 출입국 웹사이트 해킹 외국인 정보 유출"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 남북 대화 제안"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "North Korea Kim Jong Un Reuters"
     ],
     "parade_massing": [
-      "북한 열병식 병력 집결 준전시 등화관제"
+      "북한 김정은 합참 도발 12월 30일"
     ],
     "nk_internal": [
-      "북한 열병식 병력 집결 준전시 등화관제"
+      "북한 김정은 합참 도발 12월 30일"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향 합참"
+      "북한 김정은 합참 도발 12월 30일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "북한 김정은 합참 도발 12월 30일"
     ],
     "calm": [
-      "서해 구조물 주한미군 감축 남북 대화 제안"
+      "North Korea Kim Jong Un Reuters"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.nknews.org/category/news/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament",
-    "https://www.nknews.org/2026/12/kim-jong-un-condemns-us-attack-on-cuba-but-says-relations-with-trump-remain-good/",
-    "https://www.nknews.org/2026/12/south-korea-will-respond-decisively-to-norths-provocations-jcs-chief-says/"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
+    "https://www.koreajoongangdaily.com/korea/pyongyang-fires-missiles-as-trump-offers-talks-seoul-seeks-beijings-help-to-revive-north-korea-diplomacy/12834681",
+    "https://www.yna.co.kr/view/AKR20261230097700504",
+    "https://www.yna.co.kr/view/AKR20261230075000504",
+    "https://www.yna.co.kr/view/AKR20261230131400051"
   ],
-  "overall_summary": "24시간 안에 새로 확인된 군사 징후는 없다. 12/29 최고인민회의 연설의 신설 전략미사일부대 내년 1월 이동식 ICBM 임무 개시 언급은 발언이라 정례로 본다. 연합뉴스 등 ai_use 매체 원문은 열지 않았고 접경 열점 후보는 확인하지 않았다.",
+  "overall_summary": "김정은 최고인민회의 시정연설(12/28~29 회의, 12/30 공개)에서 내년 1월 신설 ICBM 부대 전투직일태세 진입과 대남 적대·국경요새화 위협이 나왔으나 발언 수준이며 새 군사 행동은 확인되지 않았다. 접경 열점·국내 언론 수집 결과 24시간 내 새 충돌·이동 징후 없음.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,21 +54,18 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/29 최고인민회의 연설에서 신설 전략미사일부대 2곳이 내년 1월 이동식 ICBM 전투임무를 시작한다고 밝혔다(KCNA 발표를 Korea Times가 전함).",
-      "meaning": "전략무기 운용 부각 발언으로 즉각적 사용 준비 근거는 아니다.",
-      "region": "평양",
-      "lat": 39.02,
-      "lon": 125.75,
+      "summary": "김정은이 최고인민회의 시정연설에서 신설 2개 ICBM 부대가 내년 1월 전투직일태세에 들어간다고 밝혔다(연합뉴스 12/30).",
+      "meaning": "실전 운용 태세 과시이며 시험·발언 성격의 대미 억제 메시지다.",
       "sources": [
         {
-          "name": "Korea Times",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261230/kim-jong-un-keeps-door-open-to-trump-but-shuts-out-disarmament"
+          "url": "https://www.yna.co.kr/view/AKR20261230097700504"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "연설 12/29, KCNA 보도 12/30"
+        "KCNA 보도를 연합이 전함"
       ],
       "speculation": []
     },
@@ -75,11 +73,27 @@
       "status": "none"
     },
     "border_clash": {
-      "status": "none"
+      "status": "none",
+      "summary": "연합이 '국경요새화' 위협에 MDL 충돌 우려를 보도했으나 발언·전망이며 실제 사건은 없다."
     },
     "electronic_cyber": {
-      "status": "none",
-      "summary": "24시간 경과 — 법무부 출입국 사이트 해킹은 12/13~14 공지된 사건이고 귀속 미확인이며 이번 회차에 새 사건이 열리지 않았다."
+      "status": "single",
+      "routine": true,
+      "attribution": "unknown",
+      "summary": "귀속 미확인 — 국내 선사 운반선이 해외 해킹 조직 공격을 받은 것으로 의심돼 남해해경청이 조사 중이다.",
+      "meaning": "귀속·피해 미확인 단계로 등급 근거가 되지 않는다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20261230131400051"
+        }
+      ],
+      "confidence": "낮음",
+      "facts": [
+        "해경 승선 조사 중"
+      ],
+      "speculation": []
     },
     "foreign_forces": {
       "status": "none"
@@ -97,7 +111,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-30T07:12:08+00:00",
+  "checked_at": "2026-12-30T08:11:13+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,25 +1,26 @@
 {
- "fetched_at": "2026-12-30T12:10:21+00:00",
+ "fetched_at": "2026-12-30T13:25:57+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-30T12:10:21+00:00",
+ "last_ok_at": "2026-12-30T13:25:57+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1112,
-  "hits": 23,
-  "clusters": 20,
+  "hits": 26,
+  "clusters": 23,
   "by_group": {
-   "border": 3,
+   "border": 4,
    "fire": 10,
-   "gps": 2,
+   "spy": 2,
+   "gps": 3,
+   "influence": 2,
+   "mine": 1,
    "usfk": 1,
    "drone_balloon": 2,
    "summit": 1,
-   "spy": 1,
-   "alert": 2,
-   "influence": 1
+   "alert": 2
   }
  },
  "outlets": {
@@ -51,7 +52,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 40,
-   "hits": 0
+   "hits": 3
   },
   "국방일보": {
    "feeds": 1,
@@ -63,19 +64,34 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "border": {
-   "clusters": 3,
+   "clusters": 4,
    "max_independent": 1,
-   "latest": "2026-12-30T12:10:21+00:00"
+   "latest": "2026-12-30T13:25:57+00:00"
   },
   "fire": {
    "clusters": 10,
    "max_independent": 1,
-   "latest": "2026-12-30T12:10:21+00:00"
+   "latest": "2026-12-30T13:25:57+00:00"
+  },
+  "spy": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-30T11:24:46+00:00"
   },
   "gps": {
-   "clusters": 2,
+   "clusters": 3,
    "max_independent": 2,
-   "latest": "2026-12-30T09:40:31+00:00"
+   "latest": "2026-12-30T10:16:27+00:00"
+  },
+  "influence": {
+   "clusters": 2,
+   "max_independent": 1,
+   "latest": "2026-12-30T10:16:27+00:00"
+  },
+  "mine": {
+   "clusters": 1,
+   "max_independent": 1,
+   "latest": "2026-12-30T10:12:21+00:00"
   },
   "usfk": {
    "clusters": 1,
@@ -92,20 +108,10 @@
    "max_independent": 1,
    "latest": "2026-12-30T04:55:37+00:00"
   },
-  "spy": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-30T02:30:22+00:00"
-  },
   "alert": {
    "clusters": 2,
    "max_independent": 1,
    "latest": "2026-12-29T15:00:00+00:00"
-  },
-  "influence": {
-   "clusters": 1,
-   "max_independent": 1,
-   "latest": "2026-12-29T11:18:33+00:00"
   }
  },
  "feeds": [
@@ -211,7 +217,7 @@
    "url": "https://www.segye.com/Articles/RSSList/segye_politic.xml",
    "ok": true,
    "count": 20,
-   "hits": 0
+   "hits": 3
   },
   {
    "outlet": "세계일보",

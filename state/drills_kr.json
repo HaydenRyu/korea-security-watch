@@ -1,22 +1,22 @@
 {
  "source": "접경 지자체 공지(철원 RSS · 고성 공지 · 파주 새소식+HWP · 화천 공지+PDF) — 군 사격훈련 주민 안내",
  "note": "참고 자료 · 등급 판정과 무관. 일정은 부대 사정·기상으로 바뀔 수 있다.",
- "fetched_at": "2026-12-29T22:49:22.666714+00:00",
+ "fetched_at": "2026-12-30T07:02:44.695995+00:00",
  "sources": {
   "cheorwon": {
    "name": "철원군",
    "page": "https://www.cwg.go.kr/www/selectBbsNttList.do?bbsNo=24&key=206",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-29T22:49:22.666714+00:00",
-   "count": 11
+   "last_ok_at": "2026-12-30T07:02:44.695995+00:00",
+   "count": 12
   },
   "goseong": {
    "name": "고성군",
    "page": "https://www.gwgs.go.kr/prog/bbsArticle/BBSMSTR_000000000412/list.do",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-29T22:49:22.666714+00:00",
+   "last_ok_at": "2026-12-30T07:02:44.695995+00:00",
    "count": 9
   },
   "paju": {
@@ -24,14 +24,14 @@
    "page": "https://www.paju.go.kr/user/board/BD_board.list.do?bbsCd=2001",
    "status": "ok",
    "status_detail": "",
-   "last_ok_at": "2026-12-29T22:49:22.666714+00:00",
+   "last_ok_at": "2026-12-30T07:02:44.695995+00:00",
    "count": 8
   },
   "hwacheon": {
    "name": "화천군",
    "page": "https://www.ihc.go.kr/www/selectBbsNttList.do?bbsNo=11&key=2338",
-   "status": "ok",
-   "status_detail": "",
+   "status": "error",
+   "status_detail": "RemoteDisconnected: Remote end closed connection without response",
    "last_ok_at": "2026-12-29T22:49:22.666714+00:00",
    "count": 6
   }
@@ -154,6 +154,20 @@
    "places": [
     "문혜리 D-나진지 → 용화동 피탄지(강원특별자치도 철원군 갈말읍 신철원리 산 26-46)"
    ],
+   "arms": [],
+   "active_now": false
+  },
+  {
+   "source": "cheorwon",
+   "title": "2027년 1월 철원 권역 포병사격에 따른 주민홍보",
+   "url": "https://www.cwg.go.kr/www/selectBbsNttView.do?key=206&bbsNo=24&nttNo=335282",
+   "posted": "2026-12-30",
+   "body": "2027년 1월 포병사격 훈련일정을 붙임과 같이 안내드립니다.",
+   "unit": "",
+   "first": null,
+   "last": null,
+   "days": [],
+   "places": [],
    "arms": [],
    "active_now": false
   },

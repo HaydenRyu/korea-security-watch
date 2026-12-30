@@ -1,43 +1,48 @@
 {
   "version": 1,
-  "at": "2026-12-30T05:41:17+00:00",
+  "at": "2026-12-30T11:40:45+00:00",
   "domains": {
     "inter_korean": {
-      "level": "보통",
-      "sources": [],
-      "summary": "전단·확성기 등 새 남북 군사 조치 보도는 이번 회차에 열어 확인한 원문에서 나오지 않았다.",
-      "at": "2026-12-30T05:41:17+00:00",
-      "since": "2026-12-06T11:40:23+00:00"
+      "level": "긴장",
+      "sources": [
+        {
+          "url": "https://www.segye.com/newsView/20261230513228",
+          "publisher": "세계일보"
+        }
+      ],
+      "summary": "김정은이 한국을 대외관계에서 가장 경계하고 배척할 대상으로 규정하고 철저한 무시를 원칙으로 밝혔다고 세계일보가 보도했다.",
+      "at": "2026-12-30T11:40:45+00:00",
+      "since": "2026-12-30T11:40:45+00:00"
     },
     "nk_domestic": {
       "level": "보통",
       "sources": [
         {
-          "url": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
-          "publisher": "Rappler"
+          "url": "https://www.segye.com/newsView/20261230513228",
+          "publisher": "세계일보"
         }
       ],
-      "summary": "김정은은 최고인민회의 연설에서 미국 쿠바 공습을 비난하면서도 적대정책 철회 시 관계 개선 여지를 언급했다고 Rappler가 전했다.",
-      "at": "2026-12-30T05:41:17+00:00",
+      "summary": "김정은이 최고인민회의 연설에서 한국을 철저히 배척한다는 노선을 밝히면서 미국엔 적대정책 철회 시 대화 여지를 뒀다고 세계일보가 전했다.",
+      "at": "2026-12-30T11:40:45+00:00",
       "since": "2026-12-30T05:41:17+00:00"
     },
     "great_powers": {
       "level": "보통",
       "sources": [
         {
-          "url": "https://www.rappler.com/world/asia-pacific/north-korea-kim-jong-un-reaction-usa-strike-cuba-trump/",
-          "publisher": "Rappler"
+          "url": "https://www.segye.com/newsView/20261230513228",
+          "publisher": "세계일보"
         }
       ],
-      "summary": "트럼프가 내년 김정은 면담을 언급했다고 Rappler가 전했으나 공식 접촉 발표는 확인되지 않았다.",
-      "at": "2026-12-30T05:41:17+00:00",
+      "summary": "김정은이 트럼프에 아직 좋은 감정이 있다고 했으나 공식 접촉 발표는 확인되지 않았다.",
+      "at": "2026-12-30T11:40:45+00:00",
       "since": "2026-11-05T03:30:01+00:00"
     },
     "public_opinion": {
       "level": "보통",
       "sources": [],
-      "summary": "북 매체의 특정 인물·시설 지목 비난은 확인되지 않았다.",
-      "at": "2026-12-30T05:41:17+00:00",
+      "summary": "이번에 열어 확인한 원문에서 특정 인물·시설을 지목한 대남 비난이나 공식 조치는 확인되지 않았다.",
+      "at": "2026-12-30T11:40:45+00:00",
       "since": "2026-10-23T04:11:01+00:00"
     }
   },
@@ -118,6 +123,13 @@
       "from": "긴장",
       "to": "보통",
       "why": "직전 긴장은 대남 배척 발언 근거였으나 이번에 연 원문에는 대남 노선 언급이 없고 대미 대화 여지 언급이 있다."
+    },
+    {
+      "at": "2026-12-30T11:40:45+00:00",
+      "key": "inter_korean",
+      "from": "보통",
+      "to": "긴장",
+      "why": "공식 연설에서 대남 배척 노선이 재확인됐다."
     }
   ]
 }

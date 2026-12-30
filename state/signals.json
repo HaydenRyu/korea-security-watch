@@ -1,51 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T22:31:24+00:00",
+  "updated_at": "2026-12-30T00:11:11+00:00",
   "active": [
-    {
-      "id": "scheduled_event-20261129-32786b9f",
-      "kind": "scheduled_event",
-      "summary": "북한 매체가 노동당 중앙위원회 전원회의를 12월 하순에 연다고 전했다고 NHK가 11/28 보도했다.",
-      "window": {
-        "start": "2026-12-20",
-        "end": "2026-12-31"
-      },
-      "level": "report",
-      "first_seen": "2026-11-29T16:10:09+00:00",
-      "expires": "2026-12-29",
-      "source": {
-        "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
-        "title": "北朝鮮 12月下旬に党の重要会議開催",
-        "publisher": "NHK"
-      },
-      "also": [
-        {
-          "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
-          "title": "North Korea again launches ballistic missile toward the sea",
-          "publisher": "AP(WSLS)"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261219000034",
-          "title": "北, 노동당 전원회의 시작…핵무력 강화 방안 등 논의",
-          "publisher": "뉴스핌"
-        },
-        {
-          "url": "https://cp24.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea",
-          "title": "North Korea again launches ballistic missile toward the sea",
-          "publisher": "AP(CP24 전재)"
-        },
-        {
-          "url": "https://www.newspim.com/news/view/20261220000045",
-          "title": "北, 노동당 전원회의 사흘째 진행 중",
-          "publisher": "뉴스핌"
-        },
-        {
-          "url": "http://www.thestandard.com.hk/world/article/351835/North-Korean-leader-chairs-key-party-meeting-to-set-2027-agenda",
-          "title": "North Korean leader chairs key party meeting to set 2027 agenda",
-          "publisher": "AFP/The Standard"
-        }
-      ]
-    },
     {
       "id": "nk_threat-20261213-0787fd98",
       "kind": "nk_threat",
@@ -221,6 +177,51 @@
         "publisher": "Dawn(AFP)"
       },
       "expired_at": "2026-12-29T01:10:53+00:00"
+    },
+    {
+      "id": "scheduled_event-20261129-32786b9f",
+      "kind": "scheduled_event",
+      "summary": "북한 매체가 노동당 중앙위원회 전원회의를 12월 하순에 연다고 전했다고 NHK가 11/28 보도했다.",
+      "window": {
+        "start": "2026-12-20",
+        "end": "2026-12-31"
+      },
+      "level": "report",
+      "first_seen": "2026-11-29T16:10:09+00:00",
+      "expires": "2026-12-29",
+      "source": {
+        "url": "https://www.nhk.or.jp/rss/news/cat6.xml",
+        "title": "北朝鮮 12月下旬に党の重要会議開催",
+        "publisher": "NHK"
+      },
+      "also": [
+        {
+          "url": "https://www.wsls.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea/",
+          "title": "North Korea again launches ballistic missile toward the sea",
+          "publisher": "AP(WSLS)"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261219000034",
+          "title": "北, 노동당 전원회의 시작…핵무력 강화 방안 등 논의",
+          "publisher": "뉴스핌"
+        },
+        {
+          "url": "https://cp24.com/news/world/2026/12/16/north-korea-again-launches-ballistic-missile-toward-the-sea",
+          "title": "North Korea again launches ballistic missile toward the sea",
+          "publisher": "AP(CP24 전재)"
+        },
+        {
+          "url": "https://www.newspim.com/news/view/20261220000045",
+          "title": "北, 노동당 전원회의 사흘째 진행 중",
+          "publisher": "뉴스핌"
+        },
+        {
+          "url": "http://www.thestandard.com.hk/world/article/351835/North-Korean-leader-chairs-key-party-meeting-to-set-2027-agenda",
+          "title": "North Korean leader chairs key party meeting to set 2027 agenda",
+          "publisher": "AFP/The Standard"
+        }
+      ],
+      "expired_at": "2026-12-30T00:11:11+00:00"
     }
   ]
 }

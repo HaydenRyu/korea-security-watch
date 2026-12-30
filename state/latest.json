@@ -1,51 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송",
-      "North Korea troop movement ammunition parade December 2026"
+      "북한 군 동향 합참 속보",
+      "North Korea Kim Jong Un Reuters"
     ],
     "nuclear": [
-      "North Korea nuclear ICBM Kim Jong Un speech Supreme People's Assembly"
+      "북한 김정은 합참 속보",
+      "North Korea Kim Jong Un Reuters"
     ],
     "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약 수송"
+      "북한 군 동향 합참 속보"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 DMZ 귀순 2026년 12월"
     ],
     "electronic_cyber": [
-      "북한 GPS 교란",
-      "해킹 개인정보 유출 사이버 공격 12월 30일"
+      "해킹 공격 (news_kr 수집)",
+      "사이버 공격 (news_kr 수집)"
     ],
     "foreign_forces": [
-      "북한 김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit North Korea December 30"
+      "김정은 방중 방러 Kim Jong Un China Russia visit December 2026"
     ],
     "parade_massing": [
-      "North Korea troop movement ammunition parade December 2026"
+      "북한 김정은 합참 속보"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
+      "북한 김정은 합참 속보"
     ],
     "gov_warning": [
-      "북한 준전시 등화관제 노농적위군 진돗개 데프콘"
+      "북한 김정은 합참 속보"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "간첩 혐의 (news_kr 수집)"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "North Korea talks offer"
     ]
   },
   "opened": [
     "https://www.segye.com/newsView/20261230515330",
     "https://www.segye.com/newsView/20261230515383",
-    "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do",
+    "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
     "https://www.yna.co.kr/view/AKR20261230097700504",
     "https://www.yna.co.kr/view/AKR20261230131400051",
     "https://www.yna.co.kr/view/AKR20261230105600504"
   ],
-  "overall_summary": "김정은 시정연설의 대남 적대·ICBM 실전운용 발언이 이어지나 새 충돌·병력 징후는 없어 직전 회차와 같은 정례 수준이다. 접경 열점 후보는 0건이다.",
+  "overall_summary": "김정은 최고인민회의 시정연설(ICBM 실전운용·자위권 행동 언급)이 이어졌으나 새 충돌·병력 이동 보도는 없고 직전 회차와 같은 판정이다. 접경 열점 신규 후보는 확인하지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -64,7 +64,7 @@
       ],
       "confidence": "중간",
       "facts": [
-        "연합뉴스 12/30 헤드라인 확인(본문은 열람 제한)"
+        "연합뉴스 12/30: 시정연설에서 ICBM 언급(og 요약만 확인)"
       ],
       "speculation": []
     },
@@ -86,7 +86,7 @@
       "confidence": "중간",
       "region": "MDL",
       "facts": [
-        "12/29 시정연설 발언"
+        "세계일보 12/30: 29일 시정연설서 '주저없이 자위권 차원의 행동' 언급"
       ],
       "speculation": [
         "내년 봄 충돌 위험 증가 우려"
@@ -107,7 +107,7 @@
       "confidence": "중간",
       "attribution": "unknown",
       "facts": [
-        "부산발 연합 12/30"
+        "연합뉴스 12/30: 해경이 국내 선박 해킹 의심 정황 조사"
       ],
       "speculation": []
     },
@@ -124,7 +124,9 @@
         }
       ],
       "confidence": "중간",
-      "facts": [],
+      "facts": [
+        "연합뉴스 12/30: 푸틴이 김정은에게 연하장, 북러 협력 강화 의지(og 요약)"
+      ],
       "speculation": []
     },
     "parade_massing": {
@@ -137,10 +139,11 @@
       "status": "none"
     },
     "hybrid_ops": {
-      "status": "none"
+      "status": "none",
+      "summary": "닛케이발 북 IT 인력 홋카이도 거점 보도는 정부 공식 귀속 발표가 없어 배경."
     }
   },
-  "checked_at": "2026-12-30T14:11:24+00:00",
+  "checked_at": "2026-12-30T17:10:48+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

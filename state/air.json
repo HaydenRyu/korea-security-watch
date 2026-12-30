@@ -1,24 +1,24 @@
 {
- "at": "2026-12-29T22:48:12+00:00",
- "south": 65,
- "area": 75,
- "baseline": 60.5,
+ "at": "2026-12-30T00:13:09+00:00",
+ "south": 79,
+ "area": 106,
+ "baseline": 74.0,
  "ratio": 1.07,
- "samples": 6,
+ "samples": 8,
  "mil": [
   {
-   "type": "GLEX",
-   "name": "정찰용 비즈니스젯 가능",
-   "call": "",
-   "lat": 37.01,
-   "lon": 124.61
+   "type": "BE20",
+   "name": null,
+   "call": "CATS21",
+   "lat": 35.73,
+   "lon": 126.77
   },
   {
    "type": "?",
    "name": null,
-   "call": "0000001",
-   "lat": 35.19,
-   "lon": 128.94
+   "call": "ABCDEFG",
+   "lat": 36.72,
+   "lon": 127.01
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

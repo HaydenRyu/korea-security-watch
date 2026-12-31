@@ -1,17 +1,24 @@
 {
- "at": "2026-12-31T04:21:34+00:00",
- "south": 84,
- "area": 103,
- "baseline": 82,
- "ratio": 1.02,
- "samples": 7,
+ "at": "2026-12-31T05:41:50+00:00",
+ "south": 75,
+ "area": 98,
+ "baseline": 80.0,
+ "ratio": 0.94,
+ "samples": 6,
  "mil": [
   {
-   "type": "?",
+   "type": "A21N",
    "name": null,
-   "call": "IY32",
-   "lat": 35.1,
-   "lon": 128.95
+   "call": "CES518",
+   "lat": 32.85,
+   "lon": 129.65
+  },
+  {
+   "type": "C30J",
+   "name": "C-130J 수송기",
+   "call": "HRCLS91",
+   "lat": 33.64,
+   "lon": 130.03
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

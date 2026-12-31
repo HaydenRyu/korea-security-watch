@@ -1,20 +1,19 @@
 {
- "fetched_at": "2026-12-31T20:52:28+00:00",
+ "fetched_at": "2026-12-31T22:18:55+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-31T20:52:28+00:00",
+ "last_ok_at": "2026-12-31T22:18:55+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
-  "fetched": 1118,
-  "hits": 42,
-  "clusters": 22,
+  "fetched": 1121,
+  "hits": 37,
+  "clusters": 21,
   "by_group": {
-   "alert": 3,
-   "mine": 2,
+   "alert": 4,
    "gps": 1,
-   "summit": 5,
+   "summit": 4,
    "fire": 8,
    "border": 3,
    "drone_balloon": 1,
@@ -26,14 +25,14 @@
   "연합뉴스": {
    "feeds": 5,
    "failed": 0,
-   "count": 558,
-   "hits": 21
+   "count": 561,
+   "hits": 16
   },
   "SBS": {
    "feeds": 3,
    "failed": 0,
    "count": 160,
-   "hits": 5
+   "hits": 4
   },
   "동아일보": {
    "feeds": 2,
@@ -63,14 +62,9 @@
  "note": "공개판: 매체·피드별 건수와 상태만. 기사 제목·링크는 싣지 않는다(채택 매체 RSS 는 개인·비상업 구독만 허용). 후보 기사 목록은 감시 루틴이 세션 안에서 `python3 scripts/news_kr.py` 로 만든다.",
  "groups": {
   "alert": {
-   "clusters": 3,
+   "clusters": 4,
    "max_independent": 5,
-   "latest": "2026-12-31T20:52:28+00:00"
-  },
-  "mine": {
-   "clusters": 2,
-   "max_independent": 5,
-   "latest": "2026-12-31T20:52:28+00:00"
+   "latest": "2026-12-31T22:18:55+00:00"
   },
   "gps": {
    "clusters": 1,
@@ -78,7 +72,7 @@
    "latest": "2026-12-31T18:38:19+00:00"
   },
   "summit": {
-   "clusters": 5,
+   "clusters": 4,
    "max_independent": 2,
    "latest": "2026-12-31T16:40:00+00:00"
   },
@@ -114,7 +108,7 @@
    "section": "북한",
    "url": "https://www.yna.co.kr/rss/northkorea.xml",
    "ok": true,
-   "count": 78,
+   "count": 81,
    "hits": 9
   },
   {
@@ -139,7 +133,7 @@
    "url": "https://www.yna.co.kr/rss/local.xml",
    "ok": true,
    "count": 120,
-   "hits": 1
+   "hits": 0
   },
   {
    "outlet": "연합뉴스",
@@ -147,7 +141,7 @@
    "url": "https://www.yna.co.kr/rss/news.xml",
    "ok": true,
    "count": 120,
-   "hits": 5
+   "hits": 1
   },
   {
    "outlet": "SBS",
@@ -155,7 +149,7 @@
    "url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01&plink=RSSREADER",
    "ok": true,
    "count": 29,
-   "hits": 2
+   "hits": 1
   },
   {
    "outlet": "SBS",

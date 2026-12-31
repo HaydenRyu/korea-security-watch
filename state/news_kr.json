@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-31T16:36:59+00:00",
+ "fetched_at": "2026-12-31T17:11:43+00:00",
  "status": "ok",
  "status_detail": "",
- "last_ok_at": "2026-12-31T16:36:59+00:00",
+ "last_ok_at": "2026-12-31T17:11:43+00:00",
  "window_h": 72,
  "counts": {
   "feeds": 15,
   "feeds_failed": 0,
   "fetched": 1118,
-  "hits": 40,
+  "hits": 42,
   "clusters": 22,
   "by_group": {
    "alert": 3,
@@ -38,7 +38,7 @@
    "feeds": 2,
    "failed": 0,
    "count": 100,
-   "hits": 9
+   "hits": 12
   },
   "국민일보": {
    "feeds": 2,
@@ -64,17 +64,17 @@
   "alert": {
    "clusters": 3,
    "max_independent": 5,
-   "latest": "2026-12-31T16:36:59+00:00"
+   "latest": "2026-12-31T17:11:43+00:00"
   },
   "mine": {
    "clusters": 2,
    "max_independent": 5,
-   "latest": "2026-12-31T16:36:59+00:00"
+   "latest": "2026-12-31T17:11:43+00:00"
   },
   "summit": {
    "clusters": 6,
    "max_independent": 2,
-   "latest": "2026-12-31T14:56:55+00:00"
+   "latest": "2026-12-31T16:40:00+00:00"
   },
   "fire": {
    "clusters": 8,
@@ -173,7 +173,7 @@
    "url": "https://rss.donga.com/politics.xml",
    "ok": true,
    "count": 50,
-   "hits": 6
+   "hits": 8
   },
   {
    "outlet": "동아일보",
@@ -181,7 +181,7 @@
    "url": "https://rss.donga.com/national.xml",
    "ok": true,
    "count": 50,
-   "hits": 3
+   "hits": 4
   },
   {
    "outlet": "국민일보",

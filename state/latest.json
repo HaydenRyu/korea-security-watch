@@ -1,75 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 합참 발표 12월 31일",
-      "North Korea Reuters December 31 2026"
+      "북한 합참 발표 12월 31일"
     ],
     "nuclear": [
-      "North Korea Reuters December 31 2026",
       "북한 합참 발표 12월 31일"
     ],
     "logistics": [
-      "북한 합참 발표 12월 31일",
-      "North Korea Reuters December 31 2026"
+      "북한 합참 발표 12월 31일"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "North Korea Reuters December 31 2026"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 사이버 공격"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 Kim Jong Un China Russia visit 서해 구조물 주한미군 감축"
+      "North Korea Reuters Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
       "북한 합참 발표 12월 31일"
     ],
     "nk_internal": [
-      "북한 합참 발표 12월 31일",
-      "North Korea Reuters December 31 2026"
+      "북한 합참 발표 12월 31일"
     ],
     "gov_warning": [
       "북한 합참 발표 12월 31일"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI hack"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer 확성기 방송 중단"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://en.sedaily.com/politics/2026/12/31/north-korea-is-not-cuba-kim-says-touting-new-icbm-units",
-    "https://www.yna.co.kr/view/AKR20261231044600504",
-    "https://www.yna.co.kr/view/AKR20261230075000504",
-    "https://www.nknews.org/"
+    "https://www.segye.com/newsView/20261231504660",
+    "https://kookbang.dema.mil.kr/newsWeb/20261230/2/ATCE_CTGR_0010010000/view.do",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "지난 24시간 새 군사 징후는 없고, 12/29 최고인민회의 연설의 ICBM 배치 주장(발표 성격)만 직전과 같이 유지했다. 일부 항목은 검색이 얇았고 접경 열점 보도 대조·합참 공식 발표 직접 열람은 하지 못했다.",
+  "overall_summary": "신규 징후 없음. 12/30 김정은 연설의 ICBM 실전운용 주장은 발표 성격이며 접경·군사 충돌 보도는 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
-    },
-    "nuclear": {
-      "status": "single",
-      "routine": true,
-      "region": "평양",
-      "summary": "김정은이 12/29 최고인민회의 연설에서 이동식·지하 ICBM을 올해 3곳에 배치했고 신규 미사일 부대 2개가 1월 경계근무에 들어간다고 주장했다(발표 성격, 실제 배치·발사 독립 확인 없음).",
-      "meaning": "대미 억제 메시지로, 시험·발언 성격이라 정례 범위다.",
-      "sources": [
-        {
-          "name": "서울경제",
-          "tier": "B",
-          "url": "https://en.sedaily.com/politics/2026/12/31/north-korea-is-not-cuba-kim-says-touting-new-icbm-units"
-        }
-      ],
-      "confidence": "중간",
-      "facts": [
-        "배치 장소·기종 미공개"
-      ],
-      "speculation": [
-        "신형 화성-20 첫 시험발사 시점 주목"
-      ]
     },
     "logistics": {
       "status": "none"
@@ -94,9 +70,27 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "nuclear": {
+      "status": "single",
+      "routine": true,
+      "summary": "김정은이 12/30 최고인민회의 연설에서 ICBM 실전운용을 부각했다(발표 성격, 독립 확인 없음).",
+      "meaning": "핵 억제 메시지로 발언 성격.",
+      "sources": [
+        {
+          "name": "Korea Times",
+          "tier": "B",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+        }
+      ],
+      "confidence": "중간",
+      "facts": [
+        "12/30 김정은 최고인민회의 연설 보도"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2026-12-31T16:11:00+00:00",
+  "checked_at": "2026-12-31T17:11:25+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

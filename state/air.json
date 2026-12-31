@@ -1,10 +1,18 @@
 {
- "at": "2026-12-31T12:45:48+00:00",
- "south": 72,
- "area": 86,
- "baseline": 69.0,
- "ratio": 1.04,
- "samples": 4,
- "mil": [],
+ "at": "2026-12-31T13:59:41+00:00",
+ "south": 43,
+ "area": 49,
+ "baseline": 60,
+ "ratio": 0.72,
+ "samples": 5,
+ "mil": [
+  {
+   "type": "A21N",
+   "name": null,
+   "call": "CES5630",
+   "lat": 36.66,
+   "lon": 123.25
+  }
+ ],
  "source": "adsb.lol (ADS-B 공개 수신망)"
 }

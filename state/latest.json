@@ -1,49 +1,48 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전원회의 12월 31일"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 핵 풍계리 영변 병력 이동 전원회의 12월 31일",
-      "Kim Jong Un Supreme People's Assembly speech ICBM combat readiness"
+      "김정은 최고인민회의 시정연설 한국 국경 요새화 ICBM"
     ],
     "logistics": [
-      "북한 병력 이동 전원회의 12월 31일"
+      "북한 군수 수송 탄약 비축"
     ],
     "border_clash": [
-      "북한 합참 DMZ 지뢰 발견 귀순 12월 31일"
+      "목함지뢰 발견 해안 12월 31일"
     ],
     "electronic_cyber": [
       "북한 GPS 교란 합참",
-      "해킹 개인정보 유출 공격 사이버 공격 12월"
+      "해킹 개인정보 유출 사이버 공격 12월"
     ],
     "foreign_forces": [
-      "North Korea Reuters Kim Jong Un China Russia visit",
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선"
+      "North Korea Kim Jong Un China Russia visit",
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 핵 풍계리 영변 병력 이동 전원회의 12월 31일"
+      "북한 열병식 집결 새해 전원회의"
     ],
     "nk_internal": [
-      "북한 핵 풍계리 영변 병력 이동 전원회의 12월 31일"
+      "북한 전시태세 등화관제 준전시"
     ],
     "gov_warning": [
-      "북한 합참 DMZ 지뢰 발견 귀순 12월 31일"
+      "진돗개 발령 데프콘 상향 경고"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 FBI"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 서해 구조물 주한미군 감축"
     ],
     "calm": [
-      "서해 구조물 주한미군 감축 남북 대화 제안 통신선"
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
-    "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050040.amp.html",
-    "https://www.etnews.com/20261227000066",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.aljazeera.com/amp/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050040.html",
+    "https://www.newsis.com/view/NISX20261230_0003928566?pc_view=1",
+    "https://www.ytn.co.kr/_ln/0101_202612300753481576",
+    "https://kookbang.dema.mil.kr/newsWeb/20261230/6/ATCE_CTGR_0010010000/view.do"
   ],
-  "overall_summary": "김정은 최고인민회의 연설(12/28~29, ICBM 실전운용 부각)은 발언성이라 정례로 두고, 접경·병력·정부 경고에서 새 징후는 확인되지 않았다. 국내 연말 해킹 피해는 귀속 미확인이며 등급에 반영하지 않는다. 접경 열점 대조·일부 매체 원문(연합·38North·NK News)은 열람 제한으로 못 열었다.",
+  "overall_summary": "김정은 12/28~29 시정연설(이동식 ICBM 부대 2027년 1월 전투태세, 국경 요새화 방해 시 자위권 행동)은 발언 성격이라 정례로 본다. 접경 충돌·지뢰·경보 등 새 물리적 징후는 검색에서 나오지 않았다(검색 결과 목록 위주, 원문은 4건).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -51,16 +50,21 @@
     "nuclear": {
       "status": "single",
       "routine": true,
-      "summary": "김정은이 12/28~29 최고인민회의 시정연설에서 ICBM 실전운용을 부각했다(발언 성격, 독립 확인 없음).",
-      "meaning": "핵 억제 메시지로 새 배치·사용 준비 근거는 없다.",
+      "region": "평양",
+      "summary": "김정은이 최고인민회의 시정연설에서 이동식 ICBM 부대 2개가 2027년 1월 전투태세에 들어간다고 밝혔다(북한 관영 발표를 언론이 전함, 독립 확인 없음).",
+      "meaning": "발언·배치 선언이며 시험·실전 준비 징후는 아니다.",
       "sources": [
         {
           "name": "뉴데일리",
           "tier": "B",
-          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050040.amp.html"
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050040.html"
         }
       ],
-      "confidence": "중간"
+      "confidence": "중간",
+      "facts": [
+        "조선중앙통신 보도 인용"
+      ],
+      "speculation": []
     },
     "logistics": {
       "status": "none"
@@ -69,23 +73,11 @@
       "status": "none"
     },
     "electronic_cyber": {
-      "status": "single",
-      "routine": true,
-      "attribution": "unknown",
-      "summary": "귀속 미확인 — 성탄절 전후 국내 공공·민간 해킹 피해가 잇따랐고 약 1158억원 규모 가상자산 유출이 추정됐다(북한 소행 발표 없음).",
-      "meaning": "귀속이 없어 등급 근거가 아니며 추이만 본다.",
-      "sources": [
-        {
-          "name": "전자신문",
-          "tier": "B",
-          "url": "https://www.etnews.com/20261227000066"
-        }
-      ],
-      "confidence": "중간"
+      "status": "none",
+      "summary": "24시간 경과 — 성탄절 전후 국내 해킹 보도(12/27)에 북한 귀속 발표가 없고 새 보도도 없다."
     },
     "foreign_forces": {
-      "status": "none",
-      "summary": "12월 초 김정은 방중(시진핑 회담)은 24시간이 지난 배경이다."
+      "status": "none"
     },
     "parade_massing": {
       "status": "none"
@@ -100,7 +92,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2026-12-31T18:11:37+00:00",
+  "checked_at": "2026-12-31T21:11:35+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

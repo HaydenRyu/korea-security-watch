@@ -1,46 +1,45 @@
 {
   "coverage": {
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement border"
+    ],
+    "nuclear": [
+      "김정은 군수공장 탄도미사일 요격 성공",
+      "북한 핵 영변 풍계리 동향"
+    ],
+    "logistics": [
+      "북한 탄약 군수 수송 러시아"
+    ],
     "border_clash": [
-      "김정은 군수공장 탄도미사일 요격 성공 조선중앙통신",
       "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "해킹 공격 랜섬웨어 개인정보 유출 GPS 교란"
+      "해킹 개인정보 유출 사이버 공격 GPS 교란"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un Russia China visit January 2027",
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
-    ],
-    "nuclear": [
-      "North Korea Kim Jong Un missile interception munitions factory"
-    ],
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 탄약"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 탄약"
+      "North Korea Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준전시 등화관제 노농적위군"
+      "북한 열병식 집결"
     ],
     "nk_internal": [
-      "북한 열병식 준전시 등화관제 노농적위군"
+      "북한 준전시 등화관제 노농적위군"
     ],
     "gov_warning": [
-      "합참 진돗개 발령 북한 발사 1월 1일",
-      "North Korea troops logistics parade martial alert Japan J-Alert"
+      "진돗개 발령 데프콘 상향"
     ],
     "hybrid_ops": [
-      "서해 구조물 주한미군 감축 국가보안법 구속 간첩 혐의"
-    ],
-    "calm": []
+      "국가보안법 구속 간첩 혐의"
+    ]
   },
   "opened": [
     "https://www.yna.co.kr/view/AKR20270101024100504",
-    "https://www.segye.com/newsView/20261231510487",
-    "https://kookbang.dema.mil.kr/newsWeb/20261230/6/ATCE_CTGR_0010010000/view.do"
+    "https://www.yna.co.kr/view/AKR20270101038700504",
+    "https://www.segye.com/newsView/20261231510557",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "북한의 신형 지대공미사일 요격 성공 주장(routine)만 새로 보였고 접경 열점 후보는 0건이다. 검색이 얕아(일부 항목은 검색 안 함) 직전 평시 판정을 유지한다.",
+  "overall_summary": "북한의 미사일 요격 성공 주장(정례 성격) 외에 24시간 내 새로 확인된 징후는 없다. 신호·긴장국면·완화 블록과 여러 항목의 영문 검색은 이번 회차에서 수행하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -50,25 +49,6 @@
     },
     "logistics": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "region": "북한 군수공장",
-      "summary": "연합뉴스가 김정은의 군수공장 시찰에서 신형 지대공미사일 요격 성공을 과시했다고 보도했다(북한 측 주장, 독립 확인 없음).",
-      "meaning": "성능 과시성 무기 주장으로 남측 표적·실전 배치 정황은 확인되지 않는다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "연합뉴스 기사 요약문: 김정은이 연말 중요 군수공장을 찾아 신형 지대공미사일 체계 기술력을 과시"
-      ],
-      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -87,9 +67,27 @@
     },
     "hybrid_ops": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "summary": "연합뉴스가 김정은의 군수공장 시찰에서 신형 지대공미사일 요격 성공을 과시했다고 보도했다(북한 측 주장, 독립 확인 없음).",
+      "meaning": "미사일 기술 과시 성격의 주장이다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
+        }
+      ],
+      "confidence": "낮음",
+      "facts": [
+        "연합뉴스 1/1 보도: 김정은 군수공장 시찰, 탄도미사일 요격 성공 주장"
+      ],
+      "speculation": []
     }
   },
-  "checked_at": "2027-01-01T01:12:13+00:00",
+  "checked_at": "2027-01-01T04:11:44+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

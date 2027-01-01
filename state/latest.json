@@ -1,45 +1,47 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강",
-      "North Korea troop movement border"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "김정은 군수공장 탄도미사일 요격 성공",
-      "북한 핵 영변 풍계리 동향"
+      "North Korea military news January 2027"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 러시아"
+      "북한 탄약 군수 수송 러시아 파병"
     ],
     "border_clash": [
       "지뢰 발견 DMZ 귀순 합참"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 집결"
+      "북한 열병식 집결 준전시 등화관제"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 노농적위군"
+      "북한 열병식 집결 준전시 등화관제"
     ],
     "gov_warning": [
-      "진돗개 발령 데프콘 상향"
+      "합참 작전본부장 해군 인사"
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원"
     ]
   },
   "opened": [
     "https://www.yna.co.kr/view/AKR20270101024100504",
     "https://www.yna.co.kr/view/AKR20270101038700504",
     "https://www.segye.com/newsView/20261231510557",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
+    "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/"
   ],
-  "overall_summary": "북한의 미사일 요격 성공 주장(정례 성격) 외에 24시간 내 새로 확인된 징후는 없다. 신호·긴장국면·완화 블록과 여러 항목의 영문 검색은 이번 회차에서 수행하지 못했다.",
+  "overall_summary": "24시간 내 새로 확인된 비정례 징후는 없다. 북한의 요격 성공 주장(정례)과 12/29 공표된 1월 ICBM 부대 전투대기 예고(24시간 경과, 배경)가 있으며, 국방장관 새해 대비태세 점검은 정례다. 일부 항목은 한·영 검색을 모두 수행하지 못했다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -49,6 +51,24 @@
     },
     "logistics": {
       "status": "none"
+    },
+    "border_clash": {
+      "status": "single",
+      "routine": true,
+      "summary": "연합뉴스가 김정은의 군수공장 시찰에서 탄도미사일 요격 성공 주장을 보도했다(북한 측 주장, 독립 확인 없음).",
+      "meaning": "미사일 기술 과시 성격의 주장이다.",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
+        }
+      ],
+      "confidence": "낮음",
+      "facts": [
+        "연합뉴스 1/1 보도: 김정은 군수공장 시찰, 탄도미사일 요격 성공 주장"
+      ],
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -67,27 +87,9 @@
     },
     "hybrid_ops": {
       "status": "none"
-    },
-    "border_clash": {
-      "status": "single",
-      "routine": true,
-      "summary": "연합뉴스가 김정은의 군수공장 시찰에서 신형 지대공미사일 요격 성공을 과시했다고 보도했다(북한 측 주장, 독립 확인 없음).",
-      "meaning": "미사일 기술 과시 성격의 주장이다.",
-      "sources": [
-        {
-          "name": "연합뉴스",
-          "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
-        }
-      ],
-      "confidence": "낮음",
-      "facts": [
-        "연합뉴스 1/1 보도: 김정은 군수공장 시찰, 탄도미사일 요격 성공 주장"
-      ],
-      "speculation": []
     }
   },
-  "checked_at": "2027-01-01T04:11:44+00:00",
+  "checked_at": "2027-01-01T06:11:32+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

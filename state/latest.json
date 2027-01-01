@@ -1,23 +1,25 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강 군수 물자 수송"
-    ],
-    "nuclear": [
-      "North Korea Reuters Kim Jong Un January 2027"
-    ],
-    "logistics": [
-      "북한 병력 이동 전방 증강 군수 물자 수송"
-    ],
     "border_clash": [
-      "북한 지뢰 발견 DMZ 귀순 합참",
-      "Kim Jong Un ballistic missile interception surface-to-air missile factory KCNA"
-    ],
-    "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 지뢰 발견 DMZ 귀순 합참"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
+      "North Korea Kim Jong Un China Russia visit"
+    ],
+    "electronic_cyber": [
+      "해킹 개인정보 유출 사이버 공격"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단"
+    ],
+    "troop_movement": [
+      "North Korea troop movement nuclear test Punggye-ri Yongbyon"
+    ],
+    "nuclear": [
+      "North Korea troop movement nuclear test Punggye-ri Yongbyon"
+    ],
+    "logistics": [
+      "North Korea troop movement nuclear test Punggye-ri Yongbyon"
     ],
     "parade_massing": [
       "북한 열병식 준비 노농적위군 준전시 등화관제"
@@ -30,18 +32,14 @@
     ],
     "hybrid_ops": [
       "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://www.yna.co.kr/view/AKR20270101024151504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726",
     "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen",
-    "https://www.kunc.org/npr-news/2026-12-22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-    "https://www.ibtimes.co.uk/kim-jong-un-north-korea-nuclear-forces-icbm-units-1842019"
+    "https://www.kunc.org/npr-news/2026-12-22/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
   ],
-  "overall_summary": "신규 징후는 북한 관영매체의 탄도미사일 요격 성공 주장(정례 시험 성격) 1건뿐이며 직전 회차와 같은 수준이다. 접경 남측 열점 후보는 없고, 접경 충돌·병력·정부 경고 등 다른 항목은 새 보도가 없다.",
+  "overall_summary": "신규 징후는 북한 관영매체의 탄도미사일 요격 성공 주장(시험·발언 성격, 독립 확인 없음) 1건으로 직전 회차와 같다. 접경 열점 후보는 없고 새 충돌·병력·정부 경고 보도는 확인되지 않았다(검색 범위는 제한적).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -55,18 +53,18 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "summary": "연합뉴스가 김정은의 군수공장 시찰에서 시험 지대공미사일의 탄도미사일 요격 성공 주장을 보도했다(북한 측 주장, 독립 확인 없음).",
-      "meaning": "방공·미사일 능력 과시성 발언으로 즉각적 군사행동 징후는 아니다.",
+      "summary": "SBS가 김정은의 군수공장 시찰에서 나온 탄도미사일 요격 성공 주장(12/16 시험, 북한 측 주장)을 보도했다.",
+      "meaning": "방공능력 과시성 발표로 즉각적 군사행동 징후는 아니다.",
       "sources": [
         {
-          "name": "연합뉴스",
+          "name": "SBS",
           "tier": "B",
-          "url": "https://www.yna.co.kr/view/AKR20270101024151504"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "북한 관영매체 주장을 연합뉴스가 보도"
+        "북한 관영매체 주장을 SBS가 보도"
       ],
       "speculation": []
     },
@@ -89,7 +87,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2027-01-01T17:11:22+00:00",
+  "checked_at": "2027-01-01T18:11:23+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

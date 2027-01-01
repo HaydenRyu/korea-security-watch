@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "computed_at": "2026-12-31T23:11:43+00:00",
+  "computed_at": "2027-01-01T01:12:13+00:00",
   "weights_version": 1,
   "status": "ok",
-  "ews": 0,
-  "band": "안정",
-  "d": 0,
-  "e": 0,
+  "ews": 26,
+  "band": "관찰",
+  "d": 2,
+  "e": 8,
   "alpha": 1.0,
-  "grade": 0,
-  "grade_label": "평시",
+  "grade": 1,
+  "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2026-12-31T11:40:22+00:00",
-    "latest_updated_at": "2026-12-31T23:11:43+00:00"
+    "linkage_judged_at": "2026-12-31T23:39:47+00:00",
+    "latest_updated_at": "2027-01-01T01:12:13+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "오자오세 국가안전회의 비서장은 중국 해경 3107함이 동사군도를 다시 침범하고 31일 오전 6시 30분부터 대만 영해 가장자리를 따라 항행했다고 밝혔다.",
+      "summary": "중국 국방부는 호저법 서명에 미·대만 군사 접촉 중단을 촉구하며 월경 도발엔 단호히 대응하겠다고 했고, 2026년 중 대만 주변 대규모 군사훈련은 선포되지 않았다.",
       "sources": [
         {
-          "name": "중央社(CNA)",
+          "name": "중앙사(CNA)",
           "tier": "B",
-          "url": "https://www.cna.com.tw/news/aipl/202612310109.aspx",
-          "published_at": "2026-12-31T12:25:00+08:00"
+          "url": "https://www.cna.com.tw/news/acn/202612310248.aspx",
+          "published_at": "2026-12-31T09:40:21+00:00"
+        },
+        {
+          "name": "Stars and Stripes",
+          "tier": "B",
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-31/trump-taiwan-china-chips-23909499.html",
+          "published_at": "2026-12-31T12:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-31T11:40:22+00:00"
+      "judged_at": "2026-12-31T23:39:47+00:00"
     },
     {
       "key": "ukraine",
@@ -39,16 +45,16 @@
       "state": 3,
       "contribution": 0,
       "channels": [],
-      "summary": "러·우 새해 휴전은 1월 1일 저녁까지 유지되는 것으로 보이며 양측은 포로 수백 명을 교환했으나 직전 양측 공습으로 사상자가 났다.",
+      "summary": "러·우 48시간 새해 휴전은 쌍방 위반 주장 속에 대체로 유지되고 포로 교환이 있었으나 전쟁 종료·전선 전체 휴전은 아니다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-          "published_at": "2026-12-30T21:03:27+00:00"
+          "published_at": "2026-12-31T20:15:31+00:00"
         }
       ],
-      "judged_at": "2026-12-31T11:40:22+00:00"
+      "judged_at": "2026-12-31T23:39:47+00:00"
     },
     {
       "key": "scs_ecs",
@@ -65,24 +71,26 @@
           "published_at": "2026-12-30T06:33:23+00:00"
         }
       ],
-      "judged_at": "2026-12-31T11:40:22+00:00"
+      "judged_at": "2026-12-31T23:39:47+00:00"
     },
     {
       "key": "mideast",
       "observed": true,
       "state": 3,
-      "contribution": 0,
-      "channels": [],
-      "summary": "사우디 민방위는 요격된 후티 미사일 파편으로 리야드에서 2명이 숨지고 24명이 다쳤다고 밝혔다.",
+      "contribution": 8,
+      "channels": [
+        "c4_sea_energy"
+      ],
+      "summary": "트럼프가 대규모 전투 작전 재개를 논의했다는 보도에 유가가 6% 넘게 올랐고 이란은 'locked and loaded'라고 경고했다.",
       "sources": [
         {
           "name": "BBC",
           "tier": "B",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-          "published_at": "2026-12-27T12:01:12+00:00"
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+          "published_at": "2026-12-31T12:33:17+00:00"
         }
       ],
-      "judged_at": "2026-12-30T11:40:45+00:00"
+      "judged_at": "2026-12-31T23:39:47+00:00"
     },
     {
       "key": "us_posture",
@@ -90,16 +98,16 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "주한미군사령관이 북 핵·미사일 고도화와 북러 군사협력을 이유로 연합훈련을 더 자주 해야 한다고 밝혔고 새 전력 전개 보도는 없다.",
+      "summary": "미 해군·공군이 괌 인근 야프 국제공항의 미군 공동 사용 확장 계획의 최종 환경 검토를 발표했고 새 전력 전개 보도는 없다.",
       "sources": [
         {
           "name": "Stars and Stripes",
           "tier": "B",
-          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-28/ulchi-freedom-shield-south-korea-brunson-23882622.html",
-          "published_at": "2026-12-28T08:30:47+00:00"
+          "url": "https://www.stripes.com/theaters/asia_pacific/2026-12-31/yap-ace-air-force-runway-micronesia-23909422.html",
+          "published_at": "2026-12-31T10:00:00+00:00"
         }
       ],
-      "judged_at": "2026-12-30T23:40:24+00:00"
+      "judged_at": "2026-12-31T23:39:47+00:00"
     }
   ],
   "channels": [
@@ -120,8 +128,8 @@
     },
     {
       "key": "c4_sea_energy",
-      "observed": false,
-      "value": 0
+      "observed": true,
+      "value": 8
     },
     {
       "key": "c5_diplomacy",
@@ -130,8 +138,8 @@
     }
   ],
   "last_good": {
-    "ews": 0,
-    "band": "안정",
-    "computed_at": "2026-12-31T23:11:43+00:00"
+    "ews": 26,
+    "band": "관찰",
+    "computed_at": "2027-01-01T01:12:13+00:00"
   }
 }

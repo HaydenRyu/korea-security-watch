@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "computed_at": "2027-01-01T20:11:56+00:00",
+  "computed_at": "2027-01-02T00:12:01+00:00",
   "weights_version": 1,
   "status": "ok",
   "ews": 26,
@@ -12,8 +12,8 @@
   "grade_label": "주의",
   "coverage": {
     "observed_theaters": 5,
-    "linkage_judged_at": "2027-01-01T11:41:12+00:00",
-    "latest_updated_at": "2027-01-01T20:11:56+00:00"
+    "linkage_judged_at": "2027-01-01T23:41:35+00:00",
+    "latest_updated_at": "2027-01-02T00:12:01+00:00"
   },
   "theaters": [
     {
@@ -22,16 +22,22 @@
       "state": 1,
       "contribution": 0,
       "channels": [],
-      "summary": "라이칭더 총통은 중국의 활동이 수중·원해로 넓어졌다고 밝혔으나 대만 주변 명명 훈련 발표는 확인되지 않았다.",
+      "summary": "라이칭더 총통은 중국의 활동이 수중·원해로 넓어졌다고 밝혔고 EU는 대만 동쪽 해역 중국 활동에 우려를 표명했으나 대만 주변 명명 훈련 발표는 확인되지 않았다.",
       "sources": [
         {
           "name": "Focus Taiwan",
           "tier": "B",
           "url": "https://focustaiwan.tw/politics/202701010008",
-          "published_at": "2027-01-01T04:23:15+00:00"
+          "published_at": "2027-01-01T12:23:15+00:00"
+        },
+        {
+          "name": "CNA(중앙통신사)",
+          "tier": "B",
+          "url": "https://www.cna.com.tw/news/aipl/202701010205.aspx",
+          "published_at": "2027-01-01T19:42:46+00:00"
         }
       ],
-      "judged_at": "2027-01-01T11:41:12+00:00"
+      "judged_at": "2027-01-01T23:41:35+00:00"
     },
     {
       "key": "ukraine",
@@ -48,7 +54,7 @@
           "published_at": "2026-12-31T20:15:31+00:00"
         }
       ],
-      "judged_at": "2027-01-01T11:41:12+00:00"
+      "judged_at": "2027-01-01T23:41:35+00:00"
     },
     {
       "key": "scs_ecs",
@@ -75,8 +81,14 @@
       "channels": [
         "c4_sea_energy"
       ],
-      "summary": "트럼프는 「임박한 것 없다」면서도 이란이 '전투 태세'를 경고했고, 미·이란 간헐적 타격과 호르무즈 일대 상선 공격·봉쇄가 이어진다고 BBC가 전했다.",
+      "summary": "영국이 안전상 이유로 테헤란 대사관 직원을 일시 철수시켰고, 미·이란은 간헐적 타격을 주고받으며 호르무즈 해협은 크게 제한된 상태라고 BBC가 전했다.",
       "sources": [
+        {
+          "name": "BBC",
+          "tier": "B",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+          "published_at": "2027-01-01T23:06:33+00:00"
+        },
         {
           "name": "BBC",
           "tier": "B",
@@ -84,7 +96,7 @@
           "published_at": "2027-01-01T06:13:43+00:00"
         }
       ],
-      "judged_at": "2027-01-01T11:41:12+00:00"
+      "judged_at": "2027-01-01T23:41:35+00:00"
     },
     {
       "key": "us_posture",
@@ -134,6 +146,6 @@
   "last_good": {
     "ews": 26,
     "band": "관찰",
-    "computed_at": "2027-01-01T20:11:56+00:00"
+    "computed_at": "2027-01-02T00:12:01+00:00"
   }
 }

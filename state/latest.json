@@ -1,45 +1,51 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 North Korea troop movement"
+      "북한 병력 이동 전방 증강 진돗개 데프콘 합참",
+      "North Korea nuclear Yongbyon troops border tension"
     ],
     "nuclear": [
-      "North Korea Kim Jong Un missile interception Reuters"
+      "북한 김정은 탄도미사일 요격 성공 군수공장",
+      "North Korea nuclear Yongbyon troops border tension"
     ],
     "logistics": [
-      "북한 탄약 군수 수송 North Korea ammunition shipment"
+      "목함지뢰 해안 북한 탄약 군수 수송"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순 합참"
+      "지뢰 발견 DMZ 귀순",
+      "목함지뢰 해안 북한 탄약 군수 수송",
+      "North Korea nuclear Yongbyon troops border tension"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "GPS 교란 해킹 개인정보 유출 공격",
+      "North Korea attributed FBI hack GPS jamming parade martial"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축"
+      "김정은 방중 방러",
+      "Kim Jong Un China Russia visit",
+      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
     ],
     "parade_massing": [
-      "북한 열병식 집결 North Korea parade"
+      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
     ],
     "nk_internal": [
-      "북한 준전시 등화관제 North Korea wartime mobilization"
+      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
     ],
     "gov_warning": [
-      "진돗개 데프콘 경고 DEFCON Korea warning"
+      "북한 병력 이동 전방 증강 진돗개 데프콘 합참"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
-    ],
-    "calm": [
-      "남북 대화 제안 통신선 복원 North Korea talks offer"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
+      "North Korea attributed FBI hack GPS jamming parade martial"
     ]
   },
   "opened": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.segye.com/newsList/0101030700000"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919873",
+    "https://www.nhk.or.jp/rss/news/cat6.xml",
+    "https://www.rfa.org/korean/",
+    "https://www.yna.co.kr/view/AKR20270101024151504"
   ],
-  "overall_summary": "북한이 방공미사일 요격 성공을 주장했으나 시험·과시 성격이며 접경 이상 징후는 보도되지 않았다. 직전 회차와 같은 수준이며, 임박 신호·긴장 국면 블록은 이번 회차에 확인하지 못했다.",
+  "overall_summary": "북한 관영 매체의 요격 성공 주장 외에 새 군사 징후는 보도되지 않았다. 직전 회차와 같은 수준이다. 김정은 방중(12월 초)은 24시간 이전 배경이다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -53,22 +59,20 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "summary": "SBS가 김정은의 군수공장 시찰에서 나온 탄도미사일 요격 성공 주장(12/16 시험, 북한 측 주장)을 보도했다.",
-      "meaning": "방공 능력 과시 성격의 시험·발언으로 남측 표적 실사격은 아니다.",
+      "summary": "SBS가 김정은의 군수공장 시찰에서 북한이 탄도미사일 요격 성공을 주장했다고 보도했다(12/16 시험, 북한 측 주장, NHK·연합도 KCNA 발표 전재).",
+      "meaning": "방어용 요격체계 주장으로 시험·발언 성격이며 남측 표적 실전 정황은 없다.",
       "sources": [
         {
           "name": "SBS",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726"
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919873"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "북한이 12/16 요격 시험 결과를 1/1 공개"
+        "조선중앙TV가 12/16 반항공 미사일 종합체의 탄도미사일 요격 성공을 보도"
       ],
-      "speculation": [
-        "미국의 쿠바 공습 이후 과시 목적이라는 분석"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -89,7 +93,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2027-01-01T20:11:56+00:00",
+  "checked_at": "2027-01-02T00:12:01+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,40 +1,38 @@
 {
   "version": 1,
-  "at": "2027-01-01T23:41:35+00:00",
-  "opened": 20,
+  "at": "2027-01-02T05:40:00+00:00",
+  "opened": 15,
   "blocks": {
     "world": {
       "status": "checked",
-      "last_ok": "2027-01-01T23:41:35+00:00",
+      "last_ok": "2027-01-02T05:40:00+00:00",
       "raw": 4,
       "kept": 4
     },
     "factors": {
       "status": "checked",
-      "last_ok": "2027-01-01T23:41:35+00:00",
-      "raw": 4,
-      "kept": 4
+      "last_ok": "2027-01-02T05:40:00+00:00",
+      "raw": 3,
+      "kept": 3
     },
     "linkage": {
       "status": "no_findings",
-      "last_ok": "2027-01-01T23:41:35+00:00",
+      "last_ok": "2027-01-02T05:40:00+00:00",
       "raw": 0,
-      "kept": 0,
-      "note": "대만 명명·대규모 훈련 발표 없음(라이 총통 회색지대 확대 언급·EU 우려 표명만). 한반도 연결 신규 공식 사실 없음."
+      "kept": 0
     },
     "theaters": {
       "status": "checked",
-      "last_ok": "2027-01-01T23:41:35+00:00",
+      "last_ok": "2027-01-02T05:40:00+00:00",
       "raw": 3,
       "kept": 3,
-      "note": "scs_ecs·us_posture: 직전 값(1, 72시간 안)을 평온 확인으로 낮추지 않고 잇는다. Philstar RSS 는 열리지 않음."
+      "note": "scs_ecs·us_posture: 72시간 안 관련 신규 기사 없어 직전 값(1)을 잇는다(Philstar RSS 는 열렸으나 남중국해 관련 항목 없음)."
     },
     "incidents": {
       "status": "no_findings",
-      "last_ok": "2027-01-01T23:41:35+00:00",
+      "last_ok": "2027-01-02T05:40:00+00:00",
       "raw": 0,
-      "kept": 0,
-      "note": "국내 언론 수집 결과에 안보 연결 근거가 적힌 사건 없음."
+      "kept": 0
     }
   }
 }

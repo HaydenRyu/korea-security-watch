@@ -1,17 +1,31 @@
 {
- "at": "2027-01-02T06:48:18+00:00",
+ "at": "2027-01-02T07:14:23+00:00",
  "south": 83,
- "area": 104,
- "baseline": 84.5,
- "ratio": 0.98,
- "samples": 4,
+ "area": 112,
+ "baseline": 79.5,
+ "ratio": 1.04,
+ "samples": 6,
  "mil": [
   {
    "type": "GLEX",
    "name": "정찰용 비즈니스젯 가능",
    "call": "",
-   "lat": 37.24,
-   "lon": 125.48
+   "lat": 37.44,
+   "lon": 127.13
+  },
+  {
+   "type": "C30J",
+   "name": "C-130J 수송기",
+   "call": "SUMO51",
+   "lat": 35.32,
+   "lon": 130.86
+  },
+  {
+   "type": "C30J",
+   "name": "C-130J 수송기",
+   "call": "SUMO31",
+   "lat": 33.52,
+   "lon": 132.02
   }
  ],
  "source": "adsb.lol (ADS-B 공개 수신망)"

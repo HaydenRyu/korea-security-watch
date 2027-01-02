@@ -1,56 +1,55 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 김정은 미사일 합참 발표 1월 2일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "nuclear": [
-      "북한 김정은 미사일 합참 발표 1월 2일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "logistics": [
-      "북한 김정은 미사일 합참 발표 1월 2일",
-      "North Korea Kim Jong Un China Russia visit"
-    ],
     "border_clash": [
-      "목함지뢰 발견 DMZ 귀순 NLL",
-      "북한 김정은 미사일 합참 발표 1월 2일"
+      "지뢰 발견 DMZ 귀순"
     ],
     "electronic_cyber": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "북한 GPS 교란",
+      "해킹 개인정보 유출 사이버 공격"
     ],
     "foreign_forces": [
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "North Korea Kim Jong Un China Russia visit"
-    ],
-    "nk_internal": [
-      "북한 김정은 미사일 합참 발표 1월 2일"
-    ],
-    "gov_warning": [
-      "북한 김정은 미사일 합참 발표 1월 2일"
+      "North Korea Kim Jong Un China Russia visit",
+      "서해 구조물 주한미군 감축"
     ],
     "hybrid_ops": [
-      "해킹 개인정보 유출 사이버 공격 GPS 교란"
+      "국가보안법 구속 간첩 혐의 North Korea attributed FBI"
     ],
     "calm": [
-      "North Korea Kim Jong Un China Russia visit"
+      "남북 대화 제안 통신선 복원 North Korea talks offer"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강 핵시설 풍계리 영변"
+    ],
+    "nuclear": [
+      "북한 병력 이동 전방 증강 핵시설 풍계리 영변",
+      "North Korea nuclear Yongbyon troop movement January 2027"
+    ],
+    "logistics": [
+      "North Korea nuclear Yongbyon troop movement January 2027"
+    ],
+    "parade_massing": [
+      "북한 병력 이동 전방 증강 핵시설 풍계리 영변"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 진돗개 발령 데프콘 상향"
+    ],
+    "gov_warning": [
+      "북한 준전시 등화관제 진돗개 발령 데프콘 상향"
     ]
   },
   "opened": [
-    "https://www.nknews.org/2027/01/kim-jong-un-claims-military-successfully-intercepted-ballistic-missiles-in-test/",
-    "https://www.nknews.org/2027/01/lee-jae-myung-vows-to-pursue-talks-with-north-korea-for-peace-in-new-year/",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea",
-    "https://www.korea.kr/news/policyNewsList.do"
+    "https://www.yna.co.kr/view/AKR20270101024100504",
+    "https://www.yna.co.kr/view/AKR20270102053600504",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726"
   ],
-  "overall_summary": "신규 징후 없이 북한 대공미사일 요격 주장(12/16 시험, 1/1 보도, 북한 주장)만 이어져 직전 회차와 같다. 접경 열점 0건, 국내 언론 수집 묶음과 NK News·코리아타임스에서 새 접경·핵·병력 사건은 확인되지 않았다.",
+  "overall_summary": "새해 북한 관영 매체의 요격시험 성공 주장(북한 주장)과 합참의장의 정례 최전방 점검 외에 신규 징후는 없다. 경보 격상·접경 사건 보도 없음(국내 언론 묶음 alert/fire는 정례 발언·북한 주장으로 판단).",
   "items": {
     "troop_movement": {
       "status": "none"
     },
     "nuclear": {
-      "status": "none"
+      "status": "none",
+      "summary": "ICBM 부대 실전 경계 진입 예고는 12/30~31 보도된 배경(24시간 경과)이며 신규 핵시설 징후 보도 없음."
     },
     "logistics": {
       "status": "none"
@@ -58,20 +57,28 @@
     "border_clash": {
       "status": "single",
       "routine": true,
+      "region": "평안북도 정주 일대",
       "summary": "김정은이 12/30 군수공장 시찰에서 12/16 시험 때 자체 대공미사일이 탄도미사일을 요격했다고 주장했다고 1/1 보도됐다(북한 주장, 독립 확인 없음).",
-      "meaning": "방공 능력 과시용 시험 주장으로 정례 범주다.",
+      "meaning": "방공·핵전력 생존성 과시 성격의 시험 주장이며 남측 표적 실사격이 아니다.",
       "sources": [
         {
-          "name": "NK News",
-          "tier": "C",
-          "url": "https://www.nknews.org/2027/01/kim-jong-un-claims-military-successfully-intercepted-ballistic-missiles-in-test/"
+          "name": "연합뉴스",
+          "tier": "B",
+          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
+        },
+        {
+          "name": "SBS",
+          "tier": "B",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919726"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "12/16 시험을 1/1 보도"
+        "조선중앙통신 1/1 보도를 연합·SBS가 전함"
       ],
-      "speculation": []
+      "speculation": [
+        "쿠바 공습 이후 요격능력 과시 필요성이라는 전문가 분석"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
@@ -86,13 +93,14 @@
       "status": "none"
     },
     "gov_warning": {
-      "status": "none"
+      "status": "none",
+      "summary": "합참의장 새해 GOP 점검·「적 도발 시 단호 대응」 발언은 정례 대비태세 점검으로 경보·격상 아님."
     },
     "hybrid_ops": {
       "status": "none"
     }
   },
-  "checked_at": "2027-01-02T07:11:40+00:00",
+  "checked_at": "2027-01-02T08:15:10+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

@@ -1,51 +1,50 @@
 {
   "coverage": {
     "troop_movement": [
-      "북한 병력 이동 전방 증강 진돗개 데프콘 합참",
-      "North Korea nuclear Yongbyon troops border tension"
+      "북한 병력 이동 전방 증강"
     ],
     "nuclear": [
-      "북한 김정은 탄도미사일 요격 성공 군수공장",
-      "North Korea nuclear Yongbyon troops border tension"
+      "North Korea nuclear Yongbyon Punggye-ri"
     ],
     "logistics": [
-      "목함지뢰 해안 북한 탄약 군수 수송"
+      "북한 탄약 군수 수송 러시아"
     ],
     "border_clash": [
-      "지뢰 발견 DMZ 귀순",
-      "목함지뢰 해안 북한 탄약 군수 수송",
-      "North Korea nuclear Yongbyon troops border tension"
+      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
+      "북한 탄도미사일 요격 성공 김정은 군수공장",
+      "North Korea missile interception claim Kim munitions factory ballistic missile intercept"
     ],
     "electronic_cyber": [
-      "GPS 교란 해킹 개인정보 유출 공격",
-      "North Korea attributed FBI hack GPS jamming parade martial"
+      "GPS 교란 북한",
+      "해킹 개인정보 유출 공격"
     ],
     "foreign_forces": [
-      "김정은 방중 방러",
-      "Kim Jong Un China Russia visit",
-      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
+      "김정은 방중 방러 서해 구조물 주한미군 감축",
+      "Kim Jong Un China Russia visit"
     ],
     "parade_massing": [
-      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
+      "북한 열병식 준비 병력 집결"
     ],
     "nk_internal": [
-      "북한 열병식 준전시 등화관제 서해 구조물 주한미군 감축"
+      "북한 준전시 등화관제 대피훈련"
     ],
     "gov_warning": [
-      "북한 병력 이동 전방 증강 진돗개 데프콘 합참"
+      "합참 진돗개 데프콘 경고 North Korea alert"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속",
-      "North Korea attributed FBI hack GPS jamming parade martial"
+      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+    ],
+    "calm": [
+      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
     ]
   },
   "opened": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919873",
-    "https://www.nhk.or.jp/rss/news/cat6.xml",
-    "https://www.rfa.org/korean/",
-    "https://www.yna.co.kr/view/AKR20270101024151504"
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception",
+    "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
+    "https://view.asiae.co.kr/en/article/2027010117313504430",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
   ],
-  "overall_summary": "북한 관영 매체의 요격 성공 주장 외에 새 군사 징후는 보도되지 않았다. 직전 회차와 같은 수준이다. 김정은 방중(12월 초)은 24시간 이전 배경이다.",
+  "overall_summary": "북한 관영매체의 탄도미사일 요격 성공 주장(12/16 시험, 1/1 보도)이 유일한 새 보도이며 북한 주장·시험 성격이라 정례로 본다. 접경 충돌·지뢰·사이버 등 새 징후는 확인되지 않았다(검색은 주로 목록 수준, 원문 열람은 요격 주장 건 중심).",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -59,20 +58,29 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "summary": "SBS가 김정은의 군수공장 시찰에서 북한이 탄도미사일 요격 성공을 주장했다고 보도했다(12/16 시험, 북한 측 주장, NHK·연합도 KCNA 발표 전재).",
-      "meaning": "방어용 요격체계 주장으로 시험·발언 성격이며 남측 표적 실전 정황은 없다.",
+      "summary": "북한이 김정은의 군수공장 시찰(12/30)에서 12/16 시험 때 자체 대공미사일이 탄도미사일을 요격했다고 주장했다고 1/1 국내 매체가 보도했다(북한 주장, 독립 확인 없음).",
+      "meaning": "방공 능력 과시성 시험 주장으로 남측 직접 위협은 아니다.",
+      "region": "평안북도 정주",
       "sources": [
         {
-          "name": "SBS",
+          "name": "코리아타임스(연합 전재)",
           "tier": "B",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919873"
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception"
+        },
+        {
+          "name": "서울경제",
+          "tier": "B",
+          "url": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "조선중앙TV가 12/16 반항공 미사일 종합체의 탄도미사일 요격 성공을 보도"
+        "KCNA 1/1 보도, 12/16 정주 일대 서해 발사를 합참이 당시 포착",
+        "요격 성공 여부는 독립 확인되지 않음"
       ],
-      "speculation": []
+      "speculation": [
+        "러시아 기술 이전 가능성(KODEF 분석)"
+      ]
     },
     "electronic_cyber": {
       "status": "none"
@@ -93,7 +101,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2027-01-02T00:12:01+00:00",
+  "checked_at": "2027-01-02T00:34:09+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []

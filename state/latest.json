@@ -1,50 +1,56 @@
 {
   "coverage": {
-    "troop_movement": [
-      "북한 병력 이동 전방 증강"
-    ],
-    "nuclear": [
-      "North Korea nuclear Yongbyon Punggye-ri"
-    ],
-    "logistics": [
-      "북한 탄약 군수 수송 러시아"
-    ],
     "border_clash": [
-      "지뢰 발견 목함지뢰 해안 DMZ 귀순",
-      "북한 탄도미사일 요격 성공 김정은 군수공장",
-      "North Korea missile interception claim Kim munitions factory ballistic missile intercept"
+      "지뢰 발견 DMZ 귀순",
+      "북한 합참 지뢰 발견 DMZ 귀순",
+      "North Korea DMZ border incident mine"
     ],
     "electronic_cyber": [
       "GPS 교란 북한",
-      "해킹 개인정보 유출 공격"
+      "해킹 개인정보 유출 1월",
+      "North Korea GPS jamming cyber attack"
     ],
     "foreign_forces": [
-      "김정은 방중 방러 서해 구조물 주한미군 감축",
-      "Kim Jong Un China Russia visit"
-    ],
-    "parade_massing": [
-      "북한 열병식 준비 병력 집결"
-    ],
-    "nk_internal": [
-      "북한 준전시 등화관제 대피훈련"
-    ],
-    "gov_warning": [
-      "합참 진돗개 데프콘 경고 North Korea alert"
+      "Kim Jong Un China Russia visit",
+      "주한미군 감축 서해 구조물"
     ],
     "hybrid_ops": [
-      "국가보안법 구속 간첩 혐의 북한 해킹 귀속 North Korea attributed FBI"
+      "국가보안법 구속 간첩 혐의",
+      "North Korea attributed FBI espionage indictment"
+    ],
+    "nuclear": [
+      "North Korea Kim Jong Un January 2027"
     ],
     "calm": [
-      "남북 대화 제안 통신선 복원 확성기 방송 중단 North Korea talks offer"
+      "남북 대화 제안 통신선 복원"
+    ],
+    "troop_movement": [
+      "북한 병력 이동 전방 증강",
+      "North Korea troop movement border buildup"
+    ],
+    "logistics": [
+      "북한 군수 탄약 수송 비축",
+      "North Korea ammunition stockpile logistics"
+    ],
+    "parade_massing": [
+      "북한 열병식 병력 집결",
+      "North Korea military parade preparations satellite"
+    ],
+    "nk_internal": [
+      "북한 준전시 등화관제 노농적위군",
+      "North Korea blackout wartime mobilization civil defense"
+    ],
+    "gov_warning": [
+      "진돗개 데프콘 상향 합참 발표",
+      "South Korea DEFCON Jindogae alert raised"
     ]
   },
   "opened": [
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception",
-    "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first",
-    "https://view.asiae.co.kr/en/article/2027010117313504430",
-    "https://www.koreatimes.co.kr/foreignaffairs/northkorea"
+    "https://www.yna.co.kr/view/AKR20270101024100504",
+    "https://www.ibtimes.co.uk/kim-jong-un-north-korea-nuclear-forces-icbm-units-1842019",
+    "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261202/north-korea-draws-closer-to-china-as-russia-ties-deepen"
   ],
-  "overall_summary": "북한 관영매체의 탄도미사일 요격 성공 주장(12/16 시험, 1/1 보도)이 유일한 새 보도이며 북한 주장·시험 성격이라 정례로 본다. 접경 충돌·지뢰·사이버 등 새 징후는 확인되지 않았다(검색은 주로 목록 수준, 원문 열람은 요격 주장 건 중심).",
+  "overall_summary": "신규 징후 없이 북한 대공미사일 요격 주장(북한 주장, 정례)만 이어지며 직전 회차와 같다. 접경 열점·국내 언론 수집 묶음에서 새 접경 사건은 확인되지 않았다.",
   "items": {
     "troop_movement": {
       "status": "none"
@@ -58,29 +64,22 @@
     "border_clash": {
       "status": "single",
       "routine": true,
-      "summary": "북한이 김정은의 군수공장 시찰(12/30)에서 12/16 시험 때 자체 대공미사일이 탄도미사일을 요격했다고 주장했다고 1/1 국내 매체가 보도했다(북한 주장, 독립 확인 없음).",
-      "meaning": "방공 능력 과시성 시험 주장으로 남측 직접 위협은 아니다.",
       "region": "평안북도 정주",
+      "summary": "북한이 김정은의 군수공장 시찰(12/30)에서 12/16 시험 때 자체 대공미사일이 탄도미사일을 요격했다고 주장했다고 1/1 국내 매체가 보도했다(북한 주장, 독립 확인 없음).",
+      "meaning": "방공능력 과시성 무기 시험 주장으로, 접경 충돌 징후는 아니다.",
       "sources": [
         {
-          "name": "코리아타임스(연합 전재)",
+          "name": "연합뉴스",
           "tier": "B",
-          "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20270101/n-korean-leader-touts-pivotal-breakthrough-in-anti-air-missile-interception"
-        },
-        {
-          "name": "서울경제",
-          "tier": "B",
-          "url": "https://en.sedaily.com/world/2027/01/01/north-korea-unveils-new-air-defense-missile-claims-first"
+          "url": "https://www.yna.co.kr/view/AKR20270101024100504"
         }
       ],
       "confidence": "중간",
       "facts": [
-        "KCNA 1/1 보도, 12/16 정주 일대 서해 발사를 합참이 당시 포착",
-        "요격 성공 여부는 독립 확인되지 않음"
+        "조선중앙통신 1/1 보도를 연합이 전함",
+        "실제 요격 성공 여부는 확인되지 않음"
       ],
-      "speculation": [
-        "러시아 기술 이전 가능성(KODEF 분석)"
-      ]
+      "speculation": []
     },
     "electronic_cyber": {
       "status": "none"
@@ -101,7 +100,7 @@
       "status": "none"
     }
   },
-  "checked_at": "2027-01-02T00:34:09+00:00",
+  "checked_at": "2027-01-02T01:11:51+00:00",
   "grade": 1,
   "grade_label": "주의",
   "active": []
